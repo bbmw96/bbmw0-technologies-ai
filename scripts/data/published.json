@@ -415,7 +415,10 @@
     "reel:hawaii-false-missile-alert-38-minutes-2018",
     "reel:eddington-1919-eclipse-sobral-plates-not-fudged",
     "reel:chicago-fire-1871-reporter-invented-cow-oleary-exonerated-1997",
-    "reel:gimli-glider-air-canada-143-wrong-density-factor-1983"
+    "reel:gimli-glider-air-canada-143-wrong-density-factor-1983",
+    "reel:franklin-kite-never-struck-by-lightning-1752",
+    "reel:reddit-fake-users-aliases-huffman-ohanian-2005",
+    "reel:mariner-1-overbar-not-hyphen-1962"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -7246,6 +7249,57 @@
       "youtubeId": "s-AwuU7xAB4",
       "youtubeUrl": "https://youtu.be/s-AwuU7xAB4",
       "uploadedAt": "2026-11-27T18:42:48.220Z",
+      "privacy": "public"
+    },
+    {
+      "id": "franklin-kite-never-struck-by-lightning-1752",
+      "date": "2026-11-28",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Lightning did not strike Franklin's kite.",
+      "description": "Lightning did not strike Franklin's kite. The Franklin Institute says that if it had, he probably would have been electrocuted. The kite picked up charge from the storm.\n\nRan the lightning experiment first, in May 1752 at Marly-la-Ville in northern France, about a month before Franklin's kite.\n\nHis own letter does not describe the flight. The letter in the Pennsylvania Gazette of 19 October 1752 did not specify how he carried out the experiment himself.\n\nGave the account of the kite flight in his History and Present State of Electricity, presumably learned from Franklin himself.\n\nCopying it killed someone. Georg Wilhelm Richmann died in Saint Petersburg in August 1753 attempting to replicate the experiment. Wikipedia says he was thought to be the victim of ball lightning.\n\nHe did not discover electricity. The Franklin Institute notes that, despite a common misconception, Franklin did not discover electricity during this experiment.\n\nThe famous scene comes second hand.\n\nSources:\n- https://fi.edu/benjamin-franklin/kite-key-experiment: read in full (Franklin Institute, published 12 June 2017, modified 19 June 2026). Established that Franklin's kite was not struck by lightning and that if it had been he probably would have been electrocuted, that the kite picked up ambient charge from the storm, that Dalibard succeeded in northern France a month earlier, that Richmann was killed trying a similar trial, and that Franklin did not discover electricity.\n- https://en.wikipedia.org/wiki/Kite_experiment: read in full. Established the line \"contrary to popular belief, Franklin's kite was not struck by lightning\", the 19 October 1752 Pennsylvania Gazette letter and that it did not specify the circumstances in which he carried out the experiment himself, Priestley's 1767 History and Present State of Electricity as the source of the flight account, Dalibard at Marly-la-Ville in May 1752, and Richmann's death in Saint Petersburg in August 1753.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "history",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "bzI_Fu8R8aM",
+      "youtubeUrl": "https://youtu.be/bzI_Fu8R8aM",
+      "uploadedAt": "2026-11-28T17:18:10.203Z",
+      "privacy": "public"
+    },
+    {
+      "id": "reddit-fake-users-aliases-huffman-ohanian-2005",
+      "date": "2026-11-28",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Reddit launched in 2005 with almost no users.",
+      "description": "Reddit launched in 2005 with almost no users. VentureBeat describes a site that was relatively quiet and devoid of users. Alexis Ohanian says it was the first Y Combinator startup to launch.\n\nThe founders were the users. Ohanian said a lot of early users were actually Steve and him with aliases, using silly names they generated.\n\nAdmins could post as anyone. VentureBeat's account of Steve Huffman's Udacity lesson says logged in admins saw an extra field for a custom username, registered on submit.\n\nThey called it deception. Ohanian used the word himself, saying they needed a little deception to make the site look alive.\n\nA day of voting changed it. About a month in, Ohanian says they spent a day only voting and submitted nothing. Afterwards they felt the site was actually alive.\n\nSomeone has to go first.\n\nSources:\n- https://venturebeat.com/ai/reddit-fake-users: read in full (dated 22 June 2012, crediting MotherBoard). Established that Steve Huffman described it in a Udacity video lesson, that Reddit launched in 2005 relatively quiet and devoid of users, and that admins saw an extra field to enter a custom username registered on submit.\n- https://bigthink.com/?p=72779: read, about 40,000 of 58,000 characters verbatim, the rest as a model summary. Alexis Ohanian said a lot of early users were Steve and him with aliases, that they used silly generated names, that they needed a little deception, that Reddit was the first Y Combinator startup to launch, and that about a month in they spent a day only voting and then felt the site was alive.\n- https://dailydot.com/parsec/steve-huffman-built-reddit-fake-accounts: read in full. Corroborated that Huffman described fake users in the early days in the Udacity video.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "app",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "EgdDHfTzoCQ",
+      "youtubeUrl": "https://youtu.be/EgdDHfTzoCQ",
+      "uploadedAt": "2026-11-28T17:21:06.477Z",
+      "privacy": "public"
+    },
+    {
+      "id": "mariner-1-overbar-not-hyphen-1962",
+      "date": "2026-11-28",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The famous version. It was not a hyphen.",
+      "description": "It was not a hyphen. NASA History says the missing character was not a hyphen, as sometimes erroneously reported. The hyphen came from The New York Times of 28 July 1962.\n\nLaunched on an Atlas Agena B on 22 July. A range safety officer destroyed it about 293 seconds in, about 6 seconds before the Agena was due to separate.\n\nA bar was missing from one symbol. The overbar sat on R dot bar sub n, the symbol for smoothed velocity. Without it, the equations took raw velocity data instead.\n\nThe code was not alone. The rocket's rate hardware had also failed. According to Paul Ceruzzi, the same program had flown on earlier Ranger launches without trouble.\n\nFrom launch to destruction. Mariner 2, an identical spacecraft, left on 27 August 1962 and flew past Venus on 14 December.\n\nThe most expensive hyphen was never a hyphen.\n\nSources:\n- https://www.nasa.gov/history/60-years-ago-mariner-1-launch-attempt-to-venus/: read. NASA History: destruction 293 seconds after launch, about 6 seconds before separation, an Atlas antenna losing lock, the omitted overbar, and the line that it was not a hyphen, as sometimes erroneously reported.\n- https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=MARIN1: read. Atlas Agena B, launched 22 July 1962, destroyed at 293 seconds, a beacon malfunction plus a missing overbar in the guidance instructions, and Mariner 2 as the identical successful backup.\n- https://science.nasa.gov/mission/mariner-1: read. Cape Canaveral Launch Complex 12, an antenna fault plus a missing overbar, not a hyphen, and Mariner 2 launching on 27 August and reaching Venus on 14 December 1962.\n- https://catless.ncl.ac.uk/risks/8/75: RISKS Digest, Peter Neumann quoting Paul Ceruzzi, read. The missing bar marked smoothed data in hand written equations, the rate hardware failed, and the flawed program had flown on earlier Ranger launches without ill effect.\n- https://catless.ncl.ac.uk/risks/5/66: RISKS Digest, read. Established that The New York Times of 28 July 1962 blamed the omission of a hyphen, and that the FORTRAN period for comma legend is a separate, unsupported story.\n- https://en.wikipedia.com/wiki/Mariner_1: read. The R dot bar sub n symbol for smoothed velocity, and the Times headline For Want of Hyphen, Venus Rocket is Lost.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "geJ824jYD08",
+      "youtubeUrl": "https://youtu.be/geJ824jYD08",
+      "uploadedAt": "2026-11-28T17:19:41.057Z",
       "privacy": "public"
     }
   ]

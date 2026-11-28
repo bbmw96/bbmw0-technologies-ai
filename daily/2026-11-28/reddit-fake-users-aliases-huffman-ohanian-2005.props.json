@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (reddit-fake-users-aliases-huffman-ohanian-2005)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#130A06",
+    "ink": "#FFF1EA",
+    "accent": "#FF5A1F",
+    "muted": "#A88C7E"
+  },
+  "niche": "app",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The launch",
+      "text": "Reddit launched in 2005 with almost no users.",
+      "note": "VentureBeat describes a site that was relatively quiet and devoid of users. Alexis Ohanian says it was the first Y Combinator startup to launch.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The trick",
+      "text": "The founders were the users.",
+      "note": "Ohanian said a lot of early users were actually Steve and him with aliases, using silly names they generated.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "statement",
+      "lead": "The tool",
+      "text": "Admins could post as anyone.",
+      "note": "VentureBeat's account of Steve Huffman's Udacity lesson says logged in admins saw an extra field for a custom username, registered on submit.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "statement",
+      "lead": "The reason",
+      "text": "They called it deception.",
+      "note": "Ohanian used the word himself, saying they needed a little deception to make the site look alive.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "statement",
+      "lead": "The turn",
+      "text": "A day of voting changed it.",
+      "note": "About a month in, Ohanian says they spent a day only voting and submitted nothing. Afterwards they felt the site was actually alive.",
+      "durationInFrames": 208
+    },
+    {
+      "kind": "kicker",
+      "text": "Someone has to go first.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Seed the crowd.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

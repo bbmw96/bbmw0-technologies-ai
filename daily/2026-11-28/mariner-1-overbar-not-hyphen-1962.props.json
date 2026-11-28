@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (mariner-1-overbar-not-hyphen-1962)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0A0E1A",
+    "ink": "#F1F3FA",
+    "accent": "#4DA3FF",
+    "muted": "#7C86A3"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The famous version",
+      "text": "It was not a hyphen.",
+      "note": "NASA History says the missing character was not a hyphen, as sometimes erroneously reported. The hyphen came from The New York Times of 28 July 1962.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "credit",
+      "year": "1962",
+      "name": "Mariner 1",
+      "role": "Launched on an Atlas Agena B on 22 July. A range safety officer destroyed it about 293 seconds in, about 6 seconds before the Agena was due to separate.",
+      "durationInFrames": 214
+    },
+    {
+      "kind": "statement",
+      "lead": "The real character",
+      "text": "A bar was missing from one symbol.",
+      "note": "The overbar sat on R dot bar sub n, the symbol for smoothed velocity. Without it, the equations took raw velocity data instead.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The second fault",
+      "text": "The code was not alone.",
+      "note": "The rocket's rate hardware had also failed. According to Paul Ceruzzi, the same program had flown on earlier Ranger launches without trouble.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "figure",
+      "value": "293",
+      "unit": "seconds",
+      "context": "From launch to destruction. Mariner 2, an identical spacecraft, left on 27 August 1962 and flew past Venus on 14 December.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "kicker",
+      "text": "The most expensive hyphen was never a hyphen.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Read the report, not the legend.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

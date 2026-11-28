@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (franklin-kite-never-struck-by-lightning-1752)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0D1220",
+    "ink": "#EEF3FF",
+    "accent": "#F5C542",
+    "muted": "#8591B0"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The myth",
+      "text": "Lightning did not strike Franklin's kite.",
+      "note": "The Franklin Institute says that if it had, he probably would have been electrocuted. The kite picked up charge from the storm.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "credit",
+      "year": "1752",
+      "name": "Thomas-François Dalibard",
+      "role": "Ran the lightning experiment first, in May 1752 at Marly-la-Ville in northern France, about a month before Franklin's kite.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "Franklin's account",
+      "text": "His own letter does not describe the flight.",
+      "note": "The letter in the Pennsylvania Gazette of 19 October 1752 did not specify how he carried out the experiment himself.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "credit",
+      "year": "1767",
+      "name": "Joseph Priestley",
+      "role": "Gave the account of the kite flight in his History and Present State of Electricity, presumably learned from Franklin himself.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "statement",
+      "lead": "The cost",
+      "text": "Copying it killed someone.",
+      "note": "Georg Wilhelm Richmann died in Saint Petersburg in August 1753 attempting to replicate the experiment. Wikipedia says he was thought to be the victim of ball lightning.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The correction",
+      "text": "He did not discover electricity.",
+      "note": "The Franklin Institute notes that, despite a common misconception, Franklin did not discover electricity during this experiment.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "kicker",
+      "text": "The famous scene comes second hand.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

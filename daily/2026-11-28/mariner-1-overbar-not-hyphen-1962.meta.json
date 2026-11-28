@@ -1,0 +1,25 @@
+{
+  "slug": "mariner-1-overbar-not-hyphen-1962",
+  "date": "2026-11-28",
+  "title": "The famous version. It was not a hyphen.",
+  "description": "It was not a hyphen. NASA History says the missing character was not a hyphen, as sometimes erroneously reported. The hyphen came from The New York Times of 28 July 1962.\n\nLaunched on an Atlas Agena B on 22 July. A range safety officer destroyed it about 293 seconds in, about 6 seconds before the Agena was due to separate.\n\nA bar was missing from one symbol. The overbar sat on R dot bar sub n, the symbol for smoothed velocity. Without it, the equations took raw velocity data instead.\n\nThe code was not alone. The rocket's rate hardware had also failed. According to Paul Ceruzzi, the same program had flown on earlier Ranger launches without trouble.\n\nFrom launch to destruction. Mariner 2, an identical spacecraft, left on 27 August 1962 and flew past Venus on 14 December.\n\nThe most expensive hyphen was never a hyphen.\n\nSources:\n- https://www.nasa.gov/history/60-years-ago-mariner-1-launch-attempt-to-venus/: read. NASA History: destruction 293 seconds after launch, about 6 seconds before separation, an Atlas antenna losing lock, the omitted overbar, and the line that it was not a hyphen, as sometimes erroneously reported.\n- https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=MARIN1: read. Atlas Agena B, launched 22 July 1962, destroyed at 293 seconds, a beacon malfunction plus a missing overbar in the guidance instructions, and Mariner 2 as the identical successful backup.\n- https://science.nasa.gov/mission/mariner-1: read. Cape Canaveral Launch Complex 12, an antenna fault plus a missing overbar, not a hyphen, and Mariner 2 launching on 27 August and reaching Venus on 14 December 1962.\n- https://catless.ncl.ac.uk/risks/8/75: RISKS Digest, Peter Neumann quoting Paul Ceruzzi, read. The missing bar marked smoothed data in hand written equations, the rate hardware failed, and the flawed program had flown on earlier Ranger launches without ill effect.\n- https://catless.ncl.ac.uk/risks/5/66: RISKS Digest, read. Established that The New York Times of 28 July 1962 blamed the omission of a hyphen, and that the FORTRAN period for comma legend is a separate, unsupported story.\n- https://en.wikipedia.com/wiki/Mariner_1: read. The R dot bar sub n symbol for smoothed velocity, and the Times headline For Want of Hyphen, Venus Rocket is Lost.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+  "tags": [
+    "shorts",
+    "tech",
+    "facts",
+    "didyouknow",
+    "history"
+  ],
+  "categoryId": "28",
+  "privacy": "public",
+  "channelId": "yt-bbmw0",
+  "special": false,
+  "platform": "youtube",
+  "handle": "@bbmw.0",
+  "file": "out/daily-2026-11-28-mariner-1-overbar-not-hyphen-1962.mp4",
+  "propsFile": "daily/2026-11-28/mariner-1-overbar-not-hyphen-1962.props.json",
+  "durationInFrames": 1182,
+  "audioUrl": "",
+  "niche": "tech",
+  "composition": "Reel"
+}
