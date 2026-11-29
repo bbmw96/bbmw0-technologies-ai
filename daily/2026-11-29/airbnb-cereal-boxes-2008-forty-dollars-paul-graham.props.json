@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (airbnb-cereal-boxes-2008-forty-dollars-paul-graham)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0B1018",
+    "ink": "#EDF2FA",
+    "accent": "#5AA6F2",
+    "muted": "#7A8799"
+  },
+  "niche": "app",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The product",
+      "text": "A start up sold political cereal.",
+      "note": "In 2008, during the presidential election, Airbnb's founders sold limited edition boxes called Obama O's and Cap'n McCain's.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "statement",
+      "lead": "The pitch",
+      "text": "Paul Graham asked about strangers first.",
+      "note": "Fortune reports his first question was why anyone would stay with strangers. The cereal box came later in the meeting.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "figure",
+      "value": "40",
+      "unit": "dollars",
+      "context": "The price of one box. Graham was reported contrasting it with the $4 boxes of cereal that people were paying it for.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "statement",
+      "lead": "The total",
+      "text": "About $30,000 came in.",
+      "note": "CNBC, Fortune, CNN and Benzinga all give roughly that figure, used to keep the company running.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "The offer",
+      "text": "Graham backed them.",
+      "note": "CNBC says he offered an investment specifically because of the cereal. Crunchbase, cited by CNBC, lists the Y Combinator terms as $20,000 for 6 percent.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "kicker",
+      "text": "Proof beats promises.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Sell something first.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

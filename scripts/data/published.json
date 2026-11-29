@@ -418,7 +418,8 @@
     "reel:gimli-glider-air-canada-143-wrong-density-factor-1983",
     "reel:franklin-kite-never-struck-by-lightning-1752",
     "reel:reddit-fake-users-aliases-huffman-ohanian-2005",
-    "reel:mariner-1-overbar-not-hyphen-1962"
+    "reel:mariner-1-overbar-not-hyphen-1962",
+    "reel:airbnb-cereal-boxes-2008-forty-dollars-paul-graham"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -7301,6 +7302,19 @@
       "youtubeUrl": "https://youtu.be/geJ824jYD08",
       "uploadedAt": "2026-11-28T17:19:41.057Z",
       "privacy": "public"
+    },
+    {
+      "id": "airbnb-cereal-boxes-2008-forty-dollars-paul-graham",
+      "date": "2026-11-29",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "A start up sold political cereal.",
+      "description": "A start up sold political cereal. In 2008, during the presidential election, Airbnb's founders sold limited edition boxes called Obama O's and Cap'n McCain's.\n\nPaul Graham asked about strangers first. Fortune reports his first question was why anyone would stay with strangers. The cereal box came later in the meeting.\n\nThe price of one box. Graham was reported contrasting it with the $4 boxes of cereal that people were paying it for.\n\nAbout $30,000 came in. CNBC, Fortune, CNN and Benzinga all give roughly that figure, used to keep the company running.\n\nGraham backed them. CNBC says he offered an investment specifically because of the cereal. Crunchbase, cited by CNBC, lists the Y Combinator terms as $20,000 for 6 percent.\n\nProof beats promises.\n\nSources:\n- https://www.cnbc.com/2023/04/18/airbnb-ceo-says-he-wooed-first-investors-with-boxes-of-cereal.html: read via a fetch agent. Established the $40 price per box, about $30,000 raised, that the founders sold self designed boxes, that Paul Graham offered an investment specifically because of the cereal, and that CNBC cites Crunchbase for $20,000 for 6 percent. CNBC says Airbnb and Y Combinator did not respond to confirm.\n- https://fortune.com/2023/04/19/airbnb-ceo-cereal-box-investors-changed-everything-billion-dollar-company/: read via a fetch agent. Established that Graham first asked why people would live with strangers, was intrigued by the cereal box, quoted him contrasting $40 with $4 boxes of cereal, about $30,000 raised to fund operations, and a Y Combinator place days later.\n- https://money.cnn.com/2012/09/06/technology/airbnb-dnc-startup/: read via a fetch agent. Gave the names Obama O's and Cap'n McCain, $40 a box and $30,000 in funding, and tied the founders' 2008 convention opportunity to Denver.\n- https://benzinga.com/z/18700895: read via a fetch agent. Gave the 2008 presidential election context and the candidate themed cereals, about $30,000, and a print run of 500 boxes (which conflicts with CNBC).\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "app",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube"
     }
   ]
 }
