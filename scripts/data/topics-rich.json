@@ -21520,6 +21520,287 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "windows-xp-bliss-o-rear-film-photograph-1996",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bliss_(photograph): read in full via a fetch agent. Established the photographer Charles O'Rear, January 1996, southern Sonoma County near the Napa line, a Mamiya RZ67 on a tripod with Fujifilm Velvia, O'Rear's statement that beyond minor alterations by Corbis to the digitised version he did nothing to it in the darkroom, Microsoft obtaining full rights in 2000 through Corbis, couriers refusing the shipment because of its insurance value so O'Rear flew the film to Seattle, the confidentiality agreement over the price, the earlier phylloxera clearing of the vineyard, and that the hill has since become a vineyard again.",
+        "https://www.pcworld.com/article/444752/the-story-behind-the-windows-xp-bliss-photo-and-what-it-looks-like-today.html: read in full via a fetch agent. Said nothing was altered, that O'Rear carried the original transparency to Seattle by plane, that he cannot disclose the fee, that grapes have replaced the green hills, and that a billion viewers is plausible rather than confirmed.",
+        "https://www.neowin.net/news/the-photo-microsoft-used-for-the-windows-xp-default-wallpaper-is-mostly-untouched/: read in full via a fetch agent. Confirmed a film camera, that the photo is mostly untouched, and that neither side will state the amount. It also claims Microsoft cropped it and boosted the colour, which the other two do not say."
+      ],
+      "verifiedNote": "Checked 30 Nov 2026 through fetch agents that kept quotes short. Not claimed: the price (Wikipedia reports low six figures from one newspaper, but both parties are under confidentiality), a viewer count (O'Rear's billion is his own educated guess), the exact Windows XP release date (only PCWorld gives one), whether Microsoft cropped or colour boosted the XP version (only Neowin says so, and it names no primary source), PCWorld's 1998 date for the photo (it contradicts its own 20th anniversary note and the other two sources, which say 1996), and PCWorld's description of Bill Gates as chief executive in 2000. The phylloxera reason rests on Wikipedia alone, so the beat attributes it.",
+      "palette": {
+        "bg": "#0B1420",
+        "ink": "#EAF3FB",
+        "accent": "#7FD16A",
+        "muted": "#7E92A6"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The myth",
+          "text": "Bliss was not a render.",
+          "note": "It is a photograph by Charles O'Rear, taken on film with a Mamiya RZ67 on a tripod, loaded with Fujifilm Velvia."
+        },
+        {
+          "kind": "credit",
+          "year": "1996",
+          "name": "Charles O'Rear",
+          "role": "Photographed the hill in January 1996, near the Napa and Sonoma county line in California."
+        },
+        {
+          "kind": "statement",
+          "lead": "The hill",
+          "text": "It was bare because the vines were gone.",
+          "note": "Wikipedia says the vineyard there had been cleared after a phylloxera infestation. The hill has since become a vineyard again."
+        },
+        {
+          "kind": "statement",
+          "lead": "The edit",
+          "text": "He says he did not manipulate it.",
+          "note": "O'Rear says that beyond minor alterations by the agency Corbis to the digitised file, he did nothing to it in the darkroom."
+        },
+        {
+          "kind": "statement",
+          "lead": "The sale",
+          "text": "Microsoft bought all the rights in 2000.",
+          "note": "Couriers refused the shipment over its insurance value, so O'Rear flew the original film to Seattle himself. The price is under a confidentiality agreement."
+        },
+        {
+          "kind": "kicker",
+          "text": "The most familiar hill in computing is a vineyard now."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "upc-first-scan-juicy-fruit-gum-not-in-museum-1974",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://www.smithsonianmag.com/smithsonian-institution/supermarket-scanner-changed-way-we-buy-groceries-forever-180984293/: read in full via a fetch agent. Established the date and store, the cashier Sharon Buchanan, the shopper Clyde Dawson, the gum as Wrigley's Juicy Fruit, the scanner built by Spectra-Physics and NCR, and that the scanner rests out of view in the museum.",
+        "https://www.gs1.org/articles/marsh-holds-place-honor-history-gs1-barcode: read in full via a fetch agent. Established Sharon Buchanan as the first cashier to scan a GS1 barcode, Dawson buying it, and that it was the first product bought with a price labelled on the package.",
+        "https://www.history.com/this-day-in-history/barcode-scanner-invention-first-use: read in full via a fetch agent. Established 8.01 a.m., the Woodland patent applied for in 1949 and received in 1952, his concentric circle design, George Laurer's rectangle chosen by the committee, and that the account there has Dawson ceremonially scanning the item.",
+        "https://si.edu/object/supermarket-scanner%3Anmah_892778: read in full via a fetch agent. Established the scanner as object 1994.0180.01 at the National Museum of American History, currently not on view, and the statement that the first pack of gum remained with Clyde Dawson and never came to the Smithsonian."
+      ],
+      "verifiedNote": "Checked 30 Nov 2026 through fetch agents. Sources disagree on who scanned the gum: Smithsonian Magazine and GS1 say Sharon Buchanan, History.com says Dawson did it ceremonially, so the beat gives both. Not claimed: the 67 cent price and ten pack size (GS1 only), that this was the first barcode sale ever anywhere (History.com says Kroger installed a pilot scanner in 1972, which is an installation rather than a sale), the 1973 standard date (none of the pages gives it), and what became of the gum. The 25 years is computed from the 1949 patent application and the 1974 scan.",
+      "palette": {
+        "bg": "#14110B",
+        "ink": "#F7F1E3",
+        "accent": "#E8B53A",
+        "muted": "#958B74"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The first scan",
+          "text": "A pack of gum rang up at 8.01 a.m.",
+          "note": "On 26 June 1974 at Marsh Supermarket in Troy, Ohio, Wrigley's Juicy Fruit became the first grocery item scanned with a UPC."
+        },
+        {
+          "kind": "statement",
+          "lead": "The people",
+          "text": "Clyde Dawson bought it.",
+          "note": "Smithsonian Magazine and GS1 say cashier Sharon Buchanan scanned it. History.com says Dawson ceremonially scanned it himself."
+        },
+        {
+          "kind": "statement",
+          "lead": "The museum",
+          "text": "The gum is not in the Smithsonian.",
+          "note": "The scanner is in the National Museum of American History collection, not on view. Its record says the gum stayed with Dawson and never came to the museum."
+        },
+        {
+          "kind": "figure",
+          "value": "25",
+          "unit": "years",
+          "context": "from Woodland and Silver's patent application in 1949 to that first scan in 1974."
+        },
+        {
+          "kind": "statement",
+          "lead": "The shape",
+          "text": "The first barcode was a bullseye.",
+          "note": "Norman Woodland drew concentric circles of thick and thin lines. The committee chose IBM engineer George Laurer's rectangle instead."
+        },
+        {
+          "kind": "kicker",
+          "text": "Twenty five years of waiting for one pack of gum."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "pony-express-orphans-advert-hoax-no-mail-contract-1861",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pony_Express: first part read verbatim via a fetch agent, the rest as a model summary which was not used. Established the orphans advertisement as allegedly reading Wanted: young, skinny, wiry fellows not over eighteen, orphans preferred, the historian Joseph Nardone calling it a hoax dating no earlier than 1902, that nobody has found it in contemporary newspapers, that the 10 day crossing was one many said was impossible, and that Buffalo Bill's accounts may have been fabricated or exaggerated.",
+        "https://www.britannica.com/topic/Pony-Express/Final-days: read in full via a fetch agent. Established the telegraph connection on 24 October 1861, the closure announced two days later, 308 complete runs over about 616,000 miles, 34,753 letters carried and only one mochila lost.",
+        "https://www.smithsonianmag.com/smart-news/pony-express-was-short-lived-and-costly-180954986/: read in full via a fetch agent. Established that the first mail reached San Francisco 11 days after leaving St. Joseph, that it never secured a government contract, and that Buffalo Bill claimed he rode for it.",
+        "https://postalmuseum.si.edu/happy-birthday-pony-express: read in full via a fetch agent (Nancy Pope, 2010). Established the 10 day service between San Francisco and St. Joseph, and that without a mail contract the trio had no choice but to declare bankruptcy."
+      ],
+      "verifiedNote": "Checked 30 Nov 2026 through fetch agents. Sources disagree on money: Britannica gives costs of about 700,000 dollars against receipts of about 500,000, while Smithsonian Magazine says some ledgers show a 200,000 dollar loss on 90,000 of revenue, so no financial figure is used. Also not claimed: the rider, station or horse counts (Wikipedia is inconsistent with itself), the price per letter (sources mix ounce and half ounce), who took over the service (Wells Fargo per the Postal Museum, Ben Holladay per Wikipedia), the 11 day versus 10 day first run beyond giving both, and the second half of the Wikipedia fetch.",
+      "palette": {
+        "bg": "#17100A",
+        "ink": "#F8EFE2",
+        "accent": "#D9763A",
+        "muted": "#9A8672"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The advert",
+          "text": "The famous orphans advert has never been found.",
+          "note": "Wanted: young, skinny, wiry fellows not over eighteen. Orphans preferred. Historian Joseph Nardone calls it a hoax dating no earlier than 1902, and nobody has found it in newspapers of the time."
+        },
+        {
+          "kind": "figure",
+          "value": "10",
+          "unit": "days",
+          "context": "the crossing time the service promised, which many said was impossible. Smithsonian Magazine says the very first mail took 11."
+        },
+        {
+          "kind": "statement",
+          "lead": "The end",
+          "text": "The telegraph finished it in October 1861.",
+          "note": "The wires met on 24 October 1861, and the company announced its closure two days later, according to Britannica."
+        },
+        {
+          "kind": "statement",
+          "lead": "The money",
+          "text": "It never won a mail contract.",
+          "note": "Without one, the three men behind it could not cover the cost and went bankrupt, say the Postal Museum and Smithsonian Magazine."
+        },
+        {
+          "kind": "statement",
+          "lead": "The rider",
+          "text": "Buffalo Bill's claim is disputed.",
+          "note": "Smithsonian Magazine says he claimed he rode for it. Wikipedia says his accounts may have been fabricated or exaggerated."
+        },
+        {
+          "kind": "statement",
+          "lead": "The total",
+          "text": "308 runs and 34,753 letters.",
+          "note": "Britannica counts about 616,000 miles covered, and only one mochila lost."
+        },
+        {
+          "kind": "kicker",
+          "text": "The legend outran the company."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "sunlight-old-photon-myth-core-escape-estimates",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://www.universetoday.com/articles/how-long-does-it-take-sunlight-to-reach-the-earth: read in full via a fetch agent. Established 8 minutes and 20 seconds as the average Sun to Earth light time, 490 seconds at closest approach and 507 at the farthest, and photons emitted and absorbed countless times in the radiative zone.",
+        "https://www.nationalgeographic.com/science/article/sunshines-crazy-sloppy-path-to-you: read in full via a fetch agent (Robert Krulwich, 2015). Established the illustrative model of about 5,000 years at a 1 cm step and about 500,000 years at a 0.1 mm step, that some textbooks give hundreds of thousands to millions of years, that photons are absorbed and spat out and are not individuals, and that the core density is not well known.",
+        "https://www.iflscience.com/the-sunlight-that-is-reaching-us-now-is-thousands-of-years-old-if-not-a-lot-older-but-took-under-9-minutes-to-travel-to-earth-83564: read in full via a fetch agent (May 2026). Established 8 minutes and 20 seconds, that sophisticated simulations give a middle ground of 170,000 years, that the usual step length is about 1 cm with recent estimates under 1 mm, and that the age of an individual photon cannot be estimated.",
+        "https://svs.gsfc.nasa.gov/11084: read in full via a fetch agent. Said light takes eight minutes to travel 93 million miles and that energy is absorbed and emitted repeatedly over 40,000 years, stated without a method."
+      ],
+      "verifiedNote": "Checked 30 Nov 2026 through fetch agents. The sources disagree on the escape time (NASA 40,000 years, IFLScience 170,000 from unnamed simulations, National Geographic a range from about 5,000 to 500,000 from a toy model), so the video gives the spread and attributes each figure. Not claimed: any single escape time as settled, the radiative zone extent (no page gives it), IFLScience's closing line that a photon is tens to hundreds of years old (it contradicts its own range), its mislabelled core of the galaxy remark, National Geographic's 490 billion trillion step count (about 100 times too high by its own geometry), and the loose old photon framing used by NASA and Universe Today. The 500 seconds is 8 minutes 20 seconds converted.",
+      "palette": {
+        "bg": "#160E08",
+        "ink": "#FFF3E0",
+        "accent": "#FFB02E",
+        "muted": "#A08868"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The line",
+          "text": "Old sunlight is a loose idea.",
+          "note": "Photons are absorbed and spat out again and again, so National Geographic says they are not individuals with a history."
+        },
+        {
+          "kind": "figure",
+          "value": "500",
+          "unit": "seconds",
+          "context": "the average time light takes from the Sun to Earth. That is 8 minutes and 20 seconds."
+        },
+        {
+          "kind": "statement",
+          "lead": "The escape",
+          "text": "Leaving the Sun takes far longer.",
+          "note": "Estimates for how long energy takes to get out of the core run from about 5,000 years to half a million, depending on the assumed step between collisions."
+        },
+        {
+          "kind": "statement",
+          "lead": "The estimate",
+          "text": "Simulations give around 170,000 years.",
+          "note": "IFLScience cites sophisticated simulations without naming them. NASA says 40,000 years. The spread is real."
+        },
+        {
+          "kind": "statement",
+          "lead": "The step",
+          "text": "Each step is a centimetre or less.",
+          "note": "The usual figure is about 1 cm. Recent estimates cited by IFLScience are under 1 mm, and nobody knows the core density exactly."
+        },
+        {
+          "kind": "kicker",
+          "text": "Eight minutes outside. Millennia inside."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "yerkes-dodson-dancing-mice-1908-draft",
+      "niche": "productivity",
+      "verified": false,
+      "reviewNote": "DRAFT. The 1908 paper could not be read: yorku.ca loops on redirects, the liu.se PDF returned an error and the zenodo PDF came back as binary. Everything here is from Simply Psychology (updated September 2026) and Gizmodo (2014), which disagree on mice versus rats and box versus door. Still needed: the paper itself (title, journal, volume and pages, shock levels, number of animals) and who first drew the inverted U. Do not mark verified until the primary text is read.",
+      "sources": [
+        "https://www.simplypsychology.org/what-is-the-yerkes-dodson-law.html: read via fetch agent. Says dancing mice chose between a white and a black box, that task difficulty decided whether stronger shock helped or hurt, and that later authors generalised it into the law.",
+        "https://gizmodo.com/the-flawed-experiment-that-proved-stress-is-good-for-1595732526: read via fetch agent. Says the experiment used electric shocks and was generalised to stress, and is inconsistent on mice versus rats."
+      ],
+      "verifiedNote": "Draft only. Nothing here is cleared for publishing.",
+      "palette": {
+        "bg": "#0E1210",
+        "ink": "#EFF4F0",
+        "accent": "#7BD88F",
+        "muted": "#7F9186"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The study",
+          "text": "The famous curve began with mice.",
+          "note": "Simply Psychology says Yerkes and Dodson trained dancing mice to choose between a white and a black box, with a mild shock for the wrong one."
+        },
+        {
+          "kind": "statement",
+          "lead": "The finding",
+          "text": "Difficulty decided what shock helped.",
+          "note": "On the easy task a stronger shock was fastest. On the hard task a moderate one worked best, per Simply Psychology."
+        },
+        {
+          "kind": "kicker",
+          "text": "It was about mice. The stress advice came later."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
