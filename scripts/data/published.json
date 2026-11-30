@@ -419,7 +419,10 @@
     "reel:franklin-kite-never-struck-by-lightning-1752",
     "reel:reddit-fake-users-aliases-huffman-ohanian-2005",
     "reel:mariner-1-overbar-not-hyphen-1962",
-    "reel:airbnb-cereal-boxes-2008-forty-dollars-paul-graham"
+    "reel:airbnb-cereal-boxes-2008-forty-dollars-paul-graham",
+    "reel:sunlight-old-photon-myth-core-escape-estimates",
+    "reel:pony-express-orphans-advert-hoax-no-mail-contract-1861",
+    "reel:windows-xp-bliss-o-rear-film-photograph-1996"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -7315,6 +7318,57 @@
       "channelId": "yt-bbmw0",
       "special": false,
       "platform": "youtube"
+    },
+    {
+      "id": "sunlight-old-photon-myth-core-escape-estimates",
+      "date": "2026-11-30",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Old sunlight is a loose idea.",
+      "description": "Old sunlight is a loose idea. Photons are absorbed and spat out again and again, so National Geographic says they are not individuals with a history.\n\nthe average time light takes from the Sun to Earth. That is 8 minutes and 20 seconds.\n\nLeaving the Sun takes far longer. Estimates for how long energy takes to get out of the core run from about 5,000 years to half a million, depending on the assumed step between collisions.\n\nSimulations give around 170,000 years. IFLScience cites sophisticated simulations without naming them. NASA says 40,000 years. The spread is real.\n\nEach step is a centimetre or less. The usual figure is about 1 cm. Recent estimates cited by IFLScience are under 1 mm, and nobody knows the core density exactly.\n\nEight minutes outside. Millennia inside.\n\nSources:\n- https://www.universetoday.com/articles/how-long-does-it-take-sunlight-to-reach-the-earth: read in full via a fetch agent. Established 8 minutes and 20 seconds as the average Sun to Earth light time, 490 seconds at closest approach and 507 at the farthest, and photons emitted and absorbed countless times in the radiative zone.\n- https://www.nationalgeographic.com/science/article/sunshines-crazy-sloppy-path-to-you: read in full via a fetch agent (Robert Krulwich, 2015). Established the illustrative model of about 5,000 years at a 1 cm step and about 500,000 years at a 0.1 mm step, that some textbooks give hundreds of thousands to millions of years, that photons are absorbed and spat out and are not individuals, and that the core density is not well known.\n- https://www.iflscience.com/the-sunlight-that-is-reaching-us-now-is-thousands-of-years-old-if-not-a-lot-older-but-took-under-9-minutes-to-travel-to-earth-83564: read in full via a fetch agent (May 2026). Established 8 minutes and 20 seconds, that sophisticated simulations give a middle ground of 170,000 years, that the usual step length is about 1 cm with recent estimates under 1 mm, and that the age of an individual photon cannot be estimated.\n- https://svs.gsfc.nasa.gov/11084: read in full via a fetch agent. Said light takes eight minutes to travel 93 million miles and that energy is absorbed and emitted repeatedly over 40,000 years, stated without a method.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "science",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "nw8KgUAIcDc",
+      "youtubeUrl": "https://youtu.be/nw8KgUAIcDc",
+      "uploadedAt": "2026-11-30T21:53:20.753Z",
+      "privacy": "public"
+    },
+    {
+      "id": "pony-express-orphans-advert-hoax-no-mail-contract-1861",
+      "date": "2026-11-30",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The famous orphans advert has never been found.",
+      "description": "The famous orphans advert has never been found. Wanted: young, skinny, wiry fellows not over eighteen. Orphans preferred. Historian Joseph Nardone calls it a hoax dating no earlier than 1902, and nobody has found it in newspapers of the time.\n\nthe crossing time the service promised, which many said was impossible. Smithsonian Magazine says the very first mail took 11.\n\nThe telegraph finished it in October 1861. The wires met on 24 October 1861, and the company announced its closure two days later, according to Britannica.\n\nIt never won a mail contract. Without one, the three men behind it could not cover the cost and went bankrupt, say the Postal Museum and Smithsonian Magazine.\n\nBuffalo Bill's claim is disputed. Smithsonian Magazine says he claimed he rode for it. Wikipedia says his accounts may have been fabricated or exaggerated.\n\n308 runs and 34,753 letters. Britannica counts about 616,000 miles covered, and only one mochila lost.\n\nThe legend outran the company.\n\nSources:\n- https://en.wikipedia.org/wiki/Pony_Express: first part read verbatim via a fetch agent, the rest as a model summary which was not used. Established the orphans advertisement as allegedly reading Wanted: young, skinny, wiry fellows not over eighteen, orphans preferred, the historian Joseph Nardone calling it a hoax dating no earlier than 1902, that nobody has found it in contemporary newspapers, that the 10 day crossing was one many said was impossible, and that Buffalo Bill's accounts may have been fabricated or exaggerated.\n- https://www.britannica.com/topic/Pony-Express/Final-days: read in full via a fetch agent. Established the telegraph connection on 24 October 1861, the closure announced two days later, 308 complete runs over about 616,000 miles, 34,753 letters carried and only one mochila lost.\n- https://www.smithsonianmag.com/smart-news/pony-express-was-short-lived-and-costly-180954986/: read in full via a fetch agent. Established that the first mail reached San Francisco 11 days after leaving St. Joseph, that it never secured a government contract, and that Buffalo Bill claimed he rode for it.\n- https://postalmuseum.si.edu/happy-birthday-pony-express: read in full via a fetch agent (Nancy Pope, 2010). Established the 10 day service between San Francisco and St. Joseph, and that without a mail contract the trio had no choice but to declare bankruptcy.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "history",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "vp2A3pEtBy0",
+      "youtubeUrl": "https://youtu.be/vp2A3pEtBy0",
+      "uploadedAt": "2026-11-30T21:51:25.611Z",
+      "privacy": "public"
+    },
+    {
+      "id": "windows-xp-bliss-o-rear-film-photograph-1996",
+      "date": "2026-11-30",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Bliss was not a render.",
+      "description": "Bliss was not a render. It is a photograph by Charles O'Rear, taken on film with a Mamiya RZ67 on a tripod, loaded with Fujifilm Velvia.\n\nPhotographed the hill in January 1996, near the Napa and Sonoma county line in California.\n\nIt was bare because the vines were gone. Wikipedia says the vineyard there had been cleared after a phylloxera infestation. The hill has since become a vineyard again.\n\nHe says he did not manipulate it. O'Rear says that beyond minor alterations by the agency Corbis to the digitised file, he did nothing to it in the darkroom.\n\nMicrosoft bought all the rights in 2000. Couriers refused the shipment over its insurance value, so O'Rear flew the original film to Seattle himself. The price is under a confidentiality agreement.\n\nThe most familiar hill in computing is a vineyard now.\n\nSources:\n- https://en.wikipedia.org/wiki/Bliss_(photograph): read in full via a fetch agent. Established the photographer Charles O'Rear, January 1996, southern Sonoma County near the Napa line, a Mamiya RZ67 on a tripod with Fujifilm Velvia, O'Rear's statement that beyond minor alterations by Corbis to the digitised version he did nothing to it in the darkroom, Microsoft obtaining full rights in 2000 through Corbis, couriers refusing the shipment because of its insurance value so O'Rear flew the film to Seattle, the confidentiality agreement over the price, the earlier phylloxera clearing of the vineyard, and that the hill has since become a vineyard again.\n- https://www.pcworld.com/article/444752/the-story-behind-the-windows-xp-bliss-photo-and-what-it-looks-like-today.html: read in full via a fetch agent. Said nothing was altered, that O'Rear carried the original transparency to Seattle by plane, that he cannot disclose the fee, that grapes have replaced the green hills, and that a billion viewers is plausible rather than confirmed.\n- https://www.neowin.net/news/the-photo-microsoft-used-for-the-windows-xp-default-wallpaper-is-mostly-untouched/: read in full via a fetch agent. Confirmed a film camera, that the photo is mostly untouched, and that neither side will state the amount. It also claims Microsoft cropped it and boosted the colour, which the other two do not say.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "siaQ-dZk4y8",
+      "youtubeUrl": "https://youtu.be/siaQ-dZk4y8",
+      "uploadedAt": "2026-11-30T21:55:23.159Z",
+      "privacy": "public"
     }
   ]
 }

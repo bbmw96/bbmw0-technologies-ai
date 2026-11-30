@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (windows-xp-bliss-o-rear-film-photograph-1996)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0B1420",
+    "ink": "#EAF3FB",
+    "accent": "#7FD16A",
+    "muted": "#7E92A6"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The myth",
+      "text": "Bliss was not a render.",
+      "note": "It is a photograph by Charles O'Rear, taken on film with a Mamiya RZ67 on a tripod, loaded with Fujifilm Velvia.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "credit",
+      "year": "1996",
+      "name": "Charles O'Rear",
+      "role": "Photographed the hill in January 1996, near the Napa and Sonoma county line in California.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "statement",
+      "lead": "The hill",
+      "text": "It was bare because the vines were gone.",
+      "note": "Wikipedia says the vineyard there had been cleared after a phylloxera infestation. The hill has since become a vineyard again.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "statement",
+      "lead": "The edit",
+      "text": "He says he did not manipulate it.",
+      "note": "O'Rear says that beyond minor alterations by the agency Corbis to the digitised file, he did nothing to it in the darkroom.",
+      "durationInFrames": 208
+    },
+    {
+      "kind": "statement",
+      "lead": "The sale",
+      "text": "Microsoft bought all the rights in 2000.",
+      "note": "Couriers refused the shipment over its insurance value, so O'Rear flew the original film to Seattle himself. The price is under a confidentiality agreement.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "kicker",
+      "text": "The most familiar hill in computing is a vineyard now.",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

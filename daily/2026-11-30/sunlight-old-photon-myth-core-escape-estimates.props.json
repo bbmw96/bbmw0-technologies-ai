@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (sunlight-old-photon-myth-core-escape-estimates)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#160E08",
+    "ink": "#FFF3E0",
+    "accent": "#FFB02E",
+    "muted": "#A08868"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The line",
+      "text": "Old sunlight is a loose idea.",
+      "note": "Photons are absorbed and spat out again and again, so National Geographic says they are not individuals with a history.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "figure",
+      "value": "500",
+      "unit": "seconds",
+      "context": "the average time light takes from the Sun to Earth. That is 8 minutes and 20 seconds.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "statement",
+      "lead": "The escape",
+      "text": "Leaving the Sun takes far longer.",
+      "note": "Estimates for how long energy takes to get out of the core run from about 5,000 years to half a million, depending on the assumed step between collisions.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The estimate",
+      "text": "Simulations give around 170,000 years.",
+      "note": "IFLScience cites sophisticated simulations without naming them. NASA says 40,000 years. The spread is real.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "The step",
+      "text": "Each step is a centimetre or less.",
+      "note": "The usual figure is about 1 cm. Recent estimates cited by IFLScience are under 1 mm, and nobody knows the core density exactly.",
+      "durationInFrames": 214
+    },
+    {
+      "kind": "kicker",
+      "text": "Eight minutes outside. Millennia inside.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

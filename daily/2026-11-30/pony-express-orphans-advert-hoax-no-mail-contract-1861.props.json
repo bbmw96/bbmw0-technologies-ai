@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (pony-express-orphans-advert-hoax-no-mail-contract-1861)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#17100A",
+    "ink": "#F8EFE2",
+    "accent": "#D9763A",
+    "muted": "#9A8672"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The advert",
+      "text": "The famous orphans advert has never been found.",
+      "note": "Wanted: young, skinny, wiry fellows not over eighteen. Orphans preferred. Historian Joseph Nardone calls it a hoax dating no earlier than 1902, and nobody has found it in newspapers of the time.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "figure",
+      "value": "10",
+      "unit": "days",
+      "context": "the crossing time the service promised, which many said was impossible. Smithsonian Magazine says the very first mail took 11.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "The end",
+      "text": "The telegraph finished it in October 1861.",
+      "note": "The wires met on 24 October 1861, and the company announced its closure two days later, according to Britannica.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "statement",
+      "lead": "The money",
+      "text": "It never won a mail contract.",
+      "note": "Without one, the three men behind it could not cover the cost and went bankrupt, say the Postal Museum and Smithsonian Magazine.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "statement",
+      "lead": "The rider",
+      "text": "Buffalo Bill's claim is disputed.",
+      "note": "Smithsonian Magazine says he claimed he rode for it. Wikipedia says his accounts may have been fabricated or exaggerated.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "statement",
+      "lead": "The total",
+      "text": "308 runs and 34,753 letters.",
+      "note": "Britannica counts about 616,000 miles covered, and only one mochila lost.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "kicker",
+      "text": "The legend outran the company.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
