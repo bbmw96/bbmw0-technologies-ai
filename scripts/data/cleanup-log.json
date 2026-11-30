@@ -152,6 +152,20 @@
       "newlyRetired": 4,
       "verifiedBy": "YOUTUBE_UPDATE_VIDEO responses all report privacyStatus=unlisted. Pre-check via live uploads playlist enumeration (YOUTUBE_LIST_CHANNEL_VIDEOS + YOUTUBE_GET_VIDEO_DETAILS_BATCH) showed all 4 public.",
       "note": "Class B (4) is now complete, identified by date (Aug 17 to 22, #Shorts title suffix, after the stat fix). Frames were not re-watched this week, so the format is inferred from date and title pattern. Live inventory 2026-11-16: yt-bbmw0 273 uploads (167 public, 64 unlisted, 42 private), yt-bbm0902 47 uploads (32 public, 15 unlisted). NEXT: about 35 public videos on yt-bbmw0 and about 22 on yt-bbm0902 dated 2026-09-01 to 2026-09-14 carry the \"#Shorts\" title suffix and may still be pre-reel format. Verify the render style of a sample (watch frames) before unlisting any. Also 8 public promo videos from 2026-04-30 and 2026-05-02 on yt-bbmw0 have no sourced facts and near zero views: candidates. Class C on yt-bbm0902 has still never been checked."
+    },
+    {
+      "ranAt": "2026-11-30T12:20:00Z",
+      "week": "2026-W49",
+      "channelsTouched": [
+        "yt-bbmw0"
+      ],
+      "defectClass": "D",
+      "attempted": 5,
+      "succeeded": 5,
+      "failed": 0,
+      "newlyRetired": 5,
+      "verifiedBy": "YOUTUBE_UPDATE_VIDEO responses all report privacyStatus=unlisted. Pre-check: YOUTUBE_GET_VIDEO_DETAILS_BATCH (status) on 97 of the oldest uploads on yt-bbmw0 (May 1-8 and Jul 27 to Aug 9) showed only these 5 promos, plus the 2026-08-01 long-form XrY3aENIkxc, still public. Every other video in that range was already private or unlisted.",
+      "note": "Back catalogue before 2026-08-10 on yt-bbmw0 is now clean apart from the August long-form XrY3aENIkxc (public, content not reviewed, left alone). NOT yet audited: Sep and Oct 2026 uploads on yt-bbmw0 (about 100 videos). Their repo meta files show many titles are truncated mid sentence at 100 characters or are bare answers with no hook; published.json records them all as reel format, so this is a title quality issue and not a format or invented-statistic issue. Also found: the shell expanded dollar signs in titles and descriptions (see git history for render-batch.mjs). Two live titles and their descriptions were repaired this week (j0lFcz704Gg, XePmsDQB3cY). About 35 older meta files still contain a dollar sign in the description, so their live descriptions probably lost the figure; the Snapchat 2026-09-30 title (it had made $0 in revenue) would have uploaded as 'It had made bash in revenue' but no matching live video was found in the Sep 30 uploads. yt-bbm0902 Class C has still never been checked and the channel has no Composio connection for titles."
     }
   ],
   "unlisted": [
@@ -954,7 +968,63 @@
       "reason": "pre-reel pastel ThemedShort, published after the 2026-08-11 fix, unsourced claim",
       "unlistedAt": "2026-11-16T14:55:00Z",
       "url": "https://youtu.be/AC9ngHP0Kyw"
+    },
+    {
+      "id": "iPSUJVHPfOI",
+      "channel": "yt-bbmw0",
+      "title": "Free forever. MIT licence.",
+      "publishedAt": "2026-05-02T07:00:40Z",
+      "themeId": "promo",
+      "defectClass": "D",
+      "unlistedAt": "2026-11-30T12:20:00Z",
+      "url": "https://youtu.be/iPSUJVHPfOI"
+    },
+    {
+      "id": "UqA64PsALwc",
+      "channel": "yt-bbmw0",
+      "title": "An app that speaks 10 languages. Including right-to-left.",
+      "publishedAt": "2026-05-02T06:45:02Z",
+      "themeId": "promo",
+      "defectClass": "D",
+      "unlistedAt": "2026-11-30T12:20:00Z",
+      "url": "https://youtu.be/UqA64PsALwc"
+    },
+    {
+      "id": "kAk5RSYeHbM",
+      "channel": "yt-bbmw0",
+      "title": "Five animated scene presets. Ready to ship.",
+      "publishedAt": "2026-05-02T06:15:03Z",
+      "themeId": "promo",
+      "defectClass": "D",
+      "unlistedAt": "2026-11-30T12:20:00Z",
+      "url": "https://youtu.be/kAk5RSYeHbM"
+    },
+    {
+      "id": "MU1ZQ7U0sD0",
+      "channel": "yt-bbmw0",
+      "title": "Install this app on your phone in 3 seconds. No app store.",
+      "publishedAt": "2026-05-02T05:30:14Z",
+      "themeId": "promo",
+      "defectClass": "D",
+      "unlistedAt": "2026-11-30T12:20:00Z",
+      "url": "https://youtu.be/MU1ZQ7U0sD0"
+    },
+    {
+      "id": "wubyBfYYMig",
+      "channel": "yt-bbmw0",
+      "title": "One prompt. Five AIs. Best answer wins.",
+      "publishedAt": "2026-05-02T04:30:37Z",
+      "themeId": "promo",
+      "defectClass": "D",
+      "unlistedAt": "2026-11-30T12:20:00Z",
+      "url": "https://youtu.be/wubyBfYYMig"
     }
   ],
-  "_liveInventory2026-10-05": "Full live walk of both uploads playlists before this batch. Still PUBLIC and pre-reel after batch 6: yt-bbmw0 8 videos (sJfIfArcOiU, 8jdnxwp1gV0, 5pFrcs-BSoE 30 Jul; tJOLa7_Y210 31 Jul; --hT2RHXjKA 2 Aug; qZd4TJxY_Gk, pS0j05wiAkg, nsdwTZYSBfs 3 Aug) and yt-bbm0902 9 videos (RqAC_LVrT3o 9 Aug; jlOBHPMne-o, TwswTLg9qKU, Xhi2gJFmYWo, RIGIn1M9spQ 10 Aug; L_HBO00R5Gw, NDGMxAgGirI, aItIGproW00, WwGy9CWfv5w 11 Aug, all before the 18:58 fix). All 17 are Class A by date. Next week: unlist the 8 on yt-bbmw0 plus the 2 oldest on yt-bbm0902 (account youtube_puku-bret), then the remaining 7 the week after, which finishes Class A. The six 30 Apr and 2 May product-demo videos on yt-bbmw0 are not ThemedShorts and are out of scope."
+  "_liveInventory2026-10-05": "Full live walk of both uploads playlists before this batch. Still PUBLIC and pre-reel after batch 6: yt-bbmw0 8 videos (sJfIfArcOiU, 8jdnxwp1gV0, 5pFrcs-BSoE 30 Jul; tJOLa7_Y210 31 Jul; --hT2RHXjKA 2 Aug; qZd4TJxY_Gk, pS0j05wiAkg, nsdwTZYSBfs 3 Aug) and yt-bbm0902 9 videos (RqAC_LVrT3o 9 Aug; jlOBHPMne-o, TwswTLg9qKU, Xhi2gJFmYWo, RIGIn1M9spQ 10 Aug; L_HBO00R5Gw, NDGMxAgGirI, aItIGproW00, WwGy9CWfv5w 11 Aug, all before the 18:58 fix). All 17 are Class A by date. Next week: unlist the 8 on yt-bbmw0 plus the 2 oldest on yt-bbm0902 (account youtube_puku-bret), then the remaining 7 the week after, which finishes Class A. The six 30 Apr and 2 May product-demo videos on yt-bbmw0 are not ThemedShorts and are out of scope.",
+  "classD": {
+    "total": 5,
+    "retired": 5,
+    "remaining": 0,
+    "note": "April/May 2026 promo videos for the app itself (no sourced facts, near zero views, declared madeForKids=true which is also wrong for this content). All 5 unlisted 2026-11-30 (batch 10). Retired as a class."
+  }
 }

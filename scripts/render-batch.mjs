@@ -20,6 +20,12 @@ import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { execSync } from "node:child_process";
+// Escape text for a double quoted shell string. Without escaping $ and backtick,
+// bash expands "$1" in a title like "Netflix offered $1 million" to an empty
+// string and the upload went out as "Netflix offered  million" (seen 20 and 26
+// Nov 2026). Backslash and double quote are escaped as before.
+const dq = (t) => String(t).replace(/(["\\$`])/g, "\\$1");
+
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -348,7 +354,7 @@ for (const propsFile of propsFiles) {
         const igCmd = [
           "node", igScript,
           `--video-url="${videoUrl}"`,
-          `--caption="${meta.title.replace(/"/g, '\\"')}"`,
+          `--caption="${dq(meta.title)}"`,
           `--tags="${tags}"`,
         ].join(" ");
         // stderr must be "pipe", not "inherit". With "inherit" the child's
@@ -387,8 +393,8 @@ for (const propsFile of propsFiles) {
       const cmd = [
         "node", "scripts/youtube-upload.mjs",
         `--file="${outFile}"`,
-        `--title="${meta.title.replace(/"/g, '\\"')}"`,
-        `--description="${meta.description.replace(/\n/g, "\\n").replace(/"/g, '\\"')}"`,
+        `--title="${dq(meta.title)}"`,
+        `--description="${dq(meta.description.replace(/\n/g, "\\n"))}"`,
         `--tags="${tags}"`,
         `--category=${meta.categoryId}`,
         `--privacy=${meta.privacy}`,

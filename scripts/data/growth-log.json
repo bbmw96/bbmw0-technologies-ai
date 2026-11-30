@@ -240,6 +240,36 @@
         "views": 19018,
         "publicVideos": 199
       }
+    },
+    {
+      "date": "2026-11-30",
+      "week": "2026-W49",
+      "source": "Composio YOUTUBE_GET_CHANNEL_STATISTICS (explicit channel id, per-account)",
+      "channels": {
+        "yt-bbmw0": {
+          "handle": "@bbmw.0",
+          "channelId": "UCSRkqZ0PckW8ae-cnZcN1hw",
+          "subscribers": 8,
+          "views": 17413,
+          "publicVideos": null,
+          "reelsLive": null,
+          "videoCountIncludingUnlistedAndPrivate": 198
+        },
+        "yt-bbm0902": {
+          "handle": "@bbm0902",
+          "channelId": "UC5O9s1vte7UiLICKP1pHiIQ",
+          "subscribers": 2,
+          "views": 1945,
+          "publicVideos": null,
+          "reelsLive": null,
+          "videoCountIncludingUnlistedAndPrivate": 30
+        }
+      },
+      "totals": {
+        "subscribers": 10,
+        "views": 19358
+      },
+      "note": "Versus 2026-11-16: yt-bbmw0 views 17071 to 17413 (+342 in 14 days, about 24 a day), subscribers flat at 8. yt-bbm0902 views 1947 to 1945, subscribers flat at 2, no uploads since early October because it has no unused verified topics. Combined 10 subscribers against a 1,000,000 target. Two weeks of daily reels on yt-bbmw0 moved views by about 24 a day, which is the lowest rate recorded since the first snapshot: the back catalogue is mostly unlisted now and the new reels are not yet earning reach. videoCount is YouTube's cached count and includes unlisted and private videos, so publicVideos is left null. Instagram not read."
     }
   ]
 }
