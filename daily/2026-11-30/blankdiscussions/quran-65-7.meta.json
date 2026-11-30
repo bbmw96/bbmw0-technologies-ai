@@ -1,0 +1,40 @@
+﻿{
+  "slug": "quran-65-7",
+  "date": "2026-11-30",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "Allah does not charge a soul except according to what He has given it. Allah will bring about, after hardship, ease.\n\nSurah At-Talaaq (65:7). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-70",
+  "slides": [
+    "quran-65-7.slide-01.json",
+    "quran-65-7.slide-02.json",
+    "quran-65-7.slide-03.json",
+    "quran-65-7.slide-04.json",
+    "quran-65-7.slide-05.json",
+    "quran-65-7.slide-06.json",
+    "quran-65-7.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah At-Talaaq (65), Ayah 7",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-11-30) of GET /v1/ayah/65:7/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"لِيُنفِقْ ذُو سَعَةٍۢ مِّن سَعَتِهِۦ ۖ وَمَن قُدِرَ عَلَيْهِ رِزْقُهُۥ فَلْيُنفِقْ مِمَّآ ءَاتَىٰهُ ٱللَّهُ ۚ لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا مَآ ءَاتَىٰهَا ۚ سَيَجْعَلُ ٱللَّهُ بَعْدَ عُسْرٍۢ يُسْرًۭا\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"Let a man of wealth spend from his wealth, and he whose provision is restricted - let him spend from what Allah has given him. Allah does not charge a soul except [according to] what He has given it. Allah will bring about, after hardship, ease.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"教富裕的人用他的富裕的财产去供给， 教窘迫的人用真主所赏赐他的去供给。真主只依他所赋予人的能力而加以责成。在窘迫之后，真主将给宽裕。\". Punctuation/spacing-only fix (stray space after comma removed). No wording changed.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"능력에 따라 지불하되 그의 능력이 한정된 자는 하나님께서 그에게 베풀 것 중에서 지불하도 록 하라 하나님은 그분께서 베푸 신 것 이상의 무거운 짐을 어느 누구에게도 부과하지 아니 하시니 하나님은 고난을 쉬움으로 거두어 주시니라\". Spacing-only fix: '도 록' -> '도록'; '베푸 신' -> '베푸신'; '아니 하시니' -> '아니하시니'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"裕福な者には，その裕福さに応じて支払わせなさい。また資力の乏しい者には，アッラーがかれに与えたものの中から支払わせなさい。アッラーは，誰にもかれが与えられた以上のものを課されない。アッラーは，困難の後に安易を授けられる。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:65:7 NEW. Fixes applied: zh.jian: \"， 教\" -> \"，教\"; ko.korean: \"도 록\" -> \"도록\"; ko.korean: \"베푸 신\" -> \"베푸신\"; ko.korean: \"아니 하시니\" -> \"아니하시니\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-11-30/quran-65-7-slide-NN.png --props=daily/2026-11-30/blankdiscussions/quran-65-7.slide-NN.json",
+  "status": "rendered_and_hosted"
+}
