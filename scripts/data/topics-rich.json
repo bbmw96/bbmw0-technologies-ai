@@ -21801,6 +21801,334 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "conways-law-datamation-1968-communication-not-org-chart",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://blog.acolyer.org/2019/12/13/how-do-committees-invent/: read in full via a fetch agent (Adrian Colyer, 13 Dec 2019). Established the 1968 Datamation paper How Do Committees Invent, the wording of the principle (organisations which design systems are constrained to produce designs which are copies of the communication structures of these organisations), that Fred Brooks coined the name Conway's Law in The Mythical Man Month, the homomorphism line (in some cases it is an identity), the two men and one hundred men line, and the warning about the temptation to assign too many people.",
+        "https://queue.acm.org/detail.cfm?id=3395214: read in full via a fetch agent (Colyer column reprinted in ACM Queue 18(1), 2020). Confirmed the same quotations, the citation Datamation 14(4) pp. 28 to 31, and that Brooks coined the term.",
+        "https://en.wikipedia.org/wiki/Melvin_Conway: read in full via a fetch agent. Established the citation Datamation, April 1968, vol. 14, pp. 28 to 31 (its reference list says issue 5, its body says issue 4)."
+      ],
+      "verifiedNote": "Checked 1 Dec 2026 through fetch agents. Not claimed: that Harvard Business Review rejected the paper (no page read says so), the year of The Mythical Man Month (no page read gives it), any compiler team example (the pages describe a different 1963 paper), and the exact issue number (sources disagree between 4 and 5). Only Wikipedia gives April for the month, so the video says 1968. The wording of the principle is taken from the Colyer and ACM Queue quotation, spelled in British English.",
+      "palette": {
+        "bg": "#0B1220",
+        "ink": "#EAF1FF",
+        "accent": "#4DA3FF",
+        "muted": "#7C8CA8"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The law",
+          "text": "It began as a magazine article.",
+          "note": "Melvin Conway published How Do Committees Invent in Datamation in 1968, according to ACM Queue and Adrian Colyer."
+        },
+        {
+          "kind": "statement",
+          "lead": "The wording",
+          "text": "It is about communication, not charts.",
+          "note": "Organisations which design systems are constrained to produce designs which are copies of the communication structures of these organisations."
+        },
+        {
+          "kind": "credit",
+          "year": "1968",
+          "name": "Melvin Conway",
+          "role": "wrote the paper in Datamation"
+        },
+        {
+          "kind": "statement",
+          "lead": "The name",
+          "text": "Fred Brooks gave it the label.",
+          "note": "Colyer says Brooks coined the term Conway's Law in The Mythical Man Month."
+        },
+        {
+          "kind": "statement",
+          "lead": "The link",
+          "text": "Sometimes the match is exact.",
+          "note": "Conway wrote that the relationship between organisation and system is so simple that in some cases it is an identity."
+        },
+        {
+          "kind": "statement",
+          "lead": "The warning",
+          "text": "Big teams tempt bad design.",
+          "note": "He said two men and one hundred men cannot work in the same organisational structure, and that pressure makes it irresistible to assign too many people."
+        },
+        {
+          "kind": "kicker",
+          "text": "Change the talking and the system follows."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "dunbar-number-148-interval-100-230-reanalysis-2021",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8103230: read via a fetch agent (Lindenfors, Wartel and Lind, Dunbar's number deconstructed, Biology Letters 17(5), 5 May 2021). Established that 150 came from extrapolating a regression of group size on relative neocortex size in primates, that phylogenetic methods give average group sizes between 69 and 109 (Bayesian) and 16 and 42 (generalised least squares) with 95 per cent intervals of 4 to 520 and 2 to 336, the preferred model of 69.2 with an interval of 3.8 to 292.0, that the estimates are averages and not upper bounds, and the conclusion that a cognitive limit on human group size cannot be derived in this manner. Article text was cut at about 40,000 of 51,456 characters but covered abstract, methods, results and discussion.",
+        "https://www.su.se/english/news/articles/2021-05-05-new-study-deconstructs-dunbars-number---yes-you-can-have-more-than-150-friends: read in full via a fetch agent. Established the Stockholm University press account and the quotes that the theoretical foundation of Dunbar's number is shaky and that no precise estimate for humans is possible with available methods and data.",
+        "https://en.wikipedia.org/wiki/Dunbar%27s_number: read in full via a fetch agent. Established the 1992 paper in the Journal of Human Evolution (vol. 22, pp. 469 to 493) using 38 primate genera, and the predicted human mean group size of 148 casually rounded to 150 with a 95 per cent interval of 100 to 230."
+      ],
+      "verifiedNote": "Checked 1 Dec 2026 through fetch agents. The 148 and the 100 to 230 interval come from Wikipedia alone among the pages read, so the video states them without a stronger claim. Not claimed: that Dunbar himself has said the number is not a hard limit (no page read quotes him), his reply about using apes (tagged citation needed on Wikipedia), the press wording that the average maximum group size is often below 150 (the paper itself says its estimates are averages and not upper bounds), and the Swedish Tax Agency, Gore and Gladwell side stories.",
+      "palette": {
+        "bg": "#0F1714",
+        "ink": "#ECF7F0",
+        "accent": "#5CD6A0",
+        "muted": "#80A090"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The number",
+          "text": "It was a prediction with a wide margin.",
+          "note": "Dunbar's 1992 paper extrapolated from group sizes in primates to humans, according to Wikipedia and the 2021 reanalysis."
+        },
+        {
+          "kind": "figure",
+          "value": "150",
+          "unit": "people",
+          "context": "the figure everyone quotes. Wikipedia says the prediction was about 148, with an interval of 100 to 230."
+        },
+        {
+          "kind": "statement",
+          "lead": "The data",
+          "text": "It rested on primate brains.",
+          "note": "The regression related group size to the relative size of the neocortex, using 38 primate genera, says Wikipedia."
+        },
+        {
+          "kind": "credit",
+          "year": "2021",
+          "name": "Lindenfors, Wartel and Lind",
+          "role": "recalculated it in Biology Letters"
+        },
+        {
+          "kind": "statement",
+          "lead": "The result",
+          "text": "The new intervals were enormous.",
+          "note": "Their phylogenetic methods gave 95 per cent intervals of 4 to 520 and 2 to 336 people."
+        },
+        {
+          "kind": "statement",
+          "lead": "The verdict",
+          "text": "A limit cannot be derived this way.",
+          "note": "The authors say the estimates are averages, not upper bounds, and that a cognitive limit on human group size cannot be derived in this manner."
+        },
+        {
+          "kind": "kicker",
+          "text": "A famous number with a very wide shadow."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "goodhart-1975-footnote-strathern-1997-wording",
+      "niche": "productivity",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Goodhart%27s_law: read in full via a fetch agent. Established the usual wording of Goodhart's original (any observed statistical regularity will tend to collapse once pressure is placed upon it for control purposes), the citation Goodhart 1975, Problems of Monetary Management: The UK Experience, Papers in Monetary Economics vol. 1, Reserve Bank of Australia, and Strathern's 1997 wording and citation (Improving ratings: audit in the British University system, European Review 5(3): 305 to 321), plus Keith Hoskin's 1996 wording (every measure which becomes a target becomes a bad measure).",
+        "https://en.wikipedia.org/wiki/Charles_Goodhart: read in full via a fetch agent. Established that the idea appeared in the footnotes of the 1975 paper for the Reserve Bank of Australia, that it was initially a witty comment about monetary targeting, that Strathern generalised it, and Goodhart's remark that it feels slightly odd to have one's public reputation largely based on a minor footnote.",
+        "https://www.damtp.cam.ac.uk/user/mem/papers/LHCE/goodhart.html: read in full via a fetch agent (copyright 2000, updated 2001). Confirmed the Strathern wording, that she restated it following Hoskin, and the same European Review citation."
+      ],
+      "verifiedNote": "Checked 1 Dec 2026 through fetch agents. The pages disagree on whether the sentence is from the 1975 paper (Wikipedia) or from the book Monetary Theory and Practice, page 96 (the Cambridge page, no year), and two different 1975 wordings are quoted, so the video says only that the idea sat in a footnote of the 1975 paper and attributes the catchy version to Strathern in 1997. Not claimed: any date for Campbell's law (pages give 1969 via a secondary source), Goodhart's job title (pages disagree), the UK COVID testing example, or the exact quotation of the footnote.",
+      "palette": {
+        "bg": "#14110A",
+        "ink": "#FFF6DC",
+        "accent": "#F2C14E",
+        "muted": "#A8966A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The line",
+          "text": "The famous version is not his.",
+          "note": "When a measure becomes a target, it ceases to be a good measure. Wikipedia credits that wording to Marilyn Strathern in 1997."
+        },
+        {
+          "kind": "credit",
+          "year": "1975",
+          "name": "Charles Goodhart",
+          "role": "put the idea in a footnote"
+        },
+        {
+          "kind": "statement",
+          "lead": "The context",
+          "text": "It was a joke about monetary targets.",
+          "note": "It appeared in a 1975 paper on UK monetary management for the Reserve Bank of Australia, and began as a witty comment, says Wikipedia."
+        },
+        {
+          "kind": "statement",
+          "lead": "His wording",
+          "text": "Regularities collapse under pressure.",
+          "note": "Any observed statistical regularity will tend to collapse once pressure is placed upon it for control purposes."
+        },
+        {
+          "kind": "credit",
+          "year": "1997",
+          "name": "Marilyn Strathern",
+          "role": "gave it the version everyone quotes"
+        },
+        {
+          "kind": "statement",
+          "lead": "The chain",
+          "text": "Keith Hoskin got there first in 1996.",
+          "note": "His wording was every measure which becomes a target becomes a bad measure, and Strathern restated it following him."
+        },
+        {
+          "kind": "kicker",
+          "text": "He thought it an odd thing to be known for."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "zimmermann-telegram-16-january-1917-room-40-80-days",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://www.archives.gov/publications/prologue/2016/winter/zimmermann-telegram: read in full via a fetch agent (Prologue, Winter 2016, US National Archives). Established the telegram dated 16 January 1917, Bernstorff's permission to use American cables, the route via Copenhagen and the English relay where Room 40 intercepted it, the Mexico City commercial telegraph copy and the bribed telegraph employee on 10 February, Balfour showing Ambassador Page the cipher text on 23 February, publication in the US press on 1 March, Zimmermann admitting authorship on 3 March, and the US declaration of war on 6 April 1917.",
+        "https://www.gchq.gov.uk/information/century-how-work-gchqs-predecessors-contributed-us-entering-world-war-i: read in full via a fetch agent (GCHQ, 16 Jan 2017). Established that the message was read on 17 January by a team including Nigel de Grey, that all traffic between neutral Europe and North America transited the UK, and front page coverage in most US newspapers on 1 March 1917.",
+        "https://history.blog.gov.uk/2017/01/16/the-zimmermann-telegram-and-room-40/: read in full via a fetch agent (UK National Archives blog, 16 Jan 2017). Established the reason for delay (revealing the decoding would show communications were being intercepted and the Germans would change codes), release to Wilson on 24 February, and war declared on 6 April.",
+        "https://www.archives.gov/milestone-documents/zimmermann-telegram: read in full via a fetch agent. Established the Mexico proposal covered Texas, New Mexico and Arizona, publication in the American press on 1 March, and that Britain waited to protect its intelligence from detection."
+      ],
+      "verifiedNote": "Checked 1 Dec 2026 through fetch agents. The 80 days is my own arithmetic from 16 January to 6 April 1917, both dates stated by sources. Not claimed: Western Union (no page names it), William Montgomery (no page names him), the word stolen for the Mexico City copy (pages say bribed employee or acquired), any single date for the hand over to the US side (Prologue says 23 February to Page in London, the Milestone and UK pages say 24 February to Wilson), the place of Zimmermann's admission (no page gives it), and which commission or reasoning led Mexico to refuse.",
+      "palette": {
+        "bg": "#130D0D",
+        "ink": "#F7ECE6",
+        "accent": "#E0604A",
+        "muted": "#A08078"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The message",
+          "text": "Berlin offered Mexico an alliance.",
+          "note": "Sent on 16 January 1917, it proposed recovering Texas, New Mexico and Arizona, according to the US National Archives."
+        },
+        {
+          "kind": "statement",
+          "lead": "The route",
+          "text": "It travelled on American cables.",
+          "note": "Prologue says Wilson allowed the German ambassador to use US transatlantic cables, and the message passed over British territory, where Room 40 intercepted it."
+        },
+        {
+          "kind": "credit",
+          "year": "1917",
+          "name": "Nigel de Grey",
+          "role": "on the team that read it on 17 January"
+        },
+        {
+          "kind": "statement",
+          "lead": "The delay",
+          "text": "Britain could not say how it knew.",
+          "note": "Revealing the decoding would show that communications were being intercepted, and Germany would change its codes, says the UK National Archives."
+        },
+        {
+          "kind": "statement",
+          "lead": "The cover",
+          "text": "A second copy gave them a story.",
+          "note": "Prologue says a British agent bribed a Mexico City telegraph employee on 10 February, so the source could be given as a Mexican copy."
+        },
+        {
+          "kind": "statement",
+          "lead": "The proof",
+          "text": "Zimmermann admitted it himself.",
+          "note": "American papers printed it on 1 March, and Prologue says he admitted authorship on 3 March."
+        },
+        {
+          "kind": "figure",
+          "value": "80",
+          "unit": "days",
+          "context": "from the telegram being sent on 16 January to the United States declaring war on 6 April 1917."
+        },
+        {
+          "kind": "kicker",
+          "text": "He confirmed it before anyone could doubt it."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "milgram-65-percent-one-condition-of-many-1963",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://www.psy.miami.edu/_assets/pdf/rpo-articles/milgram-1963.pdf: read in full via a fetch agent (Milgram, Behavioral Study of Obedience, Journal of Abnormal and Social Psychology 67(4), 371 to 378). Established 40 male subjects aged 20 to 50, that 26 of the 40 obeyed to the end, first receipt on 27 December 1961 and resubmission on 27 July 1962.",
+        "https://www.scientificamerican.com/article/culture-of-shock/: read in full via a fetch agent. Established 26 of 40 or 65 per cent continuing to the 450 volt maximum, that the 1974 book describes 18 variants, that popular accounts mention only the baseline, that obedience fell to 40 per cent when the learner was in the same room and below 20 per cent when two apparent participants refused.",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3976349: read via a fetch agent (Haslam, Loughnan and Perry, Meta-Milgram, PLoS ONE 2014). Established 23 conditions, only 18 reported in the monograph, and the counts for conditions including 16 of 40 for proximity, 4 of 40 when two confederates defied, and 9 of 40 when the experimenter left. Only the first 39,943 of 70,412 characters came back verbatim, which included Tables 1 to 3.",
+        "https://www.chronicle.com/blogs/percolator/the-secret-milgram-experiments/33173: read in full via a fetch agent (Tom Bartlett, Chronicle of Higher Education, 24 July 2013). Established that Gina Perry dug into the Yale archives, that Milgram said about a quarter saw through the ruse and Perry argues from the original data it was closer to half."
+      ],
+      "verifiedNote": "Checked 1 Dec 2026 through fetch agents. The percentages for conditions are my arithmetic from the counts in the PLoS ONE tables. The sources disagree on the baseline: the 1963 paper, Scientific American and the Chronicle give 26 of 40 (65 per cent) while the PLoS ONE table codes its voice feedback baseline as 25 of 40 (62.5 per cent), so the video uses the 1963 paper. Not claimed: that the experimenter went beyond the four prods or that many participants doubted the set up beyond Perry's quarter versus half point (only in the unverified part of the PLoS summary), anything about commands given by phone, or the pilot where almost every teacher went to 450 volts.",
+      "palette": {
+        "bg": "#100E16",
+        "ink": "#F0ECFA",
+        "accent": "#A98BFF",
+        "muted": "#8A82A8"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The famous figure",
+          "text": "Sixty five per cent went to 450 volts.",
+          "note": "In the 1963 paper, 26 of 40 men aged 20 to 50 obeyed to the end."
+        },
+        {
+          "kind": "statement",
+          "lead": "The catch",
+          "text": "That was one condition of many.",
+          "note": "A 2014 PLoS ONE analysis counts 23 conditions, with only 18 reported in Milgram's book."
+        },
+        {
+          "kind": "figure",
+          "value": "40",
+          "unit": "per cent",
+          "context": "obeyed to the maximum when the teacher sat in the same room as the learner, which is 16 of 40."
+        },
+        {
+          "kind": "figure",
+          "value": "10",
+          "unit": "per cent",
+          "context": "obeyed when two other apparent participants refused to go on, which is 4 of 40."
+        },
+        {
+          "kind": "credit",
+          "year": "2013",
+          "name": "Gina Perry",
+          "role": "went through the Yale archives"
+        },
+        {
+          "kind": "statement",
+          "lead": "The doubt",
+          "text": "Many may not have believed it.",
+          "note": "Milgram said about a quarter saw through the ruse. Perry argues from the original data that it was closer to half."
+        },
+        {
+          "kind": "kicker",
+          "text": "The headline number was only the start."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
