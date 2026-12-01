@@ -1,0 +1,40 @@
+{
+  "slug": "quran-18-46",
+  "date": "2026-12-01",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "Wealth and children are [but] adornment of the worldly life. But the enduring good deeds are better to your Lord for reward and better for [one's] hope.\n\nSurah Al-Kahf (18:46). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-71",
+  "slides": [
+    "quran-18-46.slide-01.json",
+    "quran-18-46.slide-02.json",
+    "quran-18-46.slide-03.json",
+    "quran-18-46.slide-04.json",
+    "quran-18-46.slide-05.json",
+    "quran-18-46.slide-06.json",
+    "quran-18-46.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah Al-Kahf (18), Ayah 46",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-01) of GET /v1/ayah/18:46/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"ٱلْمَالُ وَٱلْبَنُونَ زِينَةُ ٱلْحَيَوٰةِ ٱلدُّنْيَا ۖ وَٱلْبَٰقِيَٰتُ ٱلصَّٰلِحَٰتُ خَيْرٌ عِندَ رَبِّكَ ثَوَابًۭا وَخَيْرٌ أَمَلًۭا\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"Wealth and children are [but] adornment of the worldly life. But the enduring good deeds are better to your Lord for reward and better for [one's] hope.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"财产和后嗣是今世生活的装饰；常存的善功，在你的主看来，是报酬更好的，是希望更大的。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"재물과 자손은 현세의 장식 에 불과하나 선행으로 주님으로 부터 가장 좋은 보상과 가장 좋은소망을 가질 것이라\". Spacing-only fix: '장식 에' -> '장식에'; '으로 부터' -> '으로부터'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"富と子女はこの世の生活の装飾である。だが永遠に残る善行こそは，主の御許では報奨において最も優れ，また希望（の基礎）としても最も優れたものである。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:18:46 NEW. Fixes applied: ko.korean: \"장식 에\" -> \"장식에\"; ko.korean: \"으로 부터\" -> \"으로부터\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-01/quran-18-46-slide-NN.png --props=daily/2026-12-01/blankdiscussions/quran-18-46.slide-NN.json",
+  "status": "sourced_pending_render"
+}
