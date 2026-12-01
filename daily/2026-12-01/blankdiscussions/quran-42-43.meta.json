@@ -36,5 +36,20 @@
     "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:42:43 NEW. Fixes applied: ko.korean: \"베 푸는\" -> \"베푸는\"."
   },
   "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-01/quran-42-43-slide-NN.png --props=daily/2026-12-01/blankdiscussions/quran-42-43.slide-NN.json",
-  "status": "sourced_pending_render"
+  "status": "published",
+  "published": {
+    "mediaId": "18458612635131853",
+    "permalink": "https://www.instagram.com/p/DgakdlPHTku/",
+    "publishedAt": "2026-12-01T17:58:17Z",
+    "hostingUrls": [
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-01/blankdiscussions/renders/quran-42-43-slide-01.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-01/blankdiscussions/renders/quran-42-43-slide-02.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-01/blankdiscussions/renders/quran-42-43-slide-03.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-01/blankdiscussions/renders/quran-42-43-slide-04.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-01/blankdiscussions/renders/quran-42-43-slide-05.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-01/blankdiscussions/renders/quran-42-43-slide-06.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-01/blankdiscussions/renders/quran-42-43-slide-07.png"
+    ],
+    "publishedVia": "Composio INSTAGRAM_CREATE_CAROUSEL_CONTAINER + PUBLISH, account instagram_willed-pried"
+  }
 }
