@@ -22129,6 +22129,247 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "ronald-wayne-apple-ten-percent-800-dollars-1976",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ronald_Wayne: read via a fetch agent. Established the partnership agreement of 1 April 1976, Jobs and Wozniak at 45 per cent each and Wayne at 10 per cent as tie-breaker, that he drafted the agreement, created the first Apple logo illustrations and wrote the Apple I manual, the 800 dollar payment and a later 1,500 dollar payment, and that partners are personally responsible for each other's debts.",
+        "https://www.snopes.com/fact-check/third-apple-cofounder/: read via a fetch agent. Established the 45/45/10 split, the same roles from Wozniak's iWoz, 800 dollars plus 1,500 dollars several months later, and Wayne's own words about having lived through a corporate failure only a few years earlier.",
+        "https://time.com/4274501/heres-what-happened-to-apples-third-co-founder: read via a fetch agent. Established the 1 April 1976 contract, the 800 dollar and later 1,500 dollar payments, and a 2010 Mercury News interview saying he feared being the only founder with assets creditors could seize."
+      ],
+      "verifiedNote": "Checked 2 Dec 2026 through fetch agents. Not claimed: the date or price of any later sale of the contract (the pages give 1.35, 1.59 or 1.6 and 2.51 million dollars and conflict), the exact day he left (Wikipedia says twelve days, Snopes ten, and Wozniak recalls a few months, so the video says within two weeks, by his own account), when the second payment came (one year or several months), or the stake's current value.",
+      "palette": {
+        "bg": "#14120F",
+        "ink": "#F5F1EA",
+        "accent": "#E8C26A",
+        "muted": "#9C927F"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "1 April 1976",
+          "text": "Apple had three founders.",
+          "note": "Jobs and Wozniak held 45 per cent each. Ronald Wayne held 10 per cent as a tie-breaker."
+        },
+        {
+          "kind": "statement",
+          "lead": "His jobs",
+          "text": "He drew the first logo.",
+          "note": "He also drafted the partnership agreement and wrote the Apple I manual."
+        },
+        {
+          "kind": "figure",
+          "value": "800",
+          "unit": "dollars",
+          "context": "was what Wayne was paid to give up his 10 per cent stake."
+        },
+        {
+          "kind": "figure",
+          "value": "1500",
+          "unit": "dollars",
+          "context": "was a second payment he received later, making 2,300 dollars in all."
+        },
+        {
+          "kind": "statement",
+          "lead": "The reason",
+          "text": "He feared the debts.",
+          "note": "Partners are personally responsible for each other's debts, and he had already seen a business of his own fail."
+        },
+        {
+          "kind": "kicker",
+          "text": "By his own account, he left within two weeks."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "britain-lost-eleven-days-1752-no-riots",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750: read via a fetch agent (first 39,932 of 88,121 characters verbatim, and only the verbatim part is relied on). Established that Wednesday 2 September 1752 was followed by Thursday 14 September, eleven days omitted, that by 1750 almost all of Western Christendom except Britain and its empire had adopted Gregory's reform, that riots are 'very likely a myth' resting on two primary sources, that the Public Record Office riot depositions hold no such events, and that the act moved quarter days so that no one should gain or lose.",
+        "https://www.britannica.com/story/did-a-calendar-change-cause-riots-in-england: read via a fetch agent. Established that the evidence for the riots is scant, that most accounts draw on just two 18th century sources (the magazine The World and Hogarth's An Election Entertainment of 1755), that the painting shows the 1754 Oxfordshire election and many historians read it as satire, and that England's subjects did not erupt into violence over the calendar."
+      ],
+      "verifiedNote": "Checked 2 Dec 2026 through fetch agents. Robert Poole's paper could not be fetched (a redirect), so the riot conclusion rests on Wikipedia and Britannica agreeing. Not claimed: that no one anywhere grumbled (Britannica says the clamour was likely the grumbling of anti reformers), that 170 years separated Britain from Gregory's 1582 reform (the page does not say it in those words), or the exact slogan used in any crowd, since Britannica's wording differs from the painted banner. The banner reads Give Us Our Eleven Days.",
+      "palette": {
+        "bg": "#11141A",
+        "ink": "#EBF0F7",
+        "accent": "#8FA8E8",
+        "muted": "#808CA3"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "September 1752",
+          "text": "Wednesday 2 September was followed by Thursday 14 September.",
+          "note": "Britain and its empire dropped eleven days to adopt the Gregorian calendar."
+        },
+        {
+          "kind": "figure",
+          "value": "11",
+          "unit": "days",
+          "context": "vanished from the British calendar. By 1750, almost all of Western Christendom except Britain and its empire had already switched."
+        },
+        {
+          "kind": "statement",
+          "lead": "The story",
+          "text": "Mobs demanded their eleven days back.",
+          "note": "Many accounts say people rioted in the streets over the change."
+        },
+        {
+          "kind": "statement",
+          "lead": "The evidence",
+          "text": "Almost none of it exists.",
+          "note": "Britannica calls it scant, and the Public Record Office riot depositions hold no such events."
+        },
+        {
+          "kind": "credit",
+          "year": "1755",
+          "name": "William Hogarth",
+          "role": "painted a banner reading Give Us Our Eleven Days"
+        },
+        {
+          "kind": "kicker",
+          "text": "The riots rest on a painting and a magazine."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "franklin-daylight-saving-satire-journal-de-paris-1784",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://founders.archives.gov/documents/Franklin/01-42-02-0063: read via a fetch agent. Established the letter to the Journal de Paris signed Un Abonné, dated before 31 March 1784 and printed on 26 April 1784, that the editors treat it as satire which led readers to conclude falsely that he invented Daylight Saving Time, the sum of 100,000 families, half a pound of candles an hour and seven hours a night over 183 nights from 20 March to 20 September giving 64,050,000 pounds of wax and tallow, and the jokes about cannon at sunrise, a tax on shuttered windows and one pound of candles a week.",
+        "https://en.wikipedia.org/wiki/Daylight_saving_time: read via a fetch agent (first part verbatim only is relied on). Established that Franklin did not actually propose DST, that George Hudson made the first realistic proposal in 1895 for a two hour change every spring, and that the first nationwide implementations were by Germany and Austria-Hungary starting on 30 April 1916."
+      ],
+      "verifiedNote": "Checked 2 Dec 2026 through fetch agents. The 64 million pounds figure is Franklin's joke sum as transcribed by the editors, not a real saving. Not claimed: where Hudson lived, William Willett's pamphlet year (Wikipedia is unclear), the 1918 US act, or that Franklin's lamp oil question was unserious (the editors say that part was a real question). Britannica's version of this story could not be fetched.",
+      "palette": {
+        "bg": "#17130C",
+        "ink": "#F7F1E0",
+        "accent": "#F0B84A",
+        "muted": "#A09375"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The myth",
+          "text": "Franklin invented daylight saving.",
+          "note": "His 1784 letter to the Journal de Paris is a satire, say the Founders Online editors."
+        },
+        {
+          "kind": "statement",
+          "lead": "The joke",
+          "text": "He counted candles for the sun.",
+          "note": "He assumed 100,000 families burning half a pound of candles an hour, seven hours a night."
+        },
+        {
+          "kind": "figure",
+          "value": "64",
+          "unit": "million",
+          "context": "pounds of wax and tallow was his joke total for the 183 nights between 20 March and 20 September."
+        },
+        {
+          "kind": "statement",
+          "lead": "The punchline",
+          "text": "He proposed cannon at sunrise.",
+          "note": "He also joked about taxing shuttered windows and rationing candles to one pound a week."
+        },
+        {
+          "kind": "credit",
+          "year": "1895",
+          "name": "George Hudson",
+          "role": "made the first realistic proposal, a two hour spring shift"
+        },
+        {
+          "kind": "credit",
+          "year": "1916",
+          "name": "Germany and Austria-Hungary",
+          "role": "ran the first nationwide clock change, from 30 April"
+        },
+        {
+          "kind": "kicker",
+          "text": "A joke became a legend."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "velcro-de-mestral-burrs-nylon-patent-1955",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://lemelson.mit.edu/resources/george-de-mestral: read via a fetch agent. Established that de Mestral was born in Switzerland on 19 June 1907 and trained as an electrical engineer, that burrs after a hike with his dog showed tiny hooks under his microscope, that a French weaver's cotton wore badly and nylon was best for the hooks, the name from velour and crochet, that he patented the locking tape in 1955, that Velcro Industries was soon selling more than sixty million yards a year, and that he died on 8 February 1990.",
+        "https://en.wikipedia.org/wiki/Velcro: read via a fetch agent. Established the conception in 1941 after a trip in the Alps with his dog, the Swiss patent filed in 1951 and granted in 1955, that cotton strips frayed so he moved to nylon, that the first break came from the aerospace industry for space suits, and that NASA is popularly and incorrectly credited with its invention."
+      ],
+      "verifiedNote": "Checked 2 Dec 2026 through fetch agents. The Lemelson page gives no 1941 date and Britannica could not be fetched, so 1941 is not claimed. Not claimed: how many years development took (Wikipedia says ten in total but also eight plus one), any infrared detail, or the Sylvia Porter column date, where Wikipedia contradicts itself (1957 or 1958). The Wikipedia line 'hunting trip' is not used because Lemelson says hike.",
+      "palette": {
+        "bg": "#0F1612",
+        "ink": "#E9F5EE",
+        "accent": "#5FD08A",
+        "muted": "#7B9686"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The walk",
+          "text": "A walk with his dog started it.",
+          "note": "Swiss engineer George de Mestral studied the burrs on its fur under a microscope and saw tiny hooks."
+        },
+        {
+          "kind": "statement",
+          "lead": "The hurdle",
+          "text": "Cotton wore out.",
+          "note": "A French weaver's cotton strips frayed, and nylon proved the best material for the hooks."
+        },
+        {
+          "kind": "statement",
+          "lead": "The name",
+          "text": "Velvet plus hook.",
+          "note": "Velcro combines the French words velour and crochet."
+        },
+        {
+          "kind": "credit",
+          "year": "1955",
+          "name": "George de Mestral",
+          "role": "patented his locking tape"
+        },
+        {
+          "kind": "statement",
+          "lead": "The myth",
+          "text": "NASA did not invent it.",
+          "note": "Wikipedia says NASA is popularly and incorrectly credited, though space suits gave it its first break."
+        },
+        {
+          "kind": "figure",
+          "value": "60",
+          "unit": "million",
+          "context": "yards a year was what Velcro Industries was soon selling, according to the Lemelson Center."
+        },
+        {
+          "kind": "kicker",
+          "text": "Nature supplied the design."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
