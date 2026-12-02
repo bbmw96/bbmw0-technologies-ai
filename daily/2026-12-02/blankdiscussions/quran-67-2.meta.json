@@ -1,0 +1,40 @@
+{
+  "slug": "quran-67-2",
+  "date": "2026-12-02",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "[He] who created death and life to test you [as to] which of you is best in deed - and He is the Exalted in Might, the Forgiving.\n\nSurah Al-Mulk (67:2). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-73",
+  "slides": [
+    "quran-67-2.slide-01.json",
+    "quran-67-2.slide-02.json",
+    "quran-67-2.slide-03.json",
+    "quran-67-2.slide-04.json",
+    "quran-67-2.slide-05.json",
+    "quran-67-2.slide-06.json",
+    "quran-67-2.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah Al-Mulk (67), Ayah 2",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-02) of GET /v1/ayah/67:2/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"ٱلَّذِى خَلَقَ ٱلْمَوْتَ وَٱلْحَيَوٰةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًۭا ۚ وَهُوَ ٱلْعَزِيزُ ٱلْغَفُورُ\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"[He] who created death and life to test you [as to] which of you is best in deed - and He is the Exalted in Might, the Forgiving -\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"他曾创造了死生，以便他考验你们谁的作为是最优美的。他是万能的，是至赦的。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"죽음과 생명을 제정하시어 그것으로 너희가 선을 행하는지 시 험하고자 하시니 그분은 권능과 지혜로 충만하심이라\". Spacing-only fix: '시 험' -> '시험'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"（かれは）死と生を創られた方である。それは，あなたがたの中誰の行いが優れているのかを試みられるためで，かれは偉力ならびなく寛容であられる。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:67:2 NEW. Fixes applied: ko.korean: \"시 험\" -> \"시험\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-02/quran-67-2-slide-NN.png --props=daily/2026-12-02/blankdiscussions/quran-67-2.slide-NN.json",
+  "status": "sourced_pending_render"
+}
