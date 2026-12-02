@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (goodhart-1975-footnote-strathern-1997-wording)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#14110A",
+    "ink": "#FFF6DC",
+    "accent": "#F2C14E",
+    "muted": "#A8966A"
+  },
+  "niche": "productivity",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The line",
+      "text": "The famous version is not his.",
+      "note": "When a measure becomes a target, it ceases to be a good measure. Wikipedia credits that wording to Marilyn Strathern in 1997.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "credit",
+      "year": "1975",
+      "name": "Charles Goodhart",
+      "role": "put the idea in a footnote",
+      "durationInFrames": 78
+    },
+    {
+      "kind": "statement",
+      "lead": "The context",
+      "text": "It was a joke about monetary targets.",
+      "note": "It appeared in a 1975 paper on UK monetary management for the Reserve Bank of Australia, and began as a witty comment, says Wikipedia.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "His wording",
+      "text": "Regularities collapse under pressure.",
+      "note": "Any observed statistical regularity will tend to collapse once pressure is placed upon it for control purposes.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "credit",
+      "year": "1997",
+      "name": "Marilyn Strathern",
+      "role": "gave it the version everyone quotes",
+      "durationInFrames": 78
+    },
+    {
+      "kind": "statement",
+      "lead": "The chain",
+      "text": "Keith Hoskin got there first in 1996.",
+      "note": "His wording was every measure which becomes a target becomes a bad measure, and Strathern restated it following him.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "kicker",
+      "text": "He thought it an odd thing to be known for.",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

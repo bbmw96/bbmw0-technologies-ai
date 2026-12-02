@@ -1,0 +1,75 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (zimmermann-telegram-16-january-1917-room-40-80-days)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#130D0D",
+    "ink": "#F7ECE6",
+    "accent": "#E0604A",
+    "muted": "#A08078"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The message",
+      "text": "Berlin offered Mexico an alliance.",
+      "note": "Sent on 16 January 1917, it proposed recovering Texas, New Mexico and Arizona, according to the US National Archives.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "statement",
+      "lead": "The route",
+      "text": "It travelled on American cables.",
+      "note": "Prologue says Wilson allowed the German ambassador to use US transatlantic cables, and the message passed over British territory, where Room 40 intercepted it.",
+      "durationInFrames": 208
+    },
+    {
+      "kind": "credit",
+      "year": "1917",
+      "name": "Nigel de Grey",
+      "role": "on the team that read it on 17 January",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "statement",
+      "lead": "The delay",
+      "text": "Britain could not say how it knew.",
+      "note": "Revealing the decoding would show that communications were being intercepted, and Germany would change its codes, says the UK National Archives.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "statement",
+      "lead": "The cover",
+      "text": "A second copy gave them a story.",
+      "note": "Prologue says a British agent bribed a Mexico City telegraph employee on 10 February, so the source could be given as a Mexican copy.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The proof",
+      "text": "Zimmermann admitted it himself.",
+      "note": "American papers printed it on 1 March, and Prologue says he admitted authorship on 3 March.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "figure",
+      "value": "80",
+      "unit": "days",
+      "context": "from the telegram being sent on 16 January to the United States declaring war on 6 April 1917.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "kicker",
+      "text": "He confirmed it before anyone could doubt it.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

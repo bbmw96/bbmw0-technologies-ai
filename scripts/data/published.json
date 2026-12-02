@@ -422,7 +422,10 @@
     "reel:airbnb-cereal-boxes-2008-forty-dollars-paul-graham",
     "reel:sunlight-old-photon-myth-core-escape-estimates",
     "reel:pony-express-orphans-advert-hoax-no-mail-contract-1861",
-    "reel:windows-xp-bliss-o-rear-film-photograph-1996"
+    "reel:windows-xp-bliss-o-rear-film-photograph-1996",
+    "reel:goodhart-1975-footnote-strathern-1997-wording",
+    "reel:conways-law-datamation-1968-communication-not-org-chart",
+    "reel:zimmermann-telegram-16-january-1917-room-40-80-days"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -7368,6 +7371,57 @@
       "youtubeId": "siaQ-dZk4y8",
       "youtubeUrl": "https://youtu.be/siaQ-dZk4y8",
       "uploadedAt": "2026-11-30T21:55:23.159Z",
+      "privacy": "public"
+    },
+    {
+      "id": "goodhart-1975-footnote-strathern-1997-wording",
+      "date": "2026-12-02",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The famous version is not his.",
+      "description": "The famous version is not his. When a measure becomes a target, it ceases to be a good measure. Wikipedia credits that wording to Marilyn Strathern in 1997.\n\nput the idea in a footnote\n\nIt was a joke about monetary targets. It appeared in a 1975 paper on UK monetary management for the Reserve Bank of Australia, and began as a witty comment, says Wikipedia.\n\nRegularities collapse under pressure. Any observed statistical regularity will tend to collapse once pressure is placed upon it for control purposes.\n\ngave it the version everyone quotes\n\nKeith Hoskin got there first in 1996. His wording was every measure which becomes a target becomes a bad measure, and Strathern restated it following him.\n\nHe thought it an odd thing to be known for.\n\nSources:\n- https://en.wikipedia.org/wiki/Goodhart%27s_law: read in full via a fetch agent. Established the usual wording of Goodhart's original (any observed statistical regularity will tend to collapse once pressure is placed upon it for control purposes), the citation Goodhart 1975, Problems of Monetary Management: The UK Experience, Papers in Monetary Economics vol. 1, Reserve Bank of Australia, and Strathern's 1997 wording and citation (Improving ratings: audit in the British University system, European Review 5(3): 305 to 321), plus Keith Hoskin's 1996 wording (every measure which becomes a target becomes a bad measure).\n- https://en.wikipedia.org/wiki/Charles_Goodhart: read in full via a fetch agent. Established that the idea appeared in the footnotes of the 1975 paper for the Reserve Bank of Australia, that it was initially a witty comment about monetary targeting, that Strathern generalised it, and Goodhart's remark that it feels slightly odd to have one's public reputation largely based on a minor footnote.\n- https://www.damtp.cam.ac.uk/user/mem/papers/LHCE/goodhart.html: read in full via a fetch agent (copyright 2000, updated 2001). Confirmed the Strathern wording, that she restated it following Hoskin, and the same European Review citation.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "productivity",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "OYotuwaor6Q",
+      "youtubeUrl": "https://youtu.be/OYotuwaor6Q",
+      "uploadedAt": "2026-12-02T06:24:42.543Z",
+      "privacy": "public"
+    },
+    {
+      "id": "conways-law-datamation-1968-communication-not-org-chart",
+      "date": "2026-12-02",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "It began as a magazine article.",
+      "description": "It began as a magazine article. Melvin Conway published How Do Committees Invent in Datamation in 1968, according to ACM Queue and Adrian Colyer.\n\nIt is about communication, not charts. Organisations which design systems are constrained to produce designs which are copies of the communication structures of these organisations.\n\nwrote the paper in Datamation\n\nFred Brooks gave it the label. Colyer says Brooks coined the term Conway's Law in The Mythical Man Month.\n\nSometimes the match is exact. Conway wrote that the relationship between organisation and system is so simple that in some cases it is an identity.\n\nBig teams tempt bad design. He said two men and one hundred men cannot work in the same organisational structure, and that pressure makes it irresistible to assign too many people.\n\nChange the talking and the system follows.\n\nSources:\n- https://blog.acolyer.org/2019/12/13/how-do-committees-invent/: read in full via a fetch agent (Adrian Colyer, 13 Dec 2019). Established the 1968 Datamation paper How Do Committees Invent, the wording of the principle (organisations which design systems are constrained to produce designs which are copies of the communication structures of these organisations), that Fred Brooks coined the name Conway's Law in The Mythical Man Month, the homomorphism line (in some cases it is an identity), the two men and one hundred men line, and the warning about the temptation to assign too many people.\n- https://queue.acm.org/detail.cfm?id=3395214: read in full via a fetch agent (Colyer column reprinted in ACM Queue 18(1), 2020). Confirmed the same quotations, the citation Datamation 14(4) pp. 28 to 31, and that Brooks coined the term.\n- https://en.wikipedia.org/wiki/Melvin_Conway: read in full via a fetch agent. Established the citation Datamation, April 1968, vol. 14, pp. 28 to 31 (its reference list says issue 5, its body says issue 4).\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "RVURvc09YFI",
+      "youtubeUrl": "https://youtu.be/RVURvc09YFI",
+      "uploadedAt": "2026-12-02T06:22:42.300Z",
+      "privacy": "public"
+    },
+    {
+      "id": "zimmermann-telegram-16-january-1917-room-40-80-days",
+      "date": "2026-12-02",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Berlin offered Mexico an alliance.",
+      "description": "Berlin offered Mexico an alliance. Sent on 16 January 1917, it proposed recovering Texas, New Mexico and Arizona, according to the US National Archives.\n\nIt travelled on American cables. Prologue says Wilson allowed the German ambassador to use US transatlantic cables, and the message passed over British territory, where Room 40 intercepted it.\n\non the team that read it on 17 January\n\nBritain could not say how it knew. Revealing the decoding would show that communications were being intercepted, and Germany would change its codes, says the UK National Archives.\n\nA second copy gave them a story. Prologue says a British agent bribed a Mexico City telegraph employee on 10 February, so the source could be given as a Mexican copy.\n\nZimmermann admitted it himself. American papers printed it on 1 March, and Prologue says he admitted authorship on 3 March.\n\nfrom the telegram being sent on 16 January to the United States declaring war on 6 April 1917.\n\nHe confirmed it before anyone could doubt it.\n\nSources:\n- https://www.archives.gov/publications/prologue/2016/winter/zimmermann-telegram: read in full via a fetch agent (Prologue, Winter 2016, US National Archives). Established the telegram dated 16 January 1917, Bernstorff's permission to use American cables, the route via Copenhagen and the English relay where Room 40 intercepted it, the Mexico City commercial telegraph copy and the bribed telegraph employee on 10 February, Balfour showing Ambassador Page the cipher text on 23 February, publication in the US press on 1 March, Zimmermann admitting authorship on 3 March, and the US declaration of war on 6 April 1917.\n- https://www.gchq.gov.uk/information/century-how-work-gchqs-predecessors-contributed-us-entering-world-war-i: read in full via a fetch agent (GCHQ, 16 Jan 2017). Established that the message was read on 17 January by a team including Nigel de Grey, that all traffic between neutral Europe and North America transited the UK, and front page coverage in most US newspapers on 1 March 1917.\n- https://history.blog.gov.uk/2017/01/16/the-zimmermann-telegram-and-room-40/: read in full via a fetch agent (UK National Archives blog, 16 Jan 2017). Established the reason for delay (revealing the decoding would show communications were being intercepted and the Germans would change codes), release to Wilson on 24 February, and war declared on 6 April.\n- https://www.archives.gov/milestone-documents/zimmermann-telegram: read in full via a fetch agent. Established the Mexico proposal covered Texas, New Mexico and Arizona, publication in the American press on 1 March, and that Britain waited to protect its intelligence from detection.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "history",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "84VPsDSYu_w",
+      "youtubeUrl": "https://youtu.be/84VPsDSYu_w",
+      "uploadedAt": "2026-12-02T06:27:09.152Z",
       "privacy": "public"
     }
   ]

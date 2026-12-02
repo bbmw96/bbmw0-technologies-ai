@@ -1,0 +1,25 @@
+{
+  "slug": "conways-law-datamation-1968-communication-not-org-chart",
+  "date": "2026-12-02",
+  "title": "It began as a magazine article.",
+  "description": "It began as a magazine article. Melvin Conway published How Do Committees Invent in Datamation in 1968, according to ACM Queue and Adrian Colyer.\n\nIt is about communication, not charts. Organisations which design systems are constrained to produce designs which are copies of the communication structures of these organisations.\n\nwrote the paper in Datamation\n\nFred Brooks gave it the label. Colyer says Brooks coined the term Conway's Law in The Mythical Man Month.\n\nSometimes the match is exact. Conway wrote that the relationship between organisation and system is so simple that in some cases it is an identity.\n\nBig teams tempt bad design. He said two men and one hundred men cannot work in the same organisational structure, and that pressure makes it irresistible to assign too many people.\n\nChange the talking and the system follows.\n\nSources:\n- https://blog.acolyer.org/2019/12/13/how-do-committees-invent/: read in full via a fetch agent (Adrian Colyer, 13 Dec 2019). Established the 1968 Datamation paper How Do Committees Invent, the wording of the principle (organisations which design systems are constrained to produce designs which are copies of the communication structures of these organisations), that Fred Brooks coined the name Conway's Law in The Mythical Man Month, the homomorphism line (in some cases it is an identity), the two men and one hundred men line, and the warning about the temptation to assign too many people.\n- https://queue.acm.org/detail.cfm?id=3395214: read in full via a fetch agent (Colyer column reprinted in ACM Queue 18(1), 2020). Confirmed the same quotations, the citation Datamation 14(4) pp. 28 to 31, and that Brooks coined the term.\n- https://en.wikipedia.org/wiki/Melvin_Conway: read in full via a fetch agent. Established the citation Datamation, April 1968, vol. 14, pp. 28 to 31 (its reference list says issue 5, its body says issue 4).\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+  "tags": [
+    "shorts",
+    "tech",
+    "facts",
+    "didyouknow",
+    "history"
+  ],
+  "categoryId": "28",
+  "privacy": "public",
+  "channelId": "yt-bbmw0",
+  "special": false,
+  "platform": "youtube",
+  "handle": "@bbmw.0",
+  "file": "out/daily-2026-12-02-conways-law-datamation-1968-communication-not-org-chart.mp4",
+  "propsFile": "daily/2026-12-02/conways-law-datamation-1968-communication-not-org-chart.props.json",
+  "durationInFrames": 1150,
+  "audioUrl": "",
+  "niche": "tech",
+  "composition": "Reel"
+}

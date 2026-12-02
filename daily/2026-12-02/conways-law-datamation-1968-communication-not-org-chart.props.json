@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (conways-law-datamation-1968-communication-not-org-chart)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0B1220",
+    "ink": "#EAF1FF",
+    "accent": "#4DA3FF",
+    "muted": "#7C8CA8"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The law",
+      "text": "It began as a magazine article.",
+      "note": "Melvin Conway published How Do Committees Invent in Datamation in 1968, according to ACM Queue and Adrian Colyer.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "statement",
+      "lead": "The wording",
+      "text": "It is about communication, not charts.",
+      "note": "Organisations which design systems are constrained to produce designs which are copies of the communication structures of these organisations.",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "credit",
+      "year": "1968",
+      "name": "Melvin Conway",
+      "role": "wrote the paper in Datamation",
+      "durationInFrames": 76
+    },
+    {
+      "kind": "statement",
+      "lead": "The name",
+      "text": "Fred Brooks gave it the label.",
+      "note": "Colyer says Brooks coined the term Conway's Law in The Mythical Man Month.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "statement",
+      "lead": "The link",
+      "text": "Sometimes the match is exact.",
+      "note": "Conway wrote that the relationship between organisation and system is so simple that in some cases it is an identity.",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "statement",
+      "lead": "The warning",
+      "text": "Big teams tempt bad design.",
+      "note": "He said two men and one hundred men cannot work in the same organisational structure, and that pressure makes it irresistible to assign too many people.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "kicker",
+      "text": "Change the talking and the system follows.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
