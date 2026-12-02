@@ -1,40 +1,55 @@
 {
-  "slug": "quran-28-77",
-  "date": "2026-12-02",
-  "channel": "ig-blankdiscussions",
-  "platform": "instagram",
-  "handle": "@blankdiscussions",
-  "mediaFormat": "carousel",
-  "caption": "But seek, through that which Allah has given you, the home of the Hereafter; and [yet], do not forget your share of the world. And do good as Allah has done good to you.\n\nSurah Al-Qasas (28:77). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
-  "tags": [
-    "Quran",
-    "IslamicReminder",
-    "Ayah",
-    "Deen",
-    "IslamicGuidance",
-    "MuslimReminder",
-    "QuranicVerses",
-    "Alhamdulillah"
-  ],
-  "theme": "chaste-74",
-  "slides": [
-    "quran-28-77.slide-01.json",
-    "quran-28-77.slide-02.json",
-    "quran-28-77.slide-03.json",
-    "quran-28-77.slide-04.json",
-    "quran-28-77.slide-05.json",
-    "quran-28-77.slide-06.json",
-    "quran-28-77.slide-07.json"
-  ],
-  "sourcing": {
-    "primary_text": "Qur'an, Surah Al-Qasas (28), Ayah 77",
-    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-02) of GET /v1/ayah/28:77/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"وَٱبْتَغِ فِيمَآ ءَاتَىٰكَ ٱللَّهُ ٱلدَّارَ ٱلْءَاخِرَةَ ۖ وَلَا تَنسَ نَصِيبَكَ مِنَ ٱلدُّنْيَا ۖ وَأَحْسِن كَمَآ أَحْسَنَ ٱللَّهُ إِلَيْكَ ۖ وَلَا تَبْغِ ٱلْفَسَادَ فِى ٱلْأَرْضِ ۖ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُفْسِدِينَ\"",
-    "english": "Saheeh International (en.sahih). Verbatim: \"But seek, through that which Allah has given you, the home of the Hereafter; and [yet], do not forget your share of the world. And do good as Allah has done good to you. And desire not corruption in the land. Indeed, Allah does not like corrupters.\\\"\"",
-    "chinese": "Ma Jian (zh.jian). Raw: \"你应当借真主赏赐你的财富而营谋后世的住宅，你不要忘却你在今世的定分。你当以善待人，象真主以善待你一样。你不要在地方上摆弄是非，真主确是不爱摆弄是非者。\". Used verbatim.",
-    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"하나님께서 너에게 베풀어 준 것으로 내세의 안식처를 구하 라 그리고 현세에서 너의 몫을 망각하지 말며 하나님께서 너에게 선을 베푸셨던 것처럼 선을 베풀 되 땅 위에 해악을 퍼뜨리지 말라실로 하나님은 해악을 퍼뜨리는 자를 사랑하지 아니 하시니라\". Spacing-only fix: '구하 라' -> '구하라'; '베풀 되' -> '베풀되'; '아니 하' -> '아니하'. Whitespace-stripped text verified identical to raw. No wording changed.",
-    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"アッラーがあなたに与えられたもので，来世の住まいを請い求め，この世におけるあなたの（務むべき）部分を忘れてはなりません。そしてアッラーがあなたに善いものを与えられているように，あなたも善行をなし，地上において悪事に励んではなりません。本当にアッラーは悪事を行う者を御好みになりません。」\"",
-    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:28:77 NEW. Fixes applied: ko.korean: \"구하 라\" -> \"구하라\"; ko.korean: \"베풀 되\" -> \"베풀되\"; ko.korean: \"아니 하\" -> \"아니하\"."
-  },
-  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-02/quran-28-77-slide-NN.png --props=daily/2026-12-02/blankdiscussions/quran-28-77.slide-NN.json",
-  "status": "sourced_pending_render"
+    "slug":  "quran-28-77",
+    "date":  "2026-12-02",
+    "channel":  "ig-blankdiscussions",
+    "platform":  "instagram",
+    "handle":  "@blankdiscussions",
+    "mediaFormat":  "carousel",
+    "caption":  "But seek, through that which Allah has given you, the home of the Hereafter; and [yet], do not forget your share of the world. And do good as Allah has done good to you.\n\nSurah Al-Qasas (28:77). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+    "tags":  [
+                 "Quran",
+                 "IslamicReminder",
+                 "Ayah",
+                 "Deen",
+                 "IslamicGuidance",
+                 "MuslimReminder",
+                 "QuranicVerses",
+                 "Alhamdulillah"
+             ],
+    "theme":  "chaste-74",
+    "slides":  [
+                   "quran-28-77.slide-01.json",
+                   "quran-28-77.slide-02.json",
+                   "quran-28-77.slide-03.json",
+                   "quran-28-77.slide-04.json",
+                   "quran-28-77.slide-05.json",
+                   "quran-28-77.slide-06.json",
+                   "quran-28-77.slide-07.json"
+               ],
+    "sourcing":  {
+                     "primary_text":  "Qur\u0027an, Surah Al-Qasas (28), Ayah 77",
+                     "arabic":  "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-02) of GET /v1/ayah/28:77/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"وَٱبْتَغِ فِيمَآ ءَاتَىٰكَ ٱللَّهُ ٱلدَّارَ ٱلْءَاخِرَةَ ۖ وَلَا تَنسَ نَصِيبَكَ مِنَ ٱلدُّنْيَا ۖ وَأَحْسِن كَمَآ أَحْسَنَ ٱللَّهُ إِلَيْكَ ۖ وَلَا تَبْغِ ٱلْفَسَادَ فِى ٱلْأَرْضِ ۖ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُفْسِدِينَ\"",
+                     "english":  "Saheeh International (en.sahih). Verbatim: \"But seek, through that which Allah has given you, the home of the Hereafter; and [yet], do not forget your share of the world. And do good as Allah has done good to you. And desire not corruption in the land. Indeed, Allah does not like corrupters.\\\"\"",
+                     "chinese":  "Ma Jian (zh.jian). Raw: \"你应当借真主赏赐你的财富而营谋后世的住宅，你不要忘却你在今世的定分。你当以善待人，象真主以善待你一样。你不要在地方上摆弄是非，真主确是不爱摆弄是非者。\". Used verbatim.",
+                     "korean":  "ko.korean; source metadata lists translator as \u0027Unknown\u0027, credited on-slide as not specified. Raw: \"하나님께서 너에게 베풀어 준 것으로 내세의 안식처를 구하 라 그리고 현세에서 너의 몫을 망각하지 말며 하나님께서 너에게 선을 베푸셨던 것처럼 선을 베풀 되 땅 위에 해악을 퍼뜨리지 말라실로 하나님은 해악을 퍼뜨리는 자를 사랑하지 아니 하시니라\". Spacing-only fix: \u0027구하 라\u0027 -\u003e \u0027구하라\u0027; \u0027베풀 되\u0027 -\u003e \u0027베풀되\u0027; \u0027아니 하\u0027 -\u003e \u0027아니하\u0027. Whitespace-stripped text verified identical to raw. No wording changed.",
+                     "japanese":  "ja.japanese; source metadata lists translator as \u0027Unknown\u0027, cited as such. Verbatim: \"アッラーがあなたに与えられたもので，来世の住まいを請い求め，この世におけるあなたの（務むべき）部分を忘れてはなりません。そしてアッラーがあなたに善いものを与えられているように，あなたも善行をなし，地上において悪事に励んではなりません。本当にアッラーは悪事を行う者を御好みになりません。」\"",
+                     "verification_note":  "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:28:77 NEW. Fixes applied: ko.korean: \"구하 라\" -\u003e \"구하라\"; ko.korean: \"베풀 되\" -\u003e \"베풀되\"; ko.korean: \"아니 하\" -\u003e \"아니하\"."
+                 },
+    "renderCommand":  "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-02/quran-28-77-slide-NN.png --props=daily/2026-12-02/blankdiscussions/quran-28-77.slide-NN.json",
+    "status":  "published",
+    "published":  {
+                      "mediaId":  "18107306279160747",
+                      "permalink":  "https://www.instagram.com/p/DgcM0pZICcM/",
+                      "publishedAt":  "2026-12-02T09:10:12Z",
+                      "hostingUrls":  [
+                                          "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-02/blankdiscussions/renders/quran-28-77-slide-01.png",
+                                          "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-02/blankdiscussions/renders/quran-28-77-slide-02.png",
+                                          "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-02/blankdiscussions/renders/quran-28-77-slide-03.png",
+                                          "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-02/blankdiscussions/renders/quran-28-77-slide-04.png",
+                                          "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-02/blankdiscussions/renders/quran-28-77-slide-05.png",
+                                          "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-02/blankdiscussions/renders/quran-28-77-slide-06.png",
+                                          "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-02/blankdiscussions/renders/quran-28-77-slide-07.png"
+                                      ],
+                      "publishedVia":  "Composio instagram_willed-pried (INSTAGRAM_CREATE_CAROUSEL_CONTAINER + INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH)"
+                  }
 }
