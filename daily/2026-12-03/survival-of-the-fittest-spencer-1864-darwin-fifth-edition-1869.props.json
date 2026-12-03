@@ -1,0 +1,75 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (survival-of-the-fittest-spencer-1864-darwin-fifth-edition-1869)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#150A12",
+    "ink": "#F8EDF3",
+    "accent": "#E85D9B",
+    "muted": "#8C7480"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The phrase",
+      "text": "Darwin did not coin it.",
+      "note": "Herbert Spencer first used survival of the fittest in Principles of Biology in 1864, after reading On the Origin of Species.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "statement",
+      "lead": "The early editions",
+      "text": "Darwin wrote natural selection.",
+      "note": "Wikipedia says the first four editions of the Origin used that phrase instead.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "credit",
+      "year": "1866",
+      "name": "Alfred Russel Wallace",
+      "role": "wrote to Darwin about Spencer's phrase",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "statement",
+      "lead": "The reply",
+      "text": "Darwin liked it, with a grumble.",
+      "note": "He called it an excellent expression, but objected that it cannot be used as a substantive governing a verb.",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "credit",
+      "year": "1869",
+      "name": "Charles Darwin",
+      "role": "put it in the Origin's fifth edition",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "statement",
+      "lead": "His reason",
+      "text": "He thought it more accurate.",
+      "note": "In 1869 he wrote that Spencer's expression is more accurate, and is sometimes equally convenient.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "The misreading",
+      "text": "Fittest does not mean strongest.",
+      "note": "Wikipedia says Darwin meant better adapted for the immediate, local environment, not in the best physical shape.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "kicker",
+      "text": "The slogan was borrowed.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

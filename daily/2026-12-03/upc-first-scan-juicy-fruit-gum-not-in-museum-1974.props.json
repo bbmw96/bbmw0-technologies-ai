@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (upc-first-scan-juicy-fruit-gum-not-in-museum-1974)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#14110B",
+    "ink": "#F7F1E3",
+    "accent": "#E8B53A",
+    "muted": "#958B74"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The first scan",
+      "text": "A pack of gum rang up at 8.01 a.m.",
+      "note": "On 26 June 1974 at Marsh Supermarket in Troy, Ohio, Wrigley's Juicy Fruit became the first grocery item scanned with a UPC.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The people",
+      "text": "Clyde Dawson bought it.",
+      "note": "Smithsonian Magazine and GS1 say cashier Sharon Buchanan scanned it. History.com says Dawson ceremonially scanned it himself.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "statement",
+      "lead": "The museum",
+      "text": "The gum is not in the Smithsonian.",
+      "note": "The scanner is in the National Museum of American History collection, not on view. Its record says the gum stayed with Dawson and never came to the museum.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "figure",
+      "value": "25",
+      "unit": "years",
+      "context": "from Woodland and Silver's patent application in 1949 to that first scan in 1974.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "statement",
+      "lead": "The shape",
+      "text": "The first barcode was a bullseye.",
+      "note": "Norman Woodland drew concentric circles of thick and thin lines. The committee chose IBM engineer George Laurer's rectangle instead.",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "kicker",
+      "text": "Twenty five years of waiting for one pack of gum.",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

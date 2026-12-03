@@ -425,7 +425,10 @@
     "reel:windows-xp-bliss-o-rear-film-photograph-1996",
     "reel:goodhart-1975-footnote-strathern-1997-wording",
     "reel:conways-law-datamation-1968-communication-not-org-chart",
-    "reel:zimmermann-telegram-16-january-1917-room-40-80-days"
+    "reel:zimmermann-telegram-16-january-1917-room-40-80-days",
+    "reel:nero-fiddle-tacitus-private-stage-cithara-64-ce",
+    "reel:survival-of-the-fittest-spencer-1864-darwin-fifth-edition-1869",
+    "reel:upc-first-scan-juicy-fruit-gum-not-in-museum-1974"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -7422,6 +7425,53 @@
       "youtubeId": "84VPsDSYu_w",
       "youtubeUrl": "https://youtu.be/84VPsDSYu_w",
       "uploadedAt": "2026-12-02T06:27:09.152Z",
+      "privacy": "public"
+    },
+    {
+      "id": "nero-fiddle-tacitus-private-stage-cithara-64-ce",
+      "date": "2026-12-03",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Nero did not fiddle.",
+      "description": "Nero did not fiddle. Britannica traces fiddle to fidicula, a term for stringed instruments by the early Middle Ages. History.com says the viol class was not developed until the 11th century.\n\nwas at Antium, 35 miles away, when Rome burned\n\nIf he played anything, it was a cithara. History.com says there is still no solid evidence that he played one during the fire. Britannica calls the cithara a forerunner of the lute.\n\nHe was said to have sung on his private stage. In a 1947 Classical Journal article, the report was that Nero mounted his private stage and sang the Destruction of Troy.\n\nHe came back and organised relief. He threw open his gardens and public buildings to the homeless and brought in grain from neighbouring towns, says the Classical Journal. History.com adds that people still did not trust him.\n\nbetween the fire in 64 CE and 1649, when Britannica says George Daniel put 'Let Nero fiddle out Rome's obsequies' in print.\n\nThe fiddle arrived sixteen centuries late.\n\nSources:\n- https://www.britannica.com/story/did-nero-really-fiddle-as-rome-burned: read via a fetch agent. Established that the fire was in the summer of 64 CE, that stringed instruments fell under the term fidicula by the early Middle Ages (the root of fiddle), that the cithara was a forerunner of the lute, and that George Daniel committed the line 'Let Nero fiddle out Rome's obsequies' to print in 1649.\n- https://www.history.com/news/did-nero-really-fiddle-while-rome-burned: read via a fetch agent (canonical URL history.com/articles/did-nero-really-fiddle-while-rome-burned). Established the July 64 AD fire, that Nero was at his villa at Antium about 35 miles away, that the viol class was not developed until the 11th century, that if he played anything it would probably have been the cithara with no solid evidence he did so during the fire, and that he returned and began relief measures but was still not trusted.\n- https://penelope.uchicago.edu/Thayer/E/Journals/CJ/42/4/Nero_Fiddled*.html: read via a fetch agent. A 1947 Classical Journal article by Mary Francis Gyles. Body text read verbatim, footnote tail cut off. Established that Nero was at Antium and returned on hearing of the fire, that the report was that he mounted his private stage and sang of the Destruction of Troy, that he threw open his gardens and public buildings to the homeless and brought in grain from neighbouring towns, that it is impossible to prove he played any instrument during the fire and the instrument for his performances was the cithara, and that the viol class did not develop until about the eleventh century.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "history",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "lIDNfaCtRZQ",
+      "youtubeUrl": "https://youtu.be/lIDNfaCtRZQ",
+      "uploadedAt": "2026-12-03T10:52:15.100Z",
+      "privacy": "public"
+    },
+    {
+      "id": "survival-of-the-fittest-spencer-1864-darwin-fifth-edition-1869",
+      "date": "2026-12-03",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Darwin did not coin it.",
+      "description": "Darwin did not coin it. Herbert Spencer first used survival of the fittest in Principles of Biology in 1864, after reading On the Origin of Species.\n\nDarwin wrote natural selection. Wikipedia says the first four editions of the Origin used that phrase instead.\n\nwrote to Darwin about Spencer's phrase\n\nDarwin liked it, with a grumble. He called it an excellent expression, but objected that it cannot be used as a substantive governing a verb.\n\nput it in the Origin's fifth edition\n\nHe thought it more accurate. In 1869 he wrote that Spencer's expression is more accurate, and is sometimes equally convenient.\n\nFittest does not mean strongest. Wikipedia says Darwin meant better adapted for the immediate, local environment, not in the best physical shape.\n\nThe slogan was borrowed.\n\nSources:\n- https://en.wikipedia.org/wiki/Survival_of_the_fittest: read in full via a fetch agent. Established that Herbert Spencer first used the phrase after reading the Origin of Species in his Principles of Biology (1864), that the first four editions of the Origin used natural selection, that Wallace wrote to Darwin in July 1866 and Darwin replied that he fully agreed with the advantages of Spencer's excellent expression while objecting that it cannot be used as a substantive governing a verb, that Darwin used it in the fifth edition of 1869 calling it more accurate and sometimes equally convenient, and that by fittest Darwin meant better adapted for the immediate, local environment rather than in the best physical shape.\n- https://darwinproject.ac.uk/survival-of-the-fittest: read via a fetch agent. The page text was cut at about half its length, so only the verbatim part is relied on. Established that Spencer introduced the term as an alternative to natural selection in the October 1864 instalment of Principles of Biology, and that Wallace pencilled survival of the fittest in the margins of his own copy of the first edition.\n- https://www.britannica.com/science/survival-of-the-fittest: read via a fetch agent. Confirmed that Spencer first used it in his 1864 Principles of Biology only after reading Darwin's work, and that the term was made famous in the fifth edition published in 1869.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "science",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube"
+    },
+    {
+      "id": "upc-first-scan-juicy-fruit-gum-not-in-museum-1974",
+      "date": "2026-12-03",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The first scan. A pack of gum rang up at 8.01 a.m.",
+      "description": "A pack of gum rang up at 8.01 a.m. On 26 June 1974 at Marsh Supermarket in Troy, Ohio, Wrigley's Juicy Fruit became the first grocery item scanned with a UPC.\n\nClyde Dawson bought it. Smithsonian Magazine and GS1 say cashier Sharon Buchanan scanned it. History.com says Dawson ceremonially scanned it himself.\n\nThe gum is not in the Smithsonian. The scanner is in the National Museum of American History collection, not on view. Its record says the gum stayed with Dawson and never came to the museum.\n\nfrom Woodland and Silver's patent application in 1949 to that first scan in 1974.\n\nThe first barcode was a bullseye. Norman Woodland drew concentric circles of thick and thin lines. The committee chose IBM engineer George Laurer's rectangle instead.\n\nTwenty five years of waiting for one pack of gum.\n\nSources:\n- https://www.smithsonianmag.com/smithsonian-institution/supermarket-scanner-changed-way-we-buy-groceries-forever-180984293/: read in full via a fetch agent. Established the date and store, the cashier Sharon Buchanan, the shopper Clyde Dawson, the gum as Wrigley's Juicy Fruit, the scanner built by Spectra-Physics and NCR, and that the scanner rests out of view in the museum.\n- https://www.gs1.org/articles/marsh-holds-place-honor-history-gs1-barcode: read in full via a fetch agent. Established Sharon Buchanan as the first cashier to scan a GS1 barcode, Dawson buying it, and that it was the first product bought with a price labelled on the package.\n- https://www.history.com/this-day-in-history/barcode-scanner-invention-first-use: read in full via a fetch agent. Established 8.01 a.m., the Woodland patent applied for in 1949 and received in 1952, his concentric circle design, George Laurer's rectangle chosen by the committee, and that the account there has Dawson ceremonially scanning the item.\n- https://si.edu/object/supermarket-scanner%3Anmah_892778: read in full via a fetch agent. Established the scanner as object 1994.0180.01 at the National Museum of American History, currently not on view, and the statement that the first pack of gum remained with Clyde Dawson and never came to the Smithsonian.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "tCik5OIyalc",
+      "youtubeUrl": "https://youtu.be/tCik5OIyalc",
+      "uploadedAt": "2026-12-03T10:54:21.097Z",
       "privacy": "public"
     }
   ]

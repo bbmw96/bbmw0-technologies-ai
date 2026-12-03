@@ -1,0 +1,20 @@
+Rendering 3 Shorts for 2026-12-03 (concurrency=3, GL=default)
+Compliance: 2 cleared, 1 blocked (policy v1.0.0).
+Blocked by compliance: survival-of-the-fittest-spencer-1864-darwin-fifth-edition-1869
+
+--- nero-fiddle-tacitus-private-stage-cithara-64-ce ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-03-nero-fiddle-tacitus-private-stage-cithara-64-ce.mp4
+  uploaded public: https://youtu.be/lIDNfaCtRZQ
+
+--- survival-of-the-fittest-spencer-1864-darwin-fifth-edition-1869 ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-03-survival-of-the-fittest-spencer-1864-darwin-fifth-edition-1869.mp4
+  BLOCKED BY COMPLIANCE: not uploaded. See daily/2026-12-03/compliance-verdict.json.
+
+--- upc-first-scan-juicy-fruit-gum-not-in-museum-1974 ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-03-upc-first-scan-juicy-fruit-gum-not-in-museum-1974.mp4
+  uploaded public: https://youtu.be/tCik5OIyalc
+
+=== Done. 3 rendered, 2 uploaded, 0 skipped, 1 blocked by compliance, 0 failed. ===

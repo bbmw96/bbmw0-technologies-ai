@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (nero-fiddle-tacitus-private-stage-cithara-64-ce)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#101014",
+    "ink": "#F4F2ED",
+    "accent": "#D9A441",
+    "muted": "#85817A"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The myth",
+      "text": "Nero did not fiddle.",
+      "note": "Britannica traces fiddle to fidicula, a term for stringed instruments by the early Middle Ages. History.com says the viol class was not developed until the 11th century.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "credit",
+      "year": "64",
+      "name": "Nero",
+      "role": "was at Antium, 35 miles away, when Rome burned",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "statement",
+      "lead": "The instrument",
+      "text": "If he played anything, it was a cithara.",
+      "note": "History.com says there is still no solid evidence that he played one during the fire. Britannica calls the cithara a forerunner of the lute.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The report",
+      "text": "He was said to have sung on his private stage.",
+      "note": "In a 1947 Classical Journal article, the report was that Nero mounted his private stage and sang the Destruction of Troy.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The return",
+      "text": "He came back and organised relief.",
+      "note": "He threw open his gardens and public buildings to the homeless and brought in grain from neighbouring towns, says the Classical Journal. History.com adds that people still did not trust him.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "figure",
+      "value": "1585",
+      "unit": "years",
+      "context": "between the fire in 64 CE and 1649, when Britannica says George Daniel put 'Let Nero fiddle out Rome's obsequies' in print.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "kicker",
+      "text": "The fiddle arrived sixteen centuries late.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
