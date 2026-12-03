@@ -1,0 +1,40 @@
+{
+  "slug": "quran-31-18",
+  "date": "2026-12-03",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "And do not turn your cheek [in contempt] toward people and do not walk through the earth exultantly. Indeed, Allah does not like everyone self-deluded and boastful.\n\nSurah Luqman (31:18). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-76",
+  "slides": [
+    "quran-31-18.slide-01.json",
+    "quran-31-18.slide-02.json",
+    "quran-31-18.slide-03.json",
+    "quran-31-18.slide-04.json",
+    "quran-31-18.slide-05.json",
+    "quran-31-18.slide-06.json",
+    "quran-31-18.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah Luqman (31), Ayah 18",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-03) of GET /v1/ayah/31:18/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"وَلَا تُصَعِّرْ خَدَّكَ لِلنَّاسِ وَلَا تَمْشِ فِى ٱلْأَرْضِ مَرَحًا ۖ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخْتَالٍۢ فَخُورٍۢ\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"And do not turn your cheek [in contempt] toward people and do not walk through the earth exultantly. Indeed, Allah does not like everyone self-deluded and boastful.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"你不要为藐视众人而转脸，不要洋洋得意地在大地上行走。真主确是不喜爱一切傲慢者、矜夸才的。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"그리고 너의 얼굴을 돌려 사람들을 경멸하지 말것이며 걸음을 걸을 때면 거만하지 말라 실로 하 나님께서는 오만한 자들을 사랑하 시지 아니 하니라\". Spacing-only fix: '하 나님' -> '하나님'; '하 시지' -> '하시지'; '아니 하니라' -> '아니하니라'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"他人に対して（高慢に）あなたの頬を背けてはならない。また横柄に地上を歩いてはならない。本当にアッラーは，自惚れの強い威張り屋を御好みになられない。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:31:18 NEW. Fixes applied: ko.korean: \"하 나님\" -> \"하나님\"; ko.korean: \"하 시지\" -> \"하시지\"; ko.korean: \"아니 하니라\" -> \"아니하니라\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-03/quran-31-18-slide-NN.png --props=daily/2026-12-03/blankdiscussions/quran-31-18.slide-NN.json",
+  "status": "sourced_pending_render"
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "quran-33-70",
+  "date": "2026-12-03",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "O you who have believed, fear Allah and speak words of appropriate justice.\n\nSurah Al-Ahzaab (33:70). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-75",
+  "slides": [
+    "quran-33-70.slide-01.json",
+    "quran-33-70.slide-02.json",
+    "quran-33-70.slide-03.json",
+    "quran-33-70.slide-04.json",
+    "quran-33-70.slide-05.json",
+    "quran-33-70.slide-06.json",
+    "quran-33-70.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah Al-Ahzaab (33), Ayah 70",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-03) of GET /v1/ayah/33:70/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَقُولُوا۟ قَوْلًۭا سَدِيدًۭا\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"O you who have believed, fear Allah and speak words of appropriate justice.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"信士们啊！你们应当敬畏真主，应当说正话。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"믿는자들이여 하나님을 경외하라 그리고 올바른 말을 하라\". Used verbatim.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"信仰する者よ，アッラーを畏れなさい。（常に）実直な言葉でものを言いなさい。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:33:70 NEW. Fixes applied: ."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-03/quran-33-70-slide-NN.png --props=daily/2026-12-03/blankdiscussions/quran-33-70.slide-NN.json",
+  "status": "sourced_pending_render"
+}
