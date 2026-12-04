@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (magna-carta-annulled-by-pope-ten-weeks-1215)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#12100D",
+    "ink": "#F4EFE4",
+    "accent": "#C9482B",
+    "muted": "#8F877A"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The charter",
+      "text": "Magna Carta had 63 clauses.",
+      "note": "History.com says King John put his seal to it on 15 June 1215, with a preamble and 63 clauses. The Minnesota Law Library says it was sealed at Runnymede on that date, by tradition.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The overlord",
+      "text": "John was the Pope's vassal.",
+      "note": "On 15 May 1213 John placed England and Ireland under papal lordship and took them back as a vassal for an annual tribute of 1000 marks, according to the British Library.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The bull",
+      "text": "Pope Innocent III declared it void.",
+      "note": "The bull Etsi karissimus, issued at Anagni on 24 August 1215, said the charter was extorted from the king by violence and fear.",
+      "durationInFrames": 208
+    },
+    {
+      "kind": "figure",
+      "value": "10",
+      "unit": "weeks",
+      "context": "from sealing on 15 June to the papal annulment on 24 August 1215. That is 70 days, counted from the two dates.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "statement",
+      "lead": "The wording",
+      "text": "The Pope called it shameful.",
+      "note": "The British Library reports the bull described the charter as 'shameful, demeaning, illegal and unjust' and declared it 'null and void of all validity for ever'.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "credit",
+      "year": "1216",
+      "name": "Henry III",
+      "role": "King at nine, as a revised Magna Carta was issued after John's death in October",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "kicker",
+      "text": "Ten weeks, then the Pope said no.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

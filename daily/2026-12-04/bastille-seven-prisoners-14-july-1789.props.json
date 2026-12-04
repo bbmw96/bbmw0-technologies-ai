@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (bastille-seven-prisoners-14-july-1789)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0F1014",
+    "ink": "#F3F1EC",
+    "accent": "#3E6FD1",
+    "muted": "#878A94"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The fortress",
+      "text": "By 1789 it was almost empty.",
+      "note": "National Geographic says that by the time Louis XVI's reign began in 1774, the Bastille housed only 16 prisoners a year.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "figure",
+      "value": "7",
+      "unit": "prisoners",
+      "context": "were inside on 14 July 1789, according to Britannica, National Geographic, History.com and the City of Paris.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "statement",
+      "lead": "The seven",
+      "text": "Four forgers, two mentally ill men, one count.",
+      "note": "Britannica calls the seventh a count held at his family's request. History.com says only that he was held at his own family's request.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The prize",
+      "text": "Gunpowder was part of the prize.",
+      "note": "Britannica says 250 barrels were moved there on 12 July and that the crowd came for gunpowder and cannons. National Geographic says the crowd wanted the rumoured stash and the prisoners' freedom.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The cost",
+      "text": "About a hundred people died.",
+      "note": "National Geographic says about a hundred died in the storming. Britannica counts 98 attackers and one invalide killed in the fighting.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "statement",
+      "lead": "The meaning",
+      "text": "Its symbolism outweighed its use.",
+      "note": "The City of Paris says it was used less and less over the years, yet stood for royal arbitrary power and its storming carried great symbolism.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "kicker",
+      "text": "Seven prisoners. A symbol bigger than the building.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
