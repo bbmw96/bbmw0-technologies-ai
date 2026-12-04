@@ -36,5 +36,20 @@
     "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:31:18 NEW. Fixes applied: ko.korean: \"하 나님\" -> \"하나님\"; ko.korean: \"하 시지\" -> \"하시지\"; ko.korean: \"아니 하니라\" -> \"아니하니라\"."
   },
   "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-03/quran-31-18-slide-NN.png --props=daily/2026-12-03/blankdiscussions/quran-31-18.slide-NN.json",
-  "status": "sourced_pending_render"
+  "status": "published",
+  "published": {
+    "mediaId": "18134133535842772",
+    "permalink": "https://www.instagram.com/p/DghQX0RoahX/",
+    "publishedAt": "2026-12-04T08:17:24Z",
+    "hostingUrls": [
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-03/blankdiscussions/renders/quran-31-18-slide-01.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-03/blankdiscussions/renders/quran-31-18-slide-02.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-03/blankdiscussions/renders/quran-31-18-slide-03.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-03/blankdiscussions/renders/quran-31-18-slide-04.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-03/blankdiscussions/renders/quran-31-18-slide-05.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-03/blankdiscussions/renders/quran-31-18-slide-06.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-03/blankdiscussions/renders/quran-31-18-slide-07.png"
+    ],
+    "publishedVia": "Composio INSTAGRAM_CREATE_CAROUSEL_CONTAINER + INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH, account instagram_willed-pried (published 2026-12-04 after the 2026-12-03 queued task did not publish; sources re-fetched and diffed identical on 2026-12-04)"
+  }
 }
