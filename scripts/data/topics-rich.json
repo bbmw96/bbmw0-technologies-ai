@@ -22697,6 +22697,298 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "gps-selective-availability-switched-off-1-may-2000",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://www.gps.gov/systems/gps/modernization/sa/: read in full via a fetch agent. Established that Selective Availability was an intentional degradation of public GPS signals implemented for national security reasons, that it was discontinued in May 2000 at the direction of President Clinton, that in September 2007 the US announced it would procure GPS III without the feature, and that the US has no intent to ever use it again.",
+        "https://clintonwhitehouse5.archives.gov/WH/New/html/20000501_2.html: the White House release of 1 May 2000, read in full. Established that the President ordered the intentional degrading of the civilian signal discontinued at midnight that night, the 'ten times more accurate' claim, the car navigation figure of within a hundred metres, and the 20 metre accuracy promised to hikers.",
+        "https://www.presidency.ucsb.edu/documents/statement-the-decision-stop-degrading-global-positioning-system-signals: the statement of 1 May 2000, read in full. Established the wording 'up to 10 times more accurately', the finding that setting SA to zero would have minimal impact on national security, and the earlier commitment to discontinue it by 2006.",
+        "https://clintonwhitehouse4.archives.gov/textonly/WH/EOP/OSTP/html/0053_2.html: archived OSTP copy of the same statement, read in full. Confirmed the same wording on 'up to ten times more accurately', the 2006 commitment and the annual assessment starting in 2000."
+      ],
+      "verifiedNote": "Checked 4 Dec 2026 through fetch agents. Not claimed: the date Selective Availability was introduced (no page gives it), the size of its error in metres at any percentile (no page gives one), the calendar date or time zone of the switch-off (the pages say 'midnight tonight' on 1 May, so the video says only that the order came on 1 May), that every user saw a tenfold gain (the statement says 'up to'), and the separate power to degrade the signal regionally. The 2006 commitment is from the statement text only; gps.gov does not mention it.",
+      "palette": {
+        "bg": "#0A0F14",
+        "ink": "#F2F5F7",
+        "accent": "#2EC4B6",
+        "muted": "#7C8B96"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The blur",
+          "text": "America blurred its own GPS on purpose.",
+          "note": "The White House release of 1 May 2000 says the US used a technique called Selective Availability to degrade the civilian signal worldwide. GPS.gov says it was done for national security reasons."
+        },
+        {
+          "kind": "statement",
+          "lead": "The order",
+          "text": "President Clinton ordered it switched off.",
+          "note": "The statement of 1 May 2000 said the intentional degrading of the civilian signal would be discontinued at midnight that night."
+        },
+        {
+          "kind": "figure",
+          "value": "10",
+          "unit": "times",
+          "context": "more accurate, at best. The statement said civilian users could pinpoint locations up to 10 times more accurately than before."
+        },
+        {
+          "kind": "statement",
+          "lead": "The old signal",
+          "text": "Car navigation could place you within a hundred metres.",
+          "note": "That is the White House release's figure. It promised hikers 20 metre accuracy or better once the blur was gone."
+        },
+        {
+          "kind": "statement",
+          "lead": "The plan",
+          "text": "It had already promised to stop by 2006.",
+          "note": "The statement committed the US to discontinuing it by 2006, with an annual assessment from 2000. It went early because threat assessments found that setting it to zero would have minimal impact on national security."
+        },
+        {
+          "kind": "statement",
+          "lead": "The promise",
+          "text": "In 2007 it was dropped for good.",
+          "note": "GPS.gov says that in September 2007 the US decided to buy the next generation of satellites, GPS III, without the feature, and has no intent to ever use it again."
+        },
+        {
+          "kind": "kicker",
+          "text": "The blur ended with one order."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "google-pagerank-stanford-shares-336-million-2005",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://web.stanford.edu/group/OTL/documents/otlar05.pdf: Stanford Office of Technology Licensing annual report 2004 to 2005, read through a fetch agent (about 80 percent of the text came back verbatim, including the Google section). Established the line 'At $336 million, this is by far the most lucrative invention we have ever licensed', that Larry Page and fellow Stanford graduate student Sergey Brin were convinced PageRank was a better technology, and that Functional Antibodies was the biggest royalty generator save for Google.",
+        "https://redorbit.com/news/education/318480/stanford_earns_336_million_off_google_stock: San Jose Mercury News story by Lisa M. Krieger, dated 1 December 2005, read in full. Established that Stanford received 1.8 million shares for the right to use the search technology under a multi-year deal, sold 184,207 of them for $15.7 million in Google's August 2004 IPO, about 10 percent of its stake, and made $336 million from selling its Google stock, with the big sale coming early in 2005 at a time and price Stanford would not disclose.",
+        "https://www.bu.edu/articles/2005/stanford-expert-on-tech-transfer-tells-googles-story-at-bu-conference/: BU Today, 17 November 2005, read in full. Independently gave Google at $336 million among the licences that made more than $50 million."
+      ],
+      "verifiedNote": "Checked 4 Dec 2026 through fetch agents. Not claimed: that the licence was exclusive (no page says so), the patent number or who is named on it, the year the shares were received, an average sale price, the Mercury News speculation that selling in a different week could have fetched more than $700 million, or any royalty figure. The annual report's equity section says $336M in liquidated equity came from seven companies while its Google section attributes $336 million to Google alone; the report does not reconcile this, and the video relies on the Google section plus the Mercury News and BU. The Mercury News royalty total of $48 million also conflicts with the report's $384M gross royalties across all inventions, so neither is used.",
+      "palette": {
+        "bg": "#0E0F12",
+        "ink": "#F4F4F0",
+        "accent": "#F2B134",
+        "muted": "#8B8D94"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The licence",
+          "text": "Stanford took shares for the PageRank technology.",
+          "note": "The Mercury News reported that Stanford received 1.8 million shares for the right to use the search technology, under a multi-year deal. The university holds a patent on it."
+        },
+        {
+          "kind": "statement",
+          "lead": "The students",
+          "text": "Two graduate students built it.",
+          "note": "Stanford's licensing office says Larry Page and fellow Stanford graduate student Sergey Brin were convinced PageRank was a better technology."
+        },
+        {
+          "kind": "statement",
+          "lead": "The IPO",
+          "text": "It sold about a tenth at the float.",
+          "note": "In August 2004 Stanford sold 184,207 shares for $15.7 million in Google's IPO, about 10 percent of its stake, according to the Mercury News."
+        },
+        {
+          "kind": "figure",
+          "value": "336",
+          "unit": "million",
+          "context": "US dollars, from selling its Google stock. Stanford's own annual report called it 'by far the most lucrative invention we have ever licensed'."
+        },
+        {
+          "kind": "statement",
+          "lead": "The timing",
+          "text": "The big sale came in early 2005.",
+          "note": "The Mercury News said the windfall came from a second sale early in the year, and that Stanford would not say exactly when it sold or at what price."
+        },
+        {
+          "kind": "kicker",
+          "text": "Shares for a graduate project became $336 million."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "magna-carta-annulled-by-pope-ten-weeks-1215",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://www.bl.uk/stories/blogs/posts/shameful-and-demeaning-the-annulment-of-magna-carta: British Library blog, read in full via a fetch agent. Established that Pope Innocent III's bull of 24 August 1215 described Magna Carta as 'shameful, demeaning, illegal and unjust' and declared it 'null and void of all validity for ever', and that after John died in October 1216 a revised version was issued with a nine-year-old Henry III on the throne.",
+        "https://britishlibrary.typepad.co.uk/digitisedmanuscripts/2015/07/papal-overlordship-of-england-the-making-of-an-escape-clause-for-magna-carta.html: British Library digitised manuscripts blog, read in full. Established that on 15 May 1213 John placed England and Ireland under papal lordship and took them back as a vassal of the Pope for an annual tribute of 1000 marks, and that the bull annulled the charter on the grounds that it was extorted from the king by violence and fear.",
+        "https://magnacarta.cmp.uea.ac.uk/read/feature_of_the_month/Oct_2015: Magna Carta Project, University of East Anglia, first 40,000 of about 114,000 characters read verbatim. Established that the bull was issued at Anagni on 24 August and is known as Etsi karissimus, and quotes the bull's 'violence and fear' reasoning.",
+        "https://www.history.com/this-day-in-history/magna-carta-sealed: read in full. Established that King John put his seal to the charter on 15 June 1215 and that it had a preamble and 63 clauses.",
+        "https://librarycollections.law.umn.edu/magnacarta/mc_english.php: University of Minnesota Law Library, read in full. Established that the text was agreed and sealed, by tradition, at Runnymede on 15 June 1215 and numbers its clauses (1) to (63)."
+      ],
+      "verifiedNote": "Checked 4 Dec 2026 through fetch agents. The ten weeks is computed from 15 June to 24 August 1215, which is 70 days; the British Library pages do not give the sealing date themselves, so that date rests on History.com and the Minnesota library, and the Minnesota page says 'by tradition'. Not claimed: that only three clauses survive in law today (one unsourced page says so, and the pages disagree about clause 40), that John expected it to last nine weeks (one unsourced page), who asked the Pope to annul it (UEA says only that Peter Saracen 'in all likelihood' brought it to the Pope's attention), who issued the 1216 revision, and whether 1225 or 1297 made it statute (the pages disagree). The location of the four surviving 1215 copies is also disputed between pages and is left out.",
+      "palette": {
+        "bg": "#12100D",
+        "ink": "#F4EFE4",
+        "accent": "#C9482B",
+        "muted": "#8F877A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The charter",
+          "text": "Magna Carta had 63 clauses.",
+          "note": "History.com says King John put his seal to it on 15 June 1215, with a preamble and 63 clauses. The Minnesota Law Library says it was sealed at Runnymede on that date, by tradition."
+        },
+        {
+          "kind": "statement",
+          "lead": "The overlord",
+          "text": "John was the Pope's vassal.",
+          "note": "On 15 May 1213 John placed England and Ireland under papal lordship and took them back as a vassal for an annual tribute of 1000 marks, according to the British Library."
+        },
+        {
+          "kind": "statement",
+          "lead": "The bull",
+          "text": "Pope Innocent III declared it void.",
+          "note": "The bull Etsi karissimus, issued at Anagni on 24 August 1215, said the charter was extorted from the king by violence and fear."
+        },
+        {
+          "kind": "figure",
+          "value": "10",
+          "unit": "weeks",
+          "context": "from sealing on 15 June to the papal annulment on 24 August 1215. That is 70 days, counted from the two dates."
+        },
+        {
+          "kind": "statement",
+          "lead": "The wording",
+          "text": "The Pope called it shameful.",
+          "note": "The British Library reports the bull described the charter as 'shameful, demeaning, illegal and unjust' and declared it 'null and void of all validity for ever'."
+        },
+        {
+          "kind": "credit",
+          "year": "1216",
+          "name": "Henry III",
+          "role": "King at nine, as a revised Magna Carta was issued after John's death in October"
+        },
+        {
+          "kind": "kicker",
+          "text": "Ten weeks, then the Pope said no."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "bastille-seven-prisoners-14-july-1789",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://www.britannica.com/print/article/2214626: Britannica, read in full via a fetch agent. Established seven inmates, described as four common counterfeiters, two mentally ill men and a count held at his family's request, that 250 barrels of gunpowder were transferred to de Launay's custody on 12 July, that the crowd gathered to confiscate gunpowder and cannons, and a count of 98 attackers and one invalide killed.",
+        "https://www.nationalgeographic.com/history/article/bastille-day-honors-rebellion-sparked-french-revolution: National Geographic, read in full. Established that only seven people were imprisoned there, that by the start of Louis XVI's reign in 1774 it housed only 16 prisoners a year, that about a hundred people died in the storming, and that the crowd wanted the rumoured gunpowder and the prisoners' freedom.",
+        "https://www.history.com/articles/a-french-mob-storms-the-bastille-225-years-ago: History.com, read in full. Established seven prisoners (four accused of forgery, two considered mentally ill, one held at his own family's request), nearly 100 attackers dead, and a crowd turning its sights on the stored gunpowder.",
+        "https://parcoursrevolution.paris.fr/en/points-of-interest/1-the-bastille: City of Paris Parcours Revolution, read in full. Established that insurgents freed only 7 prisoners, that the Bastille was used less and less over the years yet stood for royal arbitrary power, and that its storming carried great symbolism."
+      ],
+      "verifiedNote": "Checked 4 Dec 2026 through fetch agents. All four pages agree on seven prisoners. Not claimed: that the Marquis de Sade was moved days earlier (Parcours Revolution gives 4 July, History.com says he was removed after shouting that prisoners were being massacred, the other two are silent, so the date and the shouting are left out), the gunpowder total (Britannica gives both 250 barrels and 30,000 pounds without reconciling them), a defender death toll (the pages conflict), the governor's fate (the accounts differ), how brutal the prison was (Britannica calls its horrors exaggerated, Parcours Revolution treats it as a tool of royal power), and when demolition began (no page dates it). The word 'lunatics' appears on none of the pages, so the video says mentally ill.",
+      "palette": {
+        "bg": "#0F1014",
+        "ink": "#F3F1EC",
+        "accent": "#3E6FD1",
+        "muted": "#878A94"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The fortress",
+          "text": "By 1789 it was almost empty.",
+          "note": "National Geographic says that by the time Louis XVI's reign began in 1774, the Bastille housed only 16 prisoners a year."
+        },
+        {
+          "kind": "figure",
+          "value": "7",
+          "unit": "prisoners",
+          "context": "were inside on 14 July 1789, according to Britannica, National Geographic, History.com and the City of Paris."
+        },
+        {
+          "kind": "statement",
+          "lead": "The seven",
+          "text": "Four forgers, two mentally ill men, one count.",
+          "note": "Britannica calls the seventh a count held at his family's request. History.com says only that he was held at his own family's request."
+        },
+        {
+          "kind": "statement",
+          "lead": "The prize",
+          "text": "Gunpowder was part of the prize.",
+          "note": "Britannica says 250 barrels were moved there on 12 July and that the crowd came for gunpowder and cannons. National Geographic says the crowd wanted the rumoured stash and the prisoners' freedom."
+        },
+        {
+          "kind": "statement",
+          "lead": "The cost",
+          "text": "About a hundred people died.",
+          "note": "National Geographic says about a hundred died in the storming. Britannica counts 98 attackers and one invalide killed in the fighting."
+        },
+        {
+          "kind": "statement",
+          "lead": "The meaning",
+          "text": "Its symbolism outweighed its use.",
+          "note": "The City of Paris says it was used less and less over the years, yet stood for royal arbitrary power and its storming carried great symbolism."
+        },
+        {
+          "kind": "kicker",
+          "text": "Seven prisoners. A symbol bigger than the building."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "hofstadters-law-chess-predictions-draft",
+      "niche": "productivity",
+      "verified": false,
+      "reviewNote": "DRAFT. Only Wikipedia was read (en.wikipedia.org/wiki/Hofstadter%27s_law, 4 Dec 2026). It gives the wording 'It always takes longer than you expect, even when you take into account Hofstadter's law', cites Gödel, Escher, Bach (1979) p. 152 and ties it to computer chess, but the book text could not be fetched (Google Books robots-blocked, Wayback blocked, archive.org full text came back empty). Still needed: the printed passage and page from the book or a scan, the exact one-line wording as printed, and a dated source for the early chess predictions. Do not mark verified until the primary text is read.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hofstadter%27s_law: read in full. Says the law was coined in Gödel, Escher, Bach (1979), cites p. 152, and says it was introduced in a discussion of chess-playing computers. Secondary only."
+      ],
+      "palette": {
+        "bg": "#0D1117",
+        "ink": "#F0F3F6",
+        "accent": "#7C5CFF",
+        "muted": "#808B98"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The law",
+          "text": "It always takes longer than you expect.",
+          "note": "Even when you take into account Hofstadter's law, according to the version Wikipedia gives."
+        },
+        {
+          "kind": "statement",
+          "lead": "The origin",
+          "text": "It came from a book about minds.",
+          "note": "Douglas Hofstadter introduced it in Gödel, Escher, Bach in 1979, per Wikipedia. Page 152 is cited but not checked."
+        },
+        {
+          "kind": "kicker",
+          "text": "The rule predicts its own failure."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
