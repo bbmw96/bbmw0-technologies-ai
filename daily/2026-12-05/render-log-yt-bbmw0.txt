@@ -1,0 +1,20 @@
+Rendering 3 Shorts for 2026-12-05 (concurrency=3, GL=default)
+Compliance: 1 cleared, 2 blocked (policy v1.0.0).
+Blocked by compliance: dunbar-number-148-interval-100-230-reanalysis-2021, krakatoa-1883-loudest-sound-tsunamis-killed-most
+
+--- dunbar-number-148-interval-100-230-reanalysis-2021 ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-05-dunbar-number-148-interval-100-230-reanalysis-2021.mp4
+  BLOCKED BY COMPLIANCE: not uploaded. See daily/2026-12-05/compliance-verdict.json.
+
+--- krakatoa-1883-loudest-sound-tsunamis-killed-most ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-05-krakatoa-1883-loudest-sound-tsunamis-killed-most.mp4
+  BLOCKED BY COMPLIANCE: not uploaded. See daily/2026-12-05/compliance-verdict.json.
+
+--- media-multitasking-ophir-2009-only-two-of-fourteen ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-05-media-multitasking-ophir-2009-only-two-of-fourteen.mp4
+  uploaded public: https://youtu.be/0wv534UIQfg
+
+=== Done. 3 rendered, 1 uploaded, 0 skipped, 2 blocked by compliance, 0 failed. ===

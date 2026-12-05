@@ -431,7 +431,10 @@
     "reel:upc-first-scan-juicy-fruit-gum-not-in-museum-1974",
     "reel:franklin-daylight-saving-satire-journal-de-paris-1784",
     "reel:magna-carta-annulled-by-pope-ten-weeks-1215",
-    "reel:bastille-seven-prisoners-14-july-1789"
+    "reel:bastille-seven-prisoners-14-july-1789",
+    "reel:media-multitasking-ophir-2009-only-two-of-fourteen",
+    "reel:dunbar-number-148-interval-100-230-reanalysis-2021",
+    "reel:krakatoa-1883-loudest-sound-tsunamis-killed-most"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -7527,6 +7530,49 @@
       "youtubeUrl": "https://youtu.be/P0K_RVhEHVE",
       "uploadedAt": "2026-12-04T17:37:04.643Z",
       "privacy": "public"
+    },
+    {
+      "id": "media-multitasking-ophir-2009-only-two-of-fourteen",
+      "date": "2026-12-05",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The famous finding. Heavy media multitaskers were worse at switching tasks.",
+      "description": "Heavy media multitaskers were worse at switching tasks. The 2009 PNAS abstract by Ophir, Nass and Wagner calls the result surprising.\n\nFound that heavy media multitaskers were more easily distracted by irrelevant information and did worse on a task-switching test.\n\nMore multitasking went with worse results. That does not show multitasking caused them. A 2018 review says the direction of causality still needs to be determined.\n\nTests in a 2017 replication showed the original effect. Only 2 of the 14 survived a stricter Bayesian analysis.\n\nFound only a weak link. It became nonsignificant after correction for small-study effects, so the authors questioned the association in laboratory tasks.\n\nA 2018 review still leaned towards poorer performance. It adds that many studies find no difference between heavy and light multitaskers.\n\nThe science of multitasking is less settled than the headlines were.\n\nSources:\n- https://europepmc.org/article/MED/19706386: Europe PMC record of Ophir, Nass and Wagner, 'Cognitive control in media multitaskers', PNAS 2009, abstract read in full. Established that heavy media multitaskers were more susceptible to interference from irrelevant stimuli and memory, and that the abstract itself calls the result that they performed worse on a task-switching test 'surprising'.\n- https://europepmc.org/article/MED/28840547: Europe PMC record of Wiradhany and Nieuwenstein, Attention, Perception and Psychophysics 2017, abstract read in full. Established two replication studies with 14 tests in total, only five significant in the original direction and only two surviving a Bayesian analysis, and a meta-analysis of 39 effect sizes giving a weak association that became nonsignificant after correction for small-study effects.\n- https://europepmc.org/article/MED/30275312: Europe PMC record of Uncapher and Wagner, PNAS 2018 review, abstract read in full. Established that the balance of evidence suggests heavier media multitaskers perform worse in a number of cognitive domains, that many studies find no difference, and that the direction of causality still needs to be determined.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "productivity",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "0wv534UIQfg",
+      "youtubeUrl": "https://youtu.be/0wv534UIQfg",
+      "uploadedAt": "2026-12-05T17:44:11.882Z",
+      "privacy": "public"
+    },
+    {
+      "id": "dunbar-number-148-interval-100-230-reanalysis-2021",
+      "date": "2026-12-05",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "It was a prediction with a wide margin.",
+      "description": "It was a prediction with a wide margin. Dunbar's 1992 paper extrapolated from group sizes in primates to humans, according to Wikipedia and the 2021 reanalysis.\n\nthe figure everyone quotes. Wikipedia says the prediction was about 148, with an interval of 100 to 230.\n\nIt rested on primate brains. The regression related group size to the relative size of the neocortex, using 38 primate genera, says Wikipedia.\n\nrecalculated it in Biology Letters\n\nThe new intervals were enormous. Their phylogenetic methods gave 95 per cent intervals of 4 to 520 and 2 to 336 people.\n\nA limit cannot be derived this way. The authors say the estimates are averages, not upper bounds, and that a cognitive limit on human group size cannot be derived in this manner.\n\nA famous number with a very wide shadow.\n\nSources:\n- https://pmc.ncbi.nlm.nih.gov/articles/PMC8103230: read via a fetch agent (Lindenfors, Wartel and Lind, Dunbar's number deconstructed, Biology Letters 17(5), 5 May 2021). Established that 150 came from extrapolating a regression of group size on relative neocortex size in primates, that phylogenetic methods give average group sizes between 69 and 109 (Bayesian) and 16 and 42 (generalised least squares) with 95 per cent intervals of 4 to 520 and 2 to 336, the preferred model of 69.2 with an interval of 3.8 to 292.0, that the estimates are averages and not upper bounds, and the conclusion that a cognitive limit on human group size cannot be derived in this manner. Article text was cut at about 40,000 of 51,456 characters but covered abstract, methods, results and discussion.\n- https://www.su.se/english/news/articles/2021-05-05-new-study-deconstructs-dunbars-number---yes-you-can-have-more-than-150-friends: read in full via a fetch agent. Established the Stockholm University press account and the quotes that the theoretical foundation of Dunbar's number is shaky and that no precise estimate for humans is possible with available methods and data.\n- https://en.wikipedia.org/wiki/Dunbar%27s_number: read in full via a fetch agent. Established the 1992 paper in the Journal of Human Evolution (vol. 22, pp. 469 to 493) using 38 primate genera, and the predicted human mean group size of 148 casually rounded to 150 with a 95 per cent interval of 100 to 230.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "science",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube"
+    },
+    {
+      "id": "krakatoa-1883-loudest-sound-tsunamis-killed-most",
+      "date": "2026-12-05",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Krakatoa made the loudest sound ever recorded.",
+      "description": "Krakatoa made the loudest sound ever recorded. NOAA says the final explosion was heard across more than 10% of Earth's surface.\n\nMauritius heard it as distant cannon fire. That was more than 4,600 km away. NOAA reports gunfire-like sounds in Australia and Mauritius.\n\nBarographs around the world recorded the same pressure wave over five days, as it travelled to the far side of the planet and back.\n\nIt ruptured sailors' eardrums on a ship 64 km away. Wikipedia reports this for the crew of the Norham Castle, citing contemporary accounts that were not read directly.\n\nThe tsunamis did. NOAA says about 36,000 died, and more than 34,000 of those deaths were attributed to tsunamis.\n\nThe sound made the legend. The water did the damage.\n\nSources:\n- https://www.ncei.noaa.gov/node/222: NOAA National Centers for Environmental Information, read in full. Established that the final explosion produced the loudest sound ever recorded in modern history, heard across more than 10% of Earth's surface, that distant gunfire was reported from Australia and Mauritius more than 2,800 miles (4,600 km) away, that pressure waves travelled several times around the globe within a few hours, that about 36,000 people died, and that more than 34,000 of those deaths were attributed to tsunamis.\n- https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa: read the eruption, pressure wave, tsunami and death toll sections. Established the official toll of 36,417, that the blast was thought to be cannon fire on Rodrigues about 4,800 km away, that barographs recorded the pressure wave seven times over five days (four away from the volcano, three back, so three and a half circuits), the pressure wave speed of 1,086 km/h, and the report that sailors' eardrums ruptured aboard the Norham Castle about 64 km away.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "history",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube"
     }
   ]
 }

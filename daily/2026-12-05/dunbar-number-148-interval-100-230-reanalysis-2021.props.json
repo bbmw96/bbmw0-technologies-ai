@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (dunbar-number-148-interval-100-230-reanalysis-2021)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0F1714",
+    "ink": "#ECF7F0",
+    "accent": "#5CD6A0",
+    "muted": "#80A090"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The number",
+      "text": "It was a prediction with a wide margin.",
+      "note": "Dunbar's 1992 paper extrapolated from group sizes in primates to humans, according to Wikipedia and the 2021 reanalysis.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "figure",
+      "value": "150",
+      "unit": "people",
+      "context": "the figure everyone quotes. Wikipedia says the prediction was about 148, with an interval of 100 to 230.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "statement",
+      "lead": "The data",
+      "text": "It rested on primate brains.",
+      "note": "The regression related group size to the relative size of the neocortex, using 38 primate genera, says Wikipedia.",
+      "durationInFrames": 172
+    },
+    {
+      "kind": "credit",
+      "year": "2021",
+      "name": "Lindenfors, Wartel and Lind",
+      "role": "recalculated it in Biology Letters",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "statement",
+      "lead": "The result",
+      "text": "The new intervals were enormous.",
+      "note": "Their phylogenetic methods gave 95 per cent intervals of 4 to 520 and 2 to 336 people.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "statement",
+      "lead": "The verdict",
+      "text": "A limit cannot be derived this way.",
+      "note": "The authors say the estimates are averages, not upper bounds, and that a cognitive limit on human group size cannot be derived in this manner.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "kicker",
+      "text": "A famous number with a very wide shadow.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

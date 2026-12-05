@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (krakatoa-1883-loudest-sound-tsunamis-killed-most)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#14100E",
+    "ink": "#F6F1EC",
+    "accent": "#FF6A3D",
+    "muted": "#9A8F86"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "1883",
+      "text": "Krakatoa made the loudest sound ever recorded.",
+      "note": "NOAA says the final explosion was heard across more than 10% of Earth's surface.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "Mistaken for gunfire",
+      "text": "Mauritius heard it as distant cannon fire.",
+      "note": "That was more than 4,600 km away. NOAA reports gunfire-like sounds in Australia and Mauritius.",
+      "durationInFrames": 172
+    },
+    {
+      "kind": "figure",
+      "value": "7",
+      "unit": "times",
+      "context": "Barographs around the world recorded the same pressure wave over five days, as it travelled to the far side of the planet and back.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "statement",
+      "lead": "Close to the volcano",
+      "text": "It ruptured sailors' eardrums on a ship 64 km away.",
+      "note": "Wikipedia reports this for the crew of the Norham Castle, citing contemporary accounts that were not read directly.",
+      "durationInFrames": 214
+    },
+    {
+      "kind": "statement",
+      "lead": "But the sound did not kill most people",
+      "text": "The tsunamis did.",
+      "note": "NOAA says about 36,000 died, and more than 34,000 of those deaths were attributed to tsunamis.",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "kicker",
+      "text": "The sound made the legend. The water did the damage.",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "sign",
+      "line": "Check the tsunami.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

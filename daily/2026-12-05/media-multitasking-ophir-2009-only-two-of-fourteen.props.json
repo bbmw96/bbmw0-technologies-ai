@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (media-multitasking-ophir-2009-only-two-of-fourteen)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0F1117",
+    "ink": "#F0F3F6",
+    "accent": "#FF8A5B",
+    "muted": "#808B98"
+  },
+  "niche": "productivity",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The famous finding",
+      "text": "Heavy media multitaskers were worse at switching tasks.",
+      "note": "The 2009 PNAS abstract by Ophir, Nass and Wagner calls the result surprising.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "credit",
+      "year": "2009",
+      "name": "Ophir, Nass and Wagner",
+      "role": "Found that heavy media multitaskers were more easily distracted by irrelevant information and did worse on a task-switching test.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "statement",
+      "lead": "It measured a habit, not a cause",
+      "text": "More multitasking went with worse results.",
+      "note": "That does not show multitasking caused them. A 2018 review says the direction of causality still needs to be determined.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "figure",
+      "value": "5",
+      "unit": "of 14",
+      "context": "Tests in a 2017 replication showed the original effect. Only 2 of the 14 survived a stricter Bayesian analysis.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "A meta-analysis of 39 effect sizes",
+      "text": "Found only a weak link.",
+      "note": "It became nonsignificant after correction for small-study effects, so the authors questioned the association in laboratory tasks.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "statement",
+      "lead": "Not a clean retraction either",
+      "text": "A 2018 review still leaned towards poorer performance.",
+      "note": "It adds that many studies find no difference between heavy and light multitaskers.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "kicker",
+      "text": "The science of multitasking is less settled than the headlines were.",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "sign",
+      "line": "Check the replication.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
