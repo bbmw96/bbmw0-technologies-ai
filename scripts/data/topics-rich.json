@@ -22989,6 +22989,245 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "galileo-pisa-drop-viviani-only-account-apollo-15",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Galileo%27s_Leaning_Tower_of_Pisa_experiment: read in full. Established that the Pisa drop is dated 1589 to 1592, that the only account is Viviani's biography (composed 1654, published 1717, quoted from p. 606), that there is no account by Galileo himself, that most historians think it was a thought experiment while Stillman Drake argues it happened as a student demonstration, Stevin and de Groot's 1586 lead-ball drop from 30 feet (quoted from Stevin's De Beghinselen der Weeghconst), and the stones-tied-together thought experiment from Galileo's own writing.",
+        "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa: read the history section. Independently states that Viviani's 1654 biography, published 1717, long after Galileo's death, is the primary source for the Pisa story.",
+        "https://science.nasa.gov/resource/the-apollo-15-hammer-feather-drop/: NASA Science, read in full. Established that Commander David Scott dropped the hammer and feather at the end of the last Apollo 15 moonwalk for the television cameras, and quotes the Apollo 15 Preliminary Science Report: a 1.32 kg aluminium geological hammer and a 0.03 kg falcon feather released from about 1.6 m, striking the surface together within the accuracy of the release.",
+        "https://en.wikipedia.org/wiki/Apollo_15: read the hammer and feather section. Confirms the demonstration was on 2 August 1971 and was Joe Allen's idea."
+      ],
+      "verifiedNote": "Checked 5 Dec 2026. Deliberately NOT claimed: that Galileo never did the Pisa drop (Stillman Drake argues he did, so the honest line is that the only account is Viviani's and most historians doubt it). Not claimed that Stevin was first: Wikipedia lists Varchi reporting two Italian experiments by 1544 and Benedetti questioning the idea in 1553. Stevin's quote and Viviani p. 606 were read via Wikipedia's quotation of them, not from the books themselves. The Pisa date is given only as a range. Figure beats considered and cut: 1.32 kg and 0.03 kg are not whole numbers, and 1586 is a date, not a number that earns 300px.",
+      "palette": {
+        "bg": "#0B1220",
+        "ink": "#EEF3FA",
+        "accent": "#F2B84B",
+        "muted": "#7F8DA3"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The famous story",
+          "text": "Galileo dropped two weights from the Leaning Tower of Pisa.",
+          "note": "It rests on one biography by his pupil Vincenzo Viviani, written in 1654 and not published until 1717. Galileo never described the drop himself."
+        },
+        {
+          "kind": "statement",
+          "lead": "Most historians doubt it",
+          "text": "They think it was a thought experiment.",
+          "note": "Stillman Drake disagrees and argues it happened as a demonstration for students, so the question is still open."
+        },
+        {
+          "kind": "credit",
+          "year": "1586",
+          "name": "Simon Stevin and Jan Cornets de Groot",
+          "role": "Dropped two lead balls, one ten times heavier than the other, from 30 feet in Delft and wrote that they landed together. That was at least three years before the earliest date given for Galileo's drop."
+        },
+        {
+          "kind": "statement",
+          "lead": "Galileo's real proof was on paper",
+          "text": "Tie a heavy stone to a light one.",
+          "note": "If heavy things fall faster, the pair should fall slower than the heavy stone alone, yet faster, being heavier still. The contradiction was his point."
+        },
+        {
+          "kind": "credit",
+          "year": "1971",
+          "name": "David Scott, Apollo 15",
+          "role": "Dropped a 1.32 kg hammer and a 0.03 kg falcon feather from about 1.6 metres on the Moon, live on television. They landed together."
+        },
+        {
+          "kind": "kicker",
+          "text": "The one drop we can actually watch happened on the Moon."
+        },
+        {
+          "kind": "sign",
+          "line": "The physics held. The tower story is the shaky part.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "apple-newton-egg-freckles-doonesbury-1993",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://tidbits.com/2013/08/09/newton-the-greatest-flop-of-all-time/: TidBITS retrospective, read in full. Established the MessagePad 100 specification (336 by 240 pixel black and white screen, 640 KB RAM, stylus, handwriting recognition as its sole input), that Garry Trudeau mocked it in several Doonesbury strips soon after launch which introduced the phrase 'egg freckles', that it emerged without a modem, that messages could only be sent by syncing with a Mac or beaming by infrared to another MessagePad, and that the platform lasted only four years.",
+        "https://maketecheasier.com/apple-newton-egg-freckles-failure/: read. Gives August 1993 for the Doonesbury week and the 'Catching on?' to 'Egg freckles' panel, and the $699 launch price.",
+        "https://www.computerhistory.org/revolution/artifact/1714: Computer History Museum catalogue entry. Establishes the Doonesbury strip on the Newton by Garry Trudeau, dated 1993, and that it lampooned the Newton.",
+        "https://en.wikipedia.org/wiki/Apple_Newton: read. Established the MessagePad release date of 3 August 1993 and $699 introductory price (specification table), the Easter egg in later MessagePads that produced the strip panel, that Apple gave Trudeau a MessagePad (citing John Markoff, New York Times, 18 December 1995, which could not be read as it is paywalled), and discontinuation on 27 February 1998 at Steve Jobs's direction."
+      ],
+      "verifiedNote": "Checked 5 Dec 2026. Deliberately NOT claimed: that 'egg freckles' was or was not a real recognition error, because no source says either way, so the first beat only says it appeared in a comic strip. The exact Doonesbury publication dates were not found (sources say August 1993, 'a week', 'several strips'), so no date is given beyond the month. The Easter egg and the gift of a MessagePad to Trudeau rest on Wikipedia citing the 1995 New York Times piece, which was not read directly. Figure beats considered and cut: $699 is a price tag that does not earn 300px, and unit sales are not stated in any source read.",
+      "palette": {
+        "bg": "#101418",
+        "ink": "#F2F4F7",
+        "accent": "#5BD6A6",
+        "muted": "#808B98"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The Newton's most famous mistake",
+          "text": "It appeared in a comic strip.",
+          "note": "In August 1993, Garry Trudeau spent a week of Doonesbury on the Apple Newton. In one panel it misreads 'Catching on?' as 'Egg freckles'."
+        },
+        {
+          "kind": "credit",
+          "year": "1993",
+          "name": "Apple Newton MessagePad",
+          "role": "Went on sale on 3 August at $699, with handwriting recognition as its only way to enter text."
+        },
+        {
+          "kind": "statement",
+          "lead": "Handwriting was not its only problem",
+          "text": "It launched without a modem.",
+          "note": "TidBITS notes the only ways to send a message were to sync it with a Mac or beam it by infrared to another MessagePad."
+        },
+        {
+          "kind": "statement",
+          "lead": "Apple's reply",
+          "text": "Later MessagePads hid the strip inside the software.",
+          "note": "Typing the phrase produced the panel, and Apple sent Trudeau a MessagePad, according to Wikipedia, which cites a 1995 New York Times report."
+        },
+        {
+          "kind": "credit",
+          "year": "1998",
+          "name": "Steve Jobs",
+          "role": "Discontinued the Newton platform in February, less than five years after launch."
+        },
+        {
+          "kind": "kicker",
+          "text": "The software got better. The joke did not."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "media-multitasking-ophir-2009-only-two-of-fourteen",
+      "niche": "productivity",
+      "verified": true,
+      "sources": [
+        "https://europepmc.org/article/MED/19706386: Europe PMC record of Ophir, Nass and Wagner, 'Cognitive control in media multitaskers', PNAS 2009, abstract read in full. Established that heavy media multitaskers were more susceptible to interference from irrelevant stimuli and memory, and that the abstract itself calls the result that they performed worse on a task-switching test 'surprising'.",
+        "https://europepmc.org/article/MED/28840547: Europe PMC record of Wiradhany and Nieuwenstein, Attention, Perception and Psychophysics 2017, abstract read in full. Established two replication studies with 14 tests in total, only five significant in the original direction and only two surviving a Bayesian analysis, and a meta-analysis of 39 effect sizes giving a weak association that became nonsignificant after correction for small-study effects.",
+        "https://europepmc.org/article/MED/30275312: Europe PMC record of Uncapher and Wagner, PNAS 2018 review, abstract read in full. Established that the balance of evidence suggests heavier media multitaskers perform worse in a number of cognitive domains, that many studies find no difference, and that the direction of causality still needs to be determined."
+      ],
+      "verifiedNote": "Checked 5 Dec 2026. Only abstracts were read (full texts are behind publisher sites), so nothing beyond what the abstracts state is claimed: no sample sizes, no effect sizes, no author first names or affiliations. A 2018 correction to the 2017 paper changed participant counts in its first study, which does not affect the 14 tests, five and two stated in the abstract. The reel does NOT say the original finding was wrong: the 2018 review still leans towards poorer performance. The figure beat uses 5 of 14 because it is the replication result itself, and the unit is kept short so it fits.",
+      "palette": {
+        "bg": "#0F1117",
+        "ink": "#F0F3F6",
+        "accent": "#FF8A5B",
+        "muted": "#808B98"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The famous finding",
+          "text": "Heavy media multitaskers were worse at switching tasks.",
+          "note": "The 2009 PNAS abstract by Ophir, Nass and Wagner calls the result surprising."
+        },
+        {
+          "kind": "credit",
+          "year": "2009",
+          "name": "Ophir, Nass and Wagner",
+          "role": "Found that heavy media multitaskers were more easily distracted by irrelevant information and did worse on a task-switching test."
+        },
+        {
+          "kind": "statement",
+          "lead": "It measured a habit, not a cause",
+          "text": "More multitasking went with worse results.",
+          "note": "That does not show multitasking caused them. A 2018 review says the direction of causality still needs to be determined."
+        },
+        {
+          "kind": "figure",
+          "value": "5",
+          "unit": "of 14",
+          "context": "Tests in a 2017 replication showed the original effect. Only 2 of the 14 survived a stricter Bayesian analysis."
+        },
+        {
+          "kind": "statement",
+          "lead": "A meta-analysis of 39 effect sizes",
+          "text": "Found only a weak link.",
+          "note": "It became nonsignificant after correction for small-study effects, so the authors questioned the association in laboratory tasks."
+        },
+        {
+          "kind": "statement",
+          "lead": "Not a clean retraction either",
+          "text": "A 2018 review still leaned towards poorer performance.",
+          "note": "It adds that many studies find no difference between heavy and light multitaskers."
+        },
+        {
+          "kind": "kicker",
+          "text": "The science of multitasking is less settled than the headlines were."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the replication.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "krakatoa-1883-loudest-sound-tsunamis-killed-most",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://www.ncei.noaa.gov/node/222: NOAA National Centers for Environmental Information, read in full. Established that the final explosion produced the loudest sound ever recorded in modern history, heard across more than 10% of Earth's surface, that distant gunfire was reported from Australia and Mauritius more than 2,800 miles (4,600 km) away, that pressure waves travelled several times around the globe within a few hours, that about 36,000 people died, and that more than 34,000 of those deaths were attributed to tsunamis.",
+        "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa: read the eruption, pressure wave, tsunami and death toll sections. Established the official toll of 36,417, that the blast was thought to be cannon fire on Rodrigues about 4,800 km away, that barographs recorded the pressure wave seven times over five days (four away from the volcano, three back, so three and a half circuits), the pressure wave speed of 1,086 km/h, and the report that sailors' eardrums ruptured aboard the Norham Castle about 64 km away."
+      ],
+      "verifiedNote": "Checked 5 Dec 2026. Deliberately NOT claimed: an exact date for the climax (NOAA says the colossal eruption was on 26 August while Wikipedia gives 27 August, so the reel says only 1883). Distance to Mauritius is given as more than 4,600 km because NOAA says 4,600 and Wikipedia says 4,800 for Rodrigues, which are close but not identical. 'Loudest ever recorded' follows NOAA's wording and is not stretched to 'loudest ever'. The eardrum and gasworks details come only from Wikipedia, which cites Winchester and the 1888 Royal Society report that were not read, so they are kept in a note and flagged. The 36,417 versus about 36,000 toll difference is why no death toll appears at 300px. A figure beat on the tsunami toll was cut because 34,000 is five digits and would overflow the figure layout.",
+      "palette": {
+        "bg": "#14100E",
+        "ink": "#F6F1EC",
+        "accent": "#FF6A3D",
+        "muted": "#9A8F86"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "1883",
+          "text": "Krakatoa made the loudest sound ever recorded.",
+          "note": "NOAA says the final explosion was heard across more than 10% of Earth's surface."
+        },
+        {
+          "kind": "statement",
+          "lead": "Mistaken for gunfire",
+          "text": "Mauritius heard it as distant cannon fire.",
+          "note": "That was more than 4,600 km away. NOAA reports gunfire-like sounds in Australia and Mauritius."
+        },
+        {
+          "kind": "figure",
+          "value": "7",
+          "unit": "times",
+          "context": "Barographs around the world recorded the same pressure wave over five days, as it travelled to the far side of the planet and back."
+        },
+        {
+          "kind": "statement",
+          "lead": "Close to the volcano",
+          "text": "It ruptured sailors' eardrums on a ship 64 km away.",
+          "note": "Wikipedia reports this for the crew of the Norham Castle, citing contemporary accounts that were not read directly."
+        },
+        {
+          "kind": "statement",
+          "lead": "But the sound did not kill most people",
+          "text": "The tsunamis did.",
+          "note": "NOAA says about 36,000 died, and more than 34,000 of those deaths were attributed to tsunamis."
+        },
+        {
+          "kind": "kicker",
+          "text": "The sound made the legend. The water did the damage."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the tsunami.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
