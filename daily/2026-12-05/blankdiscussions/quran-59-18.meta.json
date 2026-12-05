@@ -1,0 +1,40 @@
+{
+  "slug": "quran-59-18",
+  "date": "2026-12-05",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "O you who have believed, fear Allah. And let every soul look to what it has put forth for tomorrow - and fear Allah. Indeed, Allah is Acquainted with what you do.\n\nSurah Al-Hashr (59:18). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-79",
+  "slides": [
+    "quran-59-18.slide-01.json",
+    "quran-59-18.slide-02.json",
+    "quran-59-18.slide-03.json",
+    "quran-59-18.slide-04.json",
+    "quran-59-18.slide-05.json",
+    "quran-59-18.slide-06.json",
+    "quran-59-18.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah Al-Hashr (59), Ayah 18",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-05) of GET /v1/ayah/59:18/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَلْتَنظُرْ نَفْسٌۭ مَّا قَدَّمَتْ لِغَدٍۢ ۖ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا تَعْمَلُونَ\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"O you who have believed, fear Allah. And let every soul look to what it has put forth for tomorrow - and fear Allah. Indeed, Allah is Acquainted with what you do.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"信道的人们啊！你们应当敬畏真主，各人应当想一想自己为明日而预备了什么，你们应当敬畏真主，真主确是彻知你们的行为的。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"믿는 사람들이여 하나님을 두려워하고 내일을 위해 스스 로가 무엇을 했는지 각자가 숙고 하라 그리고 하나님을 두려워 하 라 실로 하나님은 너희가 행하는 모든 것을 지켜보고 계시너라\". Spacing-only fix: '스스 로가' -> '스스로가'; '숙고 하라' -> '숙고하라'; '두려워 하 라' -> '두려워하라'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"あなたがた信仰する者よ，アッラーを畏れなさい。明日のために何をしたか，それぞれ考えなさい。そしてアッラーを畏れなさい。本当にアッラーは，あなたがたの行うことに通暁なされる。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:59:18 NEW. Fixes applied: ko.korean: \"스스 로가\" -> \"스스로가\"; ko.korean: \"숙고 하라\" -> \"숙고하라\"; ko.korean: \"두려워 하 라\" -> \"두려워하라\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-05/quran-59-18-slide-NN.png --props=daily/2026-12-05/blankdiscussions/quran-59-18.slide-NN.json",
+  "status": "sourced_pending_render"
+}
