@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (fortune-cookie-kyoto-senbei-japanese-origin)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#14100B",
+    "ink": "#F6EFE2",
+    "accent": "#E8C35A",
+    "muted": "#8C8171"
+  },
+  "niche": "food",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Fortune cookies",
+      "text": "They are most likely Japanese, not Chinese.",
+      "note": "The Smithsonian says so, and Wikipedia calls them 'not Chinese in origin'.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "statement",
+      "lead": "Kyoto",
+      "text": "Family bakeries near a Shinto shrine made a very similar cracker.",
+      "note": "It was called tsujiura senbei, or fortune cracker. Researcher Yasuko Nakamachi traced it, according to the Smithsonian and KQED.",
+      "durationInFrames": 208
+    },
+    {
+      "kind": "credit",
+      "year": "1878",
+      "name": "A Japanese block print",
+      "role": "It shows a man making senbei on the same kind of hand-operated cookie grills, according to the Smithsonian.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "statement",
+      "lead": "California",
+      "text": "Japanese American bakeries made them for decades, until 1942.",
+      "note": "KQED names Benkyodo in San Francisco and Fugetsu-Do in Los Angeles. Internment shuttered bakeries, and Chinese entrepreneurs stepped in, per the Smithsonian.",
+      "durationInFrames": 214
+    },
+    {
+      "kind": "statement",
+      "lead": "In China",
+      "text": "A 1992 push there was dropped as 'too American'.",
+      "note": "Wikipedia reports that Wonton Food gave up expanding into China for that reason.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "kicker",
+      "text": "The Chinese restaurant dessert most likely began in Japan.",
+      "durationInFrames": 76
+    },
+    {
+      "kind": "sign",
+      "line": "A Japanese cracker with an American career.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
