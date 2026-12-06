@@ -1,0 +1,20 @@
+Rendering 3 Shorts for 2026-12-06 (concurrency=3, GL=default)
+Compliance: 2 cleared, 1 blocked (policy v1.0.0).
+Blocked by compliance: britain-lost-eleven-days-1752-no-riots
+
+--- apple-newton-egg-freckles-doonesbury-1993 ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-06-apple-newton-egg-freckles-doonesbury-1993.mp4
+  uploaded public: https://youtu.be/pamMv0UI1p0
+
+--- ascii-del-127-all-holes-punched-paper-tape ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-06-ascii-del-127-all-holes-punched-paper-tape.mp4
+  uploaded public: https://youtu.be/pUw0qcgnCXM
+
+--- britain-lost-eleven-days-1752-no-riots ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-06-britain-lost-eleven-days-1752-no-riots.mp4
+  BLOCKED BY COMPLIANCE: not uploaded. See daily/2026-12-06/compliance-verdict.json.
+
+=== Done. 3 rendered, 2 uploaded, 0 skipped, 1 blocked by compliance, 0 failed. ===

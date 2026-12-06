@@ -1,0 +1,25 @@
+{
+  "slug": "ascii-del-127-all-holes-punched-paper-tape",
+  "date": "2026-12-06",
+  "title": "ASCII code 127. The delete character is every bit switched on.",
+  "description": "The delete character is every bit switched on. DEL is the last character in ASCII, with all seven bits set to 1.\n\nYou could not unpunch a hole. So a wrong character was changed to all 1s by punching every hole, and that position was ignored.\n\nIt could not move its typehead backwards. To fix a mistake, the operator pushed a button on the tape punch to back it up, then hit RUB OUT, which sent code 127.\n\nThe highest ASCII code. NUL, with every bit off, sits at 0.\n\nRFC 20 says DEL is not strictly a control character. Even so, ASCII is usually described as having 33 non-printing control codes, counting DEL.\n\nTo delete, punch everything.\n\nSources:\n- https://en.wikipedia.org/wiki/Delete_character: Wikipedia, read in full. Established that DEL is also called rubout, that it is the last character in the ASCII repertoire, and that 'any character could be changed to all 1s by punching holes everywhere', so that if a character was punched erroneously, punching out all seven bits caused the position to be ignored or deleted.\n- https://en.wikipedia.org/wiki/ASCII: Wikipedia, only the first part read verbatim (the later part was a machine summary and was not relied on). Established that the Teletype Model 33 could not move its typehead backwards and had a RUB OUT key sending code 127, that the operator had to push a button on the tape punch to back it up before typing the rubout, that ASCII was published as ASA X3.4-1963 after work began in May 1961, and that ASCII specifies 33 non-printing control codes.\n- https://www.rfc-editor.org/rfc/rfc20: RFC 20 (Cerf, 1969), read in full. Established that DEL is used primarily to 'erase' or 'obliterate' erroneous or unwanted characters in perforated tape, that NUL is the all-zeros character used for time fill and media fill, and the footnote 'In the strict sense, DEL is not a control character'.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+  "tags": [
+    "shorts",
+    "tech",
+    "facts",
+    "didyouknow",
+    "history"
+  ],
+  "categoryId": "28",
+  "privacy": "public",
+  "channelId": "yt-bbmw0",
+  "special": false,
+  "platform": "youtube",
+  "handle": "@bbmw.0",
+  "file": "out/daily-2026-12-06-ascii-del-127-all-holes-punched-paper-tape.mp4",
+  "propsFile": "daily/2026-12-06/ascii-del-127-all-holes-punched-paper-tape.props.json",
+  "durationInFrames": 1010,
+  "audioUrl": "",
+  "niche": "tech",
+  "composition": "Reel"
+}

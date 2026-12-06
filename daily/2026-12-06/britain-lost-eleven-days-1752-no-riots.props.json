@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (britain-lost-eleven-days-1752-no-riots)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#11141A",
+    "ink": "#EBF0F7",
+    "accent": "#8FA8E8",
+    "muted": "#808CA3"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "September 1752",
+      "text": "Wednesday 2 September was followed by Thursday 14 September.",
+      "note": "Britain and its empire dropped eleven days to adopt the Gregorian calendar.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "figure",
+      "value": "11",
+      "unit": "days",
+      "context": "vanished from the British calendar. By 1750, almost all of Western Christendom except Britain and its empire had already switched.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "The story",
+      "text": "Mobs demanded their eleven days back.",
+      "note": "Many accounts say people rioted in the streets over the change.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "statement",
+      "lead": "The evidence",
+      "text": "Almost none of it exists.",
+      "note": "Britannica calls it scant, and the Public Record Office riot depositions hold no such events.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "credit",
+      "year": "1755",
+      "name": "William Hogarth",
+      "role": "painted a banner reading Give Us Our Eleven Days",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "kicker",
+      "text": "The riots rest on a painting and a magazine.",
+      "durationInFrames": 76
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

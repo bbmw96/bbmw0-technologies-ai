@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (ascii-del-127-all-holes-punched-paper-tape)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0B0B0F",
+    "ink": "#F2F2F7",
+    "accent": "#7C8CFF",
+    "muted": "#8A8A99"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "ASCII code 127",
+      "text": "The delete character is every bit switched on.",
+      "note": "DEL is the last character in ASCII, with all seven bits set to 1.",
+      "durationInFrames": 172
+    },
+    {
+      "kind": "statement",
+      "lead": "Paper tape",
+      "text": "You could not unpunch a hole.",
+      "note": "So a wrong character was changed to all 1s by punching every hole, and that position was ignored.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "statement",
+      "lead": "Teletype Model 33",
+      "text": "It could not move its typehead backwards.",
+      "note": "To fix a mistake, the operator pushed a button on the tape punch to back it up, then hit RUB OUT, which sent code 127.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "figure",
+      "value": "127",
+      "unit": "DEL",
+      "context": "The highest ASCII code. NUL, with every bit off, sits at 0.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "statement",
+      "lead": "A technicality",
+      "text": "RFC 20 says DEL is not strictly a control character.",
+      "note": "Even so, ASCII is usually described as having 33 non-printing control codes, counting DEL.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "kicker",
+      "text": "To delete, punch everything.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Your delete key has a paper tape past.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (apple-newton-egg-freckles-doonesbury-1993)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#101418",
+    "ink": "#F2F4F7",
+    "accent": "#5BD6A6",
+    "muted": "#808B98"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The Newton's most famous mistake",
+      "text": "It appeared in a comic strip.",
+      "note": "In August 1993, Garry Trudeau spent a week of Doonesbury on the Apple Newton. In one panel it misreads 'Catching on?' as 'Egg freckles'.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "credit",
+      "year": "1993",
+      "name": "Apple Newton MessagePad",
+      "role": "Went on sale on 3 August at $699, with handwriting recognition as its only way to enter text.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "Handwriting was not its only problem",
+      "text": "It launched without a modem.",
+      "note": "TidBITS notes the only ways to send a message were to sync it with a Mac or beam it by infrared to another MessagePad.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "Apple's reply",
+      "text": "Later MessagePads hid the strip inside the software.",
+      "note": "Typing the phrase produced the panel, and Apple sent Trudeau a MessagePad, according to Wikipedia, which cites a 1995 New York Times report.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "credit",
+      "year": "1998",
+      "name": "Steve Jobs",
+      "role": "Discontinued the Newton platform in February, less than five years after launch.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "kicker",
+      "text": "The software got better. The joke did not.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

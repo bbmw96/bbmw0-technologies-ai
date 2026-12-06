@@ -434,7 +434,10 @@
     "reel:bastille-seven-prisoners-14-july-1789",
     "reel:media-multitasking-ophir-2009-only-two-of-fourteen",
     "reel:dunbar-number-148-interval-100-230-reanalysis-2021",
-    "reel:krakatoa-1883-loudest-sound-tsunamis-killed-most"
+    "reel:krakatoa-1883-loudest-sound-tsunamis-killed-most",
+    "reel:britain-lost-eleven-days-1752-no-riots",
+    "reel:apple-newton-egg-freckles-doonesbury-1993",
+    "reel:ascii-del-127-all-holes-punched-paper-tape"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -7573,6 +7576,53 @@
       "channelId": "yt-bbmw0",
       "special": false,
       "platform": "youtube"
+    },
+    {
+      "id": "britain-lost-eleven-days-1752-no-riots",
+      "date": "2026-12-06",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Wednesday 2 September was followed by Thursday 14 September.",
+      "description": "Wednesday 2 September was followed by Thursday 14 September. Britain and its empire dropped eleven days to adopt the Gregorian calendar.\n\nvanished from the British calendar. By 1750, almost all of Western Christendom except Britain and its empire had already switched.\n\nMobs demanded their eleven days back. Many accounts say people rioted in the streets over the change.\n\nAlmost none of it exists. Britannica calls it scant, and the Public Record Office riot depositions hold no such events.\n\npainted a banner reading Give Us Our Eleven Days\n\nThe riots rest on a painting and a magazine.\n\nSources:\n- https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750: read via a fetch agent (first 39,932 of 88,121 characters verbatim, and only the verbatim part is relied on). Established that Wednesday 2 September 1752 was followed by Thursday 14 September, eleven days omitted, that by 1750 almost all of Western Christendom except Britain and its empire had adopted Gregory's reform, that riots are 'very likely a myth' resting on two primary sources, that the Public Record Office riot depositions hold no such events, and that the act moved quarter days so that no one should gain or lose.\n- https://www.britannica.com/story/did-a-calendar-change-cause-riots-in-england: read via a fetch agent. Established that the evidence for the riots is scant, that most accounts draw on just two 18th century sources (the magazine The World and Hogarth's An Election Entertainment of 1755), that the painting shows the 1754 Oxfordshire election and many historians read it as satire, and that England's subjects did not erupt into violence over the calendar.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "history",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube"
+    },
+    {
+      "id": "apple-newton-egg-freckles-doonesbury-1993",
+      "date": "2026-12-06",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The Newton's most famous mistake. It appeared in a comic strip.",
+      "description": "It appeared in a comic strip. In August 1993, Garry Trudeau spent a week of Doonesbury on the Apple Newton. In one panel it misreads 'Catching on?' as 'Egg freckles'.\n\nWent on sale on 3 August at $699, with handwriting recognition as its only way to enter text.\n\nIt launched without a modem. TidBITS notes the only ways to send a message were to sync it with a Mac or beam it by infrared to another MessagePad.\n\nLater MessagePads hid the strip inside the software. Typing the phrase produced the panel, and Apple sent Trudeau a MessagePad, according to Wikipedia, which cites a 1995 New York Times report.\n\nDiscontinued the Newton platform in February, less than five years after launch.\n\nThe software got better. The joke did not.\n\nSources:\n- https://tidbits.com/2013/08/09/newton-the-greatest-flop-of-all-time/: TidBITS retrospective, read in full. Established the MessagePad 100 specification (336 by 240 pixel black and white screen, 640 KB RAM, stylus, handwriting recognition as its sole input), that Garry Trudeau mocked it in several Doonesbury strips soon after launch which introduced the phrase 'egg freckles', that it emerged without a modem, that messages could only be sent by syncing with a Mac or beaming by infrared to another MessagePad, and that the platform lasted only four years.\n- https://maketecheasier.com/apple-newton-egg-freckles-failure/: read. Gives August 1993 for the Doonesbury week and the 'Catching on?' to 'Egg freckles' panel, and the $699 launch price.\n- https://www.computerhistory.org/revolution/artifact/1714: Computer History Museum catalogue entry. Establishes the Doonesbury strip on the Newton by Garry Trudeau, dated 1993, and that it lampooned the Newton.\n- https://en.wikipedia.org/wiki/Apple_Newton: read. Established the MessagePad release date of 3 August 1993 and $699 introductory price (specification table), the Easter egg in later MessagePads that produced the strip panel, that Apple gave Trudeau a MessagePad (citing John Markoff, New York Times, 18 December 1995, which could not be read as it is paywalled), and discontinuation on 27 February 1998 at Steve Jobs's direction.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "pamMv0UI1p0",
+      "youtubeUrl": "https://youtu.be/pamMv0UI1p0",
+      "uploadedAt": "2026-12-06T17:35:17.716Z",
+      "privacy": "public"
+    },
+    {
+      "id": "ascii-del-127-all-holes-punched-paper-tape",
+      "date": "2026-12-06",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "ASCII code 127. The delete character is every bit switched on.",
+      "description": "The delete character is every bit switched on. DEL is the last character in ASCII, with all seven bits set to 1.\n\nYou could not unpunch a hole. So a wrong character was changed to all 1s by punching every hole, and that position was ignored.\n\nIt could not move its typehead backwards. To fix a mistake, the operator pushed a button on the tape punch to back it up, then hit RUB OUT, which sent code 127.\n\nThe highest ASCII code. NUL, with every bit off, sits at 0.\n\nRFC 20 says DEL is not strictly a control character. Even so, ASCII is usually described as having 33 non-printing control codes, counting DEL.\n\nTo delete, punch everything.\n\nSources:\n- https://en.wikipedia.org/wiki/Delete_character: Wikipedia, read in full. Established that DEL is also called rubout, that it is the last character in the ASCII repertoire, and that 'any character could be changed to all 1s by punching holes everywhere', so that if a character was punched erroneously, punching out all seven bits caused the position to be ignored or deleted.\n- https://en.wikipedia.org/wiki/ASCII: Wikipedia, only the first part read verbatim (the later part was a machine summary and was not relied on). Established that the Teletype Model 33 could not move its typehead backwards and had a RUB OUT key sending code 127, that the operator had to push a button on the tape punch to back it up before typing the rubout, that ASCII was published as ASA X3.4-1963 after work began in May 1961, and that ASCII specifies 33 non-printing control codes.\n- https://www.rfc-editor.org/rfc/rfc20: RFC 20 (Cerf, 1969), read in full. Established that DEL is used primarily to 'erase' or 'obliterate' erroneous or unwanted characters in perforated tape, that NUL is the all-zeros character used for time fill and media fill, and the footnote 'In the strict sense, DEL is not a control character'.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "pUw0qcgnCXM",
+      "youtubeUrl": "https://youtu.be/pUw0qcgnCXM",
+      "uploadedAt": "2026-12-06T17:36:22.570Z",
+      "privacy": "public"
     }
   ]
 }
