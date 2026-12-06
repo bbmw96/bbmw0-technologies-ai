@@ -23228,6 +23228,290 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "apple-maps-apology-2012-named-rival-apps",
+      "niche": "app",
+      "verified": true,
+      "sources": [
+        "https://lists.apple.com/archives/fed-talk/2012/Sep/msg00361.html: Tim Cook's open letter 'To our customers', read in full (archived copy on Apple's mailing list). Established the wording 'we fell short on this commitment. We are extremely sorry for the frustration this has caused our customers', that Apple 'had to create a new version of Maps from the ground up' to offer turn-by-turn directions, voice integration, Flyover and vector-based maps, that the letter names Bing, MapQuest and Waze from the App Store plus the Google and Nokia web apps as alternatives, and that Cook wrote 'The more our customers use our Maps the better it will get'.",
+        "https://www.macrumors.com/2012/09/28/tim-cook-publishes-open-letter-on-maps-for-ios-6/: MacRumors, read in full. Established the publication date and time of the letter, Friday 28 September 2012, 6:00 am PDT.",
+        "https://techcrunch.com/2012/09/28/tim-cook-apologizes-for-apple-maps-points-to-competitive-alternatives/: TechCrunch, read in full. Established, as the reporter's own statement and not Apple's, that Google Maps had been the default maps application on all iOS devices since the first iPhone and that Apple opted to drop it."
+      ],
+      "verifiedNote": "Checked 6 Dec 2026 against the letter itself and two contemporary reports. Deliberately NOT claimed: anything about Scott Forstall leaving Apple over Maps, because none of the three pages read mentions him. Not claimed: the date Google Maps returned to the App Store, which none of the pages state. Not claimed: an iOS 6 release date, since none of the pages give one. The Google Maps beat is attributed to TechCrunch because Apple's own letter does not say Google Maps was removed. The usage figures in the letter (more than 100 million iOS devices, nearly half a billion locations searched) were left out because the wording of what each figure counted was not unambiguous in the copy read. No figure beat: nothing in the letter is a whole number that earns 300px.",
+      "palette": {
+        "bg": "#0C1014",
+        "ink": "#EEF2F6",
+        "accent": "#4CC2FF",
+        "muted": "#7B8794"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "28 September 2012",
+          "text": "Apple's CEO apologised for Apple's own app.",
+          "note": "Tim Cook's open letter said: 'We are extremely sorry for the frustration this has caused our customers.'"
+        },
+        {
+          "kind": "statement",
+          "lead": "The strange part",
+          "text": "The letter told customers to try rival maps.",
+          "note": "It named Bing, MapQuest and Waze from the App Store, and the Google and Nokia web apps."
+        },
+        {
+          "kind": "statement",
+          "lead": "Why it was built",
+          "text": "Apple said it had made a new Maps from the ground up.",
+          "note": "The letter listed turn-by-turn directions, voice integration, Flyover and vector-based maps as the goals."
+        },
+        {
+          "kind": "statement",
+          "lead": "What it replaced",
+          "text": "Google Maps had been the default on iPhone since the first model.",
+          "note": "TechCrunch reported this at the time. Apple's letter does not mention Google Maps being removed."
+        },
+        {
+          "kind": "kicker",
+          "text": "Its promise: the more people used it, the better it would get."
+        },
+        {
+          "kind": "sign",
+          "line": "Even Apple pointed at the competition.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "arsenic-life-gfaj-1-nasa-2010-retracted-2025",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://www.scientificamerican.com/article/arsenic-life-microbe-study-retracted-after-15-years-of-controversy/: Scientific American, read in full. Established that Felisa Wolfe-Simon spoke at a news conference at NASA Headquarters on 2 December 2010, that the claim was a bacterium swapping phosphorus for arsenic, that phosphorus is a building block of DNA and other biomolecules, that the microbe is called GFAJ-1 and came from Mono Lake in California, that two 2012 studies also published by Science suggested it merely sequestered arsenic, and that the retraction notice dated 24 July said the paper meets the criteria for retraction by today's standards.",
+        "https://retractionwatch.com/2025/07/24/science-retraction-arsenic-life-nasa-astrobiology/: Retraction Watch, read in full. Established the retraction date of 24 July 2025, that two 2012 papers failed to replicate the findings, the notice's statement that there was no deliberate fraud or misconduct on the part of the authors, the editors' blog wording 'Given the evidence that the results were based on contamination, Science believes that the key conclusion of the paper is based on flawed data', and that the authors stand by their findings and disagree with the retraction.",
+        "https://www.chemistryworld.com/news/science-retracts-controversial-arsenic-life-paper-15-years-after-it-was-published/4021934.article: Chemistry World, read in full. Established that the claim concerned arsenic replacing phosphorus in the bacterium's DNA, that the two 2012 attempts concluded the microbe tolerated arsenic but did not incorporate it into its DNA, that fraud is not suspected, and that ten co-authors signed a letter objecting to the retraction."
+      ],
+      "verifiedNote": "Checked 6 Dec 2026. The Science retraction notice itself was not fetched, so its wording is quoted only as printed by Scientific American and Retraction Watch. Deliberately NOT claimed: the exact online date of the original paper (the pages say only December 2010), so the elapsed time is given as about 15 years, which is what all three outlets say, though it is closer to 14.5. Not claimed: the names of the 2012 replication authors, since Retraction Watch does not name them. Not claimed that the retraction was for fraud: three sources say the opposite. The authors' disagreement is attributed to Retraction Watch. No figure beat, because the only candidate numbers are dates.",
+      "palette": {
+        "bg": "#0B1220",
+        "ink": "#EEF3FA",
+        "accent": "#F2B84B",
+        "muted": "#7F8DA3"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "2 December 2010",
+          "text": "NASA announced a microbe that seemed to swap phosphorus for arsenic in its DNA.",
+          "note": "It was called GFAJ-1, from California's Mono Lake. Scientific American places the news conference at NASA Headquarters."
+        },
+        {
+          "kind": "statement",
+          "lead": "Why it mattered",
+          "text": "Phosphorus is a building block of DNA.",
+          "note": "If arsenic could take its place, that would have been a different chemistry for life."
+        },
+        {
+          "kind": "statement",
+          "lead": "2012",
+          "text": "Two replication attempts, also in Science, did not find arsenic in the DNA.",
+          "note": "They concluded the microbe could tolerate arsenic but did not build it into its DNA."
+        },
+        {
+          "kind": "statement",
+          "lead": "24 July 2025",
+          "text": "Science retracted the paper, about 15 years on.",
+          "note": "The editors wrote that the results appeared to be based on contamination, so the key conclusion rested on flawed data."
+        },
+        {
+          "kind": "statement",
+          "lead": "Not cheating",
+          "text": "The notice says there was no deliberate fraud or misconduct.",
+          "note": "Retraction Watch reports that the authors stand by their findings and disagree with the retraction."
+        },
+        {
+          "kind": "kicker",
+          "text": "Retracted for the conclusion, not for cheating."
+        },
+        {
+          "kind": "sign",
+          "line": "Extraordinary claims take years to check.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "agile-manifesto-snowbird-ski-lodge-february-2001",
+      "niche": "productivity",
+      "verified": true,
+      "sources": [
+        "https://agilemanifesto.org/history.html: the Agile Manifesto's own history page, written by Jim Highsmith for the Agile Alliance, read in full. Established the meeting dates of 11 to 13 February 2001, the venue (The Lodge at Snowbird ski resort in the Wasatch mountains of Utah), that seventeen people met, that the fiercest debate was over location with 'Snowbird and skiing won out' over Chicago and Anguilla, that nobody much liked the working name 'Light', and Alistair Cockburn's remark 'I'm not sure I want to be referred to as a lightweight attending a lightweight methodologists meeting'.",
+        "https://martinfowler.com/articles/agileStory.html: Martin Fowler's 2006 account, read in full. Established 'the 17 whose names appear on the manifesto', that few of the group felt 'lightweight' was a good name and some saw it as vaguely insulting, that they agreed on 'agile' because it captured 'the adaptiveness and response to change', that they worked primarily on the statement of values during the meeting, and that the principles were worked on 'in the latter part of the meeting and in the following couple of months'.",
+        "https://www.ksl.com/article/50873737/the-day-agile-came-to-town-remembering-utahs-agile-manifesto-23-years-later: KSL, 13 Feb 2024, read in full. Established the four value statements, that there are 12 principles written later, and that the meeting took place at Snowbird Lodge."
+      ],
+      "verifiedNote": "Checked 6 Dec 2026. Deliberately NOT claimed: who proposed the word 'agile', because none of the three pages say. Not claimed: any word count for the manifesto, which no page states. Not claimed: a single organiser for the meeting, since the history page describes a chain (a Kent Beck retreat in Oregon, then an email from Bob Martin) rather than one convener. The four values were taken from KSL and not checked against the front page of agilemanifesto.org, so the sign-off refers to them without quoting. Figure beat 17: the number of authors is a real, checkable count that the whole story hangs on, and is given as whole number with a short unit.",
+      "palette": {
+        "bg": "#10120C",
+        "ink": "#F3F5EA",
+        "accent": "#9BD14B",
+        "muted": "#868C75"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "11 to 13 February 2001",
+          "text": "The Agile Manifesto was written at a ski resort.",
+          "note": "The Lodge at Snowbird, in Utah's Wasatch mountains, according to Jim Highsmith's account for the Agile Alliance."
+        },
+        {
+          "kind": "figure",
+          "value": "17",
+          "unit": "people",
+          "context": "Met in Utah, and the same 17 names appear on the manifesto, according to Martin Fowler."
+        },
+        {
+          "kind": "statement",
+          "lead": "The venue fight",
+          "text": "Skiing beat Chicago and Anguilla.",
+          "note": "Highsmith writes that the fiercest debate was over location, and that 'Snowbird and skiing won out'."
+        },
+        {
+          "kind": "statement",
+          "lead": "Before it was 'agile'",
+          "text": "The group was known as the lightweight methodologists, and few liked it.",
+          "note": "Alistair Cockburn said he was not sure he wanted to be called a lightweight. Fowler says some saw the name as vaguely insulting."
+        },
+        {
+          "kind": "statement",
+          "lead": "The order of writing",
+          "text": "The values came first. The principles took months.",
+          "note": "Fowler says they worked mainly on the values at the meeting and on the principles in the following couple of months."
+        },
+        {
+          "kind": "kicker",
+          "text": "They picked 'agile' because it captured adaptiveness and response to change."
+        },
+        {
+          "kind": "sign",
+          "line": "Four values, one ski lodge.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "ascii-del-127-all-holes-punched-paper-tape",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Delete_character: Wikipedia, read in full. Established that DEL is also called rubout, that it is the last character in the ASCII repertoire, and that 'any character could be changed to all 1s by punching holes everywhere', so that if a character was punched erroneously, punching out all seven bits caused the position to be ignored or deleted.",
+        "https://en.wikipedia.org/wiki/ASCII: Wikipedia, only the first part read verbatim (the later part was a machine summary and was not relied on). Established that the Teletype Model 33 could not move its typehead backwards and had a RUB OUT key sending code 127, that the operator had to push a button on the tape punch to back it up before typing the rubout, that ASCII was published as ASA X3.4-1963 after work began in May 1961, and that ASCII specifies 33 non-printing control codes.",
+        "https://www.rfc-editor.org/rfc/rfc20: RFC 20 (Cerf, 1969), read in full. Established that DEL is used primarily to 'erase' or 'obliterate' erroneous or unwanted characters in perforated tape, that NUL is the all-zeros character used for time fill and media fill, and the footnote 'In the strict sense, DEL is not a control character'."
+      ],
+      "verifiedNote": "Checked 6 Dec 2026. Deliberately NOT claimed: that Bob Bemer chose 127 for this reason, because the Bemer proposal text and the 1963 standard were not read, so the design intent is attributed only to the descriptions on the Delete character page and in RFC 20. Not claimed: that unpunched tape means NUL, since no source read says so. The Teletype Model 33 detail comes from the verbatim part of the Wikipedia ASCII article, which cites its own sources that were not opened. The 33 figure and RFC 20's 'not strictly a control character' footnote disagree in a technical sense, so the beat presents both and says so. Figure beat 127: it is the headline number of the story and a whole number, but the unit 'DEL' is a name and not a quantity, so it is kept to three characters.",
+      "palette": {
+        "bg": "#0B0B0F",
+        "ink": "#F2F2F7",
+        "accent": "#7C8CFF",
+        "muted": "#8A8A99"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "ASCII code 127",
+          "text": "The delete character is every bit switched on.",
+          "note": "DEL is the last character in ASCII, with all seven bits set to 1."
+        },
+        {
+          "kind": "statement",
+          "lead": "Paper tape",
+          "text": "You could not unpunch a hole.",
+          "note": "So a wrong character was changed to all 1s by punching every hole, and that position was ignored."
+        },
+        {
+          "kind": "statement",
+          "lead": "Teletype Model 33",
+          "text": "It could not move its typehead backwards.",
+          "note": "To fix a mistake, the operator pushed a button on the tape punch to back it up, then hit RUB OUT, which sent code 127."
+        },
+        {
+          "kind": "figure",
+          "value": "127",
+          "unit": "DEL",
+          "context": "The highest ASCII code. NUL, with every bit off, sits at 0."
+        },
+        {
+          "kind": "statement",
+          "lead": "A technicality",
+          "text": "RFC 20 says DEL is not strictly a control character.",
+          "note": "Even so, ASCII is usually described as having 33 non-printing control codes, counting DEL."
+        },
+        {
+          "kind": "kicker",
+          "text": "To delete, punch everything."
+        },
+        {
+          "kind": "sign",
+          "line": "Your delete key has a paper tape past.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "fortune-cookie-kyoto-senbei-japanese-origin",
+      "niche": "food",
+      "verified": true,
+      "sources": [
+        "https://www.smithsonianmag.com/arts-culture/cracking-open-the-history-of-fortune-cookies-28538557/: Smithsonian Magazine, read in full. Established the statement 'Fortune cookies are most likely of Japanese origin', family-owned bakeries near a Shinto shrine in Kyoto making tsujiura senbei ('fortune crackers'), the researcher Yasuko Nakamachi (spelled Nakamatchi there), an 1878 Japanese block print of a man preparing senbei on the same hand-operated cookie grills, and that Chinese entrepreneurs stepped in when Japanese American bakeries were shuttered by internment.",
+        "https://kqed.org/news/11742748/unwrapping-the-california-origins-of-the-fortune-cookie: KQED, read in full. Established that Benkyodo in San Francisco and Fugetsu-Do in Los Angeles made fortune cookies for decades until 1942, that fortune cookie makers were among those interned, and that many Japanese confectioners stopped making them after the war.",
+        "https://en.wikipedia.org/wiki/Fortune_cookie: Wikipedia, read in full (copy dated 30 Nov 2026). Established that the cookie is 'not Chinese in origin', that a very similar cookie was made in Kyoto in the 19th century, that the internment explanation for the shift to Chinese American makers is 'one theory', and that Wonton Food tried to expand into China in 1992 but gave up after fortune cookies were considered 'too American'."
+      ],
+      "verifiedNote": "Checked 6 Dec 2026. Deliberately NOT claimed: who invented the American fortune cookie. The Makoto Hagiwara (San Francisco) and David Jung (Los Angeles) claims compete, and the 1983 mock trial in San Francisco is reported inconsistently, with no source read naming its sponsor or judge, so none of that is in the reel. Not claimed: that fortune cookies are never eaten in China today, since no page states it directly, only the 1992 expansion failure. The internment link is worded with the Smithsonian's confidence on the bakeries and Wikipedia's 'one theory' on cause. 'Most likely Japanese' follows the Smithsonian's hedge and is not stretched to certain. No figure beat: the production figures (over 4.5 million a day at Wonton Food, from Wikipedia alone) are not whole numbers that earn 300px.",
+      "palette": {
+        "bg": "#14100B",
+        "ink": "#F6EFE2",
+        "accent": "#E8C35A",
+        "muted": "#8C8171"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Fortune cookies",
+          "text": "They are most likely Japanese, not Chinese.",
+          "note": "The Smithsonian says so, and Wikipedia calls them 'not Chinese in origin'."
+        },
+        {
+          "kind": "statement",
+          "lead": "Kyoto",
+          "text": "Family bakeries near a Shinto shrine made a very similar cracker.",
+          "note": "It was called tsujiura senbei, or fortune cracker. Researcher Yasuko Nakamachi traced it, according to the Smithsonian and KQED."
+        },
+        {
+          "kind": "credit",
+          "year": "1878",
+          "name": "A Japanese block print",
+          "role": "It shows a man making senbei on the same kind of hand-operated cookie grills, according to the Smithsonian."
+        },
+        {
+          "kind": "statement",
+          "lead": "California",
+          "text": "Japanese American bakeries made them for decades, until 1942.",
+          "note": "KQED names Benkyodo in San Francisco and Fugetsu-Do in Los Angeles. Internment shuttered bakeries, and Chinese entrepreneurs stepped in, per the Smithsonian."
+        },
+        {
+          "kind": "statement",
+          "lead": "In China",
+          "text": "A 1992 push there was dropped as 'too American'.",
+          "note": "Wikipedia reports that Wonton Food gave up expanding into China for that reason."
+        },
+        {
+          "kind": "kicker",
+          "text": "The Chinese restaurant dessert most likely began in Japan."
+        },
+        {
+          "kind": "sign",
+          "line": "A Japanese cracker with an American career.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
