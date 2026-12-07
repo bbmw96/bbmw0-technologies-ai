@@ -1,0 +1,20 @@
+Rendering 3 Shorts for 2026-12-07 (concurrency=3, GL=default)
+Compliance: 2 cleared, 1 blocked (policy v1.0.0).
+Blocked by compliance: gps-selective-availability-switched-off-1-may-2000
+
+--- agile-manifesto-snowbird-ski-lodge-february-2001 ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-07-agile-manifesto-snowbird-ski-lodge-february-2001.mp4
+  uploaded public: https://youtu.be/GZ_B2uDY0n4
+
+--- gps-selective-availability-switched-off-1-may-2000 ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-07-gps-selective-availability-switched-off-1-may-2000.mp4
+  BLOCKED BY COMPLIANCE: not uploaded. See daily/2026-12-07/compliance-verdict.json.
+
+--- ronald-wayne-apple-ten-percent-800-dollars-1976 ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-07-ronald-wayne-apple-ten-percent-800-dollars-1976.mp4
+  uploaded public: https://youtu.be/-OLVyhvMAVQ
+
+=== Done. 3 rendered, 2 uploaded, 0 skipped, 1 blocked by compliance, 0 failed. ===

@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (agile-manifesto-snowbird-ski-lodge-february-2001)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#10120C",
+    "ink": "#F3F5EA",
+    "accent": "#9BD14B",
+    "muted": "#868C75"
+  },
+  "niche": "productivity",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "11 to 13 February 2001",
+      "text": "The Agile Manifesto was written at a ski resort.",
+      "note": "The Lodge at Snowbird, in Utah's Wasatch mountains, according to Jim Highsmith's account for the Agile Alliance.",
+      "durationInFrames": 208
+    },
+    {
+      "kind": "figure",
+      "value": "17",
+      "unit": "people",
+      "context": "Met in Utah, and the same 17 names appear on the manifesto, according to Martin Fowler.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "statement",
+      "lead": "The venue fight",
+      "text": "Skiing beat Chicago and Anguilla.",
+      "note": "Highsmith writes that the fiercest debate was over location, and that 'Snowbird and skiing won out'.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "statement",
+      "lead": "Before it was 'agile'",
+      "text": "The group was known as the lightweight methodologists, and few liked it.",
+      "note": "Alistair Cockburn said he was not sure he wanted to be called a lightweight. Fowler says some saw the name as vaguely insulting.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The order of writing",
+      "text": "The values came first. The principles took months.",
+      "note": "Fowler says they worked mainly on the values at the meeting and on the principles in the following couple of months.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "kicker",
+      "text": "They picked 'agile' because it captured adaptiveness and response to change.",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "sign",
+      "line": "Four values, one ski lodge.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

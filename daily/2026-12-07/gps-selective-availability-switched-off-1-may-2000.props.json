@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (gps-selective-availability-switched-off-1-may-2000)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0A0F14",
+    "ink": "#F2F5F7",
+    "accent": "#2EC4B6",
+    "muted": "#7C8B96"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The blur",
+      "text": "America blurred its own GPS on purpose.",
+      "note": "The White House release of 1 May 2000 says the US used a technique called Selective Availability to degrade the civilian signal worldwide. GPS.gov says it was done for national security reasons.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The order",
+      "text": "President Clinton ordered it switched off.",
+      "note": "The statement of 1 May 2000 said the intentional degrading of the civilian signal would be discontinued at midnight that night.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "figure",
+      "value": "10",
+      "unit": "times",
+      "context": "more accurate, at best. The statement said civilian users could pinpoint locations up to 10 times more accurately than before.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "The old signal",
+      "text": "Car navigation could place you within a hundred metres.",
+      "note": "That is the White House release's figure. It promised hikers 20 metre accuracy or better once the blur was gone.",
+      "durationInFrames": 214
+    },
+    {
+      "kind": "statement",
+      "lead": "The plan",
+      "text": "It had already promised to stop by 2006.",
+      "note": "The statement committed the US to discontinuing it by 2006, with an annual assessment from 2000. It went early because threat assessments found that setting it to zero would have minimal impact on national security.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The promise",
+      "text": "In 2007 it was dropped for good.",
+      "note": "GPS.gov says that in September 2007 the US decided to buy the next generation of satellites, GPS III, without the feature, and has no intent to ever use it again.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "kicker",
+      "text": "The blur ended with one order.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

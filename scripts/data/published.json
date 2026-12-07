@@ -438,7 +438,10 @@
     "reel:britain-lost-eleven-days-1752-no-riots",
     "reel:apple-newton-egg-freckles-doonesbury-1993",
     "reel:ascii-del-127-all-holes-punched-paper-tape",
-    "reel:fortune-cookie-kyoto-senbei-japanese-origin"
+    "reel:fortune-cookie-kyoto-senbei-japanese-origin",
+    "reel:ronald-wayne-apple-ten-percent-800-dollars-1976",
+    "reel:gps-selective-availability-switched-off-1-may-2000",
+    "reel:agile-manifesto-snowbird-ski-lodge-february-2001"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -7640,6 +7643,53 @@
       "youtubeId": "hjWYl5tI3V4",
       "youtubeUrl": "https://youtu.be/hjWYl5tI3V4",
       "uploadedAt": "2026-12-06T17:40:43.035Z",
+      "privacy": "public"
+    },
+    {
+      "id": "ronald-wayne-apple-ten-percent-800-dollars-1976",
+      "date": "2026-12-07",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "1 April 1976. Apple had three founders.",
+      "description": "Apple had three founders. Jobs and Wozniak held 45 per cent each. Ronald Wayne held 10 per cent as a tie-breaker.\n\nHe drew the first logo. He also drafted the partnership agreement and wrote the Apple I manual.\n\nwas what Wayne was paid to give up his 10 per cent stake.\n\nwas a second payment he received later, making 2,300 dollars in all.\n\nHe feared the debts. Partners are personally responsible for each other's debts, and he had already seen a business of his own fail.\n\nBy his own account, he left within two weeks.\n\nSources:\n- https://en.wikipedia.org/wiki/Ronald_Wayne: read via a fetch agent. Established the partnership agreement of 1 April 1976, Jobs and Wozniak at 45 per cent each and Wayne at 10 per cent as tie-breaker, that he drafted the agreement, created the first Apple logo illustrations and wrote the Apple I manual, the 800 dollar payment and a later 1,500 dollar payment, and that partners are personally responsible for each other's debts.\n- https://www.snopes.com/fact-check/third-apple-cofounder/: read via a fetch agent. Established the 45/45/10 split, the same roles from Wozniak's iWoz, 800 dollars plus 1,500 dollars several months later, and Wayne's own words about having lived through a corporate failure only a few years earlier.\n- https://time.com/4274501/heres-what-happened-to-apples-third-co-founder: read via a fetch agent. Established the 1 April 1976 contract, the 800 dollar and later 1,500 dollar payments, and a 2010 Mercury News interview saying he feared being the only founder with assets creditors could seize.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "-OLVyhvMAVQ",
+      "youtubeUrl": "https://youtu.be/-OLVyhvMAVQ",
+      "uploadedAt": "2026-12-07T22:24:53.022Z",
+      "privacy": "public"
+    },
+    {
+      "id": "gps-selective-availability-switched-off-1-may-2000",
+      "date": "2026-12-07",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "America blurred its own GPS on purpose.",
+      "description": "America blurred its own GPS on purpose. The White House release of 1 May 2000 says the US used a technique called Selective Availability to degrade the civilian signal worldwide. GPS.gov says it was done for national security reasons.\n\nPresident Clinton ordered it switched off. The statement of 1 May 2000 said the intentional degrading of the civilian signal would be discontinued at midnight that night.\n\nmore accurate, at best. The statement said civilian users could pinpoint locations up to 10 times more accurately than before.\n\nCar navigation could place you within a hundred metres. That is the White House release's figure. It promised hikers 20 metre accuracy or better once the blur was gone.\n\nIt had already promised to stop by 2006. The statement committed the US to discontinuing it by 2006, with an annual assessment from 2000. It went early because threat assessments found that setting it to zero would have minimal impact on national security.\n\nIn 2007 it was dropped for good. GPS.gov says that in September 2007 the US decided to buy the next generation of satellites, GPS III, without the feature, and has no intent to ever use it again.\n\nThe blur ended with one order.\n\nSources:\n- https://www.gps.gov/systems/gps/modernization/sa/: read in full via a fetch agent. Established that Selective Availability was an intentional degradation of public GPS signals implemented for national security reasons, that it was discontinued in May 2000 at the direction of President Clinton, that in September 2007 the US announced it would procure GPS III without the feature, and that the US has no intent to ever use it again.\n- https://clintonwhitehouse5.archives.gov/WH/New/html/20000501_2.html: the White House release of 1 May 2000, read in full. Established that the President ordered the intentional degrading of the civilian signal discontinued at midnight that night, the 'ten times more accurate' claim, the car navigation figure of within a hundred metres, and the 20 metre accuracy promised to hikers.\n- https://www.presidency.ucsb.edu/documents/statement-the-decision-stop-degrading-global-positioning-system-signals: the statement of 1 May 2000, read in full. Established the wording 'up to 10 times more accurately', the finding that setting SA to zero would have minimal impact on national security, and the earlier commitment to discontinue it by 2006.\n- https://clintonwhitehouse4.archives.gov/textonly/WH/EOP/OSTP/html/0053_2.html: archived OSTP copy of the same statement, read in full. Confirmed the same wording on 'up to ten times more accurately', the 2006 commitment and the annual assessment starting in 2000.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube"
+    },
+    {
+      "id": "agile-manifesto-snowbird-ski-lodge-february-2001",
+      "date": "2026-12-07",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "11 to 13 February 2001. The Agile Manifesto was written at a ski resort.",
+      "description": "The Agile Manifesto was written at a ski resort. The Lodge at Snowbird, in Utah's Wasatch mountains, according to Jim Highsmith's account for the Agile Alliance.\n\nMet in Utah, and the same 17 names appear on the manifesto, according to Martin Fowler.\n\nSkiing beat Chicago and Anguilla. Highsmith writes that the fiercest debate was over location, and that 'Snowbird and skiing won out'.\n\nThe group was known as the lightweight methodologists, and few liked it. Alistair Cockburn said he was not sure he wanted to be called a lightweight. Fowler says some saw the name as vaguely insulting.\n\nThe values came first. The principles took months. Fowler says they worked mainly on the values at the meeting and on the principles in the following couple of months.\n\nThey picked 'agile' because it captured adaptiveness and response to change.\n\nSources:\n- https://agilemanifesto.org/history.html: the Agile Manifesto's own history page, written by Jim Highsmith for the Agile Alliance, read in full. Established the meeting dates of 11 to 13 February 2001, the venue (The Lodge at Snowbird ski resort in the Wasatch mountains of Utah), that seventeen people met, that the fiercest debate was over location with 'Snowbird and skiing won out' over Chicago and Anguilla, that nobody much liked the working name 'Light', and Alistair Cockburn's remark 'I'm not sure I want to be referred to as a lightweight attending a lightweight methodologists meeting'.\n- https://martinfowler.com/articles/agileStory.html: Martin Fowler's 2006 account, read in full. Established 'the 17 whose names appear on the manifesto', that few of the group felt 'lightweight' was a good name and some saw it as vaguely insulting, that they agreed on 'agile' because it captured 'the adaptiveness and response to change', that they worked primarily on the statement of values during the meeting, and that the principles were worked on 'in the latter part of the meeting and in the following couple of months'.\n- https://www.ksl.com/article/50873737/the-day-agile-came-to-town-remembering-utahs-agile-manifesto-23-years-later: KSL, 13 Feb 2024, read in full. Established the four value statements, that there are 12 principles written later, and that the meeting took place at Snowbird Lodge.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "productivity",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "GZ_B2uDY0n4",
+      "youtubeUrl": "https://youtu.be/GZ_B2uDY0n4",
+      "uploadedAt": "2026-12-07T22:20:42.323Z",
       "privacy": "public"
     }
   ]

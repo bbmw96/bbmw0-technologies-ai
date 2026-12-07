@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (ronald-wayne-apple-ten-percent-800-dollars-1976)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#14120F",
+    "ink": "#F5F1EA",
+    "accent": "#E8C26A",
+    "muted": "#9C927F"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "1 April 1976",
+      "text": "Apple had three founders.",
+      "note": "Jobs and Wozniak held 45 per cent each. Ronald Wayne held 10 per cent as a tie-breaker.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "statement",
+      "lead": "His jobs",
+      "text": "He drew the first logo.",
+      "note": "He also drafted the partnership agreement and wrote the Apple I manual.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "figure",
+      "value": "800",
+      "unit": "dollars",
+      "context": "was what Wayne was paid to give up his 10 per cent stake.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "figure",
+      "value": "1500",
+      "unit": "dollars",
+      "context": "was a second payment he received later, making 2,300 dollars in all.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "statement",
+      "lead": "The reason",
+      "text": "He feared the debts.",
+      "note": "Partners are personally responsible for each other's debts, and he had already seen a business of his own fail.",
+      "durationInFrames": 172
+    },
+    {
+      "kind": "kicker",
+      "text": "By his own account, he left within two weeks.",
+      "durationInFrames": 76
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
