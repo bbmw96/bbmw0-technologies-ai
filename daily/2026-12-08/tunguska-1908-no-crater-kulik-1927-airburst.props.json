@@ -1,0 +1,54 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (tunguska-1908-no-crater-kulik-1927-airburst)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#120E0C",
+    "ink": "#F4ECE6",
+    "accent": "#F08A3C",
+    "muted": "#8A7C70"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Tunguska is often called an impact",
+      "text": "Nothing hit the ground.",
+      "note": "On 30 June 1908 an object exploded 5 to 10 km above Siberia and flattened about 2,000 square kilometres of forest.",
+      "durationInFrames": 208
+    },
+    {
+      "kind": "credit",
+      "year": "1927",
+      "name": "Leonid Kulik",
+      "role": "Reached the blast zone expecting an impact crater. At ground zero he found no crater, and trees still standing, scorched and stripped of their branches.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "statement",
+      "lead": "His first attempt had failed",
+      "text": "The 1921 expedition never reached the centre.",
+      "note": "Wikipedia and APS both say harsh Siberian conditions defeated it, and that Kulik found the epicentre only in 1927.",
+      "durationInFrames": 208
+    },
+    {
+      "kind": "statement",
+      "lead": "The blast is usually put at 10 to 15 megatons of TNT",
+      "text": "Published estimates run from 3 to 30.",
+      "note": "Even the size of the explosion is still argued over, more than a century later.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "kicker",
+      "text": "The leading explanation is an asteroid that never landed.",
+      "durationInFrames": 76
+    },
+    {
+      "kind": "sign",
+      "line": "The biggest impact of the century had no impact.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 100
+    }
+  ],
+  "cta": "Subscribe for more."
+}

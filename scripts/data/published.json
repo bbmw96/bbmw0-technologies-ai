@@ -441,7 +441,10 @@
     "reel:fortune-cookie-kyoto-senbei-japanese-origin",
     "reel:ronald-wayne-apple-ten-percent-800-dollars-1976",
     "reel:gps-selective-availability-switched-off-1-may-2000",
-    "reel:agile-manifesto-snowbird-ski-lodge-february-2001"
+    "reel:agile-manifesto-snowbird-ski-lodge-february-2001",
+    "reel:tunguska-1908-no-crater-kulik-1927-airburst",
+    "reel:pig-war-san-juan-1859-one-pig-twelve-years",
+    "reel:year-2038-1901-wrap-aolserver-oracle-2022"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -7690,6 +7693,57 @@
       "youtubeId": "GZ_B2uDY0n4",
       "youtubeUrl": "https://youtu.be/GZ_B2uDY0n4",
       "uploadedAt": "2026-12-07T22:20:42.323Z",
+      "privacy": "public"
+    },
+    {
+      "id": "tunguska-1908-no-crater-kulik-1927-airburst",
+      "date": "2026-12-08",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Tunguska is often called an impact. Nothing hit the ground.",
+      "description": "Nothing hit the ground. On 30 June 1908 an object exploded 5 to 10 km above Siberia and flattened about 2,000 square kilometres of forest.\n\nReached the blast zone expecting an impact crater. At ground zero he found no crater, and trees still standing, scorched and stripped of their branches.\n\nThe 1921 expedition never reached the centre. Wikipedia and APS both say harsh Siberian conditions defeated it, and that Kulik found the epicentre only in 1927.\n\nPublished estimates run from 3 to 30. Even the size of the explosion is still argued over, more than a century later.\n\nThe leading explanation is an asteroid that never landed.\n\nSources:\n- https://www.britannica.com/event/Tunguska-event: Britannica. Establishes 30 June 1908, about 15 megatons of TNT, an airburst at 5 to 10 km altitude, a fireball and blast wave but no impact crater, no fragments of the object found, expeditions led by Leonid Kulik from 1927 to 1930, and that some scientists favour a comet while others favour an asteroid.\n- https://en.wikipedia.org/wiki/Tunguska_event: Wikipedia (verbatim lead and early sections only were readable). Establishes about 2,150 km2 flattened, energy 'often estimated between 10 and 15 megatons' with a published range of 3 to 30, Kulik's first expedition in 1921 never reaching the blast area, epicentre found in 1927, that his team expected an impact crater, and that at ground zero there was a roughly 8 km wide zone where trees were scorched and branchless but standing upright. Leading explanation is an asteroid air burst.\n- https://aps.org/apsnews/2018/06/tunguska-event: APS News, 30 June 2018. Confirms Kulik led a failed 1921 attempt, the team reached the site in 1927, and the 'five-mile swath of trees' scorched, branches blown off yet standing upright, and the strong consensus for an asteroid-like object.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "science",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "REv7TKFqJVQ",
+      "youtubeUrl": "https://youtu.be/REv7TKFqJVQ",
+      "uploadedAt": "2026-12-08T21:05:08.173Z",
+      "privacy": "public"
+    },
+    {
+      "id": "pig-war-san-juan-1859-one-pig-twelve-years",
+      "date": "2026-12-08",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The Pig War sounds like a joke. By the end of August 1859 it had 461 American soldiers and 14",
+      "description": "By the end of August 1859 it had 461 American soldiers and 14 cannons on one island. The island was San Juan, in a boundary the US and Britain had never settled. The cause was a single pig.\n\nAn American settler who shot a pig on 15 June. It belonged to Charles Griffin of the Hudson's Bay Company. Cutlar reportedly offered $10, and Griffin wanted more.\n\nHe would not 'involve two great nations in a war over a squabble about a pig.' Meanwhile US Captain George Pickett had refused to withdraw from the island.\n\nOf joint British and American military occupation followed. It ended when Kaiser Wilhelm I of Germany settled the boundary on 21 October 1872.\n\nThe only casualty was the pig.\n\nSources:\n- https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm: US National Park Service account. Establishes 15 June 1859 as the crisis date, Pickett's company landing on 27 July, 461 Americans and 14 field cannons by 31 August, Baynes refusing to 'involve two great nations in a war over a squabble about a pig', Winfield Scott's arrival in October 1859, 12 years of joint occupation, the ruling on 21 October 1872 through Kaiser Wilhelm I, and 'the only casualty was a pig'.\n- https://www.historylink.org/File/5037: HistoryLink essay. Confirms the pig belonged to Hudson's Bay Company manager Charles Griffin, the shooter was American settler Lyman Cutlar, 461 soldiers and 14 cannons by the end of August, no casualties except the pig, and the Kaiser's ruling on 21 October 1872.\n- https://www.thecanadianencyclopedia.ca/en/article/pig-war: Canadian Encyclopedia entry. The only source that gives the $10 compensation offer ('Cutler offered $10 in compensation, Griffin demanded more money'). Also repeats the Baynes quote and states there were no human casualties.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "history",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "6QkHmZkr1WE",
+      "youtubeUrl": "https://youtu.be/6QkHmZkr1WE",
+      "uploadedAt": "2026-12-08T21:03:43.808Z",
+      "privacy": "public"
+    },
+    {
+      "id": "year-2038-1901-wrap-aolserver-oracle-2022",
+      "date": "2026-12-08",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Nobody had to wait until 2038 for it to bite. A one billion second timeout crashed AOLserver in May",
+      "description": "A one billion second timeout crashed AOLserver in May 2006. Add a billion seconds to any date after 13 May 2006 and the result lands past the 2038 limit.\n\nCounted from 1 January 1970, that is 03:14:07 UTC on 19 January 2038. It is the largest number a signed 32 bit counter can hold.\n\nWhere a 32 bit clock lands one second later: 13 December 1901, at 20:45:52 UTC.\n\nA cookie expiry set 500 million seconds ahead passed the 2038 limit on 17 March 2022 and threw an exception. Oracle issued patch 33983548 on 6 April 2022.\n\nKernel 5.6 in 2020 gave 32 bit systems a 64 bit time. glibc followed with version 2.34 in August 2021. Embedded and legacy devices that never update are the worry.\n\nA 64 bit clock lasts about 292 billion years, roughly 21 times the age of the universe.\n\nSources:\n- https://en.wikipedia.org/wiki/Year_2038_problem: Establishes that signed 32-bit time cannot represent times after 03:14:07 UTC on 19 January 2038, that the next second wraps to 20:45:52 UTC on 13 December 1901, that Linux 5.6 (2020) supports 64-bit time_t on 32-bit architectures, that glibc 2.34 (August 2021) does the same, that 64-bit time lasts roughly 292 billion years (about 21 times the age of the universe), and the real incidents: AOLserver (13 May 2006, one billion second timeout) and Oracle Access Manager 10.1.4.3 (17 March 2022, 500 million second cookie expiry, patch 33983548 on 6 April 2022).\n- https://opensource.com/article/19/1/year2038-problem-linux-kernel: Kernel developer Deepa Dinamani, 21 January 2019. Confirms the 03:14:07 UTC, 19 January 2038 limit and the kernel's move to timespec64 for the fix.\n- https://news.opensuse.org/2026/01/20/os-community-tackling-y2k38-epoch/: openSUSE, 20 January 2026. Confirms the limit (0x7fffffff, 2,147,483,647), that protocols such as SOAP/XML-RPC and SNMP still encode timestamps as 32-bit values, and that code defaulting to int or long can reintroduce the bug.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "0q_TW3-Cl-w",
+      "youtubeUrl": "https://youtu.be/0q_TW3-Cl-w",
+      "uploadedAt": "2026-12-08T21:06:47.822Z",
       "privacy": "public"
     }
   ]

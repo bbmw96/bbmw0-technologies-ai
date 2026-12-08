@@ -1,0 +1,54 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (pig-war-san-juan-1859-one-pig-twelve-years)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0E1114",
+    "ink": "#EEF1F2",
+    "accent": "#E8A0A8",
+    "muted": "#7A858C"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The Pig War sounds like a joke",
+      "text": "By the end of August 1859 it had 461 American soldiers and 14 cannons on one island.",
+      "note": "The island was San Juan, in a boundary the US and Britain had never settled. The cause was a single pig.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "credit",
+      "year": "1859",
+      "name": "Lyman Cutlar",
+      "role": "An American settler who shot a pig on 15 June. It belonged to Charles Griffin of the Hudson's Bay Company. Cutlar reportedly offered $10, and Griffin wanted more.",
+      "durationInFrames": 208
+    },
+    {
+      "kind": "statement",
+      "lead": "The British admiral on the scene refused to fight",
+      "text": "He would not 'involve two great nations in a war over a squabble about a pig.'",
+      "note": "Meanwhile US Captain George Pickett had refused to withdraw from the island.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "figure",
+      "value": "12",
+      "unit": "years",
+      "context": "Of joint British and American military occupation followed. It ended when Kaiser Wilhelm I of Germany settled the boundary on 21 October 1872.",
+      "durationInFrames": 172
+    },
+    {
+      "kind": "kicker",
+      "text": "The only casualty was the pig.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "A German emperor ended it, twelve years later.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

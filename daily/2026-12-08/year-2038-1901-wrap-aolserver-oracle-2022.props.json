@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (year-2038-1901-wrap-aolserver-oracle-2022)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0A0F14",
+    "ink": "#E8F1F7",
+    "accent": "#5AB8F0",
+    "muted": "#76909F"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Nobody had to wait until 2038 for it to bite",
+      "text": "A one billion second timeout crashed AOLserver in May 2006.",
+      "note": "Add a billion seconds to any date after 13 May 2006 and the result lands past the 2038 limit.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The limit is 2,147,483,647 seconds",
+      "text": "Counted from 1 January 1970, that is 03:14:07 UTC on 19 January 2038.",
+      "note": "It is the largest number a signed 32 bit counter can hold.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "figure",
+      "value": "1901",
+      "unit": "year",
+      "context": "Where a 32 bit clock lands one second later: 13 December 1901, at 20:45:52 UTC.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "credit",
+      "year": "2022",
+      "name": "Oracle Access Manager 10.1.4.3",
+      "role": "A cookie expiry set 500 million seconds ahead passed the 2038 limit on 17 March 2022 and threw an exception. Oracle issued patch 33983548 on 6 April 2022.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "Linux has largely fixed it",
+      "text": "Kernel 5.6 in 2020 gave 32 bit systems a 64 bit time.",
+      "note": "glibc followed with version 2.34 in August 2021. Embedded and legacy devices that never update are the worry.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "kicker",
+      "text": "A 64 bit clock lasts about 292 billion years, roughly 21 times the age of the universe.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "sign",
+      "line": "The next Y2K is already scheduled.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

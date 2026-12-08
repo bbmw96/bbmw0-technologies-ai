@@ -1,0 +1,25 @@
+{
+  "slug": "year-2038-1901-wrap-aolserver-oracle-2022",
+  "date": "2026-12-08",
+  "title": "Nobody had to wait until 2038 for it to bite. A one billion second timeout crashed AOLserver in May",
+  "description": "A one billion second timeout crashed AOLserver in May 2006. Add a billion seconds to any date after 13 May 2006 and the result lands past the 2038 limit.\n\nCounted from 1 January 1970, that is 03:14:07 UTC on 19 January 2038. It is the largest number a signed 32 bit counter can hold.\n\nWhere a 32 bit clock lands one second later: 13 December 1901, at 20:45:52 UTC.\n\nA cookie expiry set 500 million seconds ahead passed the 2038 limit on 17 March 2022 and threw an exception. Oracle issued patch 33983548 on 6 April 2022.\n\nKernel 5.6 in 2020 gave 32 bit systems a 64 bit time. glibc followed with version 2.34 in August 2021. Embedded and legacy devices that never update are the worry.\n\nA 64 bit clock lasts about 292 billion years, roughly 21 times the age of the universe.\n\nSources:\n- https://en.wikipedia.org/wiki/Year_2038_problem: Establishes that signed 32-bit time cannot represent times after 03:14:07 UTC on 19 January 2038, that the next second wraps to 20:45:52 UTC on 13 December 1901, that Linux 5.6 (2020) supports 64-bit time_t on 32-bit architectures, that glibc 2.34 (August 2021) does the same, that 64-bit time lasts roughly 292 billion years (about 21 times the age of the universe), and the real incidents: AOLserver (13 May 2006, one billion second timeout) and Oracle Access Manager 10.1.4.3 (17 March 2022, 500 million second cookie expiry, patch 33983548 on 6 April 2022).\n- https://opensource.com/article/19/1/year2038-problem-linux-kernel: Kernel developer Deepa Dinamani, 21 January 2019. Confirms the 03:14:07 UTC, 19 January 2038 limit and the kernel's move to timespec64 for the fix.\n- https://news.opensuse.org/2026/01/20/os-community-tackling-y2k38-epoch/: openSUSE, 20 January 2026. Confirms the limit (0x7fffffff, 2,147,483,647), that protocols such as SOAP/XML-RPC and SNMP still encode timestamps as 32-bit values, and that code defaulting to int or long can reintroduce the bug.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+  "tags": [
+    "shorts",
+    "tech",
+    "facts",
+    "didyouknow",
+    "history"
+  ],
+  "categoryId": "28",
+  "privacy": "public",
+  "channelId": "yt-bbmw0",
+  "special": false,
+  "platform": "youtube",
+  "handle": "@bbmw.0",
+  "file": "out/daily-2026-12-08-year-2038-1901-wrap-aolserver-oracle-2022.mp4",
+  "propsFile": "daily/2026-12-08/year-2038-1901-wrap-aolserver-oracle-2022.props.json",
+  "durationInFrames": 1206,
+  "audioUrl": "",
+  "niche": "tech",
+  "composition": "Reel"
+}
