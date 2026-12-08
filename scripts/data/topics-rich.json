@@ -23512,6 +23512,277 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "pig-war-san-juan-1859-one-pig-twelve-years",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm: US National Park Service account. Establishes 15 June 1859 as the crisis date, Pickett's company landing on 27 July, 461 Americans and 14 field cannons by 31 August, Baynes refusing to 'involve two great nations in a war over a squabble about a pig', Winfield Scott's arrival in October 1859, 12 years of joint occupation, the ruling on 21 October 1872 through Kaiser Wilhelm I, and 'the only casualty was a pig'.",
+        "https://www.historylink.org/File/5037: HistoryLink essay. Confirms the pig belonged to Hudson's Bay Company manager Charles Griffin, the shooter was American settler Lyman Cutlar, 461 soldiers and 14 cannons by the end of August, no casualties except the pig, and the Kaiser's ruling on 21 October 1872.",
+        "https://www.thecanadianencyclopedia.ca/en/article/pig-war: Canadian Encyclopedia entry. The only source that gives the $10 compensation offer ('Cutler offered $10 in compensation, Griffin demanded more money'). Also repeats the Baynes quote and states there were no human casualties."
+      ],
+      "verifiedNote": "Checked 8 Dec 2026 against three sources that disagree in places. Not claimed because the sources conflict: British troop and gun totals (2,140 troops and 167 guns in one, 'more than 1,000 men' in another), Pickett's initial force (64 or 66 men), and the admiral's first name (so he is just 'Admiral Baynes'). The $10 offer rests on the Canadian Encyclopedia alone, so it is worded as 'reportedly'. 12 years is the National Park Service and HistoryLink figure for joint occupation; the NPS adds that the last US troops did not leave American Camp until July 1874, which is left out to keep the beat clean. The 461 figure is used in a statement, not a figure beat, because 12 years is the number that earns the screen.",
+      "palette": {
+        "bg": "#0E1114",
+        "ink": "#EEF1F2",
+        "accent": "#E8A0A8",
+        "muted": "#7A858C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The Pig War sounds like a joke",
+          "text": "By the end of August 1859 it had 461 American soldiers and 14 cannons on one island.",
+          "note": "The island was San Juan, in a boundary the US and Britain had never settled. The cause was a single pig."
+        },
+        {
+          "kind": "credit",
+          "year": "1859",
+          "name": "Lyman Cutlar",
+          "role": "An American settler who shot a pig on 15 June. It belonged to Charles Griffin of the Hudson's Bay Company. Cutlar reportedly offered $10, and Griffin wanted more."
+        },
+        {
+          "kind": "statement",
+          "lead": "The British admiral on the scene refused to fight",
+          "text": "He would not 'involve two great nations in a war over a squabble about a pig.'",
+          "note": "Meanwhile US Captain George Pickett had refused to withdraw from the island."
+        },
+        {
+          "kind": "figure",
+          "value": "12",
+          "unit": "years",
+          "context": "Of joint British and American military occupation followed. It ended when Kaiser Wilhelm I of Germany settled the boundary on 21 October 1872."
+        },
+        {
+          "kind": "kicker",
+          "text": "The only casualty was the pig."
+        },
+        {
+          "kind": "sign",
+          "line": "A German emperor ended it, twelve years later.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "ringelmann-rope-pulling-engineer-not-psychologist-1913",
+      "niche": "productivity",
+      "verified": true,
+      "sources": [
+        "https://www.researchgate.net/profile/David_Kravitz2/publication/209410111_Ringelmann_Rediscovered_The_Original_Article/links/0deec5384ffc87e9c4000000/Ringelmann-Rediscovered-The-Original-Article.pdf: Kravitz and Martin (1986), Journal of Personality and Social Psychology 50(5). Establishes that Ringelmann was a French agricultural engineer, not a German psychologist, that his data were gathered between 1882 and 1887 and published in 1913, the per-worker figures in his Table 2 (1.00, 0.93, 0.85 and 0.49 for groups of 1, 2, 3 and 8), that the tasks in that table are unspecified, and that he blamed 'the lack of simultaneity of their efforts' rather than motivation.",
+        "https://en.wikipedia.org/wiki/Ringelmann_effect: Gives Ringelmann's life dates (1861 to 1931), the 1913 citation (Annales de l'Institut National Agronomique, vol. 12), and the Ingham et al. (1974) design in which confederates pretended to pull on a rope, with the conclusion that poor communication cannot account for the drop in effort."
+      ],
+      "verifiedNote": "Checked 8 Dec 2026. The Kravitz and Martin paper is the key source, and it complicates the usual story: Table 2 tasks are unspecified (probably field observations), so the 49 percent is not a clean eight person rope pull and the beats never call it one. Kravitz and Martin also note internal inconsistencies in Ringelmann's own data, which is why the figure is worded as 'relative figures' in his 1913 table. The Ingham et al. PDF returned no readable text, so the 1974 beat rests on the Wikipedia summary and is worded to match it exactly. Tug of war is deliberately not mentioned: neither source says Ringelmann tested it. Wikipedia describes Ringelmann as emphasising reliance on co-workers while Kravitz and Martin say he stressed coordination; the primary reading (Kravitz and Martin, quoting him) is used.",
+      "palette": {
+        "bg": "#131211",
+        "ink": "#F3F0EA",
+        "accent": "#D9A441",
+        "muted": "#8A837A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The famous group effort result",
+          "text": "was not found by a psychologist.",
+          "note": "Max Ringelmann was a French agricultural engineer. He gathered the data between 1882 and 1887 and published it in 1913."
+        },
+        {
+          "kind": "figure",
+          "value": "49",
+          "unit": "percent",
+          "context": "Of a worker's solo effort, per person, in a group of eight, in the relative figures of Ringelmann's 1913 table. Pairs managed 93 percent each and trios 85."
+        },
+        {
+          "kind": "credit",
+          "year": "1913",
+          "name": "Max Ringelmann",
+          "role": "Blamed 'the lack of simultaneity of their efforts': people pulling out of step, not people slacking off."
+        },
+        {
+          "kind": "statement",
+          "lead": "In 1974 other researchers tested the laziness idea",
+          "text": "They had actors pretend to pull the rope.",
+          "note": "Ingham and colleagues reported that poor communication could not account for the drop in effort, which pointed to motivation instead."
+        },
+        {
+          "kind": "kicker",
+          "text": "The man who found the effect blamed timing. The experiment that followed blamed effort."
+        },
+        {
+          "kind": "sign",
+          "line": "The classic result is older, and messier, than the textbooks say.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "log4shell-chen-zhaojun-alibaba-24-november-2021",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Log4Shell: Establishes that Chen Zhaojun of Alibaba Cloud's security team reported the flaw to Apache on 24 November 2021, CVE-2021-44228 with a CVSS score of 10, that the flaw had existed since 2013, that Cloudflare CEO Matthew Prince saw evidence of exploitation from 1 December, that logged strings such as a JNDI lookup could make Log4j fetch and run code from an attacker-chosen server (often delivered through a header such as User-Agent), and CISA director Jen Easterly's description as 'one of the most serious I've seen in my entire career, if not the most serious'.",
+        "https://www.csoonline.com/article/3645431/the-apache-log4j-vulnerabilities-a-timeline.html: CSO timeline dated 7 January 2022. Confirms CVE-2021-44228 at CVSS 10, public disclosure on 9 December 2021, and Apache's advisory wording that an attacker who controls log messages can execute arbitrary code loaded from LDAP servers.",
+        "https://www.techtarget.com/news/Log4j-explained-Everything-you-need-to-know/872269/: TechTarget explainer dated 27 January 2022. Confirms the report date of 24 November 2021 to Apache, public disclosure on 9 December, Cloudflare seeing exploitation on 1 December, and affected versions running from Log4j2 2.0-beta9 through 2.15.0."
+      ],
+      "verifiedNote": "Checked 8 Dec 2026 across three sources. Not claimed: that Log4j maintainers are volunteers (none of the pages says so), the version that introduced the JNDI lookup, the exact release date of 2.17.1 (sources differ), and any device count (estimates vary widely). The Wikipedia infobox says patched 9 December while its body and TechTarget say 2.15.0 shipped 6 December, so no patch date is used. The 8 day figure is 1 December (Cloudflare's earliest sighting, per Wikipedia and TechTarget) to 9 December (public disclosure, per CSO and TechTarget), and describes when exploitation was seen, not when attacks began.",
+      "palette": {
+        "bg": "#0B1210",
+        "ink": "#E9F5EE",
+        "accent": "#5FE0A0",
+        "muted": "#7C9A8C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "One line of logged text could take over a server",
+          "text": "Log4j substituted text inside the messages it recorded.",
+          "note": "A string containing a JNDI lookup made it fetch and run code from an attacker's server. It often arrived inside an ordinary web header such as User-Agent."
+        },
+        {
+          "kind": "credit",
+          "year": "2021",
+          "name": "Chen Zhaojun",
+          "role": "Alibaba Cloud's security team. He reported the flaw to Apache on 24 November 2021. It became CVE-2021-44228, scored 10 out of 10 for severity."
+        },
+        {
+          "kind": "figure",
+          "value": "8",
+          "unit": "days",
+          "context": "Between Cloudflare's chief executive seeing evidence of exploitation on 1 December and the public disclosure on 9 December 2021."
+        },
+        {
+          "kind": "statement",
+          "lead": "The flaw had been sitting there for years",
+          "text": "Wikipedia dates it to 2013.",
+          "note": "Affected versions run from Log4j2 2.0-beta9 through 2.15.0, so the fix itself needed follow-up fixes."
+        },
+        {
+          "kind": "credit",
+          "year": "2021",
+          "name": "Jen Easterly",
+          "role": "Director of the US Cybersecurity and Infrastructure Security Agency, who called it 'one of the most serious I've seen in my entire career, if not the most serious.'"
+        },
+        {
+          "kind": "kicker",
+          "text": "It started as a feature for logging text."
+        },
+        {
+          "kind": "sign",
+          "line": "A line of text, a server, and eight days.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "year-2038-1901-wrap-aolserver-oracle-2022",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Year_2038_problem: Establishes that signed 32-bit time cannot represent times after 03:14:07 UTC on 19 January 2038, that the next second wraps to 20:45:52 UTC on 13 December 1901, that Linux 5.6 (2020) supports 64-bit time_t on 32-bit architectures, that glibc 2.34 (August 2021) does the same, that 64-bit time lasts roughly 292 billion years (about 21 times the age of the universe), and the real incidents: AOLserver (13 May 2006, one billion second timeout) and Oracle Access Manager 10.1.4.3 (17 March 2022, 500 million second cookie expiry, patch 33983548 on 6 April 2022).",
+        "https://opensource.com/article/19/1/year2038-problem-linux-kernel: Kernel developer Deepa Dinamani, 21 January 2019. Confirms the 03:14:07 UTC, 19 January 2038 limit and the kernel's move to timespec64 for the fix.",
+        "https://news.opensuse.org/2026/01/20/os-community-tackling-y2k38-epoch/: openSUSE, 20 January 2026. Confirms the limit (0x7fffffff, 2,147,483,647), that protocols such as SOAP/XML-RPC and SNMP still encode timestamps as 32-bit values, and that code defaulting to int or long can reintroduce the bug."
+      ],
+      "verifiedNote": "Checked 8 Dec 2026. Arithmetic re-run in Node: 2,147,483,647 seconds after the 1970 epoch is 2038-01-19 03:14:07 UTC; the first value of a signed 32-bit counter, minus 2,147,483,648, is 1901-12-13 20:45:52 UTC; 03:14:07 UTC on 19 January 2038 minus one billion seconds is 01:27:27 UTC on 13 May 2006 (Wikipedia says the timeout failed after 01:27:28), and minus 500 million seconds is 02:20:47 UTC on 17 March 2022 (Wikipedia says 02:20:48), so both match to the second. The AOLserver and Oracle incidents are in Wikipedia only; the Register comment thread and Hackaday were not used for claims. Not claimed: any exact kernel 5.6 release date (the sources give only the year) and the glibc version dispute from a reader comment (2.33 versus 2.34, Wikipedia says 2.34). Hackaday calls the ext4 and XFS extended timestamps 'hackier' fixes, so they are left out rather than presented as solutions.",
+      "palette": {
+        "bg": "#0A0F14",
+        "ink": "#E8F1F7",
+        "accent": "#5AB8F0",
+        "muted": "#76909F"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Nobody had to wait until 2038 for it to bite",
+          "text": "A one billion second timeout crashed AOLserver in May 2006.",
+          "note": "Add a billion seconds to any date after 13 May 2006 and the result lands past the 2038 limit."
+        },
+        {
+          "kind": "statement",
+          "lead": "The limit is 2,147,483,647 seconds",
+          "text": "Counted from 1 January 1970, that is 03:14:07 UTC on 19 January 2038.",
+          "note": "It is the largest number a signed 32 bit counter can hold."
+        },
+        {
+          "kind": "figure",
+          "value": "1901",
+          "unit": "year",
+          "context": "Where a 32 bit clock lands one second later: 13 December 1901, at 20:45:52 UTC."
+        },
+        {
+          "kind": "credit",
+          "year": "2022",
+          "name": "Oracle Access Manager 10.1.4.3",
+          "role": "A cookie expiry set 500 million seconds ahead passed the 2038 limit on 17 March 2022 and threw an exception. Oracle issued patch 33983548 on 6 April 2022."
+        },
+        {
+          "kind": "statement",
+          "lead": "Linux has largely fixed it",
+          "text": "Kernel 5.6 in 2020 gave 32 bit systems a 64 bit time.",
+          "note": "glibc followed with version 2.34 in August 2021. Embedded and legacy devices that never update are the worry."
+        },
+        {
+          "kind": "kicker",
+          "text": "A 64 bit clock lasts about 292 billion years, roughly 21 times the age of the universe."
+        },
+        {
+          "kind": "sign",
+          "line": "The next Y2K is already scheduled.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "tunguska-1908-no-crater-kulik-1927-airburst",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://www.britannica.com/event/Tunguska-event: Britannica. Establishes 30 June 1908, about 15 megatons of TNT, an airburst at 5 to 10 km altitude, a fireball and blast wave but no impact crater, no fragments of the object found, expeditions led by Leonid Kulik from 1927 to 1930, and that some scientists favour a comet while others favour an asteroid.",
+        "https://en.wikipedia.org/wiki/Tunguska_event: Wikipedia (verbatim lead and early sections only were readable). Establishes about 2,150 km2 flattened, energy 'often estimated between 10 and 15 megatons' with a published range of 3 to 30, Kulik's first expedition in 1921 never reaching the blast area, epicentre found in 1927, that his team expected an impact crater, and that at ground zero there was a roughly 8 km wide zone where trees were scorched and branchless but standing upright. Leading explanation is an asteroid air burst.",
+        "https://aps.org/apsnews/2018/06/tunguska-event: APS News, 30 June 2018. Confirms Kulik led a failed 1921 attempt, the team reached the site in 1927, and the 'five-mile swath of trees' scorched, branches blown off yet standing upright, and the strong consensus for an asteroid-like object."
+      ],
+      "verifiedNote": "Checked 8 Dec 2026. The sources disagree on several points, so these are not claimed: the local time (Britannica 7:40 am, Wikipedia 07:14), the exact flattened area (Britannica 2,000 km2, Wikipedia and Scientific American 2,150 km2, so the beat says about 2,000), the date of the first expedition (Britannica says 1927, Wikipedia and APS say a 1921 attempt failed, so the beat uses the latter and says he reached it in 1927), human casualties (only Wikipedia gives at least three deaths; left out), Lake Cheko as a crater (disputed), and a single energy figure (the beat gives the 10 to 15 megaton estimate and notes the wider range). No figure beat: nothing here is a single number that deserves 300px without caveat. Britannica says there was a marshy bog and no crater at the epicentre but does not mention standing trees; the standing trees claim rests on Wikipedia and APS, which agree.",
+      "palette": {
+        "bg": "#120E0C",
+        "ink": "#F4ECE6",
+        "accent": "#F08A3C",
+        "muted": "#8A7C70"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Tunguska is often called an impact",
+          "text": "Nothing hit the ground.",
+          "note": "On 30 June 1908 an object exploded 5 to 10 km above Siberia and flattened about 2,000 square kilometres of forest."
+        },
+        {
+          "kind": "credit",
+          "year": "1927",
+          "name": "Leonid Kulik",
+          "role": "Reached the blast zone expecting an impact crater. At ground zero he found no crater, and trees still standing, scorched and stripped of their branches."
+        },
+        {
+          "kind": "statement",
+          "lead": "His first attempt had failed",
+          "text": "The 1921 expedition never reached the centre.",
+          "note": "Wikipedia and APS both say harsh Siberian conditions defeated it, and that Kulik found the epicentre only in 1927."
+        },
+        {
+          "kind": "statement",
+          "lead": "The blast is usually put at 10 to 15 megatons of TNT",
+          "text": "Published estimates run from 3 to 30.",
+          "note": "Even the size of the explosion is still argued over, more than a century later."
+        },
+        {
+          "kind": "kicker",
+          "text": "The leading explanation is an asteroid that never landed."
+        },
+        {
+          "kind": "sign",
+          "line": "The biggest impact of the century had no impact.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
