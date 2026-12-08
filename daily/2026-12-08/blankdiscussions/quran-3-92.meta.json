@@ -1,0 +1,40 @@
+{
+  "slug": "quran-3-92",
+  "date": "2026-12-08",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "Never will you attain the good until you spend from that which you love.\n\nSurah Aal-i-Imraan (3:92). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-83",
+  "slides": [
+    "quran-3-92.slide-01.json",
+    "quran-3-92.slide-02.json",
+    "quran-3-92.slide-03.json",
+    "quran-3-92.slide-04.json",
+    "quran-3-92.slide-05.json",
+    "quran-3-92.slide-06.json",
+    "quran-3-92.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah Aal-i-Imraan (3), Ayah 92",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-08) of GET /v1/ayah/3:92/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"لَن تَنَالُوا۟ ٱلْبِرَّ حَتَّىٰ تُنفِقُوا۟ مِمَّا تُحِبُّونَ ۚ وَمَا تُنفِقُوا۟ مِن شَىْءٍۢ فَإِنَّ ٱللَّهَ بِهِۦ عَلِيمٌۭ\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"Never will you attain the good [reward] until you spend [in the way of Allah] from that which you love. And whatever you spend - indeed, Allah is Knowing of it.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"你们绝不能获得全善，直到你们分舍自己所爱的事物。你们所施舍的，无论是什么，确是真主所知道的。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"너희가 좋아하는 것으로 자 선을 베풀때 너희는 진실을 얻을 것이요 너희가 베푼 자선은 하나 님께서 알고 계시니라\". Spacing-only fix: '자 선을' -> '자선을'; '하나 님께서' -> '하나님께서'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"あなたがたは愛するものを（施しに）使わない限り，信仰を全うし得ないであろう。あなたがたが（施しに）使うどんなものでも，アッラ―は必ず御存知である。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:3:92 NEW. Fixes applied: ko.korean: \"자 선을\" -> \"자선을\"; ko.korean: \"하나 님께서\" -> \"하나님께서\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-08/quran-3-92-slide-NN.png --props=daily/2026-12-08/blankdiscussions/quran-3-92.slide-NN.json",
+  "status": "sourced_pending_render"
+}
