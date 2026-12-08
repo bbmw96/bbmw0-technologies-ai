@@ -166,6 +166,20 @@
       "newlyRetired": 5,
       "verifiedBy": "YOUTUBE_UPDATE_VIDEO responses all report privacyStatus=unlisted. Pre-check: YOUTUBE_GET_VIDEO_DETAILS_BATCH (status) on 97 of the oldest uploads on yt-bbmw0 (May 1-8 and Jul 27 to Aug 9) showed only these 5 promos, plus the 2026-08-01 long-form XrY3aENIkxc, still public. Every other video in that range was already private or unlisted.",
       "note": "Back catalogue before 2026-08-10 on yt-bbmw0 is now clean apart from the August long-form XrY3aENIkxc (public, content not reviewed, left alone). NOT yet audited: Sep and Oct 2026 uploads on yt-bbmw0 (about 100 videos). Their repo meta files show many titles are truncated mid sentence at 100 characters or are bare answers with no hook; published.json records them all as reel format, so this is a title quality issue and not a format or invented-statistic issue. Also found: the shell expanded dollar signs in titles and descriptions (see git history for render-batch.mjs). Two live titles and their descriptions were repaired this week (j0lFcz704Gg, XePmsDQB3cY). About 35 older meta files still contain a dollar sign in the description, so their live descriptions probably lost the figure; the Snapchat 2026-09-30 title (it had made $0 in revenue) would have uploaded as 'It had made bash in revenue' but no matching live video was found in the Sep 30 uploads. yt-bbm0902 Class C has still never been checked and the channel has no Composio connection for titles."
+    },
+    {
+      "ranAt": "2026-12-08T11:30:00Z",
+      "week": "2026-W50",
+      "channelsTouched": [
+        "yt-bbmw0"
+      ],
+      "defectClass": "D",
+      "attempted": 1,
+      "succeeded": 1,
+      "failed": 0,
+      "newlyRetired": 1,
+      "verifiedBy": "YOUTUBE_UPDATE_VIDEO response reports privacyStatus=unlisted",
+      "note": "Unlisted XrY3aENIkxc, the 30 minute August 2026 long-form placeholder (2 views, generic description, no sourced content). Also resolved last week open question: all Sep 2026 uploads checked from daily/ props files (2026-08-27 to 2026-09-13 sampled, every one has beats and cta keys, composition is the editorial reel) and published.json has no non-reel video after 2026-08-16. The #Shorts title suffix does NOT indicate old pastel format, so there is no format cleanup left on the Sep/Oct uploads. Remaining cleanup is title quality only (truncated or hookless titles) and yt-bbm0902 Class C, which has never been checked. The invented-statistic class (A) and old-format class (B) are complete."
     }
   ],
   "unlisted": [
