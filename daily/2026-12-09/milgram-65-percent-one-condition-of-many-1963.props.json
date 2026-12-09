@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (milgram-65-percent-one-condition-of-many-1963)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#100E16",
+    "ink": "#F0ECFA",
+    "accent": "#A98BFF",
+    "muted": "#8A82A8"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The famous figure",
+      "text": "Sixty five per cent went to 450 volts.",
+      "note": "In the 1963 paper, 26 of 40 men aged 20 to 50 obeyed to the end.",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "statement",
+      "lead": "The catch",
+      "text": "That was one condition of many.",
+      "note": "A 2014 PLoS ONE analysis counts 23 conditions, with only 18 reported in Milgram's book.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "figure",
+      "value": "40",
+      "unit": "per cent",
+      "context": "obeyed to the maximum when the teacher sat in the same room as the learner, which is 16 of 40.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "figure",
+      "value": "10",
+      "unit": "per cent",
+      "context": "obeyed when two other apparent participants refused to go on, which is 4 of 40.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "credit",
+      "year": "2013",
+      "name": "Gina Perry",
+      "role": "went through the Yale archives",
+      "durationInFrames": 76
+    },
+    {
+      "kind": "statement",
+      "lead": "The doubt",
+      "text": "Many may not have believed it.",
+      "note": "Milgram said about a quarter saw through the ruse. Perry argues from the original data that it was closer to half.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "kicker",
+      "text": "The headline number was only the start.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

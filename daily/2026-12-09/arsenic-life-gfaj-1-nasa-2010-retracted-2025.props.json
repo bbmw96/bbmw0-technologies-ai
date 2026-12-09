@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (arsenic-life-gfaj-1-nasa-2010-retracted-2025)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0B1220",
+    "ink": "#EEF3FA",
+    "accent": "#F2B84B",
+    "muted": "#7F8DA3"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "2 December 2010",
+      "text": "NASA announced a microbe that seemed to swap phosphorus for arsenic in its DNA.",
+      "note": "It was called GFAJ-1, from California's Mono Lake. Scientific American places the news conference at NASA Headquarters.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "Why it mattered",
+      "text": "Phosphorus is a building block of DNA.",
+      "note": "If arsenic could take its place, that would have been a different chemistry for life.",
+      "durationInFrames": 172
+    },
+    {
+      "kind": "statement",
+      "lead": "2012",
+      "text": "Two replication attempts, also in Science, did not find arsenic in the DNA.",
+      "note": "They concluded the microbe could tolerate arsenic but did not build it into its DNA.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "statement",
+      "lead": "24 July 2025",
+      "text": "Science retracted the paper, about 15 years on.",
+      "note": "The editors wrote that the results appeared to be based on contamination, so the key conclusion rested on flawed data.",
+      "durationInFrames": 208
+    },
+    {
+      "kind": "statement",
+      "lead": "Not cheating",
+      "text": "The notice says there was no deliberate fraud or misconduct.",
+      "note": "Retraction Watch reports that the authors stand by their findings and disagree with the retraction.",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "kicker",
+      "text": "Retracted for the conclusion, not for cheating.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Extraordinary claims take years to check.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

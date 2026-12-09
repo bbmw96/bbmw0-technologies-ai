@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (maslow-pyramid-mcdermid-1960-bridgman-cummings-ballard-2019)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#131211",
+    "ink": "#F3F0EA",
+    "accent": "#D97757",
+    "muted": "#89827A"
+  },
+  "niche": "productivity",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The image",
+      "text": "Maslow never drew the pyramid.",
+      "note": "Bridgman, Cummings and Ballard found that he never presented his hierarchy of needs in a diagram or geometrically.",
+      "durationInFrames": 172
+    },
+    {
+      "kind": "credit",
+      "year": "1943",
+      "name": "Abraham Maslow",
+      "role": "published his theory of needs, with no pyramid",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "credit",
+      "year": "1957",
+      "name": "Keith Davis",
+      "role": "showed needs as steps in a triangle",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "credit",
+      "year": "1960",
+      "name": "Charles McDermid",
+      "role": "published the first pyramid the authors found",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "statement",
+      "lead": "The rule",
+      "text": "Needs overlap, they do not queue.",
+      "note": "Maslow wrote that people are partially satisfied and partially unsatisfied in all their basic needs at the same time.",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "figure",
+      "value": "10",
+      "unit": "years",
+      "context": "was how long Maslow lived after McDermid presented the pyramid, says Scientific American.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "kicker",
+      "text": "A consultant drew it, not the psychologist.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
