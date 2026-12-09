@@ -23783,6 +23783,326 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "war-of-the-worlds-1938-hooper-2-per-cent-no-mass-panic",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://www.slate.com/articles/arts/history/2013/10/orson_welles_war_of_the_worlds_panic_myth_the_infamous_radio_broadcast_did.single.html: Slate, 29 October 2013, by Jefferson Pooley and Michael J. Socolow. Establishes the 30 October 1938 broadcast, the C.E. Hooper telephone survey of 5,000 households in which only 2 per cent named a radio play or the Orson Welles programme, the scheduling against Edgar Bergen's Chase and Sanborn Hour, Cantril's estimate of about 1 million frightened listeners and his admission that the survey gave a rating over 100 per cent higher than any other known measure, the categorical error of treating frightened as panicked, newspapers sensationalising the panic because radio was taking advertising, no newspaper reporting a verified suicide, and six New York hospitals finding no cases six weeks later.",
+        "https://www.snopes.com/war-of-the-worlds/: Snopes. Confirms the 30 October 1938 date, the 2 per cent Hooper figure, Cantril's one million estimate called an impossible number against every other measure, the Times headline 'Radio Listeners in Panic, Taking War Drama as Fact', and concludes that a small percentage were frightened but the evidence does not show mass hysteria."
+      ],
+      "verifiedNote": "Checked 9 Dec 2026. NPR was not read (its robots.txt refused the fetch), so nothing rests on it. Deliberately not claimed: any count of calls to police or newspapers (Snopes quotes the 1938 Times as saying thousands, but gives no count and Slate gives none); that a score of adults needed treatment for shock (a 1938 Times claim that conflicts with the hospital check Slate reports); when the on-air disclaimers were read (Snopes says four, not when); the share of the audience listening to Bergen (neither page gives one, and Snopes says only 'most likely'); the PBS documentary figures Slate disputes. The audience figure is a Hooper survey result, not a measurement of the whole audience. No figure beat: the 2 per cent needs its caveat and does not deserve 300px on its own.",
+      "palette": {
+        "bg": "#0F1112",
+        "ink": "#EEF0EC",
+        "accent": "#7FB8A4",
+        "muted": "#7C8782"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The story says America panicked",
+          "text": "Almost nobody was listening.",
+          "note": "On 30 October 1938 the C.E. Hooper ratings service phoned 5,000 households. Only 2 per cent named a radio play or the Orson Welles programme."
+        },
+        {
+          "kind": "statement",
+          "lead": "Most of the rest were most likely elsewhere",
+          "text": "Edgar Bergen was the bigger draw.",
+          "note": "Slate says the broadcast ran against The Chase and Sanborn Hour, one of the most popular programmes of the time."
+        },
+        {
+          "kind": "credit",
+          "year": "1940",
+          "name": "Hadley Cantril",
+          "role": "Estimated that about 1 million people were frightened. His own survey gave an audience rating he admitted was over 100 per cent higher than any other known measure."
+        },
+        {
+          "kind": "statement",
+          "lead": "Newspapers had a reason to play it up",
+          "text": "Radio was taking their advertising.",
+          "note": "Slate argues Depression era papers sensationalised the panic to show advertisers and regulators that radio was irresponsible."
+        },
+        {
+          "kind": "statement",
+          "lead": "The evidence was thin",
+          "text": "No newspaper reported a verified suicide.",
+          "note": "Six New York hospitals surveyed six weeks later had no record of any case brought in because of the broadcast, Slate reports."
+        },
+        {
+          "kind": "kicker",
+          "text": "Some listeners were frightened. A national panic did not happen."
+        },
+        {
+          "kind": "sign",
+          "line": "The panic was mostly a headline.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "cd-74-minutes-beethoven-ninth-immink-doi-good-story-1979",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://researchgate.net/profile/Kees-Schouhamer-Immink/publication/324571504_How_we_made_the_compact_disc/links/5d42a346a6fdcc370a71552d/How-we-made-the-compact-disc.pdf: Kees Immink, 'How we made the compact disc', Nature Electronics, April 2018 (primary, by an engineer on the project). Establishes Ottens proposing a 115 mm disc, Sony's initial view of 100 mm, the agreed 74 minutes on 120 mm, Ohga insisting the Ninth fit on one disc, the longest known performance at 74 minutes 33 seconds (Furtwängler, mono, Bayreuth Festival, 1951), the channel code not yet decided in December 1979 with EFM adding about 30 per cent playing time, Immink's view that 100 mm would have held 74 minutes, and Doi replying 'Of course you are right, but it was a good story, wasn't it?'.",
+        "https://www.snopes.com/music/media/cdlength.asp: Snopes, last updated 23 May 2007. Rates the claim that the Ninth set the 74 minute limit as 'Undetermined', notes the several competing explanations, and reports Ohga saying a 74 minute disc could hold all of Beethoven's Ninth.",
+        "https://www.classicfm.com/composers/beethoven/cd-duration-length-74-minutes/: Classic FM, 7 May 2024. Says Philips already had access to a pressing plant for 11.5 cm discs and that Immink disputes any Beethoven link."
+      ],
+      "verifiedNote": "Checked 9 Dec 2026. The sources disagree on Sony's first proposal: Immink says 100 mm, Snopes and Heise say 12 cm, Gizmodo says 10 cm. The beats follow Immink as the primary source. Immink also writes that the state of the art at the time pointed to 120 mm for the Ninth, so the beat says only that EFM later made 100 mm enough, with the date caveat. Not claimed: that Karajan set the length (several pages mention it, Snopes says his recording is several minutes shorter), the cassette diagonal theory (Heise only), Morita's wife (Snopes and a FAQ only), the 1980 or 1982 launch dates (pages disagree), and Doi's employer (not stated in the pages read). The 60 minute Philips figure appears in Snopes, Heise and Classic FM but not in Immink, so it is left out. No figure beat: 74 is only the topic's own number, and the 33 seconds needs its context.",
+      "palette": {
+        "bg": "#0E1013",
+        "ink": "#EDEEF2",
+        "accent": "#C9A24B",
+        "muted": "#7E828C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The CD was said to be sized for Beethoven",
+          "text": "The engineer who helped build it doubts that.",
+          "note": "Sony's Norio Ohga reportedly insisted that the composer's Ninth Symphony fit on one disc. Kees Immink, who worked on the CD, questioned the story in Nature Electronics in 2018."
+        },
+        {
+          "kind": "credit",
+          "year": "1951",
+          "name": "Wilhelm Furtwängler",
+          "role": "His mono recording of the Ninth at the Bayreuth Festival ran 74 minutes and 33 seconds, the longest known performance and the usual reason given for 74 minutes."
+        },
+        {
+          "kind": "statement",
+          "lead": "Philips had proposed 115 millimetres",
+          "text": "Sony first thought 100.",
+          "note": "Immink says the agreed terms were 74 minutes of playing time on a 120 millimetre disc."
+        },
+        {
+          "kind": "statement",
+          "lead": "Immink's objection is timing",
+          "text": "The channel code was not yet decided in December 1979.",
+          "note": "He says the later EFM code added about 30 per cent playing time, so 100 millimetres would have held 74 minutes. He also says the state of the art then pointed to 120 millimetres."
+        },
+        {
+          "kind": "credit",
+          "year": "2018",
+          "name": "Toshitada Doi",
+          "role": "Immink reports that when he raised his doubts, Doi replied: Of course you are right, but it was a good story, wasn't it?"
+        },
+        {
+          "kind": "kicker",
+          "text": "Snopes left the Beethoven origin undetermined."
+        },
+        {
+          "kind": "sign",
+          "line": "The best story is not always the spec.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "windows-98-comdex-bsod-capossela-scanner-gates-quip-1998",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://www.theregister.com/2018/04/20/windows_98_comdex_bsod_video/: The Register, 20 April 2018 (a twenty year anniversary piece, which puts the demo on 20 April 1998). Establishes Chris Capossela plugging a scanner into the demo machine to show plug and play, the crash, and Gates's line 'That must be why we're not shipping Windows 98 yet.'",
+        "https://thenextweb.com/insider/2018/04/23/20-years-since-microsofts-embarrassing-moment-besides-vista-obviously/: The Next Web, 23 April 2018. Confirms Capossela, the plug and play demo at Comdex, the same Gates line, laughter from the audience, and that Microsoft sold 25 million units in 1998.",
+        "https://www.windowscentral.com/microsoft/windows/after-windows-98s-live-demo-crash-bill-gates-had-microsoft-build-a-secret-test-lab-to-prevent-future-embarrassment-that-must-be-why-were-not-shipping-yet: Windows Central, 7 November 2025. Confirms the scanner, the Gates line and plug and play USB support.",
+        "https://en.wikipedia.org/wiki/Windows_98: Wikipedia. Names the scanner as a Logitech PageScan USB scanner, repeats the Gates line, and says Windows 98 was released as planned on 25 June 1998."
+      ],
+      "verifiedNote": "Checked 9 Dec 2026. Deliberately not claimed: the exact day and the city (the pages read state neither; April 1998 rests on the two anniversary pieces), the cause (Windows Central relays Raymond Chen saying a store-bought scanner drew more power, which is second-hand and not read at source), audience laughter (The Next Web only), the 'secret lab' (the Windows Central headline says lab, its body describes a staging room), how many seconds the crash took (no page says), and Wikipedia's wording about the Release Candidate, which was garbled in the copy read. The 25 million units figure rests on one source, so it is not a figure beat.",
+      "palette": {
+        "bg": "#08121E",
+        "ink": "#E8F0F8",
+        "accent": "#4C9BE8",
+        "muted": "#6F8296"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Windows 98 was meant to show off plug and play",
+          "text": "It crashed on stage in front of Bill Gates.",
+          "note": "At Comdex in April 1998 a scanner was plugged into the demo machine and the screen went to a Blue Screen of Death."
+        },
+        {
+          "kind": "credit",
+          "year": "1998",
+          "name": "Chris Capossela",
+          "role": "Ran the live demo and plugged in the scanner. Wikipedia names it as a Logitech PageScan USB scanner."
+        },
+        {
+          "kind": "statement",
+          "lead": "Gates had a line ready",
+          "text": "That must be why we're not shipping Windows 98 yet.",
+          "note": "The Register, The Next Web and Windows Central all give the same wording."
+        },
+        {
+          "kind": "statement",
+          "lead": "The joke did not become true",
+          "text": "Windows 98 went on sale on 25 June 1998, as planned.",
+          "note": "The Next Web adds that Microsoft sold 25 million units in 1998."
+        },
+        {
+          "kind": "kicker",
+          "text": "The most famous Windows crash was a live demo of a scanner."
+        },
+        {
+          "kind": "sign",
+          "line": "A demo is a test with an audience.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "lightning-same-place-twice-empire-state-23-to-25-times-a-year-nws",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://www.weather.gov/safety/lightning-myths: National Weather Service. Establishes the myth 'Lightning never strikes the same place twice', the fact that it often strikes the same place repeatedly if tall, pointy and isolated, that height, pointy shape and isolation are the dominant factors, that tall isolated natural objects get struck many times a year, and that the Empire State Building is hit an average of 23 times a year.",
+        "https://www.noaa.gov/stories/5-striking-facts-versus-myths-about-lightning-you-should-know: NOAA, 19 August 2020. Says the Empire State Building is hit about 25 times per year and that lightning can and often does strike the same place repeatedly, especially a tall and isolated object.",
+        "https://www.foxweather.com/learn/lightning-strike-same-place-twice-weather-sayings-lore: Fox Weather, 25 January 2023 (secondary). Says Chicago's Willis Tower can be hit as many as 100 times a year, and credits Roy Sullivan with seven strikes in his lifetime, attributing the record to Guinness World Records."
+      ],
+      "verifiedNote": "Checked 9 Dec 2026. The sources disagree on the Empire State Building (NWS average of 23 a year, NOAA about 25, Fox Weather 25), so the beat gives the range 23 to 25 and names the source of each. No page gives a figure for strikes in a single storm, so none is claimed. Roy Sullivan and the Willis Tower figure rest on Fox Weather alone (a secondary source), so they are attributed in the notes. No figure beat: the Empire State Building number is a range and an average, not one number that deserves 300px.",
+      "palette": {
+        "bg": "#0B0F1A",
+        "ink": "#ECEFF8",
+        "accent": "#F2D14B",
+        "muted": "#7A8196"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Lightning never strikes the same place twice",
+          "text": "The Empire State Building is hit about 23 to 25 times a year.",
+          "note": "The National Weather Service gives an average of 23 a year. NOAA and Fox Weather say about 25."
+        },
+        {
+          "kind": "statement",
+          "lead": "What decides where it lands",
+          "text": "Height, pointy shape and isolation.",
+          "note": "The National Weather Service calls those the dominant factors controlling where a bolt will strike."
+        },
+        {
+          "kind": "statement",
+          "lead": "Tall natural objects get hit as well",
+          "text": "Trees and mountains are struck many times a year.",
+          "note": "Fox Weather says Chicago's Willis Tower can be hit as many as 100 times a year."
+        },
+        {
+          "kind": "statement",
+          "lead": "One man was hit seven times",
+          "text": "Roy Sullivan, the Human Lightning Rod.",
+          "note": "Fox Weather credits Sullivan with seven strikes in his lifetime and attributes the record to Guinness World Records."
+        },
+        {
+          "kind": "kicker",
+          "text": "The saying is wrong, and the Empire State Building proves it."
+        },
+        {
+          "kind": "sign",
+          "line": "Lightning goes where the tall things are.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "cinco-de-mayo-battle-of-puebla-1862-not-independence-day",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://www.britannica.com/story/is-cinco-de-mayo-mexicos-independence-day: Britannica. Establishes that Mexican Independence Day is 16 September, the anniversary of Hidalgo's Grito de Dolores in 1810, that Cinco de Mayo marks the battle of 5 May 1862, that the French lost about 1,000 men, and that they returned with reinforcements and captured Puebla after an extended siege before it was retaken in April 1867.",
+        "https://www.britannica.com/event/Battle-of-Puebla: Britannica. Confirms the date of 5 May 1862, about 1,000 French losses, the retreat to the coast, the siege the following March and Porfirio Díaz retaking the city on 2 April 1867.",
+        "https://www.history.com/topics/mexican-american-history/cinco-de-mayo: History.com, updated 4 May 2026. Gives roughly 6,000 French troops, a disputed Mexican force of 2,000 to as many as 5,000, nearly 500 French dead, Maximilian installed as emperor in 1864 and captured and executed in 1867, with France withdrawing that year.",
+        "https://www.nationalgeographic.com/history/article/100505-cinco-de-mayo-history: National Geographic, updated 4 May 2023. Confirms Independence Day is 16 September and that in 1810 Mexico declared independence from Spain."
+      ],
+      "verifiedNote": "Checked 9 Dec 2026. The sources conflict on French losses (Britannica about 1,000, History.com nearly 500), so the beat names both. The Mexican force is given only by History.com, as a disputed range. Not claimed: whether it is a federal holiday (Britannica says it is on the national calendar, History.com says it is not a federal holiday), the 1863 fall of Puebla (only implied by 'the following March'), the 1980s beer marketing (National Geographic only), and whether the Mexicans ultimately lost or won the war (National Geographic says lost, Britannica and History.com show French withdrawal in 1867). The Cinco de Mayo is not independence day correction is the opening beat.",
+      "palette": {
+        "bg": "#10140F",
+        "ink": "#F0EEE4",
+        "accent": "#D45B4A",
+        "muted": "#80866F"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Cinco de Mayo is often called Mexican independence day",
+          "text": "It is not.",
+          "note": "Independence Day is 16 September, marking the Grito de Dolores in 1810, according to Britannica, National Geographic and History.com."
+        },
+        {
+          "kind": "credit",
+          "year": "1862",
+          "name": "Ignacio Zaragoza",
+          "role": "Led the Mexican defenders who beat a French army at Puebla on 5 May. Britannica puts French losses at about 1,000. History.com says nearly 500."
+        },
+        {
+          "kind": "statement",
+          "lead": "Even the size of the force is disputed",
+          "text": "Mexican estimates run from 2,000 to 5,000.",
+          "note": "History.com gives that range and puts the French at roughly 6,000 troops."
+        },
+        {
+          "kind": "statement",
+          "lead": "The victory did not end the war",
+          "text": "The French came back and took Puebla.",
+          "note": "Britannica says they returned with reinforcements and captured it after an extended siege. Mexican forces retook it in April 1867."
+        },
+        {
+          "kind": "statement",
+          "lead": "Napoleon III's plan carried on",
+          "text": "Maximilian was installed as emperor in 1864.",
+          "note": "History.com says he was captured and executed by Juárez's forces in 1867, and that France withdrew that year."
+        },
+        {
+          "kind": "kicker",
+          "text": "It marks one battle, not a country's independence."
+        },
+        {
+          "kind": "sign",
+          "line": "The date is a battle. The war lasted until 1867.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "ford-five-day-week-1926-draft",
+      "niche": "productivity",
+      "verified": false,
+      "reviewNote": "Draft. Sources conflict on the dates: History.com says the five-day, 40-hour week began on 1 May 1926, the Library of Congress says it was announced in September 1926 and in effect in some departments since July, and Teaching American History says announced in 1922 and implemented in 1926. The 1914 base wage is $2.34 for nine hours (History.com, The Henry Ford) or $2.30 plus a $2.70 bonus (Teaching American History). Need a primary source (Ford News or the New York Times 26 September 1926 piece) before verifying. Do not claim that Ford invented the weekend, which no page says.",
+      "sources": [
+        "https://blogs.loc.gov/inside_adams/2024/01/40-hours-5-days/: Library of Congress, 17 January 2024. Says Ford announced a five-day, 40-hour week for its plants in September 1926 and that some New Hampshire textile mills seem to have had it already.",
+        "https://www.history.com/this-day-in-history/may-1/ford-factory-workers-get-40-hour-week: History.com. Gives 1 May 1926, the 1914 move from $2.34 for nine hours to $5 for eight, and Ford's 1926 line about leisure not being lost time.",
+        "https://teachingamericanhistory.org/document/henry-fords-five-day-week/: Teaching American History. Gives the 1922 announcement and the conditional 1914 bonus."
+      ],
+      "verifiedNote": "Not verified. See reviewNote.",
+      "palette": {
+        "bg": "#14110D",
+        "ink": "#F2EDE4",
+        "accent": "#E0A04A",
+        "muted": "#8A8070"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Henry Ford is said to have invented the weekend",
+          "text": "He did not.",
+          "note": "Nobody in the sources claims it. Ford moved his factories to a five-day week in 1926."
+        },
+        {
+          "kind": "statement",
+          "lead": "In 1914 the day got shorter and the pay went up",
+          "text": "Nine hours became eight.",
+          "note": "History.com says the base rate moved from $2.34 for nine hours to $5 for eight."
+        },
+        {
+          "kind": "kicker",
+          "text": "The dates are still being checked."
+        },
+        {
+          "kind": "sign",
+          "line": "Draft only.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
