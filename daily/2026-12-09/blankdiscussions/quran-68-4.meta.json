@@ -37,5 +37,20 @@
     "visual_check": "Arabic, Chinese, Korean and Japanese slides viewed after render 2026-12-09: no tofu or missing glyphs."
   },
   "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-09/quran-68-4-slide-NN.png --props=daily/2026-12-09/blankdiscussions/quran-68-4.slide-NN.json",
-  "status": "rendered_and_hosted"
+  "status": "published",
+  "published": {
+    "mediaId": "18165524371499346",
+    "permalink": "https://www.instagram.com/p/DguIbX2If9a/",
+    "publishedAt": "2026-12-09T08:18:07Z",
+    "hostingUrls": [
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-09/blankdiscussions/renders/quran-68-4-slide-01.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-09/blankdiscussions/renders/quran-68-4-slide-02.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-09/blankdiscussions/renders/quran-68-4-slide-03.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-09/blankdiscussions/renders/quran-68-4-slide-04.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-09/blankdiscussions/renders/quran-68-4-slide-05.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-09/blankdiscussions/renders/quran-68-4-slide-06.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-09/blankdiscussions/renders/quran-68-4-slide-07.png"
+    ],
+    "publishedVia": "Composio (instagram_willed-pried)"
+  }
 }
