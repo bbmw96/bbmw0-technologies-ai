@@ -24103,6 +24103,323 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "rosetta-stone-found-1799-champollion-1822-young-1819",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://www.britannica.com/print/article/509988: Britannica. Established two languages in three scripts (hieroglyphic, demotic, Greek), Ptolemy V Epiphanes, that Young deciphered the cartouche as Ptolemy's name, and that Champollion was the first to realise some signs were alphabetic, some syllabic and some determinative. Gives the discovery as August 1799 by 'Bouchard or Boussard'.",
+        "https://www.nationalgeographic.com/history/article/how-the-rosetta-stone-unlocked-the-secrets-of-ancient-civilizations: National Geographic, 16 July 2021. Established discovery on 19 July 1799 by Pierre-Francois Bouchard's men repairing a fort at Rosetta, that Champollion was fluent in Coptic while Young had no experience with the Egyptian language, and that other scholars across Europe contributed.",
+        "https://www.livescience.com/archaeology/science-history-rosetta-stone-is-deciphered-opening-a-window-into-ancient-egyptian-civilization-sept-27-1822: Live Science. Established the 196 BCE decree, Young's 1819 Encyclopaedia Britannica entry (218 demotic words linked to around 200 hieroglyphs, with only names and foreign words thought phonetic), and Champollion's announcement on 27 September 1822 at the Academie des Inscriptions et Belles-Lettres in Paris."
+      ],
+      "verifiedNote": "Checked 10 Dec 2026. Sources disagree on the discovery month (Britannica August, National Geographic 19 July), so the beat says 1799 only. The 23 years is my arithmetic from 1799 to 1822. Not claimed: the date or spelling of Champollion's exclamation, the story that he fainted (Live Science calls it likely a myth), the Lettre a M. Dacier (in none of the sources), the Philae obelisk or Cleopatra cartouche (in none of the sources), when the stone reached London (1801 per Live Science, 1802 per National Geographic), and whether the Egyptian script was an alphabet or a mixed system (Live Science and Britannica differ, so the beat uses Britannica's wording).",
+      "palette": {
+        "bg": "#14110D",
+        "ink": "#F1EBDD",
+        "accent": "#C9A24B",
+        "muted": "#8A8068"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The Rosetta Stone is said to have unlocked hieroglyphs",
+          "text": "It took 23 years and two rivals.",
+          "note": "Found in 1799. Champollion announced his breakthrough in Paris on 27 September 1822, according to Live Science."
+        },
+        {
+          "kind": "credit",
+          "year": "1799",
+          "name": "Pierre-François Bouchard",
+          "role": "French officer whose men were repairing a fort at Rosetta when the stone turned up, according to National Geographic and Live Science."
+        },
+        {
+          "kind": "statement",
+          "lead": "One slab, three scripts",
+          "text": "Two languages, three ways of writing.",
+          "note": "Hieroglyphic, demotic and Greek, from a decree for Ptolemy V, says Britannica. Live Science dates the decree to 196 BCE."
+        },
+        {
+          "kind": "credit",
+          "year": "1819",
+          "name": "Thomas Young",
+          "role": "Read the name of Ptolemy in the cartouches. Live Science says he thought only names and foreign words were phonetic."
+        },
+        {
+          "kind": "figure",
+          "value": "23",
+          "unit": "years",
+          "context": "From the stone's discovery in 1799 to Champollion's announcement in 1822."
+        },
+        {
+          "kind": "statement",
+          "lead": "Champollion had something Young lacked",
+          "text": "He was fluent in Coptic.",
+          "note": "National Geographic says Young had no experience with the Egyptian language. Britannica says Champollion first saw that signs could be alphabetic, syllabic or determinative."
+        },
+        {
+          "kind": "kicker",
+          "text": "The stone gave the clue. A rival and a living language did the rest."
+        },
+        {
+          "kind": "sign",
+          "line": "Found in 1799. Cracked in 1822.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "roman-concrete-hot-mixing-lime-clasts-science-advances-2023",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106: MIT News, 6 January 2023. Established the Science Advances study by Admir Masic and Linda Seymour with others, that white lime clasts were long dismissed as sloppy mixing, that volcanic ash from Pozzuoli was assumed to be the key ingredient, that the team concluded hot mixing was the key, that cracks travel through the clasts and refill as calcium carbonate, the sample from Privernum, and the lab test where hot-mixed samples healed in two weeks while a copy without quicklime never healed.",
+        "https://ui.adsabs.harvard.edu/abs/2023SciA....9D1602S: Abstract of 'Hot mixing: Mechanistic insights into the durability of ancient Roman concrete'. Established the cautious wording: the authors say the clasts 'might serve' as sources of reactive calcium and that the work provides evidence that the Romans used hot mixing.",
+        "https://www.eurekalert.org/news-releases/975532: EurekAlert press release. Confirms the publication date of 6 January 2023, the DOI 10.1126/sciadv.add1602, and the deliberately cracked samples with water run through them.",
+        "https://sustainability.mit.edu/article/riddle-solved-why-was-roman-concrete-so-durable: MIT Sustainability. Confirms the other team members and the framing of the finding."
+      ],
+      "verifiedNote": "Checked 10 Dec 2026. The press release says hot mixing 'was actually the key' while the paper's abstract says only that it provides evidence, so the last statement beat keeps the authors' hedge. Not claimed: any age for the Privernum sample (none of the pages gives one), a city wall (not supported), Vitruvius or Pliny (named in none of the pages), the 'self-healing for two thousand years' idea as proven, and the cement emissions and 3D printing hopes (stated only as hopes by Masic). The two weeks applies to lab samples, not ancient concrete.",
+      "palette": {
+        "bg": "#12130F",
+        "ink": "#EEEBE2",
+        "accent": "#D9D2BE",
+        "muted": "#7D7F6E"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "White lumps in Roman concrete were long blamed on sloppy mixing",
+          "text": "They may be a repair kit.",
+          "note": "MIT News says the lime clasts were previously disregarded as evidence of sloppy mixing or poor raw materials."
+        },
+        {
+          "kind": "credit",
+          "year": "2023",
+          "name": "Admir Masic",
+          "role": "MIT professor whose team, with Linda Seymour and others, published the study in Science Advances on 6 January 2023."
+        },
+        {
+          "kind": "statement",
+          "lead": "The old explanation was volcanic ash",
+          "text": "The new one is heat.",
+          "note": "Ash from Pozzuoli was assumed to be the key ingredient. The team concluded that hot mixing with quicklime was the key, says MIT News."
+        },
+        {
+          "kind": "statement",
+          "lead": "Here is how a lump heals a crack",
+          "text": "Cracks run through the lime and it refills them.",
+          "note": "Cracks travel through the clasts, which react with water and recrystallise as calcium carbonate, according to MIT News."
+        },
+        {
+          "kind": "figure",
+          "value": "2",
+          "unit": "weeks",
+          "context": "In the lab, cracked hot-mixed samples healed completely and water stopped flowing. A copy made without quicklime never healed."
+        },
+        {
+          "kind": "statement",
+          "lead": "The authors are more careful than the headlines",
+          "text": "The abstract says the clasts might serve as a source of reactive calcium.",
+          "note": "It says the work provides evidence that the Romans used hot mixing. The two week test used lab-made samples."
+        },
+        {
+          "kind": "kicker",
+          "text": "A flaw may have been the feature."
+        },
+        {
+          "kind": "sign",
+          "line": "The lumps were the repair kit.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "makers-schedule-graham-july-2009-meeting-changes-mode",
+      "niche": "productivity",
+      "verified": true,
+      "sources": [
+        "https://www.paulgraham.com/makersschedule.html: Paul Graham, 'Maker's Schedule, Manager's Schedule', dated July 2009 (no day shown). Established the manager's day cut into one hour intervals, that a meeting 'changes the mode in which you work', that a single meeting can blow a whole afternoon by breaking it into two pieces too small for hard work, that a known broken afternoon makes him slightly less likely to start something ambitious in the morning, that Y Combinator runs on the maker's schedule, and that his only ask of managers is that they understand the cost."
+      ],
+      "verifiedNote": "Checked 10 Dec 2026 against a single primary source, which is the essay itself. All quoted wording is verbatim from the page. Not claimed: any Tuesday evening office hours detail (not on the page), that he co-founded Y Combinator (not stated on the page), an exact publication day, and any research evidence that meetings cost this much. The essay is an argument from experience, not a study.",
+      "palette": {
+        "bg": "#0F1214",
+        "ink": "#EDEFEA",
+        "accent": "#E0A030",
+        "muted": "#7A8486"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "A meeting costs a programmer more than the hour on the calendar",
+          "text": "It changes the mode you work in.",
+          "note": "Paul Graham, July 2009: a meeting does not merely switch you from one task to another, it changes the mode in which you work."
+        },
+        {
+          "kind": "statement",
+          "lead": "The manager's day",
+          "text": "Cut into one hour blocks.",
+          "note": "Graham says that by default you change what you are doing every hour, so a meeting slots in easily."
+        },
+        {
+          "kind": "statement",
+          "lead": "The maker's day",
+          "text": "One meeting can blow a whole afternoon.",
+          "note": "In his words, by breaking it into two pieces each too small to do anything hard in."
+        },
+        {
+          "kind": "statement",
+          "lead": "Even a meeting that has not happened yet costs something",
+          "text": "A broken afternoon shrinks your morning.",
+          "note": "Graham says that if he knows the afternoon will be broken up, he is slightly less likely to start something ambitious in the morning."
+        },
+        {
+          "kind": "statement",
+          "lead": "His own company took a side",
+          "text": "Y Combinator runs on the maker's schedule.",
+          "note": "He says he sets aside time to meet founders, and that those slots are at the end of his working day."
+        },
+        {
+          "kind": "kicker",
+          "text": "His only ask: understand the cost."
+        },
+        {
+          "kind": "sign",
+          "line": "Protect the long block.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "tcp-ip-flag-day-1-january-1983-ncp-switched-off",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://www.theregister.com/2013/01/03/operational_internet_anniversary: The Register, 3 January 2013. Established the 1 January 1983 deadline, about 400 hosts still on NCP, and Vint Cerf's quotes that 'the operational Internet was born' that day and that there were no grand celebrations and he cannot find a photograph.",
+        "https://www.internetnews.com/news/30-years-of-tcp-ip-dominance-began-with-a-deadline/: InternetNews, 3 January 2013. Established that on 1 January 1983 ARPANET shut off connectivity to all hosts still running NCP, and that there were only some 400 hosts.",
+        "https://livinginternet.com/i/ii_tcpip.htm: Living Internet. Quotes Jon Postel's 14 October 1981 digest, 'The deadline is: 1 January 1983', and says NCP was turned off for a full day in mid 1982, then for two days later that autumn.",
+        "https://elists.isoc.org/pipermail/internet-history/2013-January/002647.html: Bob Braden, internet-history list, 2 January 2013. Establishes that at UCLA the cutover was pretty much a non-event because his prototype had run TCP/IP for years, and that he believes the switchover was enforced by DCA disabling the NCP link.",
+        "https://www.internetsociety.org/blog/2016/09/final-report-on-tcpip-migration-in-1983/: Internet Society blog, 15 September 2016. Establishes the US DoD declaration of TCP/IP as its standard in March 1982 with a transition plan to 1 January 1983."
+      ],
+      "verifiedNote": "Checked 10 Dec 2026. Not claimed: who ordered the cutover (Braden hedges on DCA, Living Internet credits Cerf and Postel, others name nobody), exact dates of the 1982 test blackouts (only Living Internet mentions them, with no dates), the claim that a few sites stayed down for three months (Living Internet, unclear which shutdown it refers to), a report title or author, and the date the military adopted TCP/IP (the sources give 1980, 1982 and 1984). The 'birth of the internet' framing is Cerf's and The Register's, and the beat attributes it to them.",
+      "palette": {
+        "bg": "#0E1116",
+        "ink": "#E8EDF2",
+        "accent": "#4FA3E0",
+        "muted": "#76818E"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Vint Cerf says the operational Internet was born on 1 January 1983",
+          "text": "The day was a switch being turned off.",
+          "note": "InternetNews says ARPANET shut off connectivity to every host still running the old NCP protocol."
+        },
+        {
+          "kind": "figure",
+          "value": "400",
+          "unit": "hosts",
+          "context": "The Register and InternetNews both put ARPANET at around 400 hosts when the old protocol went."
+        },
+        {
+          "kind": "credit",
+          "year": "1981",
+          "name": "Jon Postel",
+          "role": "Circulated the deadline in a digest dated 14 October 1981, quoted by Living Internet: 'The deadline is: 1 January 1983.'"
+        },
+        {
+          "kind": "statement",
+          "lead": "It was rehearsed",
+          "text": "NCP went dark for a day, then for two more.",
+          "note": "Living Internet says a full day in mid 1982, and two days later that autumn. It gives no exact dates."
+        },
+        {
+          "kind": "statement",
+          "lead": "At UCLA it was close to a non-event",
+          "text": "His prototype had run TCP/IP for years.",
+          "note": "Bob Braden wrote in 2013 that the switchover was pretty much a non-event there."
+        },
+        {
+          "kind": "statement",
+          "lead": "No one threw a party",
+          "text": "Cerf cannot find a photograph of the day.",
+          "note": "The Register quotes him saying there were no grand celebrations."
+        },
+        {
+          "kind": "kicker",
+          "text": "A deadline built the internet. A shrug marked the day."
+        },
+        {
+          "kind": "sign",
+          "line": "The internet began with a shutdown.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "colossal-cave-adventure-crowther-bedquilt-1975-woods-1977",
+      "niche": "gaming",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Colossal_Cave_Adventure: Wikipedia. Established that Crowther wrote it in 1975 and 1976, that it matches the Bedquilt section of Mammoth Cave using a 1975 map, the original size (about 700 lines of code, 66 rooms, 193 vocabulary words, five treasures), Woods's 1977 expansion with a dragon, a pirate and ten more treasures, that Woods emailed 'crowther' at every domain on the ARPANET, the XYZZY teleport and Crowther's remark on magic words, and Graham Nelson's line about five years of games being another Advent.",
+        "https://en.wikipedia.org/wiki/Will_Crowther: Wikipedia. Established Crowther's work at BBN and his quote 'I was missing my kids', and the game as a diversion for his daughters Sandy and Laura.",
+        "https://www.acmi.net.au/works/125369--colossal-cave-adventure: ACMI. Confirms Crowther as a BBN programmer working on ARPANET and the game as closely based on sections of Mammoth Cave.",
+        "https://jerz.setonhill.edu/if/canon/Adventure.htm: Jerz, Interactive Fiction canon. Established that sources date the original from 1968 to 1977 and that Crowther himself put it at 1975, give or take a year.",
+        "https://tidbits.com/1994/06/06/colossal-cave-revisited/: TidBITS, 1994, by a caver. Says the cave in the game is Bedquilt Cave, not Colossal."
+      ],
+      "verifiedNote": "Checked 10 Dec 2026. Mostly rests on Wikipedia and secondary sources, so the beats attribute claims. Not claimed: the six character filename limit on the PDP-10 (in none of the sources), where Woods first found the game (Wikipedia says the Stanford Medical School PDP-10, ACMI says the BBN system), when Woods first made contact (Wikipedia implies 1977, Wikipedia's Crowther page says spring 1976), who first added magic to the game (Jerz and Wikipedia differ), and Crowther's employer after 1976 (his page mentions Xerox PARC, which conflicts with other sources). The figure beat uses the original 1975 to 1976 version, not Woods's expanded one.",
+      "palette": {
+        "bg": "#0E1210",
+        "ink": "#E9EEE3",
+        "accent": "#7BC47F",
+        "muted": "#74806F"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The first adventure game was a map of a real cave",
+          "text": "Crowther modelled it on Mammoth Cave.",
+          "note": "Wikipedia says much of the original matches the Bedquilt section, drawn from a 1975 map. A caver writing in 1994 says the cave is Bedquilt, not Colossal."
+        },
+        {
+          "kind": "credit",
+          "year": "1975",
+          "name": "Will Crowther",
+          "role": "Programmer at BBN who worked on ARPANET. Wikipedia dates the original to 1975 and 1976. He told one scholar 1975, give or take a year."
+        },
+        {
+          "kind": "statement",
+          "lead": "Why he wrote it",
+          "text": "He was missing his children.",
+          "note": "His quoted words on Wikipedia: 'I was missing my kids.' It was meant as a diversion his daughters could enjoy."
+        },
+        {
+          "kind": "figure",
+          "value": "66",
+          "unit": "rooms",
+          "context": "The original had 66 rooms, 193 words of vocabulary and five treasures, according to Wikipedia."
+        },
+        {
+          "kind": "credit",
+          "year": "1977",
+          "name": "Don Woods",
+          "role": "Stanford graduate student who expanded it with a dragon, a pirate and ten more treasures. Wikipedia says he emailed 'crowther' at every ARPANET domain to reach him."
+        },
+        {
+          "kind": "statement",
+          "lead": "A magic word with no meaning",
+          "text": "XYZZY teleports you between two rooms.",
+          "note": "Wikipedia quotes Crowther saying magic words should look queer, and yet somehow be pronounceable."
+        },
+        {
+          "kind": "kicker",
+          "text": "For five years, almost every game was another Advent."
+        },
+        {
+          "kind": "sign",
+          "line": "A caver's map became a genre.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
