@@ -1,0 +1,40 @@
+{
+    "slug":  "quran-23-96",
+    "date":  "2026-12-11",
+    "channel":  "ig-blankdiscussions",
+    "platform":  "instagram",
+    "handle":  "@blankdiscussions",
+    "mediaFormat":  "carousel",
+    "caption":  "Repel, by [means of] what is best, [their] evil. We are most knowing of what they describe.\n\nSurah Al-Muminoon (23:96). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+    "tags":  [
+                 "Quran",
+                 "IslamicReminder",
+                 "Ayah",
+                 "Deen",
+                 "IslamicGuidance",
+                 "MuslimReminder",
+                 "QuranicVerses",
+                 "Alhamdulillah"
+             ],
+    "theme":  "chaste-89",
+    "slides":  [
+                   "quran-23-96.slide-01.json",
+                   "quran-23-96.slide-02.json",
+                   "quran-23-96.slide-03.json",
+                   "quran-23-96.slide-04.json",
+                   "quran-23-96.slide-05.json",
+                   "quran-23-96.slide-06.json",
+                   "quran-23-96.slide-07.json"
+               ],
+    "sourcing":  {
+                     "primary_text":  "Qur\u0027an, Surah Al-Muminoon (23), Ayah 96",
+                     "arabic":  "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-11) of GET /v1/ayah/23:96/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ ٱلسَّيِّئَةَ ۚ نَحْنُ أَعْلَمُ بِمَا يَصِفُونَ\"",
+                     "english":  "Saheeh International (en.sahih). Verbatim: \"Repel, by [means of] what is best, [their] evil. We are most knowing of what they describe.\"",
+                     "chinese":  "Ma Jian (zh.jian). Raw: \"你应当以德报怨，我知道他们所描叙的。\". Used verbatim.",
+                     "korean":  "ko.korean; source metadata lists translator as \u0027Unknown\u0027, credited on-slide as not specified. Raw: \"선행으로 악을 쫓으라 하나 님은 그들이 말하는 것을 알고 있노라\". Spacing-only fix: \u0027하나 님\u0027 -\u003e \u0027하나님\u0027. Whitespace-stripped text verified identical to raw. No wording changed.",
+                     "japanese":  "ja.japanese; source metadata lists translator as \u0027Unknown\u0027, cited as such. Verbatim: \"善行によって，悪を撃退せよ。われはかれらの言うことを熟知している。\"",
+                     "verification_note":  "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 whole-word hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:23:96 NEW. Fixes applied: ko.korean: \"하나 님\" -\u003e \"하나님\"."
+                 },
+    "renderCommand":  "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-11/quran-23-96-slide-NN.png --props=daily/2026-12-11/blankdiscussions/quran-23-96.slide-NN.json",
+    "status":  "rendered_and_hosted"
+}

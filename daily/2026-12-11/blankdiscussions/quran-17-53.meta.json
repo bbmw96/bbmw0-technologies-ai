@@ -1,0 +1,40 @@
+{
+    "slug":  "quran-17-53",
+    "date":  "2026-12-11",
+    "channel":  "ig-blankdiscussions",
+    "platform":  "instagram",
+    "handle":  "@blankdiscussions",
+    "mediaFormat":  "carousel",
+    "caption":  "And tell My servants to say that which is best. Indeed, Satan induces [dissension] among them.\n\nSurah Al-Israa (17:53). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+    "tags":  [
+                 "Quran",
+                 "IslamicReminder",
+                 "Ayah",
+                 "Deen",
+                 "IslamicGuidance",
+                 "MuslimReminder",
+                 "QuranicVerses",
+                 "Alhamdulillah"
+             ],
+    "theme":  "chaste-88",
+    "slides":  [
+                   "quran-17-53.slide-01.json",
+                   "quran-17-53.slide-02.json",
+                   "quran-17-53.slide-03.json",
+                   "quran-17-53.slide-04.json",
+                   "quran-17-53.slide-05.json",
+                   "quran-17-53.slide-06.json",
+                   "quran-17-53.slide-07.json"
+               ],
+    "sourcing":  {
+                     "primary_text":  "Qur\u0027an, Surah Al-Israa (17), Ayah 53",
+                     "arabic":  "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-11) of GET /v1/ayah/17:53/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"وَقُل لِّعِبَادِى يَقُولُوا۟ ٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ ٱلشَّيْطَٰنَ يَنزَغُ بَيْنَهُمْ ۚ إِنَّ ٱلشَّيْطَٰنَ كَانَ لِلْإِنسَٰنِ عَدُوًّۭا مُّبِينًۭا\"",
+                     "english":  "Saheeh International (en.sahih). Verbatim: \"And tell My servants to say that which is best. Indeed, Satan induces [dissension] among them. Indeed Satan is ever, to mankind, a clear enemy.\"",
+                     "chinese":  "Ma Jian (zh.jian). Raw: \"你告诉我的仆人们说：叫他们说这句最优美的话--恶魔必定要离间他们，恶魔确是人类的明敌--\". Used verbatim.",
+                     "korean":  "ko.korean; source metadata lists translator as \u0027Unknown\u0027, credited on-slide as not specified. Raw: \"나의 종들에게 일러가로되 가장 좋은 말을 하도록 하라 사탄은 그들 사이에 불화를 조성하니 실로 사탄은 인간의 적이라\". Used verbatim.",
+                     "japanese":  "ja.japanese; source metadata lists translator as \u0027Unknown\u0027, cited as such. Verbatim: \"われのしもべに告げなさい。「かれら（ムスリム）は何事でも最も丁重に物を言いなさい。」悪魔は，かれら（不信者）との間に（紛争の）種を蒔く。本当に悪魔は人間の公然の敵である。\"",
+                     "verification_note":  "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 whole-word hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:17:53 NEW. Fixes applied: ."
+                 },
+    "renderCommand":  "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-11/quran-17-53-slide-NN.png --props=daily/2026-12-11/blankdiscussions/quran-17-53.slide-NN.json",
+    "status":  "rendered_and_hosted"
+}
