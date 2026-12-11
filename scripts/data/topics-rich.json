@@ -24420,6 +24420,350 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "cavendish-1798-density-of-earth-never-computed-g",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cavendish_experiment: Wikipedia. Established that Michell devised the apparatus before 1783 and died in 1793 without completing the work, that it passed to Cavendish, the paper dated 21 June 1798 in Philosophical Transactions titled 'Experiments to Determine the Density of the Earth', the result of 5.448 times the density of water (modern value 5.514), the 158 kg (348 lb) large lead balls, the closed shed with telescopes through holes in the walls, the twisting force of 1.74e-7 newtons, and that G does not appear explicitly in Cavendish's work and was not standard until long after his time, with one of the first references to G in 1873.",
+        "https://aps.org/apsnews/2008/06/1798-cavendish-weighs-world: APS News, June 2008. Confirmed the June 1798 date, that Michell died before carrying out the experiment, the closed room and the tiny air current problem, and that the experiment is viewed today as a way to measure G rather than the density of the Earth."
+      ],
+      "verifiedNote": "Checked 11 Dec 2026. Not claimed: that Cavendish was the first to measure G (Wikipedia's lead says it yielded accurate values for G but its body says he did not determine G, so the beats avoid both), how the apparatus reached Cavendish (Wikipedia names Wollaston as an intermediary, APS says Michell gave it), the large ball weight in pounds (348 or 350 depending on source, so kilograms from Wikipedia only), and the density figure of 5.48 given by APS, which matches an arithmetic error Wikipedia says Baily found in 1821. The figure beat uses the 158 kg ball weight from Wikipedia.",
+      "palette": {
+        "bg": "#12130F",
+        "ink": "#EEEBE2",
+        "accent": "#D9D2BE",
+        "muted": "#7D7F6E"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The famous gravity experiment",
+          "text": "Cavendish never measured G.",
+          "note": "His 1798 paper is titled 'Experiments to Determine the Density of the Earth'. Wikipedia says the gravitational constant does not appear explicitly in his work."
+        },
+        {
+          "kind": "credit",
+          "year": "1783",
+          "name": "John Michell",
+          "role": "Geologist who devised the apparatus before 1783. Wikipedia says he died in 1793 without completing the work."
+        },
+        {
+          "kind": "statement",
+          "lead": "What he reported",
+          "text": "The Earth is 5.448 times denser than water.",
+          "note": "Wikipedia gives the modern accepted value as 5.514. The paper is dated 21 June 1798 and appeared in Philosophical Transactions."
+        },
+        {
+          "kind": "figure",
+          "value": "158",
+          "unit": "kg",
+          "context": "Each large lead ball weighed about 158 kg, according to Wikipedia. The small ones weighed 0.73 kg."
+        },
+        {
+          "kind": "statement",
+          "lead": "Where it was done",
+          "text": "Inside a closed shed.",
+          "note": "Wikipedia says Cavendish watched through telescopes in holes in the walls. APS says the tiniest air current could ruin the experiment."
+        },
+        {
+          "kind": "statement",
+          "lead": "When G arrived",
+          "text": "Not until 1873.",
+          "note": "Wikipedia says the constant did not become standard until long after Cavendish, with one of the first references to G in 1873."
+        },
+        {
+          "kind": "kicker",
+          "text": "He weighed the world without ever naming G."
+        },
+        {
+          "kind": "sign",
+          "line": "The gravity experiment that never measured gravity's constant.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "iron-maiden-siebenkees-1793-nuremberg-1515-claim",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Iron_maiden: Wikipedia. Established that there is no evidence of iron maidens before the 19th century, that Siebenkees (1759 to 1796) gave an account saying one was first used on 14 August 1515 to execute a coin forger, that some historians think he made up a history for an imaginary device, Wolfgang Schild's view that they were pieced together from museum artefacts for commercial exhibition, the Schandmantel of wood and metal without spikes, Klaus Graf calling the Iron Maiden a fiction of the 19th century, the original lost in the 1945 bombing of Nuremberg, and the copy sold in 1890 via J. Ichenhauser of London to the Earl of Shrewsbury, shown at the 1893 World's Columbian Exposition, and now at the Medieval Crime Museum in Rothenburg ob der Tauber.",
+        "https://www.history.co.uk/articles/the-iron-maiden-medieval-torture-device-or-modern-myth: Sky HISTORY. Confirmed the account was published in 1793, almost 300 years after the event, that it is impossible to tell whether Siebenkees invented it or believed it, and that the iron maiden almost certainly was not a medieval torture device."
+      ],
+      "verifiedNote": "Checked 11 Dec 2026. The Live Science page could not be fetched, so it is not cited. Not claimed: that Siebenkees invented the story (Wikipedia says some historians think so, Sky HISTORY says it cannot be known), when the Nuremberg piece was built or what it was made of (neither source says), any 1500s use of the name, the Mary Queen of Scots or Spanish Inquisition links (neither source mentions them), and the Wikipedia lead's wording that nothing predates the 19th century, because Wikipedia itself cites the 1793 account. The 278 year gap is 1793 minus 1515.",
+      "palette": {
+        "bg": "#14110D",
+        "ink": "#F1EBDD",
+        "accent": "#C9A24B",
+        "muted": "#8A8068"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The medieval torture device",
+          "text": "There is no evidence it existed before the 19th century.",
+          "note": "Wikipedia says so directly. Sky HISTORY says it almost certainly was not a medieval device."
+        },
+        {
+          "kind": "credit",
+          "year": "1793",
+          "name": "Siebenkees",
+          "role": "Wrote the 1793 account (he lived 1759 to 1796) of an iron maiden used on 14 August 1515 to execute a coin forger in Nuremberg."
+        },
+        {
+          "kind": "figure",
+          "value": "278",
+          "unit": "years",
+          "context": "The account was published in 1793 about an execution dated to 1515. Sky HISTORY says almost 300 years after the event."
+        },
+        {
+          "kind": "statement",
+          "lead": "Did he make it up?",
+          "text": "Nobody can be sure.",
+          "note": "Wikipedia says some historians think he invented the history. Sky HISTORY says it is impossible to tell whether he did or believed it."
+        },
+        {
+          "kind": "statement",
+          "lead": "How museums got one",
+          "text": "They assembled it.",
+          "note": "Wikipedia says Wolfgang Schild argued the devices were pieced together from museum artefacts to make spectacular objects for commercial exhibition."
+        },
+        {
+          "kind": "credit",
+          "year": "1890",
+          "name": "The Nuremberg copy",
+          "role": "Wikipedia says a copy was sold through a London dealer to the Earl of Shrewsbury, shown at the 1893 World's Columbian Exposition and toured America."
+        },
+        {
+          "kind": "statement",
+          "lead": "The original",
+          "text": "Lost in 1945.",
+          "note": "Wikipedia says the Nuremberg original was lost in the Allied bombing. A copy is now at the Medieval Crime Museum in Rothenburg ob der Tauber."
+        },
+        {
+          "kind": "kicker",
+          "text": "The legend travelled further than any evidence did."
+        },
+        {
+          "kind": "sign",
+          "line": "The iron maiden is a Victorian showpiece, not a medieval one.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "yale-harvard-written-goals-3-percent-no-study-found",
+      "niche": "productivity",
+      "verified": true,
+      "sources": [
+        "https://www.fastcompany.com/3002763/why-setting-goals-could-wreck-your-life: Fast Company, Oliver Burkeman, 2012. Established the popular version (1953 Yale graduates, 3 percent with written goals, wealthier than the other 97 percent combined), that the study never took place, the Yale archivist Beverly Waters saying a systematic check found nothing, and that the claim's promoters pointed at each other.",
+        "https://ask.library.harvard.edu/faq/82314: Harvard Library FAQ. Established that Harvard has never been able to find such a study, calls it an urban legend, that Yale's librarians have not found a trace either, and that Mark McCormack's book does not reference it.",
+        "https://www.dominican.edu/sites/default/files/2020-02/gailmatthews-harvard-goals-researchsummary.pdf: Gail Matthews, Dominican University research summary. Established the real study: 267 recruited, 149 completed, ages 23 to 72, five groups over four weeks, self rated goal achievement rather than income, and that it was done at Dominican University not Harvard or Yale.",
+        "https://www.psychologytoday.com/us/blog/the-science-of-success/201106/the-3-biggest-myths-about-motivation-that-wont-go-away: Psychology Today, Heidi Grant Halvorson, 2011. Confirmed the 3 percent claim, and said there is no hard evidence that writing goals down does anything in itself."
+      ],
+      "verifiedNote": "Checked 11 Dec 2026. Not claimed: which school the legend names (sources say Yale 1953 or Harvard, and the year 1979 appears in some tellings but in none of the pages read), whether the 3 percent were ten times richer or wealthier than the rest combined (versions differ), the 1996 date for Fast Company's debunking (only Psychology Today gives it and the original article was not read), the year of the Matthews study (not in the summary), and whether writing goals works (Matthews found an effect on self rated achievement, Halvorson says no hard evidence). The figure beat uses the 149 who completed, not the 267 recruited.",
+      "palette": {
+        "bg": "#0F1214",
+        "ink": "#EDEFEA",
+        "accent": "#E0A030",
+        "muted": "#7A8486"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The famous statistic",
+          "text": "3 percent of graduates wrote down their goals.",
+          "note": "Burkeman's version: 1953, Yale, and those few ended up wealthier than the other 97 percent combined."
+        },
+        {
+          "kind": "statement",
+          "lead": "The problem",
+          "text": "No such study has been found.",
+          "note": "Harvard's library says it has never found one and calls it an urban legend. Yale's archivist says a systematic check turned up nothing."
+        },
+        {
+          "kind": "statement",
+          "lead": "Where it came from",
+          "text": "The speakers pointed at each other.",
+          "note": "Burkeman says a Fast Company journalist tried to trace it and the people repeating the claim pointed at one another."
+        },
+        {
+          "kind": "statement",
+          "lead": "The real study",
+          "text": "It was done at Dominican University.",
+          "note": "Gail Matthews ran it. It was not Harvard or Yale, and it measured self rated goal achievement over four weeks."
+        },
+        {
+          "kind": "figure",
+          "value": "149",
+          "unit": "people",
+          "context": "Of 267 recruited, 149 finished. Ages ran from 23 to 72, split across five groups."
+        },
+        {
+          "kind": "statement",
+          "lead": "What she found",
+          "text": "Written goals scored higher.",
+          "note": "Groups who wrote goals beat the group who only thought about them. It measured self rating, not income."
+        },
+        {
+          "kind": "statement",
+          "lead": "What it does not show",
+          "text": "Writing alone may not be the cause.",
+          "note": "Halvorson says there is no hard evidence that writing in itself does anything."
+        },
+        {
+          "kind": "kicker",
+          "text": "The real study is smaller, and it never mentioned millions."
+        },
+        {
+          "kind": "sign",
+          "line": "Write your goals if it helps. Just do not quote Yale.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "rollercoaster-tycoon-99-percent-assembly-sawyer-1999",
+      "niche": "gaming",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/RollerCoaster_Tycoon_(video_game): Wikipedia. Established that Sawyer wrote 99 percent of the code in x86 assembly (attributed to an old Sawyer FAQ) with the rest in C, graphics by Simon Foster, North American release on 22 March 1999 by Hasbro Interactive under the MicroProse label, development over two years in a small village near Dunblane, Transport Tycoon in 1994, best selling PC game of 1999 per PC Data, and more than four million copies by July 2002.",
+        "https://en.wikipedia.org/wiki/Chris_Sawyer: Wikipedia. Established that he developed the game in x86 assembly by himself with only freelance graphic designer Simon Foster and music by Allister Brimble, and that Chris Sawyer's Locomotion (2004) was built on the RollerCoaster Tycoon engine.",
+        "https://www.pcgamesn.com/rollercoaster-tycoon/code-chris-sawyer: PCGamesN, Matt Hrodey. Confirmed it was written almost entirely in assembly like Transport Tycoon, that Sawyer used two PCs, one fast for coding and one slow for testing, and that Hasbro arranged professional playtesters."
+      ],
+      "verifiedNote": "Checked 11 Dec 2026. Not claimed: that Sawyer made it entirely alone (Wikipedia's Sawyer page says by himself, but art, music and bug testing came from others), the Sawyer royalties figure (it covers several games, not this one), the Pentium 90 and 16 MB requirements (PCGamesN says 'later', so they may not be the 1999 release specs), and anything about OpenRCT2 (not in the sources read). The 99 percent split is attributed to an old Sawyer FAQ via Wikipedia, so the beat says so.",
+      "palette": {
+        "bg": "#0E1210",
+        "ink": "#E9EEE3",
+        "accent": "#7BC47F",
+        "muted": "#74806F"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "A 1999 hit",
+          "text": "It was written in assembly language.",
+          "note": "Wikipedia says Sawyer wrote 99 percent of the code in x86 assembly, with the rest in C. PCGamesN says almost entirely assembly."
+        },
+        {
+          "kind": "credit",
+          "year": "1994",
+          "name": "Transport Tycoon",
+          "role": "Sawyer's earlier management game, released that year. PCGamesN says it was also written in assembly."
+        },
+        {
+          "kind": "figure",
+          "value": "99",
+          "unit": "percent",
+          "context": "Share of the code in x86 assembly, a split Wikipedia attributes to an old Sawyer FAQ."
+        },
+        {
+          "kind": "statement",
+          "lead": "Not quite alone",
+          "text": "Others made the art and music.",
+          "note": "Wikipedia names Simon Foster for graphics and Allister Brimble for music. Hasbro arranged the professional bug testers."
+        },
+        {
+          "kind": "statement",
+          "lead": "How long",
+          "text": "About two years.",
+          "note": "Wikipedia says it was developed in a small village near Dunblane over two years, then released in North America on 22 March 1999."
+        },
+        {
+          "kind": "statement",
+          "lead": "How it sold",
+          "text": "Over four million by July 2002.",
+          "note": "Wikipedia cites Computer Gaming World for that total, and PC Data for it being the best selling PC game of 1999."
+        },
+        {
+          "kind": "credit",
+          "year": "2004",
+          "name": "Locomotion",
+          "role": "Wikipedia says Sawyer's later game was built on the engine from RollerCoaster Tycoon."
+        },
+        {
+          "kind": "kicker",
+          "text": "A theme park game, written close to the hardware."
+        },
+        {
+          "kind": "sign",
+          "line": "The biggest theme park game was written close to the metal.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "steam-2003-began-as-counter-strike-patcher-half-life-2-2004",
+      "niche": "gaming",
+      "verified": true,
+      "sources": [
+        "https://www.techspot.com/article/2742-steam-20-years/: TechSpot, 2023. Established that Steam began as a client to patch games like Counter-Strike, announced at GDC in March 2002, out of beta on 12 September 2003, the Half-Life 2 release on 16 November 2004 needing an internet connection with single player playable offline after initial authentication, Ragdoll Kung Fu and Darwinia as the first non Valve games in 2005, and the figures of 150 games and 13 million accounts by May 2007.",
+        "https://kotaku.com/steam-is-10-today-remember-when-it-sucked-1297594444: Kotaku, 2013. Established that Steam was for online updates and anti cheat for Counter-Strike, that from 2003 to 2005 it was really only relevant to Valve's games, that it fell over at the Half-Life 2 launch and made the BBC, and that forum posts predicted it would ruin PC gaming.",
+        "https://www.pcgamer.com/the-week-that-changed-pc-gaming-forever: PC Gamer, 2023. Confirmed the September 2003 launch and its original purpose of keeping Counter-Strike 1.6 patched and stopping cheaters.",
+        "https://www.pcgamer.com/gaming-industry/gabe-newell-says-no-one-in-the-industry-thought-steam-would-work-as-a-distribution-platform-im-not-talking-about-1-or-2-people-i-mean-like-99-percent: PC Gamer, 2024. Headline quote from Gabe Newell about the industry doubting digital distribution. Only the start of the article was read verbatim, so only the headline is relied on."
+      ],
+      "verifiedNote": "Checked 11 Dec 2026. Not claimed: any Steam beta date (sources give only the March 2002 announcement), what Ragdoll Kung Fu or Darwinia are (no source describes them), only TechSpot names the first third party games so the beat attributes it, any sales or user count beyond 2007 (TechSpot mixes accounts, active users and monthly users), and the in game advertising origin story (read only in a summary of the PC Gamer piece). The 150 games and 13 million accounts figure is TechSpot's, and accounts are not active players.",
+      "palette": {
+        "bg": "#0E1210",
+        "ink": "#E9EEE3",
+        "accent": "#7BC47F",
+        "muted": "#74806F"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "What Steam was for",
+          "text": "Patching Counter-Strike.",
+          "note": "TechSpot says it began as a client to patch games like Counter-Strike. Kotaku adds that it was meant to keep one step ahead of cheaters."
+        },
+        {
+          "kind": "credit",
+          "year": "2003",
+          "name": "Out of beta",
+          "role": "TechSpot says Valve moved Steam out of beta on 12 September 2003, after announcing it at GDC in March 2002."
+        },
+        {
+          "kind": "statement",
+          "lead": "The slow years",
+          "text": "Only Valve games used it.",
+          "note": "Kotaku says that from 2003 to 2005 Steam was really only relevant to Valve's own games."
+        },
+        {
+          "kind": "credit",
+          "year": "2004",
+          "name": "Half-Life 2",
+          "role": "Released on 16 November. TechSpot says buyers needed an internet connection, though single player worked offline after the first authentication."
+        },
+        {
+          "kind": "statement",
+          "lead": "The launch",
+          "text": "It fell over and made the BBC.",
+          "note": "Kotaku says forum posts predicted Steam would ruin PC gaming, and that players struggled for days to start the game."
+        },
+        {
+          "kind": "statement",
+          "lead": "The pivot",
+          "text": "Other publishers joined in 2005.",
+          "note": "TechSpot says Ragdoll Kung Fu and Darwinia were the first non Valve games."
+        },
+        {
+          "kind": "figure",
+          "value": "150",
+          "unit": "games",
+          "context": "On sale by May 2007, according to TechSpot, alongside 13 million accounts. TechSpot says over 30,000 games are on Steam today."
+        },
+        {
+          "kind": "kicker",
+          "text": "A patcher for one shooter became the shop for the rest."
+        },
+        {
+          "kind": "sign",
+          "line": "Steam started as an update button.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
