@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (rosetta-stone-found-1799-champollion-1822-young-1819)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#14110D",
+    "ink": "#F1EBDD",
+    "accent": "#C9A24B",
+    "muted": "#8A8068"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The Rosetta Stone is said to have unlocked hieroglyphs",
+      "text": "It took 23 years and two rivals.",
+      "note": "Found in 1799. Champollion announced his breakthrough in Paris on 27 September 1822, according to Live Science.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "credit",
+      "year": "1799",
+      "name": "Pierre-François Bouchard",
+      "role": "French officer whose men were repairing a fort at Rosetta when the stone turned up, according to National Geographic and Live Science.",
+      "durationInFrames": 172
+    },
+    {
+      "kind": "statement",
+      "lead": "One slab, three scripts",
+      "text": "Two languages, three ways of writing.",
+      "note": "Hieroglyphic, demotic and Greek, from a decree for Ptolemy V, says Britannica. Live Science dates the decree to 196 BCE.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "credit",
+      "year": "1819",
+      "name": "Thomas Young",
+      "role": "Read the name of Ptolemy in the cartouches. Live Science says he thought only names and foreign words were phonetic.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "figure",
+      "value": "23",
+      "unit": "years",
+      "context": "From the stone's discovery in 1799 to Champollion's announcement in 1822.",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "statement",
+      "lead": "Champollion had something Young lacked",
+      "text": "He was fluent in Coptic.",
+      "note": "National Geographic says Young had no experience with the Egyptian language. Britannica says Champollion first saw that signs could be alphabetic, syllabic or determinative.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "kicker",
+      "text": "The stone gave the clue. A rival and a living language did the rest.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "sign",
+      "line": "Found in 1799. Cracked in 1822.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

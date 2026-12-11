@@ -1,0 +1,54 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (ringelmann-rope-pulling-engineer-not-psychologist-1913)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#131211",
+    "ink": "#F3F0EA",
+    "accent": "#D9A441",
+    "muted": "#8A837A"
+  },
+  "niche": "productivity",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The famous group effort result",
+      "text": "was not found by a psychologist.",
+      "note": "Max Ringelmann was a French agricultural engineer. He gathered the data between 1882 and 1887 and published it in 1913.",
+      "durationInFrames": 208
+    },
+    {
+      "kind": "figure",
+      "value": "49",
+      "unit": "percent",
+      "context": "Of a worker's solo effort, per person, in a group of eight, in the relative figures of Ringelmann's 1913 table. Pairs managed 93 percent each and trios 85.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "credit",
+      "year": "1913",
+      "name": "Max Ringelmann",
+      "role": "Blamed 'the lack of simultaneity of their efforts': people pulling out of step, not people slacking off.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "statement",
+      "lead": "In 1974 other researchers tested the laziness idea",
+      "text": "They had actors pretend to pull the rope.",
+      "note": "Ingham and colleagues reported that poor communication could not account for the drop in effort, which pointed to motivation instead.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "kicker",
+      "text": "The man who found the effect blamed timing. The experiment that followed blamed effort.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "sign",
+      "line": "The classic result is older, and messier, than the textbooks say.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 112
+    }
+  ],
+  "cta": "Subscribe for more."
+}

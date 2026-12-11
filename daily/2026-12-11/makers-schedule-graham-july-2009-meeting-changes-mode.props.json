@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (makers-schedule-graham-july-2009-meeting-changes-mode)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0F1214",
+    "ink": "#EDEFEA",
+    "accent": "#E0A030",
+    "muted": "#7A8486"
+  },
+  "niche": "productivity",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "A meeting costs a programmer more than the hour on the calendar",
+      "text": "It changes the mode you work in.",
+      "note": "Paul Graham, July 2009: a meeting does not merely switch you from one task to another, it changes the mode in which you work.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The manager's day",
+      "text": "Cut into one hour blocks.",
+      "note": "Graham says that by default you change what you are doing every hour, so a meeting slots in easily.",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "statement",
+      "lead": "The maker's day",
+      "text": "One meeting can blow a whole afternoon.",
+      "note": "In his words, by breaking it into two pieces each too small to do anything hard in.",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "statement",
+      "lead": "Even a meeting that has not happened yet costs something",
+      "text": "A broken afternoon shrinks your morning.",
+      "note": "Graham says that if he knows the afternoon will be broken up, he is slightly less likely to start something ambitious in the morning.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "His own company took a side",
+      "text": "Y Combinator runs on the maker's schedule.",
+      "note": "He says he sets aside time to meet founders, and that those slots are at the end of his working day.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "kicker",
+      "text": "His only ask: understand the cost.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Protect the long block.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
