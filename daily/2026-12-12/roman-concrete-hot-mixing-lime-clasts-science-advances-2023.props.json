@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (roman-concrete-hot-mixing-lime-clasts-science-advances-2023)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#12130F",
+    "ink": "#EEEBE2",
+    "accent": "#D9D2BE",
+    "muted": "#7D7F6E"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "White lumps in Roman concrete were long blamed on sloppy mixing",
+      "text": "They may be a repair kit.",
+      "note": "MIT News says the lime clasts were previously disregarded as evidence of sloppy mixing or poor raw materials.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "credit",
+      "year": "2023",
+      "name": "Admir Masic",
+      "role": "MIT professor whose team, with Linda Seymour and others, published the study in Science Advances on 6 January 2023.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "The old explanation was volcanic ash",
+      "text": "The new one is heat.",
+      "note": "Ash from Pozzuoli was assumed to be the key ingredient. The team concluded that hot mixing with quicklime was the key, says MIT News.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "Here is how a lump heals a crack",
+      "text": "Cracks run through the lime and it refills them.",
+      "note": "Cracks travel through the clasts, which react with water and recrystallise as calcium carbonate, according to MIT News.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "figure",
+      "value": "2",
+      "unit": "weeks",
+      "context": "In the lab, cracked hot-mixed samples healed completely and water stopped flowing. A copy made without quicklime never healed.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "statement",
+      "lead": "The authors are more careful than the headlines",
+      "text": "The abstract says the clasts might serve as a source of reactive calcium.",
+      "note": "It says the work provides evidence that the Romans used hot mixing. The two week test used lab-made samples.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "kicker",
+      "text": "A flaw may have been the feature.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "The lumps were the repair kit.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

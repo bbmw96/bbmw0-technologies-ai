@@ -1,0 +1,54 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (apple-maps-apology-2012-named-rival-apps)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0C1014",
+    "ink": "#EEF2F6",
+    "accent": "#4CC2FF",
+    "muted": "#7B8794"
+  },
+  "niche": "app",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "28 September 2012",
+      "text": "Apple's CEO apologised for Apple's own app.",
+      "note": "Tim Cook's open letter said: 'We are extremely sorry for the frustration this has caused our customers.'",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "statement",
+      "lead": "The strange part",
+      "text": "The letter told customers to try rival maps.",
+      "note": "It named Bing, MapQuest and Waze from the App Store, and the Google and Nokia web apps.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "statement",
+      "lead": "Why it was built",
+      "text": "Apple said it had made a new Maps from the ground up.",
+      "note": "The letter listed turn-by-turn directions, voice integration, Flyover and vector-based maps as the goals.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "statement",
+      "lead": "What it replaced",
+      "text": "Google Maps had been the default on iPhone since the first model.",
+      "note": "TechCrunch reported this at the time. Apple's letter does not mention Google Maps being removed.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "kicker",
+      "text": "Its promise: the more people used it, the better it would get.",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "sign",
+      "line": "Even Apple pointed at the competition.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

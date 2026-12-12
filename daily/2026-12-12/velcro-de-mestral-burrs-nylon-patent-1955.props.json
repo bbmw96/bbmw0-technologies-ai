@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (velcro-de-mestral-burrs-nylon-patent-1955)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0F1612",
+    "ink": "#E9F5EE",
+    "accent": "#5FD08A",
+    "muted": "#7B9686"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The walk",
+      "text": "A walk with his dog started it.",
+      "note": "Swiss engineer George de Mestral studied the burrs on its fur under a microscope and saw tiny hooks.",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "statement",
+      "lead": "The hurdle",
+      "text": "Cotton wore out.",
+      "note": "A French weaver's cotton strips frayed, and nylon proved the best material for the hooks.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "statement",
+      "lead": "The name",
+      "text": "Velvet plus hook.",
+      "note": "Velcro combines the French words velour and crochet.",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "credit",
+      "year": "1955",
+      "name": "George de Mestral",
+      "role": "patented his locking tape",
+      "durationInFrames": 74
+    },
+    {
+      "kind": "statement",
+      "lead": "The myth",
+      "text": "NASA did not invent it.",
+      "note": "Wikipedia says NASA is popularly and incorrectly credited, though space suits gave it its first break.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "figure",
+      "value": "60",
+      "unit": "million",
+      "context": "yards a year was what Velcro Industries was soon selling, according to the Lemelson Center.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "kicker",
+      "text": "Nature supplied the design.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
