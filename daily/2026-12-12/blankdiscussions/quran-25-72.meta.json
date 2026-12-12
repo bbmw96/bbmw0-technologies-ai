@@ -1,0 +1,40 @@
+{
+  "slug": "quran-25-72",
+  "date": "2026-12-12",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "And [they are] those who do not testify to falsehood, and when they pass near ill speech, they pass by with dignity.\n\nSurah Al-Furqaan (25:72). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-90",
+  "slides": [
+    "quran-25-72.slide-01.json",
+    "quran-25-72.slide-02.json",
+    "quran-25-72.slide-03.json",
+    "quran-25-72.slide-04.json",
+    "quran-25-72.slide-05.json",
+    "quran-25-72.slide-06.json",
+    "quran-25-72.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah Al-Furqaan (25), Ayah 72",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-12) of GET /v1/ayah/25:72/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"وَٱلَّذِينَ لَا يَشْهَدُونَ ٱلزُّورَ وَإِذَا مَرُّوا۟ بِٱللَّغْوِ مَرُّوا۟ كِرَامًۭا\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"And [they are] those who do not testify to falsehood, and when they pass near ill speech, they pass by with dignity.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"他们不做假见证，他们听到恶言的时候谦逊地走开。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"거짓 증언을 하지 아니하고 좋지 않은 곳을 지나갈 때 회피 하여 바르게 스쳐가는 자이며\". Spacing-only fix: '회피 하여' -> '회피하여'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"嘘の証言をしない者，また無駄話をしている側を通る時も自重して通り過ぎる者。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 whole-word hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:25:72 NEW. Fixes applied: ko.korean: \"회피 하여\" -> \"회피하여\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-12/quran-25-72-slide-NN.png --props=daily/2026-12-12/blankdiscussions/quran-25-72.slide-NN.json",
+  "status": "rendered_and_hosted"
+}
