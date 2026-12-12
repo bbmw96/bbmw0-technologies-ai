@@ -24764,6 +24764,264 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "payne-1925-thesis-hydrogen-russell-1929-struve-brilliant",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://www.sciencehistory.org/education/scientific-biographies/cecilia-payne-gaposchkin/: read via a fetch agent. Established the 1925 doctoral thesis, that she showed stars were made primarily of hydrogen and helium, that Russell contradicted her on hydrogen and helium, and the thesis line that the enormous abundance was 'almost certainly not real'.",
+        "https://www.smithsonianmag.com/science-nature/a-century-ago-pioneering-astrophysicist-cecilia-payne-gaposchkin-showed-us-what-stars-are-made-of-180986193/: read via a fetch agent. Established that Russell wrote the high hydrogen abundance was 'clearly impossible', that he published in 1929 and reported 'very gratifying agreement' with her results, and that Struve and Zebergs called the thesis 'undoubtedly the most brilliant Ph.D. thesis ever written in astronomy' in their 1962 book Astronomy of the 20th Century.",
+        "https://physicsworld.com/a/cecilia-payne-gaposchkin-the-woman-who-found-hydrogen-in-the-stars/: read via a fetch agent. Established the 'a million times more abundant than the metals' quotation from Russell, that Russell published his own derivation in 1929, cited her work and noted agreement, and that he never stated he had first rejected her result.",
+        "https://www.amnh.org/learn-teach/curriculum-collections/cosmic-horizons-book/cecilia-payne-profile: read via a fetch agent, first 39,844 of 62,666 characters verbatim and the rest as a summary. Used only as corroboration that Russell called the result clearly impossible and that she added the 'almost certainly not real' statement."
+      ],
+      "verifiedNote": "Checked 12 Dec 2026 through fetch agents. Not claimed: Russell's exact role (committee member, outside examiner and external adviser are all used by different pages), her age at the thesis (only the AMNH metadata says 25), which body granted the degree (Radcliffe versus Harvard varies), the 1960 date for Struve's remark in the AMNH summary (Smithsonian gives the 1962 book), or the helium figure (Physics World only). The hydrogen figure is attributed to Russell's quoted words.",
+      "palette": {
+        "bg": "#0E1220",
+        "ink": "#EAF0FF",
+        "accent": "#F2B84B",
+        "muted": "#8590AD"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The thesis",
+          "text": "Stars are mostly hydrogen.",
+          "note": "Cecilia Payne showed it in her 1925 doctoral thesis, Stellar Atmospheres."
+        },
+        {
+          "kind": "statement",
+          "lead": "The verdict",
+          "text": "The expert said impossible.",
+          "note": "Henry Norris Russell wrote that hydrogen being a million times more abundant than the metals was clearly impossible."
+        },
+        {
+          "kind": "figure",
+          "value": "1",
+          "unit": "million",
+          "context": "times: how much more abundant than the metals her result put hydrogen, in the words Russell rejected."
+        },
+        {
+          "kind": "statement",
+          "lead": "The retreat",
+          "text": "She doubted her own result.",
+          "note": "Her thesis called the enormous abundances almost certainly not real."
+        },
+        {
+          "kind": "credit",
+          "year": "1929",
+          "name": "Henry Norris Russell",
+          "role": "published the same conclusion and cited her"
+        },
+        {
+          "kind": "statement",
+          "lead": "The praise",
+          "text": "The best thesis in astronomy.",
+          "note": "Otto Struve and Velta Zebergs called it undoubtedly the most brilliant ever written in astronomy, in their 1962 book."
+        },
+        {
+          "kind": "kicker",
+          "text": "The student was right."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "qdos-quick-and-dirty-paterson-25000-then-50000-1980-1981",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/86-DOS: read via a fetch agent, first 39,906 of 55,464 characters verbatim and the rest as a summary. Established that in April 1980 Seattle Computer Products assigned 24 year old Tim Paterson to develop a substitute for CP/M-86, the name QDOS for Quick and Dirty Operating System, the December 1980 licence to Microsoft for US$25,000, the July 1981 purchase of all rights for US$50,000, the later claim in court that Microsoft concealed its IBM relationship, and a settlement of US$1 million.",
+        "https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/: read in full via a fetch agent. Established QDOS written by Paterson at SCP, the flat fee of $25,000 in December 1980, the further $50,000 for all rights by the next summer, that SCP did not know for sure who the computer maker was, Paterson's quotation 'We all had our suspicions that it was IBM', and a settlement of almost $1M.",
+        "https://www.cbsnews.com/news/dos-at-30-the-best-tech-deal-ever: read in full via a fetch agent. Established the Quick and Dirty Operating System expansion and that Microsoft paid $50,000 for full rights, dated to 27 July 1981 by the article date."
+      ],
+      "verifiedNote": "Checked 12 Dec 2026 through fetch agents. The Register page redirected to another host and was not read. Not claimed: that Microsoft told SCP the customer was IBM (no page says so), exactly how long QDOS took to write (no source gives a duration), the exact settlement sum (almost $1M in the CHM, $1 million in Wikipedia, so worded as close to $1 million), the precise licence document date (Wikipedia and the CHM differ between November 1980 and 6 January 1981), and how many weeks before the IBM PC launch the purchase fell (sources differ).",
+      "palette": {
+        "bg": "#10120F",
+        "ink": "#F1F3EA",
+        "accent": "#8FD16A",
+        "muted": "#8A9279"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The name",
+          "text": "It began as Quick and Dirty.",
+          "note": "Tim Paterson wrote QDOS at Seattle Computer Products, and the letters stood for Quick and Dirty Operating System."
+        },
+        {
+          "kind": "statement",
+          "lead": "The brief",
+          "text": "A stopgap for CP/M-86.",
+          "note": "Wikipedia says SCP assigned the 24 year old Paterson to build a substitute in April 1980."
+        },
+        {
+          "kind": "credit",
+          "year": "1980",
+          "name": "Microsoft",
+          "role": "paid a flat $25,000 for a licence in December"
+        },
+        {
+          "kind": "statement",
+          "lead": "The doubt",
+          "text": "Nobody said who the customer was.",
+          "note": "The Computer History Museum says SCP did not know for sure who the computer maker was. Paterson recalls only suspicions that it was IBM."
+        },
+        {
+          "kind": "figure",
+          "value": "50",
+          "unit": "thousand",
+          "context": "dollars: what Microsoft paid in July 1981 for all rights to the system, according to Wikipedia and the CBS News report."
+        },
+        {
+          "kind": "statement",
+          "lead": "The aftermath",
+          "text": "SCP later took Microsoft to court.",
+          "note": "It claimed Microsoft had concealed its link with IBM, and the dispute ended in a settlement of close to $1 million."
+        },
+        {
+          "kind": "kicker",
+          "text": "Quick and dirty became MS-DOS."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "halifax-explosion-1917-coleman-train-running-late-toll-debated",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://thecanadianencyclopedia.ca/en/article/halifax-explosion: read via a fetch agent. Established the French munitions ship Mont-Blanc and the Norwegian Imo, the explosion on the morning of 6 December 1917 at 9:04:35 a.m., morgue records of 1,631 known dead or missing and a 2004 revision to 1,946, about 9,000 wounded, Coleman's message 'Munitions ship on fire. Making for Pier 6. Goodbye.', and the statement that the Saint John train was saved because it was running late, not because of his message.",
+        "https://maritimemuseum.novascotia.ca/stories/vincent-coleman-and-halifax-explosion: read via a fetch agent. Established that newspapers recorded slight variations of his message, that the Saint John train carried about 300 people, that whether Coleman actually stopped it is debatable, and that he clearly halted all the other inbound trains.",
+        "https://www.cbc.ca/lite/story/1.4425343: read via a fetch agent. Established that Coleman stayed at his post, the wording of the message, and that historians do not know whether his pleas stopped the train, which was running late to begin with.",
+        "https://maritimemuseum.novascotia.ca/stories/explosion-narrows-1917-halifax-harbour-explosion: read via a fetch agent. Established more than 1,700 killed and at least 9,000 injured, and that the Imo was outbound for New York."
+      ],
+      "verifiedNote": "Checked 12 Dec 2026 through fetch agents. Not claimed: a single death toll (sources give 1,631, more than 1,700, 1,946 and nearly 2,000, so the toll is presented as debated), the cause of the fire (picric acid versus petrochemical barrels), the 9:04 versus 9:05 minute (worded as shortly after 9 am), the claim of the largest man made explosion before the atomic bomb (only hedged by the encyclopedia), the number of relief trains, the Boston Christmas tree (one source only), and the exact wording of Coleman's message beyond the short version quoted by the CBC and the encyclopedia.",
+      "palette": {
+        "bg": "#120F10",
+        "ink": "#F6ECEA",
+        "accent": "#E2705A",
+        "muted": "#9A8582"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The morning",
+          "text": "Two ships collided in Halifax harbour.",
+          "note": "On 6 December 1917 the French munitions ship Mont-Blanc and the Norwegian Imo collided, and the Mont-Blanc exploded shortly after 9 am."
+        },
+        {
+          "kind": "statement",
+          "lead": "The toll",
+          "text": "Nobody agrees how many died.",
+          "note": "Morgue records from 1918 show 1,631 known dead or missing, and a 2004 revision puts it at 1,946."
+        },
+        {
+          "kind": "figure",
+          "value": "9",
+          "unit": "thousand",
+          "context": "people were injured, at least, according to the Maritime Museum of the Atlantic and the Canadian Encyclopedia."
+        },
+        {
+          "kind": "credit",
+          "year": "1917",
+          "name": "Vince Coleman",
+          "role": "railway dispatcher who stayed at his telegraph key"
+        },
+        {
+          "kind": "statement",
+          "lead": "The message",
+          "text": "Munitions ship on fire. Goodbye.",
+          "note": "Newspapers recorded slight variations, but the CBC and the Canadian Encyclopedia both quote it ending: Making for Pier 6. Goodbye."
+        },
+        {
+          "kind": "statement",
+          "lead": "The correction",
+          "text": "The famous train was running late.",
+          "note": "The Canadian Encyclopedia says the Saint John train was saved by its delay, not his message. The museum says he clearly halted the other inbound trains."
+        },
+        {
+          "kind": "kicker",
+          "text": "His warning still mattered."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "mcclintock-maize-1950-nobel-1983-unshared-reception-disputed",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://embryo.asu.edu/pages/barbara-mcclintock-1902-1992: read via a fetch agent. Established that she worked on corn genetics, that an experiment begun in 1944 showed genes moving on the chromosome, her first published results on transposition in PNAS in 1950, the 1951 Cold Spring Harbor symposium, the Nobel Prize in 1983, and that historians disagree: Fox Keller argues she was ignored, Comfort argues her difficult writing and insufficient data delayed acceptance.",
+        "https://profiles.nlm.nih.gov/ps/retrieve/Narrative/LL/: read via a fetch agent. Established maize genetics, the skepticism she met, that she then refrained from publishing her data in professional journals and shared it with a small circle of colleagues, her 1983 remark 'I never felt the need nor the desire to defend my views', that she won at the age of 81, and that she was the first woman to receive an unshared Nobel Prize in Physiology or Medicine.",
+        "https://www.nobelprize.org/prizes/medicine/1983/mcclintock/biographical/: read via a fetch agent. Established her birth date of 16 June 1902 and her work with maize chromosomes. It does not discuss transposition or reception."
+      ],
+      "verifiedNote": "Checked 12 Dec 2026 through fetch agents. The Nobel story page could not be fetched, so the committee's own wording is not quoted. Not claimed: that she was simply ignored (historians dispute the cause), the date she stopped publishing (no page gives one), the year jumping genes were confirmed elsewhere (ASU gives only the 1970s for bacteria), or the ASU phrase nearly forty years (1950 to 1983 is 33 years, which is the figure used). The unshared claim rests on the NLM page alone.",
+      "palette": {
+        "bg": "#0F1511",
+        "ink": "#EAF4EC",
+        "accent": "#D9C75A",
+        "muted": "#7F9585"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The plant",
+          "text": "Genes can move, in corn.",
+          "note": "Barbara McClintock studied maize genetics and showed that genes could change position on the chromosome."
+        },
+        {
+          "kind": "credit",
+          "year": "1950",
+          "name": "Barbara McClintock",
+          "role": "published her transposition results in PNAS"
+        },
+        {
+          "kind": "statement",
+          "lead": "The reception",
+          "text": "Why it stalled is disputed.",
+          "note": "One historian, Fox Keller, says she was ignored. Another, Comfort, blames her difficult writing and thin data."
+        },
+        {
+          "kind": "statement",
+          "lead": "The silence",
+          "text": "She stopped publishing it.",
+          "note": "After meeting scepticism she kept her data out of journals, the NLM says, and said she never felt the need to defend her views."
+        },
+        {
+          "kind": "figure",
+          "value": "33",
+          "unit": "years",
+          "context": "separated her 1950 paper from her Nobel Prize in 1983, by the dates in the Embryo Project and the NLM."
+        },
+        {
+          "kind": "statement",
+          "lead": "The prize",
+          "text": "She won it alone, at 81.",
+          "note": "The NLM calls her the first woman to receive an unshared Nobel Prize in Physiology or Medicine."
+        },
+        {
+          "kind": "kicker",
+          "text": "Right first, believed later."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
