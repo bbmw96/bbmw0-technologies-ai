@@ -1,0 +1,40 @@
+{
+  "slug": "quran-17-37",
+  "date": "2026-12-13",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "And do not walk upon the earth exultantly. Indeed, you will never tear the earth [apart], and you will never reach the mountains in height.\n\nSurah Al-Israa (17:37). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-91",
+  "slides": [
+    "quran-17-37.slide-01.json",
+    "quran-17-37.slide-02.json",
+    "quran-17-37.slide-03.json",
+    "quran-17-37.slide-04.json",
+    "quran-17-37.slide-05.json",
+    "quran-17-37.slide-06.json",
+    "quran-17-37.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah Al-Israa (17), Ayah 37",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-13) of GET /v1/ayah/17:37/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"وَلَا تَمْشِ فِى ٱلْأَرْضِ مَرَحًا ۖ إِنَّكَ لَن تَخْرِقَ ٱلْأَرْضَ وَلَن تَبْلُغَ ٱلْجِبَالَ طُولًۭا\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"And do not walk upon the earth exultantly. Indeed, you will never tear the earth [apart], and you will never reach the mountains in height.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"你不要骄傲自满地在大地上行走，你绝不能把大地踏穿，绝不能与山比高。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"오만함으로 대지를 걷지 말 라 너희가 그 대지를 가르지 못하며 산 높이에 이르지 못하니라\". Spacing-only fix: '말 라' -> '말라'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"また横柄に地上を歩いてはならない。あなたがたは大地を裂くことも出来ず，また（背丈が）山の高さにもなれない。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 whole-word hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:17:37 NEW. Fixes applied: ko.korean: \"말 라\" -> \"말라\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-13/quran-17-37-slide-NN.png --props=daily/2026-12-13/blankdiscussions/quran-17-37.slide-NN.json",
+  "status": "rendered_and_hosted"
+}
