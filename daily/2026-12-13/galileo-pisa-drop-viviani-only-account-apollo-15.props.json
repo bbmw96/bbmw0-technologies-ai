@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (galileo-pisa-drop-viviani-only-account-apollo-15)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0B1220",
+    "ink": "#EEF3FA",
+    "accent": "#F2B84B",
+    "muted": "#7F8DA3"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The famous story",
+      "text": "Galileo dropped two weights from the Leaning Tower of Pisa.",
+      "note": "It rests on one biography by his pupil Vincenzo Viviani, written in 1654 and not published until 1717. Galileo never described the drop himself.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "Most historians doubt it",
+      "text": "They think it was a thought experiment.",
+      "note": "Stillman Drake disagrees and argues it happened as a demonstration for students, so the question is still open.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "credit",
+      "year": "1586",
+      "name": "Simon Stevin and Jan Cornets de Groot",
+      "role": "Dropped two lead balls, one ten times heavier than the other, from 30 feet in Delft and wrote that they landed together. That was at least three years before the earliest date given for Galileo's drop.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "Galileo's real proof was on paper",
+      "text": "Tie a heavy stone to a light one.",
+      "note": "If heavy things fall faster, the pair should fall slower than the heavy stone alone, yet faster, being heavier still. The contradiction was his point.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "credit",
+      "year": "1971",
+      "name": "David Scott, Apollo 15",
+      "role": "Dropped a 1.32 kg hammer and a 0.03 kg falcon feather from about 1.6 metres on the Moon, live on television. They landed together.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "kicker",
+      "text": "The one drop we can actually watch happened on the Moon.",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "sign",
+      "line": "The physics held. The tower story is the shaky part.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 106
+    }
+  ],
+  "cta": "Subscribe for more."
+}

@@ -453,7 +453,10 @@
     "reel:rosetta-stone-found-1799-champollion-1822-young-1819",
     "reel:roman-concrete-hot-mixing-lime-clasts-science-advances-2023",
     "reel:apple-maps-apology-2012-named-rival-apps",
-    "reel:velcro-de-mestral-burrs-nylon-patent-1955"
+    "reel:velcro-de-mestral-burrs-nylon-patent-1955",
+    "reel:google-pagerank-stanford-shares-336-million-2005",
+    "reel:halifax-explosion-1917-coleman-train-running-late-toll-debated",
+    "reel:galileo-pisa-drop-viviani-only-account-apollo-15"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -7903,6 +7906,57 @@
       "channelId": "yt-bbmw0",
       "special": false,
       "platform": "youtube"
+    },
+    {
+      "id": "google-pagerank-stanford-shares-336-million-2005",
+      "date": "2026-12-13",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Stanford took shares for the PageRank technology.",
+      "description": "Stanford took shares for the PageRank technology. The Mercury News reported that Stanford received 1.8 million shares for the right to use the search technology, under a multi-year deal. The university holds a patent on it.\n\nTwo graduate students built it. Stanford's licensing office says Larry Page and fellow Stanford graduate student Sergey Brin were convinced PageRank was a better technology.\n\nIt sold about a tenth at the float. In August 2004 Stanford sold 184,207 shares for $15.7 million in Google's IPO, about 10 percent of its stake, according to the Mercury News.\n\nUS dollars, from selling its Google stock. Stanford's own annual report called it 'by far the most lucrative invention we have ever licensed'.\n\nThe big sale came in early 2005. The Mercury News said the windfall came from a second sale early in the year, and that Stanford would not say exactly when it sold or at what price.\n\nShares for a graduate project became $336 million.\n\nSources:\n- https://web.stanford.edu/group/OTL/documents/otlar05.pdf: Stanford Office of Technology Licensing annual report 2004 to 2005, read through a fetch agent (about 80 percent of the text came back verbatim, including the Google section). Established the line 'At $336 million, this is by far the most lucrative invention we have ever licensed', that Larry Page and fellow Stanford graduate student Sergey Brin were convinced PageRank was a better technology, and that Functional Antibodies was the biggest royalty generator save for Google.\n- https://redorbit.com/news/education/318480/stanford_earns_336_million_off_google_stock: San Jose Mercury News story by Lisa M. Krieger, dated 1 December 2005, read in full. Established that Stanford received 1.8 million shares for the right to use the search technology under a multi-year deal, sold 184,207 of them for $15.7 million in Google's August 2004 IPO, about 10 percent of its stake, and made $336 million from selling its Google stock, with the big sale coming early in 2005 at a time and price Stanford would not disclose.\n- https://www.bu.edu/articles/2005/stanford-expert-on-tech-transfer-tells-googles-story-at-bu-conference/: BU Today, 17 November 2005, read in full. Independently gave Google at $336 million among the licences that made more than $50 million.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "B7lErrSLeEU",
+      "youtubeUrl": "https://youtu.be/B7lErrSLeEU",
+      "uploadedAt": "2026-12-13T00:47:39.359Z",
+      "privacy": "public"
+    },
+    {
+      "id": "halifax-explosion-1917-coleman-train-running-late-toll-debated",
+      "date": "2026-12-13",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Two ships collided in Halifax harbour.",
+      "description": "Two ships collided in Halifax harbour. On 6 December 1917 the French munitions ship Mont-Blanc and the Norwegian Imo collided, and the Mont-Blanc exploded shortly after 9 am.\n\nNobody agrees how many died. Morgue records from 1918 show 1,631 known dead or missing, and a 2004 revision puts it at 1,946.\n\npeople were injured, at least, according to the Maritime Museum of the Atlantic and the Canadian Encyclopedia.\n\nrailway dispatcher who stayed at his telegraph key\n\nMunitions ship on fire. Goodbye. Newspapers recorded slight variations, but the CBC and the Canadian Encyclopedia both quote it ending: Making for Pier 6. Goodbye.\n\nThe famous train was running late. The Canadian Encyclopedia says the Saint John train was saved by its delay, not his message. The museum says he clearly halted the other inbound trains.\n\nHis warning still mattered.\n\nSources:\n- https://thecanadianencyclopedia.ca/en/article/halifax-explosion: read via a fetch agent. Established the French munitions ship Mont-Blanc and the Norwegian Imo, the explosion on the morning of 6 December 1917 at 9:04:35 a.m., morgue records of 1,631 known dead or missing and a 2004 revision to 1,946, about 9,000 wounded, Coleman's message 'Munitions ship on fire. Making for Pier 6. Goodbye.', and the statement that the Saint John train was saved because it was running late, not because of his message.\n- https://maritimemuseum.novascotia.ca/stories/vincent-coleman-and-halifax-explosion: read via a fetch agent. Established that newspapers recorded slight variations of his message, that the Saint John train carried about 300 people, that whether Coleman actually stopped it is debatable, and that he clearly halted all the other inbound trains.\n- https://www.cbc.ca/lite/story/1.4425343: read via a fetch agent. Established that Coleman stayed at his post, the wording of the message, and that historians do not know whether his pleas stopped the train, which was running late to begin with.\n- https://maritimemuseum.novascotia.ca/stories/explosion-narrows-1917-halifax-harbour-explosion: read via a fetch agent. Established more than 1,700 killed and at least 9,000 injured, and that the Imo was outbound for New York.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "history",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "jRBk1JxD4eE",
+      "youtubeUrl": "https://youtu.be/jRBk1JxD4eE",
+      "uploadedAt": "2026-12-13T00:48:45.376Z",
+      "privacy": "public"
+    },
+    {
+      "id": "galileo-pisa-drop-viviani-only-account-apollo-15",
+      "date": "2026-12-13",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The famous story. Galileo dropped two weights from the Leaning Tower of Pisa.",
+      "description": "Galileo dropped two weights from the Leaning Tower of Pisa. It rests on one biography by his pupil Vincenzo Viviani, written in 1654 and not published until 1717. Galileo never described the drop himself.\n\nThey think it was a thought experiment. Stillman Drake disagrees and argues it happened as a demonstration for students, so the question is still open.\n\nDropped two lead balls, one ten times heavier than the other, from 30 feet in Delft and wrote that they landed together. That was at least three years before the earliest date given for Galileo's drop.\n\nTie a heavy stone to a light one. If heavy things fall faster, the pair should fall slower than the heavy stone alone, yet faster, being heavier still. The contradiction was his point.\n\nDropped a 1.32 kg hammer and a 0.03 kg falcon feather from about 1.6 metres on the Moon, live on television. They landed together.\n\nThe one drop we can actually watch happened on the Moon.\n\nSources:\n- https://en.wikipedia.org/wiki/Galileo%27s_Leaning_Tower_of_Pisa_experiment: read in full. Established that the Pisa drop is dated 1589 to 1592, that the only account is Viviani's biography (composed 1654, published 1717, quoted from p. 606), that there is no account by Galileo himself, that most historians think it was a thought experiment while Stillman Drake argues it happened as a student demonstration, Stevin and de Groot's 1586 lead-ball drop from 30 feet (quoted from Stevin's De Beghinselen der Weeghconst), and the stones-tied-together thought experiment from Galileo's own writing.\n- https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa: read the history section. Independently states that Viviani's 1654 biography, published 1717, long after Galileo's death, is the primary source for the Pisa story.\n- https://science.nasa.gov/resource/the-apollo-15-hammer-feather-drop/: NASA Science, read in full. Established that Commander David Scott dropped the hammer and feather at the end of the last Apollo 15 moonwalk for the television cameras, and quotes the Apollo 15 Preliminary Science Report: a 1.32 kg aluminium geological hammer and a 0.03 kg falcon feather released from about 1.6 m, striking the surface together within the accuracy of the release.\n- https://en.wikipedia.org/wiki/Apollo_15: read the hammer and feather section. Confirms the demonstration was on 2 August 1971 and was Joe Allen's idea.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "science",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "WsNYg6LYISo",
+      "youtubeUrl": "https://youtu.be/WsNYg6LYISo",
+      "uploadedAt": "2026-12-13T00:46:29.657Z",
+      "privacy": "public"
     }
   ]
 }

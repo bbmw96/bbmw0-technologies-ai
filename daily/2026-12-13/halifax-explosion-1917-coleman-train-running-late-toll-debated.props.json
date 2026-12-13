@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (halifax-explosion-1917-coleman-train-running-late-toll-debated)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#120F10",
+    "ink": "#F6ECEA",
+    "accent": "#E2705A",
+    "muted": "#9A8582"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The morning",
+      "text": "Two ships collided in Halifax harbour.",
+      "note": "On 6 December 1917 the French munitions ship Mont-Blanc and the Norwegian Imo collided, and the Mont-Blanc exploded shortly after 9 am.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "statement",
+      "lead": "The toll",
+      "text": "Nobody agrees how many died.",
+      "note": "Morgue records from 1918 show 1,631 known dead or missing, and a 2004 revision puts it at 1,946.",
+      "durationInFrames": 172
+    },
+    {
+      "kind": "figure",
+      "value": "9",
+      "unit": "thousand",
+      "context": "people were injured, at least, according to the Maritime Museum of the Atlantic and the Canadian Encyclopedia.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "credit",
+      "year": "1917",
+      "name": "Vince Coleman",
+      "role": "railway dispatcher who stayed at his telegraph key",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "statement",
+      "lead": "The message",
+      "text": "Munitions ship on fire. Goodbye.",
+      "note": "Newspapers recorded slight variations, but the CBC and the Canadian Encyclopedia both quote it ending: Making for Pier 6. Goodbye.",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "statement",
+      "lead": "The correction",
+      "text": "The famous train was running late.",
+      "note": "The Canadian Encyclopedia says the Saint John train was saved by its delay, not his message. The museum says he clearly halted the other inbound trains.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "kicker",
+      "text": "His warning still mattered.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

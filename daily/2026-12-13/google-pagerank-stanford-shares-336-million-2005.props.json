@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (google-pagerank-stanford-shares-336-million-2005)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0E0F12",
+    "ink": "#F4F4F0",
+    "accent": "#F2B134",
+    "muted": "#8B8D94"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The licence",
+      "text": "Stanford took shares for the PageRank technology.",
+      "note": "The Mercury News reported that Stanford received 1.8 million shares for the right to use the search technology, under a multi-year deal. The university holds a patent on it.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The students",
+      "text": "Two graduate students built it.",
+      "note": "Stanford's licensing office says Larry Page and fellow Stanford graduate student Sergey Brin were convinced PageRank was a better technology.",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "statement",
+      "lead": "The IPO",
+      "text": "It sold about a tenth at the float.",
+      "note": "In August 2004 Stanford sold 184,207 shares for $15.7 million in Google's IPO, about 10 percent of its stake, according to the Mercury News.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "figure",
+      "value": "336",
+      "unit": "million",
+      "context": "US dollars, from selling its Google stock. Stanford's own annual report called it 'by far the most lucrative invention we have ever licensed'.",
+      "durationInFrames": 172
+    },
+    {
+      "kind": "statement",
+      "lead": "The timing",
+      "text": "The big sale came in early 2005.",
+      "note": "The Mercury News said the windfall came from a second sale early in the year, and that Stanford would not say exactly when it sold or at what price.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "kicker",
+      "text": "Shares for a graduate project became $336 million.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
