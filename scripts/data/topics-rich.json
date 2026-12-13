@@ -25022,6 +25022,241 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "jikji-1377-oldest-metal-type-book-78-years-before-gutenberg",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jikji: read in full. Established that Jikji was printed in 1377 and is described as the world's oldest extant book printed with movable metal type, that the last page records printing by metal type at Heungdeok Temple in Cheongju, that it is 78 years before Gutenberg's 42-line Bible, that only the second volume survives, that Victor Collin de Plancy took it to France, that it was bought in 1911 for 180 francs by Henri Vever, and that UNESCO inscribed it on 4 September 2001.",
+        "https://www.bnf.fr/en/jikji-treasure-world-printing: Bibliotheque nationale de France page, read in full. Established the 1377 date, Heungdeok Temple, 78 years before the Gutenberg Bible dated circa 1455, that the BnF copy is the second volume (Coreen 109), that it was sold to Henri Vever in 1911, bequeathed in 1950 and entered the collections in 1952, and that the 1378 woodblock edition is kept in Korea.",
+        "https://blogs.loc.gov/preservation/2023/05/jikji-gutenberg/: Library of Congress blog, read in full. Independently describes Jikji as the oldest surviving book printed from moveable metal type, printed in 1377 in Cheongju, and the Gutenberg Bible as printed in Mainz about 1455. It says 77 years, which conflicts with the arithmetic and the BnF.",
+        "https://www.deseret.com/education/2026/11/13/university-utah-gutenberg-printing-korea/: Deseret News, 13 November 2026, read in full. Established only that a University of Utah team has published a large volume called From Jikji to Gutenberg. Its framing and its UNESCO claim were not used."
+      ],
+      "verifiedNote": "Checked 13 Dec 2026. The pages were read through a fetch agent, not in a browser. Deliberately NOT claimed: that Gutenberg copied or knew of Korean printing (no source says so); that Jikji is the first metal type book, only the oldest surviving; anything about Bi Sheng or earlier Korean metal type such as a 1234 text, because none of the four pages mention them; that UNESCO also inscribed the Gutenberg Bible in 2001 (Deseret says so, Wikipedia and the BnF say Jikji only); the University of Utah claims about oil-based ink; the ownership dispute. The gap is given as 78 years, from the BnF and Wikipedia, not the 77 in the Library of Congress blog. The Gutenberg Bible is given as about 1455 (Wikipedia says printed between 1452 and 1455). Wikipedia also says 1372 in one line, which contradicts its own 1377 and was ignored. The price of 180 francs is Wikipedia's only.",
+      "palette": {
+        "bg": "#120F10",
+        "ink": "#F6ECEA",
+        "accent": "#E2705A",
+        "muted": "#9A8582"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The popular version",
+          "text": "Gutenberg made the first book with movable metal type.",
+          "note": "The oldest one that survives is Korean. It is called Jikji, and it was printed in 1377."
+        },
+        {
+          "kind": "credit",
+          "year": "1377",
+          "name": "Heungdeok Temple, Cheongju",
+          "role": "Printed Jikji, an anthology of Zen teachings attributed to the monk Baegun and his disciples, using cast metal characters. The last page records the temple and the method."
+        },
+        {
+          "kind": "figure",
+          "value": "78",
+          "unit": "years",
+          "context": "before the Gutenberg Bible, which the BnF dates to about 1455. The Library of Congress says 77, but the sum is 78."
+        },
+        {
+          "kind": "statement",
+          "lead": "Only half survives",
+          "text": "One volume is left, and it is in Paris.",
+          "note": "It is the second volume, held by the National Library of France. A woodblock edition of 1378 is kept in Korea."
+        },
+        {
+          "kind": "credit",
+          "year": "1911",
+          "name": "Henri Vever",
+          "role": "A collector who bought it that year, reportedly for 180 francs, after Victor Collin de Plancy had taken it to France. He left it to the national library, which received it in 1952."
+        },
+        {
+          "kind": "kicker",
+          "text": "The oldest surviving metal type book was printed in Korea."
+        },
+        {
+          "kind": "sign",
+          "line": "Gutenberg changed Europe. He was not the oldest.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "pavlov-no-bell-metronome-buzzer-digestion-nobel-1904",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://blog.oup.com/2014/11/ivan-pavlov-surprising-facts/: Oxford University Press blog by Daniel P. Todes, 21 November 2014, read in full. Established that Pavlov did not use a bell and for his real scientific purposes could not, that the English belief comes from a mistranslation of zvonok, meaning buzzer, that he wrote conditional rather than conditioned, and that his Nobel Prize of 1904 was for digestive physiology.",
+        "https://hub.jhu.edu/magazine/2014/winter/daniel-todes-biography-of-pavlov/: Johns Hopkins magazine piece on the Todes biography, read in full. Established that a bell was used only in rare, unimportant circumstances, that he primarily used a metronome, harmonium, buzzer and electric shock device, and the 1904 Nobel for digestive physiology.",
+        "https://www.inkl.com/news/pavlov-s-bell-rhodri-marsden-s-interesting-objects-no-102: The Independent, Rhodri Marsden, read in full. Established the claim that Pavlov used metronomes, buzzers and a harmonium, that John B. Watson described his own bell experiments in his 1916 address to the American Psychological Association, and that a 1925 silent film, Mechanics of the Brain, showed dogs salivating to a bell.",
+        "https://todayifoundout.com/?p=59893: Today I Found Out, December 2022, read in full. Secondary. Used only for the 1901 date of the salivary gland measurements and the Nobel category, Physiology or Medicine. It also contains a birth date typo, which was ignored."
+      ],
+      "verifiedNote": "Checked 13 Dec 2026. The pages were read through a fetch agent. Deliberately NOT claimed: that Pavlov never used a bell at all, because the Johns Hopkins piece quotes Todes saying a bell appeared in rare, unimportant circumstances while OUP and the Independent say never, so the reel says he did not use one for his real experiments; that tuning forks were used (one secondary source only); the gastric juice sales figure; who first mistranslated; the bell that appears on his desk, which one source says was for summoning servants. The date for the first conditioning experiments is given only as about 1901 from the secondary source.",
+      "palette": {
+        "bg": "#0F1511",
+        "ink": "#EAF4EC",
+        "accent": "#D9C75A",
+        "muted": "#7F9585"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The popular version",
+          "text": "Pavlov rang a bell and his dogs began to drool.",
+          "note": "His biographer Daniel Todes says a bell appeared only in rare, unimportant circumstances."
+        },
+        {
+          "kind": "statement",
+          "lead": "What he actually used",
+          "text": "Metronomes, buzzers and a harmonium.",
+          "note": "Also an electric shock device, according to Todes. The English bell comes from a mistranslation of the Russian zvonok, which means buzzer."
+        },
+        {
+          "kind": "credit",
+          "year": "1904",
+          "name": "Ivan Pavlov",
+          "role": "Won the Nobel Prize for his work on digestion, not psychology. The salivary experiments grew out of that work, from about 1901."
+        },
+        {
+          "kind": "statement",
+          "lead": "Even the name shifted",
+          "text": "He wrote conditional, not conditioned.",
+          "note": "Todes says Pavlov used the term conditional reflex. English later settled on conditioned."
+        },
+        {
+          "kind": "statement",
+          "lead": "Where the bell came from",
+          "text": "Other researchers did use one.",
+          "note": "John B. Watson described bell experiments of his own in his 1916 address to the American Psychological Association. A 1925 silent film, Mechanics of the Brain, showed dogs salivating to a bell."
+        },
+        {
+          "kind": "kicker",
+          "text": "The famous bell is mostly a later retelling."
+        },
+        {
+          "kind": "sign",
+          "line": "He won a Nobel for digestion. The bell came afterwards.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "mario-named-after-landlord-segale-miyamoto-confirmed-2015",
+      "niche": "gaming",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mario_Segale: read in full (stored copy of 4 September 2026). Established Segale's dates (30 April 1934 to 27 October 2018), that Nintendo began renting one of his Tukwila warehouses in 1981, that the character was previously called Jumpman, that the overdue rent account comes from David Sheff's 1993 book Game Over, that Don James said in 2012 and 2018 that he and Minoru Arakawa chose the name as a joke because Segale was so reclusive, and that Shigeru Miyamoto confirmed in 2015 the name came from Segale without giving the story.",
+        "https://www.npr.org/2018/11/02/663372770/mario-segale-inspiration-for-nintendos-hero-plumber-has-died: NPR, 2 November 2018, read in full. Independently says the lead character was simply called Jumpman, that Segale was Nintendo's landlord near Seattle, and that he allegedly demanded late rent. Says nothing about who chose the name or when, and gives no amount.",
+        "https://www.techspot.com/news/77235-mario-segale-namesake-nintendo-popular-mascot-dies-84.html: TechSpot obituary, read in full. Confirms Segale died on 27 October aged 84 and that Miyamoto confirmed the namesake in 2015. Hedges the rent story."
+      ],
+      "verifiedNote": "Checked 13 Dec 2026. The pages were read through a fetch agent. Deliberately NOT claimed: any rent amount (the figure of 15,000 dollars appears in none of the three pages); the year or the person who made the decision; that Nintendo confirmed the rent confrontation (Miyamoto only confirmed the name); TechSpot's Mr Video name and its suggestion that Super refers to a superintendent, neither supported elsewhere. The year Nintendo began renting is Wikipedia's 1981, NPR says the 1970s and TechSpot the early 80s, so the reel attributes 1981 to Wikipedia. Segale is described as a Seattle area property developer, not Italian American, to avoid a wording dispute.",
+      "palette": {
+        "bg": "#0E1210",
+        "ink": "#E9EEE3",
+        "accent": "#7BC47F",
+        "muted": "#74806F"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Before the name",
+          "text": "Nintendo's hero was first called Jumpman.",
+          "note": "Wikipedia and NPR agree on this for the Donkey Kong character, which dates from 1981."
+        },
+        {
+          "kind": "credit",
+          "year": "1981",
+          "name": "Mario Segale",
+          "role": "A Seattle area property developer. By Wikipedia's account Nintendo began renting one of his warehouses in Tukwila, Washington that year."
+        },
+        {
+          "kind": "statement",
+          "lead": "The story you have heard",
+          "text": "He stormed in about overdue rent, so they named the plumber after him.",
+          "note": "It comes from David Sheff's 1993 book Game Over. NPR says only that he allegedly did, and no page gives an amount."
+        },
+        {
+          "kind": "statement",
+          "lead": "A different account",
+          "text": "Don James says it was a joke.",
+          "note": "The former Nintendo of America warehouse manager said in 2012 that he and Minoru Arakawa chose the name because Segale was so reclusive. He repeated it in 2018."
+        },
+        {
+          "kind": "credit",
+          "year": "2015",
+          "name": "Shigeru Miyamoto",
+          "role": "Confirmed that Mario was named after Segale, without saying how it happened."
+        },
+        {
+          "kind": "kicker",
+          "text": "The name is confirmed. The reason is not."
+        },
+        {
+          "kind": "sign",
+          "line": "A real landlord. A disputed story.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "visicalc-bricklin-blackboard-1978-apple-ii-1979-killer-app",
+      "niche": "app",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/VisiCalc: read in full (stored copy of 30 November 2026). Established that Bricklin conceived it watching a Harvard Business School presentation where a professor built a financial model on a blackboard, that Bricklin and Frankston formed Software Arts and developed it in two months over the winter of 1978 to 1979, an official launch on 4 June 1979 and a first release on 17 October 1979 for under 100 dollars, that Personal Software renamed itself VisiCorp in 1982, the reported 25 per cent of 1979 Apple II sales (citing PC Magazine, 1999), and that Lotus 1-2-3 by former employee Mitch Kapor led VisiCalc to 5,700 copies in December 1983 against more than 39,000 in January 1983.",
+        "https://news.harvard.edu/gazette/story/2012/03/a-vision-of-the-computing-future/: Harvard Gazette, March 2012, read in full. Established that in spring 1978 Dan Bricklin, a first year Harvard Business School student, had the idea while a professor sketched a complex business model.",
+        "https://www.computerhistory.org/revolution/personal-computers/17/305: Computer History Museum, read in full. Established the spring 1978 prototype on a PDP-10, that VisiCalc was the killer app that spurred Apple II sales with many customers buying an Apple specifically to run it, that Dan Fylstra founded Personal Software in 1976, and that it was not patented because software patents generally were not issued until after a 1981 Supreme Court ruling.",
+        "https://www.oreilly.com/library/view/bricklin-on-technology/9780470402375/9780470402375_the_visicalc_story.html: preview only of Bricklin's own account. Established that he entered Harvard Business School in 1977."
+      ],
+      "verifiedNote": "Checked 13 Dec 2026. The pages were read through a fetch agent, and the O'Reilly page was a preview only, so Bricklin's own account was not read beyond its opening. Deliberately NOT claimed: that Bricklin invented the spreadsheet concept (not checked); the 700,000 or 1 million lifetime sales (the 1 million figure is flagged citation needed on Wikipedia); the period of two months, which the Computer History Museum contradicts by saying development began in autumn 1978, so the reel avoids it; where Bricklin met Frankston (Harvard says MIT's Laboratory for Computer Science, Bricklin says Multics, so not stated). The 25 per cent figure is reported by Wikipedia as reportedly, and the patent reason comes from the Computer History Museum alone, so both are attributed. The December 1983 and January 1983 sales are Wikipedia's only.",
+      "palette": {
+        "bg": "#10120F",
+        "ink": "#F1F3EA",
+        "accent": "#8FD16A",
+        "muted": "#8A9279"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "How it began",
+          "text": "A professor drew a financial model on a blackboard.",
+          "note": "In spring 1978 Dan Bricklin, a first year Harvard Business School student, had the idea for VisiCalc while watching."
+        },
+        {
+          "kind": "credit",
+          "year": "1979",
+          "name": "Bricklin and Bob Frankston",
+          "role": "Formed Software Arts and built VisiCalc for the Apple II. Wikipedia gives an official launch on 4 June 1979 and a first release on 17 October, for under 100 dollars."
+        },
+        {
+          "kind": "statement",
+          "lead": "The first killer app",
+          "text": "People bought an Apple II to run it.",
+          "note": "The Computer History Museum says many customers bought an Apple specifically for VisiCalc. Wikipedia reports that more than 25 per cent of Apple IIs sold in 1979 were bought for it."
+        },
+        {
+          "kind": "statement",
+          "lead": "No patent",
+          "text": "Software was barely patentable yet.",
+          "note": "The Computer History Museum says VisiCalc was not patented because software patents generally were not issued until after a 1981 Supreme Court ruling."
+        },
+        {
+          "kind": "figure",
+          "value": "5700",
+          "unit": "copies",
+          "context": "was all VisiCalc sold in December 1983, against more than 39,000 in January that year, by Wikipedia's figures. Lotus 1-2-3 had arrived."
+        },
+        {
+          "kind": "kicker",
+          "text": "A former employee of its publisher built the rival that overtook it."
+        },
+        {
+          "kind": "sign",
+          "line": "It sold the computer. Then it lost the market.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
