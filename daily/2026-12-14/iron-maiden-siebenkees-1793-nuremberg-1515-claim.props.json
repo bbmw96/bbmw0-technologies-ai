@@ -1,0 +1,75 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (iron-maiden-siebenkees-1793-nuremberg-1515-claim)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#14110D",
+    "ink": "#F1EBDD",
+    "accent": "#C9A24B",
+    "muted": "#8A8068"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The medieval torture device",
+      "text": "There is no evidence it existed before the 19th century.",
+      "note": "Wikipedia says so directly. Sky HISTORY says it almost certainly was not a medieval device.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "credit",
+      "year": "1793",
+      "name": "Siebenkees",
+      "role": "Wrote the 1793 account (he lived 1759 to 1796) of an iron maiden used on 14 August 1515 to execute a coin forger in Nuremberg.",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "figure",
+      "value": "278",
+      "unit": "years",
+      "context": "The account was published in 1793 about an execution dated to 1515. Sky HISTORY says almost 300 years after the event.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "statement",
+      "lead": "Did he make it up?",
+      "text": "Nobody can be sure.",
+      "note": "Wikipedia says some historians think he invented the history. Sky HISTORY says it is impossible to tell whether he did or believed it.",
+      "durationInFrames": 214
+    },
+    {
+      "kind": "statement",
+      "lead": "How museums got one",
+      "text": "They assembled it.",
+      "note": "Wikipedia says Wolfgang Schild argued the devices were pieced together from museum artefacts to make spectacular objects for commercial exhibition.",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "credit",
+      "year": "1890",
+      "name": "The Nuremberg copy",
+      "role": "Wikipedia says a copy was sold through a London dealer to the Earl of Shrewsbury, shown at the 1893 World's Columbian Exposition and toured America.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "statement",
+      "lead": "The original",
+      "text": "Lost in 1945.",
+      "note": "Wikipedia says the Nuremberg original was lost in the Allied bombing. A copy is now at the Medieval Crime Museum in Rothenburg ob der Tauber.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "kicker",
+      "text": "The legend travelled further than any evidence did.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "The iron maiden is a Victorian showpiece, not a medieval one.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 112
+    }
+  ],
+  "cta": "Subscribe for more."
+}

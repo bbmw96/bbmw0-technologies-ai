@@ -1,0 +1,20 @@
+Rendering 3 Shorts for 2026-12-14 (concurrency=3, GL=default)
+Compliance: 1 cleared, 2 blocked (policy v1.0.0).
+Blocked by compliance: iron-maiden-siebenkees-1793-nuremberg-1515-claim, war-of-the-worlds-1938-hooper-2-per-cent-no-mass-panic
+
+--- cinco-de-mayo-battle-of-puebla-1862-not-independence-day ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-14-cinco-de-mayo-battle-of-puebla-1862-not-independence-day.mp4
+  uploaded public: https://youtu.be/KCtQ9skwLRs
+
+--- iron-maiden-siebenkees-1793-nuremberg-1515-claim ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-14-iron-maiden-siebenkees-1793-nuremberg-1515-claim.mp4
+  BLOCKED BY COMPLIANCE: not uploaded. See daily/2026-12-14/compliance-verdict.json.
+
+--- war-of-the-worlds-1938-hooper-2-per-cent-no-mass-panic ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-14-war-of-the-worlds-1938-hooper-2-per-cent-no-mass-panic.mp4
+  BLOCKED BY COMPLIANCE: not uploaded. See daily/2026-12-14/compliance-verdict.json.
+
+=== Done. 3 rendered, 1 uploaded, 0 skipped, 2 blocked by compliance, 0 failed. ===
