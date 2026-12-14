@@ -1,0 +1,40 @@
+{
+  "slug": "quran-51-55",
+  "date": "2026-12-14",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "And remind, for indeed, the reminder benefits the believers.\n\nSurah Adh-Dhaariyat (51:55). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-93",
+  "slides": [
+    "quran-51-55.slide-01.json",
+    "quran-51-55.slide-02.json",
+    "quran-51-55.slide-03.json",
+    "quran-51-55.slide-04.json",
+    "quran-51-55.slide-05.json",
+    "quran-51-55.slide-06.json",
+    "quran-51-55.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah Adh-Dhaariyat (51), Ayah 55",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-14) of GET /v1/ayah/51:55/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"وَذَكِّرْ فَإِنَّ ٱلذِّكْرَىٰ تَنفَعُ ٱلْمُؤْمِنِينَ\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"And remind, for indeed, the reminder benefits the believers.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"你应当教诲众人，因为教诲对于信士们确是有益的。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"그러나 그대의 메세지를 가르치라 믿는 신도들에게 유익하니라\". Used verbatim.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"だが訓戒しなさい。訓戒は信者たちを益する。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 whole-word hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:51:55 NEW. Fixes applied: ."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-14/quran-51-55-slide-NN.png --props=daily/2026-12-14/blankdiscussions/quran-51-55.slide-NN.json",
+  "status": "sourced_pending_render"
+}

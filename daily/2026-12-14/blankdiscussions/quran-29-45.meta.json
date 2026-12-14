@@ -1,0 +1,40 @@
+{
+  "slug": "quran-29-45",
+  "date": "2026-12-14",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "Recite, [O Muhammad], what has been revealed to you of the Book and establish prayer. Indeed, prayer prohibits immorality and wrongdoing, and the remembrance of Allah is greater. And Allah knows that which you do.\n\nSurah Al-Ankaboot (29:45). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-94",
+  "slides": [
+    "quran-29-45.slide-01.json",
+    "quran-29-45.slide-02.json",
+    "quran-29-45.slide-03.json",
+    "quran-29-45.slide-04.json",
+    "quran-29-45.slide-05.json",
+    "quran-29-45.slide-06.json",
+    "quran-29-45.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah Al-Ankaboot (29), Ayah 45",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-14) of GET /v1/ayah/29:45/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"ٱتْلُ مَآ أُوحِىَ إِلَيْكَ مِنَ ٱلْكِتَٰبِ وَأَقِمِ ٱلصَّلَوٰةَ ۖ إِنَّ ٱلصَّلَوٰةَ تَنْهَىٰ عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ ۗ وَلَذِكْرُ ٱللَّهِ أَكْبَرُ ۗ وَٱللَّهُ يَعْلَمُ مَا تَصْنَعُونَ\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"Recite, [O Muhammad], what has been revealed to you of the Book and establish prayer. Indeed, prayer prohibits immorality and wrongdoing, and the remembrance of Allah is greater. And Allah knows that which you do.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"你应当宣读启示你的经典，你当谨守拜功，拜功的确能防止丑事和罪恶，记念真主确是一件更大的事。真主知道你们的做为。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"그대에게 계시된 그 성서를 낭송하며 예배를 드리라 예배는 수치와 그릇된 행위를 예방하여 주리라 그리고 하나님을 염원하는 것은 생활의 가장 중요한 것으로 의심할 바 없나니 하나님은 너희가행하는 모든 것을 알고 계시노라\". Spacing-only fix: '너희가행하는' -> '너희가 행하는'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"あなたに啓示された啓典を読誦し，礼拝の務めを守れ。本当に礼拝は，（人を）醜行と悪事から遠ざける。なお最も大事なことは，アッラーを唱念〔ズィクル〕することである。アッラーはあなたがたの行うことを知っておられる。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 whole-word hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:29:45 NEW. Fixes applied: ko.korean: \"너희가행하는\" -> \"너희가 행하는\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-14/quran-29-45-slide-NN.png --props=daily/2026-12-14/blankdiscussions/quran-29-45.slide-NN.json",
+  "status": "sourced_pending_render"
+}
