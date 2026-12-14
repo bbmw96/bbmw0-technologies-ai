@@ -25257,6 +25257,243 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "lorenz-royal-mcbee-rounded-0-506127-1961",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://aps.org/publications/apsnews/200301/history.cfm: APS News, read in full. Established that in the winter of 1961 Lorenz ran a weather simulation on a Royal McBee, a computer it calls extremely slow and crude, that he restarted midway by typing numbers from the earlier printout, that the machine held six decimal places (.506127) while the printout showed three (.506), a difference of one part in a thousand, that within a few virtual months the two runs bore no resemblance, and that he first suspected a faulty vacuum tube.",
+        "https://www.technologyreview.com/2011/02/22/196987/when-the-butterfly-effect-took-flight/: MIT Technology Review, 22 February 2011, read in full. Established the rounding from .506127 to .506, that the 1972 talk Predictability: Does the Flap of a Butterfly's Wings in Brazil Set Off a Tornado in Texas? introduced the butterfly image courtesy of the meteorologist Philip Merilees, who came up with the title, and that Lorenz had previously used the example of a seagull causing a storm.",
+        "https://en.wikipedia.org/wiki/Ed_Lorenz: Wikipedia, read in full. Established 1961, a Royal McBee LGP-30, 0.506127 printed as 0.506 with six digit precision against three digit printout, a restart in the middle of the run, and the 1963 paper Deterministic Nonperiodic Flow in the Journal of the Atmospheric Sciences, volume 20, pages 130 to 141."
+      ],
+      "verifiedNote": "Checked 14 Dec 2026. The pages were read through a fetch agent, not in a browser. Deliberately NOT claimed: when the phrase butterfly effect was first used (Wikipedia says 1969, MIT Technology Review points to the 1972 talk, APS gives no date), so the beat only says the title came in 1972 and credits Merilees as MIT Technology Review does; how many months of simulated time passed before the runs diverged (MIT Technology Review says over two months, APS says a few virtual months, so the beat says a few); why the printout carried only three digits (no source says); the Margaret Hamilton involvement that appears only on Wikipedia; the computer model is given as Royal McBee, with LGP-30 left out because only Wikipedia names it. The figure beat is the three printed places against six stored.",
+      "palette": {
+        "bg": "#0E1216",
+        "ink": "#EAF1F5",
+        "accent": "#5AA9E2",
+        "muted": "#7F929C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The popular version",
+          "text": "The butterfly effect began with a butterfly.",
+          "note": "It began with a rounded number. In 1961 Edward Lorenz retyped 0.506127 as 0.506."
+        },
+        {
+          "kind": "credit",
+          "year": "1961",
+          "name": "Edward Lorenz",
+          "role": "Ran a weather simulation on a Royal McBee, a computer APS calls extremely slow and crude. He restarted a run midway by typing numbers from the printout."
+        },
+        {
+          "kind": "figure",
+          "value": "3",
+          "unit": "places",
+          "context": "were on the printout. The machine stored six. APS puts the gap at one part in a thousand."
+        },
+        {
+          "kind": "statement",
+          "lead": "What happened",
+          "text": "The two runs drifted apart until they looked unrelated.",
+          "note": "Within a few virtual months, APS says, all resemblance had gone. He first suspected a faulty vacuum tube. Nothing was broken."
+        },
+        {
+          "kind": "credit",
+          "year": "1963",
+          "name": "Deterministic Nonperiodic Flow",
+          "role": "Lorenz's paper in the Journal of the Atmospheric Sciences, volume 20, pages 130 to 141."
+        },
+        {
+          "kind": "statement",
+          "lead": "The butterfly came later",
+          "text": "A 1972 talk title asked if a butterfly in Brazil could set off a tornado in Texas.",
+          "note": "MIT Technology Review credits the meteorologist Philip Merilees with the title. Lorenz had used a seagull before."
+        },
+        {
+          "kind": "kicker",
+          "text": "Chaos began with three digits instead of six."
+        },
+        {
+          "kind": "sign",
+          "line": "One rounded number changed weather science.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "nuclear-gandhi-civilization-255-myth-2012",
+      "niche": "gaming",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nuclear_Gandhi: Wikipedia, read in full. Established the legend (aggression of 1 lowered by 2 under democracy, wrapping to 255), that it is described as an urban legend about the 1991 Civilization, that it was added to TV Tropes on 17 July 2012, 21 years after the game, that Sid Meier's memoir of 8 September 2020 says the bug was fabricated, that Brian Reynolds says Gandhi would not use nuclear weapons more often than Abraham Lincoln, and that Civilization V lead designer Jon Shafer deliberately set Gandhi's Build Nuke and Use Nuke parameters to the maximum in the 2010 game.",
+        "https://kotaku.com/civilization-creator-shoots-down-our-memories-of-a-nuke-1845006305: Kotaku, 9 September 2020, read in full. Established that Meier's memoir had just reached retail, that Meier says Gandhi would eventually use nukes when India was at war, that the behaviour came from deterrence and the same script for every leader, and that the 2010 Civilization game included an overwhelming nuclear preference for Gandhi as an Easter egg.",
+        "https://www.gamingbible.com/news/pc-evil-nuke-happy-gandhi-in-civilization-is-a-total-myth-says-creator-20201029: Gaming Bible, read in full (undated copy). Established the quote that Gandhi's military aggressiveness score remained at 1 throughout the game, that the myth is traced to a user who made a fictitious TV Tropes entry in 2012, and Meier's point that unsigned characters are not the default in the C programming language."
+      ],
+      "verifiedNote": "Checked 14 Dec 2026. The pages were read through a fetch agent, not in a browser. Deliberately NOT claimed: that the original game had a 1 to 10 scale (Wikipedia also says 1 to 12 in another place); the exact Civilization V number for Gandhi (Wikipedia says the highest value, 12, and one weaker AI assisted page agrees, but a third check page failed to load, so the beat says maximum, attributed to Wikipedia, and gives no number); that Gandhi shared the lowest aggression level with a third of leaders (Reynolds, via Wikipedia only); anything about Civilization IV or VI; Meier's 2019 remark that the bug was possible but not intentional, which sits awkwardly with the memoir and is left out. The 21 years is Wikipedia's own count from 1991 to 2012. Wikipedia's page has some internal inconsistencies on dates of earlier coverage, which were ignored. The origin credit names TV Tropes only, not the user, who is a private individual.",
+      "palette": {
+        "bg": "#13110C",
+        "ink": "#F7F0DD",
+        "accent": "#E0A93C",
+        "muted": "#9C9276"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The popular version",
+          "text": "A bug turned Gandhi into a nuclear maniac in Civilization.",
+          "note": "Democracy cut his aggression below zero, the story goes, and the number wrapped around to 255."
+        },
+        {
+          "kind": "figure",
+          "value": "255",
+          "unit": "the myth",
+          "context": "is the number the legend gives for his aggression. Sid Meier says Gandhi's score stayed at 1 throughout the game."
+        },
+        {
+          "kind": "credit",
+          "year": "2012",
+          "name": "TV Tropes",
+          "role": "Wikipedia and Gaming Bible both trace the overflow story to an entry there. That is 21 years after the game came out in 1991."
+        },
+        {
+          "kind": "statement",
+          "lead": "What the designers say",
+          "text": "In his 2020 memoir, Sid Meier says the bug never existed.",
+          "note": "Brian Reynolds, who led Civilization II, says Gandhi would not use nuclear weapons more often than Abraham Lincoln."
+        },
+        {
+          "kind": "statement",
+          "lead": "The real joke",
+          "text": "In Civilization V, the nuclear Gandhi was on purpose.",
+          "note": "Lead designer Jon Shafer set Gandhi's Build Nuke and Use Nuke values to the maximum in 2010, according to Wikipedia."
+        },
+        {
+          "kind": "kicker",
+          "text": "The bug was invented. Then the nuclear Gandhi was built."
+        },
+        {
+          "kind": "sign",
+          "line": "A myth got so famous that the designers made it real.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "lincoln-sharpen-axe-quote-1944-anonymous-lumberjack",
+      "niche": "productivity",
+      "verified": true,
+      "sources": [
+        "https://quoteinvestigator.com/2014/03/29/sharp-axe/: Quote Investigator, posted 29 March 2014 and updated 24 January 2025, read in full. Established that the earliest known match is from 1944, credited to an anonymous lumberjack (Rev. W. H. Alexander of Oklahoma City, five minutes and three), that the earliest Lincoln credit found is a May 1960 advertisement in Roads and Streets, that Robert G. Allen's 1983 Creating Wealth gives eight hours and six, that Zig Ziglar's 1984 book gives nine hours and six, that a 1964 version used ten minutes and two, and the conclusion that Lincoln should not be ascribed any version of the saying.",
+        "https://wist.info/lincoln-abraham/2534/: WIST quotation database, read in part (the page was cut off by the fetch tool). Established only that the quote is listed under Lincoln as spurious, with no written proof he said it, traceable to the 1940s and first credited to Lincoln in the 1960s. Used as a cross check, not as a source for any beat."
+      ],
+      "verifiedNote": "Checked 14 Dec 2026. The pages were read through a fetch agent, not in a browser. Deliberately NOT claimed: the popular six hours and four hours wording (Quote Investigator lists it only as a reader's version, with no date or source); that nobody could possibly have heard Lincoln say it (Quote Investigator says no substantive evidence, not proof); the exact day and newspaper of the 1944 sighting beyond the Sooner State Press footnote, which is not used; anything about Franklin or Covey. The figure of 79 years is 1944 minus Lincoln's death in 1865, which is arithmetic from the two dates. The 1960 advertisement was for a distributor of equipment for digging, and Quote Investigator notes its fidelity was probably not a priority.",
+      "palette": {
+        "bg": "#100F0D",
+        "ink": "#F3EEE4",
+        "accent": "#C8603A",
+        "muted": "#9B9285"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The popular version",
+          "text": "Lincoln said he would spend most of his time sharpening the axe.",
+          "note": "Quote Investigator finds no substantive evidence he said anything like it."
+        },
+        {
+          "kind": "figure",
+          "value": "79",
+          "unit": "years",
+          "context": "after Lincoln died, the earliest known match appeared. It was 1944, and it was about an anonymous lumberjack."
+        },
+        {
+          "kind": "credit",
+          "year": "1944",
+          "name": "Rev. W. H. Alexander",
+          "role": "An Oklahoma City pastor credited a lumberjack who would spend three of five minutes sharpening his axe. The tree was real. Lincoln was not mentioned."
+        },
+        {
+          "kind": "credit",
+          "year": "1960",
+          "name": "Roads and Streets",
+          "role": "An advertisement for a digging equipment distributor is the earliest Lincoln credit Quote Investigator found. It still said five minutes and three."
+        },
+        {
+          "kind": "statement",
+          "lead": "Then the hours arrived",
+          "text": "By the 1980s the minutes had become hours.",
+          "note": "Robert Allen's 1983 book gives Lincoln eight hours and six. Zig Ziglar's 1984 book gives nine and six."
+        },
+        {
+          "kind": "kicker",
+          "text": "The earliest known match is from 1944, not Lincoln's time."
+        },
+        {
+          "kind": "sign",
+          "line": "The advice is sound. The speaker was not Lincoln.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "altair-basic-no-altair-to-test-on-allen-1975",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Altair_BASIC: Wikipedia, read in full. Established that Gates and Allen had neither an interpreter nor an Altair system to develop and test one on, that Allen adapted an emulator he had written for Traf-O-Data, which ran on a PDP-10 time sharing computer, using the Altair programmer guide, that they developed and tested on Harvard's PDP-10, that Allen realised they had forgotten a bootloader and wrote it in 8080 machine language before landing in Albuquerque, that the demo was in March 1975, and that only on loading it onto an Altair and seeing a prompt asking for the memory size did they know the interpreter worked.",
+        "https://www.computerhistory.org/revolution/artifact/312/1142: Computer History Museum, Altair BASIC Interpreter Source Tape, read in full. Established that Paul Allen finished his BASIC program while flying to Albuquerque to demonstrate it to Ed Roberts of MITS, and the artifact details of the source tape, a gift of Bill Gates.",
+        "https://www.computerhistory.org/collections/catalog/X507.84: Computer History Museum catalogue, First BASIC interpreter written for the MITS Altair, read in full. Established the made date of 2 March 1975, the inscription Bill Gates Paul Allen MITS Altair 2 Mar 75, and that Gates signed the paper tape during his appearance at the museum on 1 October 2004."
+      ],
+      "verifiedNote": "Checked 14 Dec 2026. The pages were read through a fetch agent, not in a browser. Deliberately NOT claimed: who flew to Albuquerque (Wikipedia says Allen, the Computer History Museum page says with Gates), so the beats say Allen only for the loader, which both pages support; the memory the interpreter left free (Wikipedia gives both 727 and about 790 bytes); the 4 kilobyte size as a figure beat, because of that inconsistency; the price of the BASIC (not needed); that the dated tape is the demo tape (the catalogue does not say). Wikipedia calls the emulator an 8008 emulator adapted to the Altair, so the beat says only an emulator he had written earlier. Wikipedia also says they bought timesharing time in Boston for debugging, which is left out.",
+      "palette": {
+        "bg": "#0D1210",
+        "ink": "#E8F2EC",
+        "accent": "#4CC38A",
+        "muted": "#7E968A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The surprise",
+          "text": "Gates and Allen wrote Altair BASIC without an Altair.",
+          "note": "Wikipedia says they had neither an interpreter nor even an Altair system to develop and test one on."
+        },
+        {
+          "kind": "credit",
+          "year": "1975",
+          "name": "Paul Allen",
+          "role": "Adapted an emulator he had written earlier, which ran on a PDP-10 time sharing computer, using the Altair programmer guide. They tested on Harvard's PDP-10."
+        },
+        {
+          "kind": "statement",
+          "lead": "The missing piece",
+          "text": "They had forgotten to write a loader.",
+          "note": "Wikipedia says Allen wrote it in 8080 machine language before landing in Albuquerque."
+        },
+        {
+          "kind": "statement",
+          "lead": "The first real test",
+          "text": "The demo was the first time it met an Altair.",
+          "note": "Only when it showed a prompt asking for the memory size did they know the interpreter worked."
+        },
+        {
+          "kind": "credit",
+          "year": "1975",
+          "name": "A signed paper tape",
+          "role": "The Computer History Museum holds a tape inscribed Bill Gates Paul Allen MITS Altair 2 Mar 75. Gates signed it at the museum on 1 October 2004."
+        },
+        {
+          "kind": "kicker",
+          "text": "The interpreter met its machine for the first time at the demo."
+        },
+        {
+          "kind": "sign",
+          "line": "They built it blind, and it worked.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
