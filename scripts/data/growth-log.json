@@ -296,6 +296,13 @@
         "views": 19785
       },
       "note": "Versus 2026-11-30: yt-bbmw0 views +235 in 8 days (about 29 a day), subs flat at 8. yt-bbm0902 views +192 (1945 to 2137) after its first upload since October (fortune cookie, 6 Dec), subs flat at 2. Combined 10 subs."
+    },
+    {
+      "date": "2026-12-14",
+      "week": "2026-W51",
+      "source": "BLOCKED",
+      "channels": null,
+      "note": "YOUTUBE_GET_CHANNEL_STATISTICS returned 403 quotaExceeded for both accounts (bbmw0, bbmw96). Public About pages show no counts. Last good read is 2026-12-08: 10 combined subs. Retry next run or read YouTube Studio manually."
     }
   ]
 }
