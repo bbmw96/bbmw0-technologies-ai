@@ -1,0 +1,40 @@
+{
+  "slug": "quran-16-127",
+  "date": "2026-12-15",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "And be patient, [O Muhammad], and your patience is not but through Allah. And do not grieve over them and do not be in distress over what they conspire.\n\nSurah An-Nahl (16:127). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-95",
+  "slides": [
+    "quran-16-127.slide-01.json",
+    "quran-16-127.slide-02.json",
+    "quran-16-127.slide-03.json",
+    "quran-16-127.slide-04.json",
+    "quran-16-127.slide-05.json",
+    "quran-16-127.slide-06.json",
+    "quran-16-127.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah An-Nahl (16), Ayah 127",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-15) of GET /v1/ayah/16:127/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"وَٱصْبِرْ وَمَا صَبْرُكَ إِلَّا بِٱللَّهِ ۚ وَلَا تَحْزَنْ عَلَيْهِمْ وَلَا تَكُ فِى ضَيْقٍۢ مِّمَّا يَمْكُرُونَ\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"And be patient, [O Muhammad], and your patience is not but through Allah. And do not grieve over them and do not be in distress over what they conspire.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"你应当容忍--你的容忍只赖真主的佑助--你不要为他们而悲伤，不要为他们的计谋而烦恼。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"인내하라 그대의 인내는 오로지 하나님을 위한 것이거늘 그 들을 위해 슬퍼하지도 말며 그들 이 음모하는 것에 대해서도 근심 하지 말라\". Spacing-only fix: '그 들을' -> '그들을'; '그들 이 음모' -> '그들이 음모'; '근심 하지' -> '근심하지'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"あなたは忍耐強くあれ。あなたの忍耐は，アッラー（の助け） による外にはないのである。かれらのために憂慮しないで，またかれらの策謀したことのために，心を狭めてはならない。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 whole-word hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:16:127 NEW. Fixes applied: ko.korean: \"그 들을\" -> \"그들을\"; ko.korean: \"그들 이 음모\" -> \"그들이 음모\"; ko.korean: \"근심 하지\" -> \"근심하지\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-15/quran-16-127-slide-NN.png --props=daily/2026-12-15/blankdiscussions/quran-16-127.slide-NN.json",
+  "status": "sourced_pending_render"
+}
