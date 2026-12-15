@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (payne-1925-thesis-hydrogen-russell-1929-struve-brilliant)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0E1220",
+    "ink": "#EAF0FF",
+    "accent": "#F2B84B",
+    "muted": "#8590AD"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The thesis",
+      "text": "Stars are mostly hydrogen.",
+      "note": "Cecilia Payne showed it in her 1925 doctoral thesis, Stellar Atmospheres.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "statement",
+      "lead": "The verdict",
+      "text": "The expert said impossible.",
+      "note": "Henry Norris Russell wrote that hydrogen being a million times more abundant than the metals was clearly impossible.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "figure",
+      "value": "1",
+      "unit": "million",
+      "context": "times: how much more abundant than the metals her result put hydrogen, in the words Russell rejected.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "statement",
+      "lead": "The retreat",
+      "text": "She doubted her own result.",
+      "note": "Her thesis called the enormous abundances almost certainly not real.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "credit",
+      "year": "1929",
+      "name": "Henry Norris Russell",
+      "role": "published the same conclusion and cited her",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "statement",
+      "lead": "The praise",
+      "text": "The best thesis in astronomy.",
+      "note": "Otto Struve and Velta Zebergs called it undoubtedly the most brilliant ever written in astronomy, in their 1962 book.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "kicker",
+      "text": "The student was right.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (lorenz-royal-mcbee-rounded-0-506127-1961)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0E1216",
+    "ink": "#EAF1F5",
+    "accent": "#5AA9E2",
+    "muted": "#7F929C"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The popular version",
+      "text": "The butterfly effect began with a butterfly.",
+      "note": "It began with a rounded number. In 1961 Edward Lorenz retyped 0.506127 as 0.506.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "credit",
+      "year": "1961",
+      "name": "Edward Lorenz",
+      "role": "Ran a weather simulation on a Royal McBee, a computer APS calls extremely slow and crude. He restarted a run midway by typing numbers from the printout.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "figure",
+      "value": "3",
+      "unit": "places",
+      "context": "were on the printout. The machine stored six. APS puts the gap at one part in a thousand.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "statement",
+      "lead": "What happened",
+      "text": "The two runs drifted apart until they looked unrelated.",
+      "note": "Within a few virtual months, APS says, all resemblance had gone. He first suspected a faulty vacuum tube. Nothing was broken.",
+      "durationInFrames": 214
+    },
+    {
+      "kind": "credit",
+      "year": "1963",
+      "name": "Deterministic Nonperiodic Flow",
+      "role": "Lorenz's paper in the Journal of the Atmospheric Sciences, volume 20, pages 130 to 141.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "statement",
+      "lead": "The butterfly came later",
+      "text": "A 1972 talk title asked if a butterfly in Brazil could set off a tornado in Texas.",
+      "note": "MIT Technology Review credits the meteorologist Philip Merilees with the title. Lorenz had used a seagull before.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "kicker",
+      "text": "Chaos began with three digits instead of six.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "One rounded number changed weather science.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

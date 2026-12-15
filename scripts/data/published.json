@@ -459,7 +459,10 @@
     "reel:galileo-pisa-drop-viviani-only-account-apollo-15",
     "reel:war-of-the-worlds-1938-hooper-2-per-cent-no-mass-panic",
     "reel:cinco-de-mayo-battle-of-puebla-1862-not-independence-day",
-    "reel:iron-maiden-siebenkees-1793-nuremberg-1515-claim"
+    "reel:iron-maiden-siebenkees-1793-nuremberg-1515-claim",
+    "reel:lorenz-royal-mcbee-rounded-0-506127-1961",
+    "reel:tcp-ip-flag-day-1-january-1983-ncp-switched-off",
+    "reel:payne-1925-thesis-hydrogen-russell-1929-struve-brilliant"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -8003,6 +8006,57 @@
       "channelId": "yt-bbmw0",
       "special": false,
       "platform": "youtube"
+    },
+    {
+      "id": "lorenz-royal-mcbee-rounded-0-506127-1961",
+      "date": "2026-12-15",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The popular version. The butterfly effect began with a butterfly.",
+      "description": "The butterfly effect began with a butterfly. It began with a rounded number. In 1961 Edward Lorenz retyped 0.506127 as 0.506.\n\nRan a weather simulation on a Royal McBee, a computer APS calls extremely slow and crude. He restarted a run midway by typing numbers from the printout.\n\nwere on the printout. The machine stored six. APS puts the gap at one part in a thousand.\n\nThe two runs drifted apart until they looked unrelated. Within a few virtual months, APS says, all resemblance had gone. He first suspected a faulty vacuum tube. Nothing was broken.\n\nLorenz's paper in the Journal of the Atmospheric Sciences, volume 20, pages 130 to 141.\n\nA 1972 talk title asked if a butterfly in Brazil could set off a tornado in Texas. MIT Technology Review credits the meteorologist Philip Merilees with the title. Lorenz had used a seagull before.\n\nChaos began with three digits instead of six.\n\nSources:\n- https://aps.org/publications/apsnews/200301/history.cfm: APS News, read in full. Established that in the winter of 1961 Lorenz ran a weather simulation on a Royal McBee, a computer it calls extremely slow and crude, that he restarted midway by typing numbers from the earlier printout, that the machine held six decimal places (.506127) while the printout showed three (.506), a difference of one part in a thousand, that within a few virtual months the two runs bore no resemblance, and that he first suspected a faulty vacuum tube.\n- https://www.technologyreview.com/2011/02/22/196987/when-the-butterfly-effect-took-flight/: MIT Technology Review, 22 February 2011, read in full. Established the rounding from .506127 to .506, that the 1972 talk Predictability: Does the Flap of a Butterfly's Wings in Brazil Set Off a Tornado in Texas? introduced the butterfly image courtesy of the meteorologist Philip Merilees, who came up with the title, and that Lorenz had previously used the example of a seagull causing a storm.\n- https://en.wikipedia.org/wiki/Ed_Lorenz: Wikipedia, read in full. Established 1961, a Royal McBee LGP-30, 0.506127 printed as 0.506 with six digit precision against three digit printout, a restart in the middle of the run, and the 1963 paper Deterministic Nonperiodic Flow in the Journal of the Atmospheric Sciences, volume 20, pages 130 to 141.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "science",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "bbTwPDGPe-g",
+      "youtubeUrl": "https://youtu.be/bbTwPDGPe-g",
+      "uploadedAt": "2026-12-15T05:55:31.534Z",
+      "privacy": "public"
+    },
+    {
+      "id": "tcp-ip-flag-day-1-january-1983-ncp-switched-off",
+      "date": "2026-12-15",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Vint Cerf says the operational Internet was born on 1 January 1983. The day was a switch being",
+      "description": "The day was a switch being turned off. InternetNews says ARPANET shut off connectivity to every host still running the old NCP protocol.\n\nThe Register and InternetNews both put ARPANET at around 400 hosts when the old protocol went.\n\nCirculated the deadline in a digest dated 14 October 1981, quoted by Living Internet: 'The deadline is: 1 January 1983.'\n\nNCP went dark for a day, then for two more. Living Internet says a full day in mid 1982, and two days later that autumn. It gives no exact dates.\n\nHis prototype had run TCP/IP for years. Bob Braden wrote in 2013 that the switchover was pretty much a non-event there.\n\nCerf cannot find a photograph of the day. The Register quotes him saying there were no grand celebrations.\n\nA deadline built the internet. A shrug marked the day.\n\nSources:\n- https://www.theregister.com/2013/01/03/operational_internet_anniversary: The Register, 3 January 2013. Established the 1 January 1983 deadline, about 400 hosts still on NCP, and Vint Cerf's quotes that 'the operational Internet was born' that day and that there were no grand celebrations and he cannot find a photograph.\n- https://www.internetnews.com/news/30-years-of-tcp-ip-dominance-began-with-a-deadline/: InternetNews, 3 January 2013. Established that on 1 January 1983 ARPANET shut off connectivity to all hosts still running NCP, and that there were only some 400 hosts.\n- https://livinginternet.com/i/ii_tcpip.htm: Living Internet. Quotes Jon Postel's 14 October 1981 digest, 'The deadline is: 1 January 1983', and says NCP was turned off for a full day in mid 1982, then for two days later that autumn.\n- https://elists.isoc.org/pipermail/internet-history/2013-January/002647.html: Bob Braden, internet-history list, 2 January 2013. Establishes that at UCLA the cutover was pretty much a non-event because his prototype had run TCP/IP for years, and that he believes the switchover was enforced by DCA disabling the NCP link.\n- https://www.internetsociety.org/blog/2016/09/final-report-on-tcpip-migration-in-1983/: Internet Society blog, 15 September 2016. Establishes the US DoD declaration of TCP/IP as its standard in March 1982 with a transition plan to 1 January 1983.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "Xma0vSYDOSA",
+      "youtubeUrl": "https://youtu.be/Xma0vSYDOSA",
+      "uploadedAt": "2026-12-15T05:57:39.429Z",
+      "privacy": "public"
+    },
+    {
+      "id": "payne-1925-thesis-hydrogen-russell-1929-struve-brilliant",
+      "date": "2026-12-15",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Stars are mostly hydrogen.",
+      "description": "Stars are mostly hydrogen. Cecilia Payne showed it in her 1925 doctoral thesis, Stellar Atmospheres.\n\nThe expert said impossible. Henry Norris Russell wrote that hydrogen being a million times more abundant than the metals was clearly impossible.\n\ntimes: how much more abundant than the metals her result put hydrogen, in the words Russell rejected.\n\nShe doubted her own result. Her thesis called the enormous abundances almost certainly not real.\n\npublished the same conclusion and cited her\n\nThe best thesis in astronomy. Otto Struve and Velta Zebergs called it undoubtedly the most brilliant ever written in astronomy, in their 1962 book.\n\nThe student was right.\n\nSources:\n- https://www.sciencehistory.org/education/scientific-biographies/cecilia-payne-gaposchkin/: read via a fetch agent. Established the 1925 doctoral thesis, that she showed stars were made primarily of hydrogen and helium, that Russell contradicted her on hydrogen and helium, and the thesis line that the enormous abundance was 'almost certainly not real'.\n- https://www.smithsonianmag.com/science-nature/a-century-ago-pioneering-astrophysicist-cecilia-payne-gaposchkin-showed-us-what-stars-are-made-of-180986193/: read via a fetch agent. Established that Russell wrote the high hydrogen abundance was 'clearly impossible', that he published in 1929 and reported 'very gratifying agreement' with her results, and that Struve and Zebergs called the thesis 'undoubtedly the most brilliant Ph.D. thesis ever written in astronomy' in their 1962 book Astronomy of the 20th Century.\n- https://physicsworld.com/a/cecilia-payne-gaposchkin-the-woman-who-found-hydrogen-in-the-stars/: read via a fetch agent. Established the 'a million times more abundant than the metals' quotation from Russell, that Russell published his own derivation in 1929, cited her work and noted agreement, and that he never stated he had first rejected her result.\n- https://www.amnh.org/learn-teach/curriculum-collections/cosmic-horizons-book/cecilia-payne-profile: read via a fetch agent, first 39,844 of 62,666 characters verbatim and the rest as a summary. Used only as corroboration that Russell called the result clearly impossible and that she added the 'almost certainly not real' statement.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "science",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "VTrm2ui-jNg",
+      "youtubeUrl": "https://youtu.be/VTrm2ui-jNg",
+      "uploadedAt": "2026-12-15T05:56:26.499Z",
+      "privacy": "public"
     }
   ]
 }

@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (tcp-ip-flag-day-1-january-1983-ncp-switched-off)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0E1116",
+    "ink": "#E8EDF2",
+    "accent": "#4FA3E0",
+    "muted": "#76818E"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Vint Cerf says the operational Internet was born on 1 January 1983",
+      "text": "The day was a switch being turned off.",
+      "note": "InternetNews says ARPANET shut off connectivity to every host still running the old NCP protocol.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "figure",
+      "value": "400",
+      "unit": "hosts",
+      "context": "The Register and InternetNews both put ARPANET at around 400 hosts when the old protocol went.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "credit",
+      "year": "1981",
+      "name": "Jon Postel",
+      "role": "Circulated the deadline in a digest dated 14 October 1981, quoted by Living Internet: 'The deadline is: 1 January 1983.'",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "statement",
+      "lead": "It was rehearsed",
+      "text": "NCP went dark for a day, then for two more.",
+      "note": "Living Internet says a full day in mid 1982, and two days later that autumn. It gives no exact dates.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "At UCLA it was close to a non-event",
+      "text": "His prototype had run TCP/IP for years.",
+      "note": "Bob Braden wrote in 2013 that the switchover was pretty much a non-event there.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "statement",
+      "lead": "No one threw a party",
+      "text": "Cerf cannot find a photograph of the day.",
+      "note": "The Register quotes him saying there were no grand celebrations.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "kicker",
+      "text": "A deadline built the internet. A shrug marked the day.",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "sign",
+      "line": "The internet began with a shutdown.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

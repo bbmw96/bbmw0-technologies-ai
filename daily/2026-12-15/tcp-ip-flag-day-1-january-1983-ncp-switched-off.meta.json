@@ -1,0 +1,25 @@
+{
+  "slug": "tcp-ip-flag-day-1-january-1983-ncp-switched-off",
+  "date": "2026-12-15",
+  "title": "Vint Cerf says the operational Internet was born on 1 January 1983. The day was a switch being",
+  "description": "The day was a switch being turned off. InternetNews says ARPANET shut off connectivity to every host still running the old NCP protocol.\n\nThe Register and InternetNews both put ARPANET at around 400 hosts when the old protocol went.\n\nCirculated the deadline in a digest dated 14 October 1981, quoted by Living Internet: 'The deadline is: 1 January 1983.'\n\nNCP went dark for a day, then for two more. Living Internet says a full day in mid 1982, and two days later that autumn. It gives no exact dates.\n\nHis prototype had run TCP/IP for years. Bob Braden wrote in 2013 that the switchover was pretty much a non-event there.\n\nCerf cannot find a photograph of the day. The Register quotes him saying there were no grand celebrations.\n\nA deadline built the internet. A shrug marked the day.\n\nSources:\n- https://www.theregister.com/2013/01/03/operational_internet_anniversary: The Register, 3 January 2013. Established the 1 January 1983 deadline, about 400 hosts still on NCP, and Vint Cerf's quotes that 'the operational Internet was born' that day and that there were no grand celebrations and he cannot find a photograph.\n- https://www.internetnews.com/news/30-years-of-tcp-ip-dominance-began-with-a-deadline/: InternetNews, 3 January 2013. Established that on 1 January 1983 ARPANET shut off connectivity to all hosts still running NCP, and that there were only some 400 hosts.\n- https://livinginternet.com/i/ii_tcpip.htm: Living Internet. Quotes Jon Postel's 14 October 1981 digest, 'The deadline is: 1 January 1983', and says NCP was turned off for a full day in mid 1982, then for two days later that autumn.\n- https://elists.isoc.org/pipermail/internet-history/2013-January/002647.html: Bob Braden, internet-history list, 2 January 2013. Establishes that at UCLA the cutover was pretty much a non-event because his prototype had run TCP/IP for years, and that he believes the switchover was enforced by DCA disabling the NCP link.\n- https://www.internetsociety.org/blog/2016/09/final-report-on-tcpip-migration-in-1983/: Internet Society blog, 15 September 2016. Establishes the US DoD declaration of TCP/IP as its standard in March 1982 with a transition plan to 1 January 1983.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+  "tags": [
+    "shorts",
+    "tech",
+    "facts",
+    "didyouknow",
+    "history"
+  ],
+  "categoryId": "28",
+  "privacy": "public",
+  "channelId": "yt-bbmw0",
+  "special": false,
+  "platform": "youtube",
+  "handle": "@bbmw.0",
+  "file": "out/daily-2026-12-15-tcp-ip-flag-day-1-january-1983-ncp-switched-off.mp4",
+  "propsFile": "daily/2026-12-15/tcp-ip-flag-day-1-january-1983-ncp-switched-off.props.json",
+  "durationInFrames": 1264,
+  "audioUrl": "",
+  "niche": "tech",
+  "composition": "Reel"
+}
