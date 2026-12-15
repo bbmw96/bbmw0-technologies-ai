@@ -25494,6 +25494,281 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "justin-tv-lifecast-to-twitch-amazon-970-million-2014",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Justin.tv - Wikipedia; established the launch on 19 March 2007, the four founders (Justin Kan, Emmett Shear, Michael Seibel, Kyle Vogt), that Kan wore a camera 24 hours a day and began streaming at midnight on 19 March 2007, the June 2011 separation of the gaming section into Twitch.tv, and the shutdown on 5 August 2014.",
+        "https://en.wikipedia.org/wiki/Twitch_(service) - Wikipedia; established the public beta launch on 6 June 2011, Amazon's all cash acquisition announced on 25 August 2014 for 970 million US dollars, and that Variety reported on 18 May 2014 a preliminary Google deal for about a billion dollars through YouTube.",
+        "https://time.com/3176912/amazon-twitch-970-million/ - TIME, 25 August 2014; established Amazon's 970 million dollar agreement announced that Monday, that Google had been widely reported to be in talks for about a billion dollars until Amazon's surprise announcement, and that more than 55 million unique visitors viewed content from more than a million broadcasters in July 2014."
+      ],
+      "verifiedNote": "Checked 15 Dec 2026. Not claimed: the share of Justin.tv traffic that was gaming (no source gave a percentage), why Google's talks failed (Forbes reported antitrust concerns, but that was not read), that the deal was all cash beyond Wikipedia's wording (TIME does not say), the closing date, and Kevin Lin as a fifth founder (Wikipedia's infobox lists him, the body does not, so the reel names only the four it could confirm and does not say these were the only founders). The 55 million figure is TIME's count of unique visitors for July 2014 only.",
+      "palette": {
+        "bg": "#150F24",
+        "ink": "#F1EBFF",
+        "accent": "#A970FF",
+        "muted": "#8F82AE"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Twitch",
+          "text": "A game streaming giant began as one man filming his whole life.",
+          "note": "At midnight on 19 March 2007, Justin Kan began streaming from a camera on a baseball cap, and kept going."
+        },
+        {
+          "kind": "credit",
+          "year": "2007",
+          "name": "Justin Kan",
+          "role": "Co-founder of Justin.tv, with Emmett Shear, Michael Seibel and Kyle Vogt, who wore a camera 24 hours a day."
+        },
+        {
+          "kind": "statement",
+          "lead": "The split",
+          "text": "In June 2011, the gaming section was spun off as Twitch.",
+          "note": "Twitch opened in public beta on 6 June 2011. Justin.tv ceased operations on 5 August 2014."
+        },
+        {
+          "kind": "statement",
+          "lead": "The rival",
+          "text": "Google was widely reported to be buying it first.",
+          "note": "Variety reported a preliminary deal for about a billion dollars via YouTube on 18 May 2014, until Amazon's surprise announcement."
+        },
+        {
+          "kind": "figure",
+          "value": "970",
+          "unit": "million",
+          "context": "US dollars, the price Amazon agreed to pay for Twitch, announced on 25 August 2014."
+        },
+        {
+          "kind": "statement",
+          "lead": "The audience",
+          "text": "More than a million broadcasters reached 55 million visitors in a single month.",
+          "note": "That was July 2014, according to TIME, the month before the deal was announced."
+        },
+        {
+          "kind": "kicker",
+          "text": "The gaming corner of a lifecasting site became a 970 million dollar company."
+        },
+        {
+          "kind": "sign",
+          "line": "Pivots start small.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "meitner-fission-explained-hahn-alone-nobel-1944",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://www.aps.org/apsnews/2007/12/december-1938-discovery-nuclear-fission - APS News, 3 Dec 2007; established that Hahn and Strassmann found apparent barium isotopes in December 1938 and Hahn wrote to Meitner, that Meitner and Frisch met over the Christmas holiday, walked in the snow and calculated at a tree stump, the liquid drop model, a mass loss of about one fifth of a proton giving about 200 MeV, that Frisch named it fission after the biologists' term binary fission, that Meitner fled in July 1938 with two small suitcases, and that Hahn won the 1944 chemistry prize.",
+        "https://physicstoday.aip.org/features/a-nobel-tale-of-postwar-injustice - Physics Today, Crawford, Sime and Walker, Sept 1997 (abstract and lead only, the rest is paywalled); established that in November 1945 a narrow majority of the Royal Swedish Academy of Sciences gave Hahn the 1944 chemistry prize, and the four named factors: difficulty judging interdisciplinary work, lack of theoretical physics expertise, Sweden's wartime isolation, and failure to see how persecution skewed the published record.",
+        "https://physicsworld.com/a/why-is-there-no-nobel-physics-prize-for-nuclear-fission/ - Physics World, 2 Oct 2023; established that Meitner and her nephew Otto Frisch worked it out around Christmas Eve 1938, that the 1944 chemistry prize went to Hahn alone, and that Bohr, Planck and Compton protested and nominated her for the physics prize in later years."
+      ],
+      "verifiedNote": "Checked 15 Dec 2026. Not claimed: the town of Kungälv (no page named it), the February 1939 Nature date (no page gave a month), the Dutch route out of Germany, her Austrian citizenship, a nomination count, the naming of meitnerium, and any explanation of why Strassmann was excluded beyond the Physics Today lead. The Physics Today article was read only as far as its public abstract and lead, so the reel does not describe the archive evidence beyond the four factors named there. The reel says the decision came in November 1945 for the 1944 prize, because the sources use both dates.",
+      "palette": {
+        "bg": "#0E1620",
+        "ink": "#EAF2F8",
+        "accent": "#F5C542",
+        "muted": "#7E94A8"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Fission",
+          "text": "The woman who explained nuclear fission did not share the Nobel Prize for it.",
+          "note": "The 1944 chemistry prize went to Otto Hahn alone."
+        },
+        {
+          "kind": "credit",
+          "year": "1938",
+          "name": "Lise Meitner",
+          "role": "Physicist who fled Nazi Germany in July 1938 with two small suitcases, then worked out what Hahn's experiment meant."
+        },
+        {
+          "kind": "statement",
+          "lead": "The result",
+          "text": "In December 1938, Hahn and Strassmann found what looked like barium.",
+          "note": "Apparent barium isotopes appeared among uranium's decay products, and Hahn wrote to Meitner about it."
+        },
+        {
+          "kind": "statement",
+          "lead": "The walk",
+          "text": "Over Christmas, Meitner and her nephew Frisch worked it out in the snow.",
+          "note": "They used a liquid drop model of the nucleus, and calculated at a tree stump, according to APS."
+        },
+        {
+          "kind": "figure",
+          "value": "200",
+          "unit": "MeV",
+          "context": "The energy they estimated for the splitting, from a mass loss of about one fifth of a proton."
+        },
+        {
+          "kind": "statement",
+          "lead": "The name",
+          "text": "Frisch called it fission, after the biologists' word for cell division.",
+          "note": "He borrowed the term binary fission, according to APS."
+        },
+        {
+          "kind": "statement",
+          "lead": "The prize",
+          "text": "A narrow majority of the Swedish academy gave it to Hahn alone.",
+          "note": "That was in November 1945. Researchers cited the difficulty of judging interdisciplinary work, little theoretical physics expertise and Sweden's wartime isolation."
+        },
+        {
+          "kind": "kicker",
+          "text": "Bohr, Planck and Compton nominated her, and the prize never came."
+        },
+        {
+          "kind": "sign",
+          "line": "Credit is not always shared.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "fitts-law-1954-metal-plates-to-menu-bar",
+      "niche": "app",
+      "verified": true,
+      "sources": [
+        "https://www.cs.princeton.edu/courses/archive/fall08/cos436/FittsJEP1954.pdf - Fitts 1954 paper (1992 reprint); established the exact title, that Fitts was at Ohio State University, that experiment I used sixteen right handed college men tapping two metal plates alternately with a stylus (1 oz and about pencil sized, or 1 lb), target widths of 2, 1, 0.5 and 0.25 inches, amplitudes of 2, 4, 8 and 16 inches, and that the best tapping conditions ranged from 10.3 to 11.5 bits per second.",
+        "https://www.yorku.ca/mack/hhci2018.html - MacKenzie, Fitts' law, in the Handbook of Human-Computer Interaction (Wiley, 2018); established Fitts's original index of difficulty as log2(2A/W) with A the amplitude and W the width, movement time as a linear function of that index, throughput in bits per second, and the analogy with Shannon's Theorem 17.",
+        "https://en.wikipedia.org/wiki/Fitts%27s_law - Wikipedia; established the 1954 citation (Journal of Experimental Psychology 47(6), 381 to 391), that no formal link to the Shannon Hartley theorem was established, that Card, English and Burr applied it to input devices with the mouse coming out on top of the joystick and direction keys, that Card's biography calls this a major factor in Xerox introducing the mouse, and the rule of the infinite edges with the top left macOS menu bar as an example (cited to a 2007 Particletree article)."
+      ],
+      "verifiedNote": "Checked 15 Dec 2026. Not claimed: the year of the Card, English and Burr study beyond 1978 (the MacKenzie text gives 1978, Wikipedia gives no year in the passage read), who first stated the rule of the infinite edges (Wikipedia names no originator), that the original Macintosh of 1984 used this reasoning (the page says macOS only), Fitts's profession or biography (no page described it), and the exact equations in the 1954 paper (the PDF text was garbled, so the formula comes from MacKenzie). The reel says analogy with Shannon, not derivation, because Wikipedia says no formal mathematical connection was established.",
+      "palette": {
+        "bg": "#0F1318",
+        "ink": "#EEF3F7",
+        "accent": "#3DDC97",
+        "muted": "#7F8C99"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Fitts's law",
+          "text": "An experiment with two metal plates still shapes where buttons go.",
+          "note": "In 1954, Paul Fitts had people tap two metal plates alternately with a stylus."
+        },
+        {
+          "kind": "credit",
+          "year": "1954",
+          "name": "Paul M. Fitts",
+          "role": "At Ohio State University, he measured how fast people can aim at targets of different sizes and distances."
+        },
+        {
+          "kind": "figure",
+          "value": "16",
+          "unit": "men",
+          "context": "Sixteen right handed college men tapped the plates in the first experiment, using a stylus about the size of a pencil."
+        },
+        {
+          "kind": "statement",
+          "lead": "The law",
+          "text": "How long a target takes to hit depends on how far away and how wide it is.",
+          "note": "In Fitts's form, difficulty is log2(2A/W) bits, with A the distance and W the width, per MacKenzie."
+        },
+        {
+          "kind": "statement",
+          "lead": "The bits",
+          "text": "Fitts treated aiming like sending information.",
+          "note": "He drew on Shannon's information theory by analogy, and his best tapping conditions reached 10.3 to 11.5 bits per second."
+        },
+        {
+          "kind": "statement",
+          "lead": "The mouse",
+          "text": "Card, English and Burr used it to compare input devices.",
+          "note": "The mouse beat the joystick and direction keys, and Card's biography calls this a major factor in Xerox introducing it, says Wikipedia."
+        },
+        {
+          "kind": "statement",
+          "lead": "The edge",
+          "text": "The cursor stops at the screen edge, so edge targets are effectively infinite.",
+          "note": "Wikipedia calls this the rule of the infinite edges, and gives the top left macOS menu bar as an example."
+        },
+        {
+          "kind": "kicker",
+          "text": "A law about stylus taps helps explain where your menus live."
+        },
+        {
+          "kind": "sign",
+          "line": "Make the big thing easy to hit.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "rejewski-poland-broke-enigma-1932-pyry-july-1939",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://www.bl.uk/stories/blogs/posts/polish-mathematicians-and-cracking-the-enigma - British Library, Magda Szkuta, 2 Jan 2018; established the team of young mathematicians from the University of Poznan set up in 1932 including Rejewski, Rozycki and Zygalski, that Rejewski first cracked Enigma in only ten weeks, that the first messages were deciphered as early as Christmas 1932, that by 1938 about 75 per cent of intercepted German radio traffic was read and kept strictly confidential, and that in July 1939 the Poles handed their allies copies of the Enigma machine.",
+        "https://www.gchq.gov.uk/information/the-pyry-forest-meeting - GCHQ; established that Polish, French and British cryptanalysts met outside Warsaw on 25 and 26 July 1939, that the UK was represented by Alastair Denniston and Dilly Knox, the Polish bomba kryptologiczna, and that the first British Bombe was working at Bletchley Park in time for the German Blitzkrieg in the West.",
+        "https://history.blog.gov.uk/2019/07/26/whats-the-context-polish-cryptologists-reveal-they-have-cracked-the-enigma-code-26-july-1939/ - The National Archives, Gill Bennett, 26 Jul 2019; established that on 26 July 1939 in the Pyry Forest the Poles revealed the Enigma wiring secret, that the Polish achievement shortened the British attack on Enigma by at least a year, and that the meeting was the most consequential intelligence sharing arrangement of the war.",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Rejewski/ - MacTutor, O'Connor and Robertson; established that Rejewski began full time at the Cipher Bureau in Warsaw on 1 September 1932 and was joined by Rozycki and Zygalski, that by January 1938 they read about three quarters of the Enigma messages passed to them, that he kept complete secrecy until retirement and that the full story emerged in 1973."
+      ],
+      "verifiedNote": "Checked 15 Dec 2026. The sources disagree on dates, so the reel hedges: the British Library says messages were deciphered by Christmas 1932, the National Archives says reading began in 1933, and GCHQ gives the Pyry meeting as 25 and 26 July 1939 while the other two give 26 July. Not claimed: the number of replica machines handed over, the year of the bomba, the French intelligence help through Schmidt and Bertrand (the British Library mentions French intelligence but names no one), the Poznan recruitment around 1929, any link to the 1974 Winterbotham book, and the claim that the work shortened the war by two years (the British Library says this is believed, the National Archives says at least a year off the British attack, so only the latter is used). The year of Rejewski's retirement (1967) is from the MacTutor page and not used on screen.",
+      "palette": {
+        "bg": "#12130F",
+        "ink": "#F2F0E4",
+        "accent": "#C8553D",
+        "muted": "#97967F"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Enigma",
+          "text": "Polish mathematicians broke Enigma years before the war began.",
+          "note": "Sources date the first readings to Christmas 1932 or to 1933."
+        },
+        {
+          "kind": "credit",
+          "year": "1932",
+          "name": "Marian Rejewski",
+          "role": "Mathematician who began full time at the Cipher Bureau in Warsaw on 1 September 1932, later joined by Jerzy Różycki and Henryk Zygalski."
+        },
+        {
+          "kind": "figure",
+          "value": "10",
+          "unit": "weeks",
+          "context": "How long it took Rejewski to first crack Enigma, according to the British Library."
+        },
+        {
+          "kind": "statement",
+          "lead": "Reading it",
+          "text": "By 1938, the Poles read about three quarters of the messages they were given.",
+          "note": "MacTutor puts it at January 1938. The British Library says this was kept strictly confidential."
+        },
+        {
+          "kind": "statement",
+          "lead": "Pyry",
+          "text": "In July 1939, they told their allies in a forest south of Warsaw.",
+          "note": "Polish, French and British cryptanalysts met on 25 and 26 July 1939, says GCHQ, and the Poles handed over copies of the Enigma machine."
+        },
+        {
+          "kind": "statement",
+          "lead": "The payoff",
+          "text": "It shortened Britain's own attack on Enigma by at least a year.",
+          "note": "The National Archives calls the meeting the most consequential intelligence sharing arrangement of the war."
+        },
+        {
+          "kind": "statement",
+          "lead": "The secret",
+          "text": "Rejewski kept his work secret until he retired.",
+          "note": "The full story of his involvement emerged in 1973, says MacTutor."
+        },
+        {
+          "kind": "kicker",
+          "text": "A forest meeting handed Britain a head start it did not build itself."
+        },
+        {
+          "kind": "sign",
+          "line": "Share the work, share the credit.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
