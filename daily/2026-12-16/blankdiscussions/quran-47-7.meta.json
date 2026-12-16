@@ -1,0 +1,40 @@
+{
+  "slug": "quran-47-7",
+  "date": "2026-12-16",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "O you who have believed, if you support Allah, He will support you and plant firmly your feet.\n\nSurah Muhammad (47:7). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-97",
+  "slides": [
+    "quran-47-7.slide-01.json",
+    "quran-47-7.slide-02.json",
+    "quran-47-7.slide-03.json",
+    "quran-47-7.slide-04.json",
+    "quran-47-7.slide-05.json",
+    "quran-47-7.slide-06.json",
+    "quran-47-7.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah Muhammad (47), Ayah 7",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-16) of GET /v1/ayah/47:7/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن تَنصُرُوا۟ ٱللَّهَ يَنصُرْكُمْ وَيُثَبِّتْ أَقْدَامَكُمْ\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"O you who have believed, if you support Allah, He will support you and plant firmly your feet.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"信道的人们啊！如果你们相助真主，他就相助你们，并使你们的脚步稳固。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"믿는 백성들이여 너희가 하나님의 목적을 도울 때 그분께서도 너희를 도와 너희의 발을 견고하 게 하여 주시노라\". Spacing-only fix: '하 게' -> '하게'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"信仰する者よ，あなたがたがアッラーに助力すれば，かれはあなたがたを助けられ，その足場を堅固にされる。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 whole-word hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:47:7 NEW. Fixes applied: ko.korean: \"하 게\" -> \"하게\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-16/quran-47-7-slide-NN.png --props=daily/2026-12-16/blankdiscussions/quran-47-7.slide-NN.json",
+  "status": "sourced_pending_render"
+}

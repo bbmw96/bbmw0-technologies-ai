@@ -182,6 +182,7 @@ export const THEMES: Record<ThemeKey, { bg: string; ink: string; accent: string;
   "chaste-94": { bg: "#2b2822", ink: "#f6f2ea", accent: "#8fc1c9", muted: "#a8a091", label: "Chastity series 94" },
   "chaste-95": { bg: "#242b27", ink: "#f1f5f0", accent: "#d9a79a", muted: "#97a79d", label: "Chastity series 95" },
   "chaste-96": { bg: "#2a2433", ink: "#f4f1f8", accent: "#c9d48f", muted: "#a59db4", label: "Chastity series 96" },
+  "chaste-97": { bg: "#22292f", ink: "#f2f5f7", accent: "#e0b97a", muted: "#9aa6ae", label: "Chastity series 97" },
   "chaste-90": { bg: "#2a2830", ink: "#f3f1f6", accent: "#cfa9a0", muted: "#a49cb0", label: "Chastity series 90" },
   "chaste-61": { bg: "#14262b", ink: "#eef3f2", accent: "#e9b44c", muted: "#86a09d", label: "Chastity series 61" },
   "chaste-60": { bg: "#23151c", ink: "#f3ecf0", accent: "#62da63", muted: "#a18794", label: "Chastity series 60" },
