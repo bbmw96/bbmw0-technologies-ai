@@ -25769,6 +25769,250 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "mendeleev-dream-63-elements-first-draft-1-march-1869",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://www.historytoday.com/archive/months-past/discovery-periodic-table - History Today; established the story that the table came to Mendeleev in a dream, told to an unnamed friend, which the article itself calls something that \"may not be true\", that 63 elements were known, and that he identified a general theory on 1 March 1869.",
+        "https://www.chem.msu.ru/eng/misc/babaev/papers/139e.pdf - E. V. Babaev, Mendeleev Communications 2009, 19, 1 to 3; established that Mendeleev printed his first draft with all 63 known elements on 1 March 1869, that 150 copies in Russian and 50 in French were sent to colleagues on 13 March, his predictions of eka-aluminium, eka-boron and eka-silicium, their discovery as gallium (1875, Lecoq de Boisbaudran), scandium (1879, Nilson) and germanium (1886, Winkler), and that his predicted density for gallium was proved right when it was re-measured.",
+        "https://newscenter.lbl.gov/2019/12/20/twas-the-night-before-the-periodic-table/ - Berkeley Lab, 20 Dec 2019; a light hearted verse piece that repeats the dream line with no source and says it took liberties; used only to show the dream line circulates unsourced."
+      ],
+      "verifiedNote": "Checked 16 Dec 2026. None of the pages read says who first reported the dream or when, so the reel only says it is \"said\" and that History Today doubts it. Not claimed: the card game or chemical solitaire story (unsourced in History Today, and Babaev calls both stories poorly documented), Mendeleev's own account of how long he worked on the table, the figure of eight predicted elements (History Today) which conflicts with Babaev's three, the 17 February 1869 date quoted by Berkeley Lab (likely the same day as 1 March in the Julian calendar, but no page says so), and any claim that his predicted atomic weights were exact (Babaev's table gives 68 predicted and 70 found for gallium). Only the density point is used, and only as Babaev states it. Babaev was read verbatim for the first part of the paper only.",
+      "palette": {
+        "bg": "#10120F",
+        "ink": "#F1EFE3",
+        "accent": "#E0A93B",
+        "muted": "#9A9780"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The legend",
+          "text": "Mendeleev is said to have dreamed the periodic table.",
+          "note": "History Today says he told an unnamed friend, then adds that this may not be true."
+        },
+        {
+          "kind": "figure",
+          "value": "63",
+          "unit": "elements",
+          "context": "How many were known when he printed his first draft table on 1 March 1869."
+        },
+        {
+          "kind": "statement",
+          "lead": "The draft",
+          "text": "Within two weeks, 200 printed copies were on their way to colleagues.",
+          "note": "Babaev says 150 were in Russian and 50 in French, sent on 13 March."
+        },
+        {
+          "kind": "credit",
+          "year": "1875",
+          "name": "Gallium",
+          "role": "Found by P. E. Lecoq de Boisbaudran. Mendeleev had predicted it as eka-aluminium."
+        },
+        {
+          "kind": "statement",
+          "lead": "The test",
+          "text": "When gallium's density was re-measured, Mendeleev's prediction held.",
+          "note": "Babaev says the properties nearly matched, except the density, until it was measured again."
+        },
+        {
+          "kind": "statement",
+          "lead": "Two more",
+          "text": "Scandium followed in 1879 and germanium in 1886.",
+          "note": "Found by L. Nilson and C. Winkler, and matched to his eka-boron and eka-silicium."
+        },
+        {
+          "kind": "kicker",
+          "text": "The table did not need a dream. It made predictions that could be tested."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the story behind the story.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "miller-magical-number-seven-1956-cowan-four-chunks-2001",
+      "niche": "productivity",
+      "verified": true,
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/13310704/ - PubMed record; established the paper details: G. A. Miller, \"The magical number seven, plus or minus two: some limits on our capacity for processing information\", Psychological Review, 1956, 63(2), 81 to 97. No abstract or text on the page.",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4486516 - Nelson Cowan, Psychological Review 2015, 122(3), 536 to 541; established, as Cowan's account of Miller, that the paper covered three kinds of task limited to about seven things (absolute judgment, memory span, subitizing), that Miller offered the concept of a chunk, that Miller concluded the similarity was probably coincidental, and Miller's own remark that he was \"stuck with 7\".",
+        "https://memory.psych.missouri.edu/assets/doc/articles/2001/cowan-bbs-2001.pdf - Cowan, Behavioral and Brain Sciences 24(1), 87 to 185; established from the abstract that the limit averages about four chunks, that three to five is the population average, and that Miller's number was meant as a rough estimate and rhetorical device rather than a real capacity limit."
+      ],
+      "verifiedNote": "Checked 16 Dec 2026. Miller's 1956 text itself was not available, so everything about its content comes from Cowan's 2015 retrospective and is attributed to Cowan on screen. The two other PubMed pages (including the Cowan 2001 record) were blocked, so the 2001 claims come from the abstract in the PDF. Not claimed: the \"seven kept following me around\" phrasing (not found), phone number or shopping list folklore, any figure for a different working memory limit, and the unread evidence sections of Cowan 2001. The 4 figure is the abstract's average and is hedged as \"about\" on screen.",
+      "palette": {
+        "bg": "#0F1114",
+        "ink": "#EEF1F4",
+        "accent": "#6FA8FF",
+        "muted": "#8C95A3"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The rule",
+          "text": "You can hold seven things in your head, give or take two.",
+          "note": "From George Miller's 1956 paper in Psychological Review."
+        },
+        {
+          "kind": "statement",
+          "lead": "The twist",
+          "text": "Miller thought the match between his tasks might be a coincidence.",
+          "note": "Nelson Cowan reports Miller concluded the similarity was probably coincidental."
+        },
+        {
+          "kind": "credit",
+          "year": "1956",
+          "name": "The chunk",
+          "role": "Miller's idea that people remember grouped items, not single ones. Cowan calls it perhaps the paper's most important contribution."
+        },
+        {
+          "kind": "statement",
+          "lead": "The correction",
+          "text": "In 2001, Cowan argued the real limit is smaller.",
+          "note": "He wrote that Miller's number was a rough estimate and a rhetorical device."
+        },
+        {
+          "kind": "figure",
+          "value": "4",
+          "unit": "chunks",
+          "context": "The average limit Cowan argued for in 2001, with three to five as the population average."
+        },
+        {
+          "kind": "kicker",
+          "text": "The famous number was a rough guess. Group things, and expect about four."
+        },
+        {
+          "kind": "sign",
+          "line": "Chunk it, then check it.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "shackleton-men-wanted-advert-no-original-found-elmore-1944",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://www.smithsonianmag.com/smart-news/shackleton-probably-never-took-out-an-ad-seeking-men-for-a-hazardous-journey-5552379/ - Smithsonian Magazine; established that historians searched The Times archive and other publications without finding the advert, that a reward for the original has been on offer, that the earliest known appearance is a 1944 book, and that Shackleton's real letter to The Times about the Imperial Trans Antarctic Expedition reads differently.",
+        "https://www.markhorrell.com/blog/2012/safe-return-doubtful-was-shackletons-advert-apocryphal/ - Mark Horrell, 2012; established the alleged wording (\"Men wanted for hazardous journey. Low wages, bitter cold, long hours of complete darkness. Safe return doubtful. Honour and recognition in event of success.\"), that the earliest known source is Carl Hopkins Elmore's 1944 book Quit You Like Men, that Julian Watkins listed it first in his 1949 book The 100 Greatest Advertisements, that Roland Huntford quoted it in 1985, and that Frank Worsley's memoir records no advert.",
+        "https://library.osu.edu/site/archives/2016/12/02/frozen-fridays-e-is-for-explorer/ - Ohio State University Libraries; established only that the advert is widely repeated as the legend, with a slightly different wording, and that it is \"supposedly\" printed in The Times. Used to show the wording varies."
+      ],
+      "verifiedNote": "Checked 16 Dec 2026. Not claimed: the 5,000 applicants figure and the crew sorting piles (no page cites a source), the year of the expedition (no page read states it), that the advert definitely never ran (the sources say probably, and that none has been found), the name of the group of historians (the two sources disagree between Antarctic Circle and Arctic Circle), the length of time the reward was offered (10 or 12 years depending on the source), the reward currency detail, and any Scott Polar Research Institute involvement (not on any page read). The wording on screen is attributed as alleged because the sources disagree on exact text.",
+      "palette": {
+        "bg": "#0E1216",
+        "ink": "#EDF2F5",
+        "accent": "#8FC9E8",
+        "muted": "#8896A0"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Shackleton",
+          "text": "\"Men wanted for hazardous journey. Safe return doubtful.\"",
+          "note": "The alleged advert, and the wording varies between sources."
+        },
+        {
+          "kind": "statement",
+          "lead": "The search",
+          "text": "Historians searched The Times and found no trace of it.",
+          "note": "Smithsonian Magazine says other publications were checked too, and a reward was offered for the original."
+        },
+        {
+          "kind": "credit",
+          "year": "1944",
+          "name": "Carl Hopkins Elmore",
+          "role": "Author of Quit You Like Men, the earliest known source for the advert, says Mark Horrell."
+        },
+        {
+          "kind": "credit",
+          "year": "1949",
+          "name": "Julian Watkins",
+          "role": "Listed it first in The 100 Greatest Advertisements. Roland Huntford quoted it in 1985."
+        },
+        {
+          "kind": "statement",
+          "lead": "The real one",
+          "text": "Shackleton's actual letter to The Times reads very differently.",
+          "note": "It announced the Imperial Trans Antarctic Expedition, according to Smithsonian Magazine."
+        },
+        {
+          "kind": "kicker",
+          "text": "The most famous job advert in exploration may never have been printed."
+        },
+        {
+          "kind": "sign",
+          "line": "Find the first source.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "stuxnet-500-kilobytes-four-zero-days-isis-1000-centrifuges-hedged",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://spectrum.ieee.org/the-real-story-of-stuxnet - IEEE Spectrum, David Kushner, 26 Feb 2013; established that a Belarusian malware detection firm made the first sighting in the wild in June 2010, four zero day exploits (LNK for USB spread, a print spooler flaw, two privilege escalation flaws) per Kaspersky's Roel Schouwenberg, that it targeted Siemens systems running centrifuges and compromised the programmable logic controllers, that it was a 500 kilobyte worm, that it spread by USB drive even to machines off the internet, and that it infected at least 14 industrial sites in Iran. Its 2025 update note states 1,000 destroyed without a source.",
+        "https://www.isis-online.org/isis-reports/detail/did-stuxnet-take-out-1000-centrifuges-at-the-natanz-enrichment-plant - Institute for Science and International Security, Albright, Brannan and Walrond, 22 Dec 2010; established that Iran decommissioned and replaced about 1,000 IR-1 centrifuges, which implies they broke, that Stuxnet is a reasonable explanation but questions remain, and that other causes such as poor manufacturing or normal breakage are possible.",
+        "https://www.infosecurity-magazine.com/news/stuxnet-likely-took-out-1000-iranian-nuclear-fuel/ - Infosecurity Magazine; a news summary of the ISIS report whose headline is stronger than the report; used to show how the hedge was lost."
+      ],
+      "verifiedNote": "Checked 16 Dec 2026. The discovering firm is described only as Belarusian; VirusBlokAda is not named on any page read, so it is not named. Not claimed: stolen Realtek or JMicron certificates (not on any page read), a total number of infected computers (none given), who built it (neither page establishes it), the date Iran noticed the damage, and the 1410 Hz figure (ISIS says it could not confirm Natanz used the converters in question). The centrifuge count is shown as a replacement figure with the ISIS hedge, not as confirmed destruction.",
+      "palette": {
+        "bg": "#0B1210",
+        "ink": "#E9F5EE",
+        "accent": "#5FE0A0",
+        "muted": "#7C9A8C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Stuxnet",
+          "text": "The worm is said to have destroyed 1,000 Iranian centrifuges.",
+          "note": "The 1,000 figure comes from a December 2010 think tank report, and it was hedged."
+        },
+        {
+          "kind": "figure",
+          "value": "500",
+          "unit": "kilobytes",
+          "context": "How big the Stuxnet worm was, according to IEEE Spectrum."
+        },
+        {
+          "kind": "statement",
+          "lead": "The toolkit",
+          "text": "It carried four zero day exploits.",
+          "note": "Kaspersky's Roel Schouwenberg listed a USB flaw, a print spooler flaw and two privilege escalation flaws."
+        },
+        {
+          "kind": "statement",
+          "lead": "The route",
+          "text": "It could spread on a USB stick, even to machines off the internet.",
+          "note": "IEEE Spectrum says it targeted Siemens systems running centrifuges."
+        },
+        {
+          "kind": "statement",
+          "lead": "The claim",
+          "text": "Iran replaced about 1,000 centrifuges, which implies they broke.",
+          "note": "The Institute for Science and International Security called Stuxnet a reasonable explanation, but said questions remain."
+        },
+        {
+          "kind": "statement",
+          "lead": "The gap",
+          "text": "Poor manufacturing and normal breakage were not ruled out.",
+          "note": "Later headlines dropped that caution, and a news summary said Stuxnet likely took them out."
+        },
+        {
+          "kind": "kicker",
+          "text": "A small worm made a huge story. The evidence was smaller."
+        },
+        {
+          "kind": "sign",
+          "line": "Read the report, not the headline.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
