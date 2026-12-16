@@ -465,7 +465,10 @@
     "reel:payne-1925-thesis-hydrogen-russell-1929-struve-brilliant",
     "reel:lincoln-sharpen-axe-quote-1944-anonymous-lumberjack",
     "reel:windows-98-comdex-bsod-capossela-scanner-gates-quip-1998",
-    "reel:cd-74-minutes-beethoven-ninth-immink-doi-good-story-1979"
+    "reel:cd-74-minutes-beethoven-ninth-immink-doi-good-story-1979",
+    "reel:altair-basic-no-altair-to-test-on-allen-1975",
+    "reel:qdos-quick-and-dirty-paterson-25000-then-50000-1980-1981",
+    "reel:mcclintock-maize-1950-nobel-1983-unshared-reception-disputed"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -8110,6 +8113,57 @@
       "youtubeId": "h_y6CoYcXcs",
       "youtubeUrl": "https://youtu.be/h_y6CoYcXcs",
       "uploadedAt": "2026-12-16T04:03:05.531Z",
+      "privacy": "public"
+    },
+    {
+      "id": "altair-basic-no-altair-to-test-on-allen-1975",
+      "date": "2026-12-16",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Gates and Allen wrote Altair BASIC without an Altair.",
+      "description": "Gates and Allen wrote Altair BASIC without an Altair. Wikipedia says they had neither an interpreter nor even an Altair system to develop and test one on.\n\nAdapted an emulator he had written earlier, which ran on a PDP-10 time sharing computer, using the Altair programmer guide. They tested on Harvard's PDP-10.\n\nThey had forgotten to write a loader. Wikipedia says Allen wrote it in 8080 machine language before landing in Albuquerque.\n\nThe demo was the first time it met an Altair. Only when it showed a prompt asking for the memory size did they know the interpreter worked.\n\nThe Computer History Museum holds a tape inscribed Bill Gates Paul Allen MITS Altair 2 Mar 75. Gates signed it at the museum on 1 October 2004.\n\nThe interpreter met its machine for the first time at the demo.\n\nSources:\n- https://en.wikipedia.org/wiki/Altair_BASIC: Wikipedia, read in full. Established that Gates and Allen had neither an interpreter nor an Altair system to develop and test one on, that Allen adapted an emulator he had written for Traf-O-Data, which ran on a PDP-10 time sharing computer, using the Altair programmer guide, that they developed and tested on Harvard's PDP-10, that Allen realised they had forgotten a bootloader and wrote it in 8080 machine language before landing in Albuquerque, that the demo was in March 1975, and that only on loading it onto an Altair and seeing a prompt asking for the memory size did they know the interpreter worked.\n- https://www.computerhistory.org/revolution/artifact/312/1142: Computer History Museum, Altair BASIC Interpreter Source Tape, read in full. Established that Paul Allen finished his BASIC program while flying to Albuquerque to demonstrate it to Ed Roberts of MITS, and the artifact details of the source tape, a gift of Bill Gates.\n- https://www.computerhistory.org/collections/catalog/X507.84: Computer History Museum catalogue, First BASIC interpreter written for the MITS Altair, read in full. Established the made date of 2 March 1975, the inscription Bill Gates Paul Allen MITS Altair 2 Mar 75, and that Gates signed the paper tape during his appearance at the museum on 1 October 2004.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "b-WNuCH6iDY",
+      "youtubeUrl": "https://youtu.be/b-WNuCH6iDY",
+      "uploadedAt": "2026-12-16T19:16:43.748Z",
+      "privacy": "public"
+    },
+    {
+      "id": "qdos-quick-and-dirty-paterson-25000-then-50000-1980-1981",
+      "date": "2026-12-16",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "It began as Quick and Dirty.",
+      "description": "It began as Quick and Dirty. Tim Paterson wrote QDOS at Seattle Computer Products, and the letters stood for Quick and Dirty Operating System.\n\nA stopgap for CP/M-86. Wikipedia says SCP assigned the 24 year old Paterson to build a substitute in April 1980.\n\npaid a flat $25,000 for a licence in December\n\nNobody said who the customer was. The Computer History Museum says SCP did not know for sure who the computer maker was. Paterson recalls only suspicions that it was IBM.\n\ndollars: what Microsoft paid in July 1981 for all rights to the system, according to Wikipedia and the CBS News report.\n\nSCP later took Microsoft to court. It claimed Microsoft had concealed its link with IBM, and the dispute ended in a settlement of close to $1 million.\n\nQuick and dirty became MS-DOS.\n\nSources:\n- https://en.wikipedia.org/wiki/86-DOS: read via a fetch agent, first 39,906 of 55,464 characters verbatim and the rest as a summary. Established that in April 1980 Seattle Computer Products assigned 24 year old Tim Paterson to develop a substitute for CP/M-86, the name QDOS for Quick and Dirty Operating System, the December 1980 licence to Microsoft for US$25,000, the July 1981 purchase of all rights for US$50,000, the later claim in court that Microsoft concealed its IBM relationship, and a settlement of US$1 million.\n- https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/: read in full via a fetch agent. Established QDOS written by Paterson at SCP, the flat fee of $25,000 in December 1980, the further $50,000 for all rights by the next summer, that SCP did not know for sure who the computer maker was, Paterson's quotation 'We all had our suspicions that it was IBM', and a settlement of almost $1M.\n- https://www.cbsnews.com/news/dos-at-30-the-best-tech-deal-ever: read in full via a fetch agent. Established the Quick and Dirty Operating System expansion and that Microsoft paid $50,000 for full rights, dated to 27 July 1981 by the article date.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "cv1VO2XZuK8",
+      "youtubeUrl": "https://youtu.be/cv1VO2XZuK8",
+      "uploadedAt": "2026-12-16T19:20:43.033Z",
+      "privacy": "public"
+    },
+    {
+      "id": "mcclintock-maize-1950-nobel-1983-unshared-reception-disputed",
+      "date": "2026-12-16",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Genes can move, in corn.",
+      "description": "Genes can move, in corn. Barbara McClintock studied maize genetics and showed that genes could change position on the chromosome.\n\npublished her transposition results in PNAS\n\nWhy it stalled is disputed. One historian, Fox Keller, says she was ignored. Another, Comfort, blames her difficult writing and thin data.\n\nShe stopped publishing it. After meeting scepticism she kept her data out of journals, the NLM says, and said she never felt the need to defend her views.\n\nseparated her 1950 paper from her Nobel Prize in 1983, by the dates in the Embryo Project and the NLM.\n\nShe won it alone, at 81. The NLM calls her the first woman to receive an unshared Nobel Prize in Physiology or Medicine.\n\nRight first, believed later.\n\nSources:\n- https://embryo.asu.edu/pages/barbara-mcclintock-1902-1992: read via a fetch agent. Established that she worked on corn genetics, that an experiment begun in 1944 showed genes moving on the chromosome, her first published results on transposition in PNAS in 1950, the 1951 Cold Spring Harbor symposium, the Nobel Prize in 1983, and that historians disagree: Fox Keller argues she was ignored, Comfort argues her difficult writing and insufficient data delayed acceptance.\n- https://profiles.nlm.nih.gov/ps/retrieve/Narrative/LL/: read via a fetch agent. Established maize genetics, the skepticism she met, that she then refrained from publishing her data in professional journals and shared it with a small circle of colleagues, her 1983 remark 'I never felt the need nor the desire to defend my views', that she won at the age of 81, and that she was the first woman to receive an unshared Nobel Prize in Physiology or Medicine.\n- https://www.nobelprize.org/prizes/medicine/1983/mcclintock/biographical/: read via a fetch agent. Established her birth date of 16 June 1902 and her work with maize chromosomes. It does not discuss transposition or reception.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "science",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "s_QOqTYa8Vo",
+      "youtubeUrl": "https://youtu.be/s_QOqTYa8Vo",
+      "uploadedAt": "2026-12-16T19:18:40.637Z",
       "privacy": "public"
     }
   ]

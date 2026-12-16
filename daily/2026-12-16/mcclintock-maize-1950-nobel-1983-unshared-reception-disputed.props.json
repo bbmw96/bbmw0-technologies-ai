@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (mcclintock-maize-1950-nobel-1983-unshared-reception-disputed)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0F1511",
+    "ink": "#EAF4EC",
+    "accent": "#D9C75A",
+    "muted": "#7F9585"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The plant",
+      "text": "Genes can move, in corn.",
+      "note": "Barbara McClintock studied maize genetics and showed that genes could change position on the chromosome.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "credit",
+      "year": "1950",
+      "name": "Barbara McClintock",
+      "role": "published her transposition results in PNAS",
+      "durationInFrames": 78
+    },
+    {
+      "kind": "statement",
+      "lead": "The reception",
+      "text": "Why it stalled is disputed.",
+      "note": "One historian, Fox Keller, says she was ignored. Another, Comfort, blames her difficult writing and thin data.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "statement",
+      "lead": "The silence",
+      "text": "She stopped publishing it.",
+      "note": "After meeting scepticism she kept her data out of journals, the NLM says, and said she never felt the need to defend her views.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "figure",
+      "value": "33",
+      "unit": "years",
+      "context": "separated her 1950 paper from her Nobel Prize in 1983, by the dates in the Embryo Project and the NLM.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "The prize",
+      "text": "She won it alone, at 81.",
+      "note": "The NLM calls her the first woman to receive an unshared Nobel Prize in Physiology or Medicine.",
+      "durationInFrames": 172
+    },
+    {
+      "kind": "kicker",
+      "text": "Right first, believed later.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

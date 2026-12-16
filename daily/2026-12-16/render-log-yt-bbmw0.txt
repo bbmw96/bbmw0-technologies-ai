@@ -1,19 +1,28 @@
-Rendering 3 Shorts for 2026-12-16 (concurrency=3, GL=default)
-Compliance: 3 cleared, 0 blocked (policy v1.0.0).
+Rendering 6 Shorts for 2026-12-16 (concurrency=3, GL=default)
+Compliance: 6 cleared, 0 blocked (policy v1.0.0).
+
+--- altair-basic-no-altair-to-test-on-allen-1975 ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-16-altair-basic-no-altair-to-test-on-allen-1975.mp4
+  uploaded public: https://youtu.be/b-WNuCH6iDY
 
 --- cd-74-minutes-beethoven-ninth-immink-doi-good-story-1979 ---
-  composition=Reel audio= privacy=public
-  rendered: out/daily-2026-12-16-cd-74-minutes-beethoven-ninth-immink-doi-good-story-1979.mp4
-  uploaded public: https://youtu.be/h_y6CoYcXcs
+  SKIPPED: already uploaded to YouTube. Clear its youtubeId in published.json to re-run.
 
 --- lincoln-sharpen-axe-quote-1944-anonymous-lumberjack ---
+  SKIPPED: already uploaded to YouTube. Clear its youtubeId in published.json to re-run.
+
+--- mcclintock-maize-1950-nobel-1983-unshared-reception-disputed ---
   composition=Reel audio= privacy=public
-  rendered: out/daily-2026-12-16-lincoln-sharpen-axe-quote-1944-anonymous-lumberjack.mp4
-  uploaded public: https://youtu.be/rLatqm9HfjA
+  rendered: out/daily-2026-12-16-mcclintock-maize-1950-nobel-1983-unshared-reception-disputed.mp4
+  uploaded public: https://youtu.be/s_QOqTYa8Vo
+
+--- qdos-quick-and-dirty-paterson-25000-then-50000-1980-1981 ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-16-qdos-quick-and-dirty-paterson-25000-then-50000-1980-1981.mp4
+  uploaded public: https://youtu.be/cv1VO2XZuK8
 
 --- windows-98-comdex-bsod-capossela-scanner-gates-quip-1998 ---
-  composition=Reel audio= privacy=public
-  rendered: out/daily-2026-12-16-windows-98-comdex-bsod-capossela-scanner-gates-quip-1998.mp4
-  uploaded public: https://youtu.be/3-EpgLbJNY4
+  SKIPPED: already uploaded to YouTube. Clear its youtubeId in published.json to re-run.
 
-=== Done. 3 rendered, 3 uploaded, 0 skipped, 0 blocked by compliance, 0 failed. ===
+=== Done. 3 rendered, 3 uploaded, 3 skipped, 0 blocked by compliance, 0 failed. ===

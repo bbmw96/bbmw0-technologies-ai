@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (altair-basic-no-altair-to-test-on-allen-1975)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0D1210",
+    "ink": "#E8F2EC",
+    "accent": "#4CC38A",
+    "muted": "#7E968A"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The surprise",
+      "text": "Gates and Allen wrote Altair BASIC without an Altair.",
+      "note": "Wikipedia says they had neither an interpreter nor even an Altair system to develop and test one on.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "credit",
+      "year": "1975",
+      "name": "Paul Allen",
+      "role": "Adapted an emulator he had written earlier, which ran on a PDP-10 time sharing computer, using the Altair programmer guide. They tested on Harvard's PDP-10.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "statement",
+      "lead": "The missing piece",
+      "text": "They had forgotten to write a loader.",
+      "note": "Wikipedia says Allen wrote it in 8080 machine language before landing in Albuquerque.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "statement",
+      "lead": "The first real test",
+      "text": "The demo was the first time it met an Altair.",
+      "note": "Only when it showed a prompt asking for the memory size did they know the interpreter worked.",
+      "durationInFrames": 208
+    },
+    {
+      "kind": "credit",
+      "year": "1975",
+      "name": "A signed paper tape",
+      "role": "The Computer History Museum holds a tape inscribed Bill Gates Paul Allen MITS Altair 2 Mar 75. Gates signed it at the museum on 1 October 2004.",
+      "durationInFrames": 214
+    },
+    {
+      "kind": "kicker",
+      "text": "The interpreter met its machine for the first time at the demo.",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "sign",
+      "line": "They built it blind, and it worked.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

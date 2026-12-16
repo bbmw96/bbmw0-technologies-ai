@@ -1,0 +1,25 @@
+{
+  "slug": "altair-basic-no-altair-to-test-on-allen-1975",
+  "date": "2026-12-16",
+  "title": "Gates and Allen wrote Altair BASIC without an Altair.",
+  "description": "Gates and Allen wrote Altair BASIC without an Altair. Wikipedia says they had neither an interpreter nor even an Altair system to develop and test one on.\n\nAdapted an emulator he had written earlier, which ran on a PDP-10 time sharing computer, using the Altair programmer guide. They tested on Harvard's PDP-10.\n\nThey had forgotten to write a loader. Wikipedia says Allen wrote it in 8080 machine language before landing in Albuquerque.\n\nThe demo was the first time it met an Altair. Only when it showed a prompt asking for the memory size did they know the interpreter worked.\n\nThe Computer History Museum holds a tape inscribed Bill Gates Paul Allen MITS Altair 2 Mar 75. Gates signed it at the museum on 1 October 2004.\n\nThe interpreter met its machine for the first time at the demo.\n\nSources:\n- https://en.wikipedia.org/wiki/Altair_BASIC: Wikipedia, read in full. Established that Gates and Allen had neither an interpreter nor an Altair system to develop and test one on, that Allen adapted an emulator he had written for Traf-O-Data, which ran on a PDP-10 time sharing computer, using the Altair programmer guide, that they developed and tested on Harvard's PDP-10, that Allen realised they had forgotten a bootloader and wrote it in 8080 machine language before landing in Albuquerque, that the demo was in March 1975, and that only on loading it onto an Altair and seeing a prompt asking for the memory size did they know the interpreter worked.\n- https://www.computerhistory.org/revolution/artifact/312/1142: Computer History Museum, Altair BASIC Interpreter Source Tape, read in full. Established that Paul Allen finished his BASIC program while flying to Albuquerque to demonstrate it to Ed Roberts of MITS, and the artifact details of the source tape, a gift of Bill Gates.\n- https://www.computerhistory.org/collections/catalog/X507.84: Computer History Museum catalogue, First BASIC interpreter written for the MITS Altair, read in full. Established the made date of 2 March 1975, the inscription Bill Gates Paul Allen MITS Altair 2 Mar 75, and that Gates signed the paper tape during his appearance at the museum on 1 October 2004.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+  "tags": [
+    "shorts",
+    "tech",
+    "facts",
+    "didyouknow",
+    "history"
+  ],
+  "categoryId": "28",
+  "privacy": "public",
+  "channelId": "yt-bbmw0",
+  "special": false,
+  "platform": "youtube",
+  "handle": "@bbmw.0",
+  "file": "out/daily-2026-12-16-altair-basic-no-altair-to-test-on-allen-1975.mp4",
+  "propsFile": "daily/2026-12-16/altair-basic-no-altair-to-test-on-allen-1975.props.json",
+  "durationInFrames": 1158,
+  "audioUrl": "",
+  "niche": "tech",
+  "composition": "Reel"
+}

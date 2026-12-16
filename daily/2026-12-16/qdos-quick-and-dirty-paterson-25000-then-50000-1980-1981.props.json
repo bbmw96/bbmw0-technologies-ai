@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (qdos-quick-and-dirty-paterson-25000-then-50000-1980-1981)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#10120F",
+    "ink": "#F1F3EA",
+    "accent": "#8FD16A",
+    "muted": "#8A9279"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The name",
+      "text": "It began as Quick and Dirty.",
+      "note": "Tim Paterson wrote QDOS at Seattle Computer Products, and the letters stood for Quick and Dirty Operating System.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "statement",
+      "lead": "The brief",
+      "text": "A stopgap for CP/M-86.",
+      "note": "Wikipedia says SCP assigned the 24 year old Paterson to build a substitute in April 1980.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "credit",
+      "year": "1980",
+      "name": "Microsoft",
+      "role": "paid a flat $25,000 for a licence in December",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "statement",
+      "lead": "The doubt",
+      "text": "Nobody said who the customer was.",
+      "note": "The Computer History Museum says SCP did not know for sure who the computer maker was. Paterson recalls only suspicions that it was IBM.",
+      "durationInFrames": 214
+    },
+    {
+      "kind": "figure",
+      "value": "50",
+      "unit": "thousand",
+      "context": "dollars: what Microsoft paid in July 1981 for all rights to the system, according to Wikipedia and the CBS News report.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "statement",
+      "lead": "The aftermath",
+      "text": "SCP later took Microsoft to court.",
+      "note": "It claimed Microsoft had concealed its link with IBM, and the dispute ended in a settlement of close to $1 million.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "kicker",
+      "text": "Quick and dirty became MS-DOS.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Check the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
