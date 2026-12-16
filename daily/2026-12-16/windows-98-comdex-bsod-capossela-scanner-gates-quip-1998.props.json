@@ -1,0 +1,54 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (windows-98-comdex-bsod-capossela-scanner-gates-quip-1998)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#08121E",
+    "ink": "#E8F0F8",
+    "accent": "#4C9BE8",
+    "muted": "#6F8296"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Windows 98 was meant to show off plug and play",
+      "text": "It crashed on stage in front of Bill Gates.",
+      "note": "At Comdex in April 1998 a scanner was plugged into the demo machine and the screen went to a Blue Screen of Death.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "credit",
+      "year": "1998",
+      "name": "Chris Capossela",
+      "role": "Ran the live demo and plugged in the scanner. Wikipedia names it as a Logitech PageScan USB scanner.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "statement",
+      "lead": "Gates had a line ready",
+      "text": "That must be why we're not shipping Windows 98 yet.",
+      "note": "The Register, The Next Web and Windows Central all give the same wording.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "statement",
+      "lead": "The joke did not become true",
+      "text": "Windows 98 went on sale on 25 June 1998, as planned.",
+      "note": "The Next Web adds that Microsoft sold 25 million units in 1998.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "kicker",
+      "text": "The most famous Windows crash was a live demo of a scanner.",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "sign",
+      "line": "A demo is a test with an audience.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

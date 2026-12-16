@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (lincoln-sharpen-axe-quote-1944-anonymous-lumberjack)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#100F0D",
+    "ink": "#F3EEE4",
+    "accent": "#C8603A",
+    "muted": "#9B9285"
+  },
+  "niche": "productivity",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The popular version",
+      "text": "Lincoln said he would spend most of his time sharpening the axe.",
+      "note": "Quote Investigator finds no substantive evidence he said anything like it.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "figure",
+      "value": "79",
+      "unit": "years",
+      "context": "after Lincoln died, the earliest known match appeared. It was 1944, and it was about an anonymous lumberjack.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "credit",
+      "year": "1944",
+      "name": "Rev. W. H. Alexander",
+      "role": "An Oklahoma City pastor credited a lumberjack who would spend three of five minutes sharpening his axe. The tree was real. Lincoln was not mentioned.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "credit",
+      "year": "1960",
+      "name": "Roads and Streets",
+      "role": "An advertisement for a digging equipment distributor is the earliest Lincoln credit Quote Investigator found. It still said five minutes and three.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "statement",
+      "lead": "Then the hours arrived",
+      "text": "By the 1980s the minutes had become hours.",
+      "note": "Robert Allen's 1983 book gives Lincoln eight hours and six. Zig Ziglar's 1984 book gives nine and six.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "kicker",
+      "text": "The earliest known match is from 1944, not Lincoln's time.",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "sign",
+      "line": "The advice is sound. The speaker was not Lincoln.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 100
+    }
+  ],
+  "cta": "Subscribe for more."
+}

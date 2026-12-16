@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (cd-74-minutes-beethoven-ninth-immink-doi-good-story-1979)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0E1013",
+    "ink": "#EDEEF2",
+    "accent": "#C9A24B",
+    "muted": "#7E828C"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The CD was said to be sized for Beethoven",
+      "text": "The engineer who helped build it doubts that.",
+      "note": "Sony's Norio Ohga reportedly insisted that the composer's Ninth Symphony fit on one disc. Kees Immink, who worked on the CD, questioned the story in Nature Electronics in 2018.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "credit",
+      "year": "1951",
+      "name": "Wilhelm Furtwängler",
+      "role": "His mono recording of the Ninth at the Bayreuth Festival ran 74 minutes and 33 seconds, the longest known performance and the usual reason given for 74 minutes.",
+      "durationInFrames": 208
+    },
+    {
+      "kind": "statement",
+      "lead": "Philips had proposed 115 millimetres",
+      "text": "Sony first thought 100.",
+      "note": "Immink says the agreed terms were 74 minutes of playing time on a 120 millimetre disc.",
+      "durationInFrames": 172
+    },
+    {
+      "kind": "statement",
+      "lead": "Immink's objection is timing",
+      "text": "The channel code was not yet decided in December 1979.",
+      "note": "He says the later EFM code added about 30 per cent playing time, so 100 millimetres would have held 74 minutes. He also says the state of the art then pointed to 120 millimetres.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "credit",
+      "year": "2018",
+      "name": "Toshitada Doi",
+      "role": "Immink reports that when he raised his doubts, Doi replied: Of course you are right, but it was a good story, wasn't it?",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "kicker",
+      "text": "Snopes left the Beethoven origin undetermined.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "The best story is not always the spec.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
