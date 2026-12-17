@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (stuxnet-500-kilobytes-four-zero-days-isis-1000-centrifuges-hedged)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0B1210",
+    "ink": "#E9F5EE",
+    "accent": "#5FE0A0",
+    "muted": "#7C9A8C"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Stuxnet",
+      "text": "The worm is said to have destroyed 1,000 Iranian centrifuges.",
+      "note": "The 1,000 figure comes from a December 2010 think tank report, and it was hedged.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "figure",
+      "value": "500",
+      "unit": "kilobytes",
+      "context": "How big the Stuxnet worm was, according to IEEE Spectrum.",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "statement",
+      "lead": "The toolkit",
+      "text": "It carried four zero day exploits.",
+      "note": "Kaspersky's Roel Schouwenberg listed a USB flaw, a print spooler flaw and two privilege escalation flaws.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "statement",
+      "lead": "The route",
+      "text": "It could spread on a USB stick, even to machines off the internet.",
+      "note": "IEEE Spectrum says it targeted Siemens systems running centrifuges.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "statement",
+      "lead": "The claim",
+      "text": "Iran replaced about 1,000 centrifuges, which implies they broke.",
+      "note": "The Institute for Science and International Security called Stuxnet a reasonable explanation, but said questions remain.",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "statement",
+      "lead": "The gap",
+      "text": "Poor manufacturing and normal breakage were not ruled out.",
+      "note": "Later headlines dropped that caution, and a news summary said Stuxnet likely took them out.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "kicker",
+      "text": "A small worm made a huge story. The evidence was smaller.",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "sign",
+      "line": "Read the report, not the headline.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

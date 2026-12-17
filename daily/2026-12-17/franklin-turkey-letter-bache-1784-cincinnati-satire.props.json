@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (franklin-turkey-letter-bache-1784-cincinnati-satire)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#14100A",
+    "ink": "#F6EEDC",
+    "accent": "#E8A33D",
+    "muted": "#9C8D6E"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The myth",
+      "text": "Franklin wanted the turkey as the national bird.",
+      "note": "The famous lines sit in a letter to his daughter Sarah Bache, dated 26 January 1784.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "statement",
+      "lead": "The target",
+      "text": "The letter was a satire aimed at the Society of the Cincinnati.",
+      "note": "The Founders Online editors call it a public essay in a fictional veneer of privacy, never sent to Philadelphia.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The eagle",
+      "text": "He called the bald eagle a bird of bad moral character.",
+      "note": "He wrote that it was too lazy to fish for itself and took the fishing hawk's catch.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "statement",
+      "lead": "The turkey",
+      "text": "The turkey, he said, was a much more respectable bird.",
+      "note": "He still called it a little vain and silly.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "statement",
+      "lead": "The badge",
+      "text": "He said the eagle looked too much like a turkey.",
+      "note": "In the letter, that complaint is about the society's badge, not a national seal.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "credit",
+      "year": "1817",
+      "name": "Franklin's English text",
+      "role": "was first made public, 33 years after he wrote it",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "kicker",
+      "text": "A joke about a badge became a national bird.",
+      "durationInFrames": 76
+    },
+    {
+      "kind": "sign",
+      "line": "Read the whole letter.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

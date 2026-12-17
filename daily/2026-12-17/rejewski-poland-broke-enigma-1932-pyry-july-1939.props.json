@@ -1,0 +1,75 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (rejewski-poland-broke-enigma-1932-pyry-july-1939)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#12130F",
+    "ink": "#F2F0E4",
+    "accent": "#C8553D",
+    "muted": "#97967F"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Enigma",
+      "text": "Polish mathematicians broke Enigma years before the war began.",
+      "note": "Sources date the first readings to Christmas 1932 or to 1933.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "credit",
+      "year": "1932",
+      "name": "Marian Rejewski",
+      "role": "Mathematician who began full time at the Cipher Bureau in Warsaw on 1 September 1932, later joined by Jerzy Różycki and Henryk Zygalski.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "figure",
+      "value": "10",
+      "unit": "weeks",
+      "context": "How long it took Rejewski to first crack Enigma, according to the British Library.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "statement",
+      "lead": "Reading it",
+      "text": "By 1938, the Poles read about three quarters of the messages they were given.",
+      "note": "MacTutor puts it at January 1938. The British Library says this was kept strictly confidential.",
+      "durationInFrames": 208
+    },
+    {
+      "kind": "statement",
+      "lead": "Pyry",
+      "text": "In July 1939, they told their allies in a forest south of Warsaw.",
+      "note": "Polish, French and British cryptanalysts met on 25 and 26 July 1939, says GCHQ, and the Poles handed over copies of the Enigma machine.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "The payoff",
+      "text": "It shortened Britain's own attack on Enigma by at least a year.",
+      "note": "The National Archives calls the meeting the most consequential intelligence sharing arrangement of the war.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "statement",
+      "lead": "The secret",
+      "text": "Rejewski kept his work secret until he retired.",
+      "note": "The full story of his involvement emerged in 1973, says MacTutor.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "kicker",
+      "text": "A forest meeting handed Britain a head start it did not build itself.",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "sign",
+      "line": "Share the work, share the credit.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

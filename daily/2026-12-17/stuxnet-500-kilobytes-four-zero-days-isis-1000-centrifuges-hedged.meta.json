@@ -1,0 +1,25 @@
+{
+  "slug": "stuxnet-500-kilobytes-four-zero-days-isis-1000-centrifuges-hedged",
+  "date": "2026-12-17",
+  "title": "The worm is said to have destroyed 1,000 Iranian centrifuges.",
+  "description": "The worm is said to have destroyed 1,000 Iranian centrifuges. The 1,000 figure comes from a December 2010 think tank report, and it was hedged.\n\nHow big the Stuxnet worm was, according to IEEE Spectrum.\n\nIt carried four zero day exploits. Kaspersky's Roel Schouwenberg listed a USB flaw, a print spooler flaw and two privilege escalation flaws.\n\nIt could spread on a USB stick, even to machines off the internet. IEEE Spectrum says it targeted Siemens systems running centrifuges.\n\nIran replaced about 1,000 centrifuges, which implies they broke. The Institute for Science and International Security called Stuxnet a reasonable explanation, but said questions remain.\n\nPoor manufacturing and normal breakage were not ruled out. Later headlines dropped that caution, and a news summary said Stuxnet likely took them out.\n\nA small worm made a huge story. The evidence was smaller.\n\nSources:\n- https://spectrum.ieee.org/the-real-story-of-stuxnet - IEEE Spectrum, David Kushner, 26 Feb 2013; established that a Belarusian malware detection firm made the first sighting in the wild in June 2010, four zero day exploits (LNK for USB spread, a print spooler flaw, two privilege escalation flaws) per Kaspersky's Roel Schouwenberg, that it targeted Siemens systems running centrifuges and compromised the programmable logic controllers, that it was a 500 kilobyte worm, that it spread by USB drive even to machines off the internet, and that it infected at least 14 industrial sites in Iran. Its 2025 update note states 1,000 destroyed without a source.\n- https://www.isis-online.org/isis-reports/detail/did-stuxnet-take-out-1000-centrifuges-at-the-natanz-enrichment-plant - Institute for Science and International Security, Albright, Brannan and Walrond, 22 Dec 2010; established that Iran decommissioned and replaced about 1,000 IR-1 centrifuges, which implies they broke, that Stuxnet is a reasonable explanation but questions remain, and that other causes such as poor manufacturing or normal breakage are possible.\n- https://www.infosecurity-magazine.com/news/stuxnet-likely-took-out-1000-iranian-nuclear-fuel/ - Infosecurity Magazine; a news summary of the ISIS report whose headline is stronger than the report; used to show how the hedge was lost.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+  "tags": [
+    "shorts",
+    "tech",
+    "facts",
+    "didyouknow",
+    "history"
+  ],
+  "categoryId": "28",
+  "privacy": "public",
+  "channelId": "yt-bbmw0",
+  "special": false,
+  "platform": "youtube",
+  "handle": "@bbmw.0",
+  "file": "out/daily-2026-12-17-stuxnet-500-kilobytes-four-zero-days-isis-1000-centrifuges-hedged.mp4",
+  "propsFile": "daily/2026-12-17/stuxnet-500-kilobytes-four-zero-days-isis-1000-centrifuges-hedged.props.json",
+  "durationInFrames": 1150,
+  "audioUrl": "",
+  "niche": "tech",
+  "composition": "Reel"
+}

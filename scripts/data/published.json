@@ -468,7 +468,10 @@
     "reel:cd-74-minutes-beethoven-ninth-immink-doi-good-story-1979",
     "reel:altair-basic-no-altair-to-test-on-allen-1975",
     "reel:qdos-quick-and-dirty-paterson-25000-then-50000-1980-1981",
-    "reel:mcclintock-maize-1950-nobel-1983-unshared-reception-disputed"
+    "reel:mcclintock-maize-1950-nobel-1983-unshared-reception-disputed",
+    "reel:franklin-turkey-letter-bache-1784-cincinnati-satire",
+    "reel:stuxnet-500-kilobytes-four-zero-days-isis-1000-centrifuges-hedged",
+    "reel:rejewski-poland-broke-enigma-1932-pyry-july-1939"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -8164,6 +8167,57 @@
       "youtubeId": "s_QOqTYa8Vo",
       "youtubeUrl": "https://youtu.be/s_QOqTYa8Vo",
       "uploadedAt": "2026-12-16T19:18:40.637Z",
+      "privacy": "public"
+    },
+    {
+      "id": "franklin-turkey-letter-bache-1784-cincinnati-satire",
+      "date": "2026-12-17",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Franklin wanted the turkey as the national bird.",
+      "description": "Franklin wanted the turkey as the national bird. The famous lines sit in a letter to his daughter Sarah Bache, dated 26 January 1784.\n\nThe letter was a satire aimed at the Society of the Cincinnati. The Founders Online editors call it a public essay in a fictional veneer of privacy, never sent to Philadelphia.\n\nHe called the bald eagle a bird of bad moral character. He wrote that it was too lazy to fish for itself and took the fishing hawk's catch.\n\nThe turkey, he said, was a much more respectable bird. He still called it a little vain and silly.\n\nHe said the eagle looked too much like a turkey. In the letter, that complaint is about the society's badge, not a national seal.\n\nwas first made public, 33 years after he wrote it\n\nA joke about a badge became a national bird.\n\nSources:\n- https://founders.archives.gov/documents/Franklin/01-41-02-0327: read via a fetch agent. Established the letter headed Passy, 26 January 1784, addressed to Sarah Bache; the wording that the eagle is a bird of bad moral character, too lazy to fish for himself, that it watches the fishing hawk and takes the catch, and that the turkey is in comparison a much more respectable bird though a little vain and silly; the remark that others object to the bald eagle as looking too much like a turkey; that the letter is a satire on the Society of the Cincinnati and its hereditary membership; the editors say it was meant as a public essay in a fictional veneer of privacy, that Franklin never sent it to Philadelphia, and that the full English text was not made public until 1817.\n- https://annotation.blogs.archives.gov/2020/11/25/talking-turkey: read via a fetch agent. National Archives blog that quotes the same eagle and turkey passages from the letter and presents it as an excerpt from an unpublished letter. It does not describe any formal proposal of the turkey.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "history",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "pfXoobXU5gU",
+      "youtubeUrl": "https://youtu.be/pfXoobXU5gU",
+      "uploadedAt": "2026-12-17T15:33:10.157Z",
+      "privacy": "public"
+    },
+    {
+      "id": "stuxnet-500-kilobytes-four-zero-days-isis-1000-centrifuges-hedged",
+      "date": "2026-12-17",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The worm is said to have destroyed 1,000 Iranian centrifuges.",
+      "description": "The worm is said to have destroyed 1,000 Iranian centrifuges. The 1,000 figure comes from a December 2010 think tank report, and it was hedged.\n\nHow big the Stuxnet worm was, according to IEEE Spectrum.\n\nIt carried four zero day exploits. Kaspersky's Roel Schouwenberg listed a USB flaw, a print spooler flaw and two privilege escalation flaws.\n\nIt could spread on a USB stick, even to machines off the internet. IEEE Spectrum says it targeted Siemens systems running centrifuges.\n\nIran replaced about 1,000 centrifuges, which implies they broke. The Institute for Science and International Security called Stuxnet a reasonable explanation, but said questions remain.\n\nPoor manufacturing and normal breakage were not ruled out. Later headlines dropped that caution, and a news summary said Stuxnet likely took them out.\n\nA small worm made a huge story. The evidence was smaller.\n\nSources:\n- https://spectrum.ieee.org/the-real-story-of-stuxnet - IEEE Spectrum, David Kushner, 26 Feb 2013; established that a Belarusian malware detection firm made the first sighting in the wild in June 2010, four zero day exploits (LNK for USB spread, a print spooler flaw, two privilege escalation flaws) per Kaspersky's Roel Schouwenberg, that it targeted Siemens systems running centrifuges and compromised the programmable logic controllers, that it was a 500 kilobyte worm, that it spread by USB drive even to machines off the internet, and that it infected at least 14 industrial sites in Iran. Its 2025 update note states 1,000 destroyed without a source.\n- https://www.isis-online.org/isis-reports/detail/did-stuxnet-take-out-1000-centrifuges-at-the-natanz-enrichment-plant - Institute for Science and International Security, Albright, Brannan and Walrond, 22 Dec 2010; established that Iran decommissioned and replaced about 1,000 IR-1 centrifuges, which implies they broke, that Stuxnet is a reasonable explanation but questions remain, and that other causes such as poor manufacturing or normal breakage are possible.\n- https://www.infosecurity-magazine.com/news/stuxnet-likely-took-out-1000-iranian-nuclear-fuel/ - Infosecurity Magazine; a news summary of the ISIS report whose headline is stronger than the report; used to show how the hedge was lost.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "zX_NyMBh_3g",
+      "youtubeUrl": "https://youtu.be/zX_NyMBh_3g",
+      "uploadedAt": "2026-12-17T15:37:50.887Z",
+      "privacy": "public"
+    },
+    {
+      "id": "rejewski-poland-broke-enigma-1932-pyry-july-1939",
+      "date": "2026-12-17",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Polish mathematicians broke Enigma years before the war began.",
+      "description": "Polish mathematicians broke Enigma years before the war began. Sources date the first readings to Christmas 1932 or to 1933.\n\nMathematician who began full time at the Cipher Bureau in Warsaw on 1 September 1932, later joined by Jerzy Różycki and Henryk Zygalski.\n\nHow long it took Rejewski to first crack Enigma, according to the British Library.\n\nBy 1938, the Poles read about three quarters of the messages they were given. MacTutor puts it at January 1938. The British Library says this was kept strictly confidential.\n\nIn July 1939, they told their allies in a forest south of Warsaw. Polish, French and British cryptanalysts met on 25 and 26 July 1939, says GCHQ, and the Poles handed over copies of the Enigma machine.\n\nIt shortened Britain's own attack on Enigma by at least a year. The National Archives calls the meeting the most consequential intelligence sharing arrangement of the war.\n\nRejewski kept his work secret until he retired. The full story of his involvement emerged in 1973, says MacTutor.\n\nA forest meeting handed Britain a head start it did not build itself.\n\nSources:\n- https://www.bl.uk/stories/blogs/posts/polish-mathematicians-and-cracking-the-enigma - British Library, Magda Szkuta, 2 Jan 2018; established the team of young mathematicians from the University of Poznan set up in 1932 including Rejewski, Rozycki and Zygalski, that Rejewski first cracked Enigma in only ten weeks, that the first messages were deciphered as early as Christmas 1932, that by 1938 about 75 per cent of intercepted German radio traffic was read and kept strictly confidential, and that in July 1939 the Poles handed their allies copies of the Enigma machine.\n- https://www.gchq.gov.uk/information/the-pyry-forest-meeting - GCHQ; established that Polish, French and British cryptanalysts met outside Warsaw on 25 and 26 July 1939, that the UK was represented by Alastair Denniston and Dilly Knox, the Polish bomba kryptologiczna, and that the first British Bombe was working at Bletchley Park in time for the German Blitzkrieg in the West.\n- https://history.blog.gov.uk/2019/07/26/whats-the-context-polish-cryptologists-reveal-they-have-cracked-the-enigma-code-26-july-1939/ - The National Archives, Gill Bennett, 26 Jul 2019; established that on 26 July 1939 in the Pyry Forest the Poles revealed the Enigma wiring secret, that the Polish achievement shortened the British attack on Enigma by at least a year, and that the meeting was the most consequential intelligence sharing arrangement of the war.\n- https://mathshistory.st-andrews.ac.uk/Biographies/Rejewski/ - MacTutor, O'Connor and Robertson; established that Rejewski began full time at the Cipher Bureau in Warsaw on 1 September 1932 and was joined by Rozycki and Zygalski, that by January 1938 they read about three quarters of the Enigma messages passed to them, that he kept complete secrecy until retirement and that the full story emerged in 1973.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "history",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "D33JsFnm2iw",
+      "youtubeUrl": "https://youtu.be/D33JsFnm2iw",
+      "uploadedAt": "2026-12-17T15:35:42.028Z",
       "privacy": "public"
     }
   ]
