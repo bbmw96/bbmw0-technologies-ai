@@ -26013,6 +26013,342 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "franklin-turkey-letter-bache-1784-cincinnati-satire",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://founders.archives.gov/documents/Franklin/01-41-02-0327: read via a fetch agent. Established the letter headed Passy, 26 January 1784, addressed to Sarah Bache; the wording that the eagle is a bird of bad moral character, too lazy to fish for himself, that it watches the fishing hawk and takes the catch, and that the turkey is in comparison a much more respectable bird though a little vain and silly; the remark that others object to the bald eagle as looking too much like a turkey; that the letter is a satire on the Society of the Cincinnati and its hereditary membership; the editors say it was meant as a public essay in a fictional veneer of privacy, that Franklin never sent it to Philadelphia, and that the full English text was not made public until 1817.",
+        "https://annotation.blogs.archives.gov/2020/11/25/talking-turkey: read via a fetch agent. National Archives blog that quotes the same eagle and turkey passages from the letter and presents it as an excerpt from an unpublished letter. It does not describe any formal proposal of the turkey."
+      ],
+      "verifiedNote": "Checked 17 Dec 2026 through fetch agents. Claimed only what the two pages state. Not claimed: that Franklin formally proposed the turkey (neither page says he did), the 1776 Great Seal committee or the 1782 adoption of the bald eagle (neither page mentions them), anything from Sarah Bache's reply, or exact quotes beyond the short phrases used. The word took in the eagle beat paraphrases the letter, which says the eagle pursues the hawk and takes the fish from him. The Snopes, History and Smithsonian pages in the search results were not read.",
+      "palette": {
+        "bg": "#14100A",
+        "ink": "#F6EEDC",
+        "accent": "#E8A33D",
+        "muted": "#9C8D6E"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The myth",
+          "text": "Franklin wanted the turkey as the national bird.",
+          "note": "The famous lines sit in a letter to his daughter Sarah Bache, dated 26 January 1784."
+        },
+        {
+          "kind": "statement",
+          "lead": "The target",
+          "text": "The letter was a satire aimed at the Society of the Cincinnati.",
+          "note": "The Founders Online editors call it a public essay in a fictional veneer of privacy, never sent to Philadelphia."
+        },
+        {
+          "kind": "statement",
+          "lead": "The eagle",
+          "text": "He called the bald eagle a bird of bad moral character.",
+          "note": "He wrote that it was too lazy to fish for itself and took the fishing hawk's catch."
+        },
+        {
+          "kind": "statement",
+          "lead": "The turkey",
+          "text": "The turkey, he said, was a much more respectable bird.",
+          "note": "He still called it a little vain and silly."
+        },
+        {
+          "kind": "statement",
+          "lead": "The badge",
+          "text": "He said the eagle looked too much like a turkey.",
+          "note": "In the letter, that complaint is about the society's badge, not a national seal."
+        },
+        {
+          "kind": "credit",
+          "year": "1817",
+          "name": "Franklin's English text",
+          "role": "was first made public, 33 years after he wrote it"
+        },
+        {
+          "kind": "kicker",
+          "text": "A joke about a badge became a national bird."
+        },
+        {
+          "kind": "sign",
+          "line": "Read the whole letter.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "iyengar-lepper-jam-study-24-vs-6-meta-analysis-zero-2010",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://faculty.washington.edu/jdb/345/345%20Articles/Iyengar%20&%20Lepper%20(2000).pdf: read via a fetch agent (first half of the paper, which holds Study 1). Established Journal of Personality and Social Psychology 2000, volume 79, issue 6, pages 995 to 1006; the jam tasting at Draeger's, an upscale grocery in Menlo Park, California; 24 jams against 6 over two five hour Saturdays; 242 shoppers passing the large display and 260 the small one; 60 per cent (145) stopped to sample at the large display against 40 per cent (104) at the small one; of those who stopped, only 3 per cent (4) bought at the large display against nearly 30 per cent (31) at the small one.",
+        "https://abcwest.cogs.indiana.edu/pmwiki/pdf/scheibehenne.options.2010.pdf: read via a fetch agent. Established Scheibehenne, Greifeneder and Todd, Journal of Consumer Research, volume 37, October 2010; 50 experiments in the meta-analysis, a mean effect size of virtually zero with considerable variance between studies; the authors call lack of prior preferences and the absence of a dominant option necessary but not sufficient for choice overload."
+      ],
+      "verifiedNote": "Checked 17 Dec 2026 through fetch agents. The 3 and 30 per cent figures are shares of shoppers who stopped at the table, not of all passers-by, and the beats say so. The meta-analysis text words the jam result as 30 per cent of all consumers, which differs from the original paper, so the original base is used. Not claimed: average samples per shopper (1.50 against 1.38, not significant), Studies 2 and 3 (not read), Scheibehenne's own 2008 jam replication (seen only in an OCR garbled table), the confidence interval signs and the moderator list (both garbled in the extracted text), or the total participant count.",
+      "palette": {
+        "bg": "#120B14",
+        "ink": "#F4E9F6",
+        "accent": "#D96FE6",
+        "muted": "#957A9B"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The claim",
+          "text": "More choice makes people buy less.",
+          "note": "The famous evidence is a jam stall in a California supermarket, published in 2000."
+        },
+        {
+          "kind": "statement",
+          "lead": "The stall",
+          "text": "Shoppers saw 24 jams or just six.",
+          "note": "Iyengar and Lepper ran it at Draeger's in Menlo Park, over two five hour Saturdays."
+        },
+        {
+          "kind": "statement",
+          "lead": "The crowd",
+          "text": "The big display drew more shoppers.",
+          "note": "60 per cent stopped to sample at 24 jams, against 40 per cent at six."
+        },
+        {
+          "kind": "figure",
+          "value": "3",
+          "unit": "per cent",
+          "context": "of shoppers who stopped at the 24 jam table bought a jar. At the six jam table it was nearly 30 per cent."
+        },
+        {
+          "kind": "statement",
+          "lead": "The catch",
+          "text": "Those percentages count only shoppers who stopped.",
+          "note": "Four people bought at the big table and 31 at the small one."
+        },
+        {
+          "kind": "figure",
+          "value": "50",
+          "unit": "studies",
+          "context": "were pooled in a 2010 meta-analysis, which found a mean effect of virtually zero."
+        },
+        {
+          "kind": "statement",
+          "lead": "The verdict",
+          "text": "Choice overload can happen, but not reliably.",
+          "note": "The authors call a lack of prior preferences and no dominant option necessary, but not sufficient."
+        },
+        {
+          "kind": "kicker",
+          "text": "One jam stall became a rule of thumb."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the replication.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "iceland-shorter-week-35-36-hours-2500-workers-2015-2019",
+      "niche": "productivity",
+      "verified": true,
+      "sources": [
+        "https://autonomy.work/portfolio/icelandsww/: read via a fetch agent. Established the report page dated 4 July 2021; two large scale trials from 2015 to 2019 of a reduced working week of 35 to 36 hours with no reduction in pay; 2,500 workers, over 1 per cent of the working population; productivity and service provision stayed the same or improved across the majority of workplaces; worker wellbeing increased across stress, burnout, health and work life balance; the trials were revenue neutral for the city council and the government; 86 per cent of the workforce now work shorter hours or have gained the right to.",
+        "https://www.cbsnews.com/news/four-day-workweek-iceland-trial-overwhelming-success: read via a fetch agent. Dated 5 July 2021. Established the same 2,500 workers, roughly 1 per cent, 35 to 36 hour weeks and 86 per cent figures, and that the researchers called the trials an overwhelming success.",
+        "https://wol.iza.org/news/four-day-working-week-trial-in-iceland-overwhelming-success: read via a fetch agent. Established that many employees moved from a 40 hour week to 35 or 36 hours on the same salary, which is why the beat says many, not all."
+      ],
+      "verifiedNote": "Checked 17 Dec 2026 through fetch agents. None of the three pages describes the trials as a literal four day week; they say 35 to 36 hours, so that is the correction used. Not claimed: separate years for the Reykjavik City Council and national government trials (the pages give 2015 to 2019 for both together), a number of unions, whether any participant worked four days (the pages do not say), a June 2021 date (the Autonomy page says 4 July 2021), the full name of Alda (the pages disagree), or anything from the PDF report itself, which was not opened. 86 per cent is a share of the workforce as reported, including those due to gain the right.",
+      "palette": {
+        "bg": "#0A1214",
+        "ink": "#E6F6F8",
+        "accent": "#4FD1E0",
+        "muted": "#6F9AA0"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The headline",
+          "text": "Iceland tested a four day week.",
+          "note": "That is the label many headlines used. The researchers describe a reduced week of 35 to 36 hours."
+        },
+        {
+          "kind": "statement",
+          "lead": "The trials",
+          "text": "Two trials ran from 2015 to 2019.",
+          "note": "About 2,500 workers took part, roughly 1 per cent of the working population."
+        },
+        {
+          "kind": "statement",
+          "lead": "The change",
+          "text": "Many moved from 40 hours to 35 or 36, on the same pay.",
+          "note": "IZA World of Labor says many employees did, not every participant."
+        },
+        {
+          "kind": "statement",
+          "lead": "The result",
+          "text": "Productivity stayed the same or improved in most workplaces.",
+          "note": "Autonomy also reported better wellbeing, from stress and burnout to health and work life balance."
+        },
+        {
+          "kind": "statement",
+          "lead": "The cost",
+          "text": "The trials were revenue neutral.",
+          "note": "Autonomy says that held for both the city council and the government."
+        },
+        {
+          "kind": "figure",
+          "value": "86",
+          "unit": "per cent",
+          "context": "of Iceland's workforce now work shorter hours or have gained the right to, according to the 2021 report."
+        },
+        {
+          "kind": "credit",
+          "year": "2021",
+          "name": "Autonomy and Alda",
+          "role": "published the findings on 4 July"
+        },
+        {
+          "kind": "kicker",
+          "text": "The week got shorter. The label got bigger."
+        },
+        {
+          "kind": "sign",
+          "line": "Count the hours, not the days.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "iwata-hal-president-ported-red-green-battle-code-stadium-week",
+      "niche": "gaming",
+      "verified": true,
+      "sources": [
+        "https://iwataasks.nintendo.com/interviews/ds/pokemon/0/2: read via a fetch agent. Nintendo's Iwata Asks interview, page titled Just Being President Was A Waste. Established that Iwata was then President of HAL Laboratory and not a Nintendo employee; that he got hold of the Pokemon Red and Green source code and studied it to suggest ways to localise it; that his first task for Pokemon Stadium was to analyse the Red and Green battle logic; Morimoto saying Iwata ported the battle program in about a week; Iwata saying he was more of a programmer than a company president; Morimoto thanking him for the tools that compressed the Pokemon graphic code; Ishihara saying Gold and Silver took three and a half years; Morimoto saying only about four programmers worked on the games.",
+        "https://iwataasks.nintendo.com/interviews/ds/pokemon/0/1: read via a fetch agent. Established the Japanese release date of 21 November 1999 for Gold and Silver (from a footnote), and that the page has no Kanto or compression claim. Page 0/3 was also read and has no programming content.",
+        "https://www.nintendolife.com/news/2023/10/new-details-emerge-on-satoru-iwatas-work-on-pokemon-gold-and-silver: read via a fetch agent. Nintendo Life, 9 October 2023. Established that the Kanto compression story is a rumour it repeats, citing a video that says the code mainly sped the game up. Used only to show the legend exists, not for any fact about the game."
+      ],
+      "verifiedNote": "Checked 17 Dec 2026 through fetch agents. Pages 0/0, 0/4 and 0/5 of the interview were not read, so the legend beat says the first three pages never mention it. The Iwata Asks transcript labels speakers by surname only; Ishihara and Morimoto are used as labelled and no given names are claimed. The about a week figure is Morimoto describing the Red and Green battle port for Stadium, not Gold and Silver. The compression tools were for Pokemon graphic code; the page names no game, size or result. Not claimed: that Iwata fit Kanto into Gold and Silver, any link to EarthBound, a ROM or cartridge size, or any speed gain.",
+      "palette": {
+        "bg": "#10100C",
+        "ink": "#F8F5E2",
+        "accent": "#F5D547",
+        "muted": "#9E9A78"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The legend",
+          "text": "Iwata is said to have squeezed Kanto into Gold and Silver.",
+          "note": "The first three pages of Nintendo's Iwata Asks interview never mention it."
+        },
+        {
+          "kind": "statement",
+          "lead": "The job",
+          "text": "He was a company president who still programmed.",
+          "note": "He ran HAL Laboratory, not Nintendo, and said he was more of a programmer than a president."
+        },
+        {
+          "kind": "statement",
+          "lead": "The source",
+          "text": "He studied the Red and Green source code.",
+          "note": "Iwata said he got hold of it to suggest ways to localise the games."
+        },
+        {
+          "kind": "figure",
+          "value": "1",
+          "unit": "week",
+          "context": "is about how long Morimoto says Iwata took to port the Red and Green battle program for Pokémon Stadium."
+        },
+        {
+          "kind": "statement",
+          "lead": "The tools",
+          "text": "He also made tools that compressed Pokémon graphic code.",
+          "note": "Morimoto thanked him for them in the interview, though the page names no game."
+        },
+        {
+          "kind": "statement",
+          "lead": "The slog",
+          "text": "Gold and Silver took three and a half years.",
+          "note": "Ishihara gave that figure, and Morimoto said only about four programmers worked on the games."
+        },
+        {
+          "kind": "credit",
+          "year": "1999",
+          "name": "Pokémon Gold and Silver",
+          "role": "reached Japan on 21 November"
+        },
+        {
+          "kind": "kicker",
+          "text": "The rumour is neater than the record."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the interview.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "yelp-began-as-email-recommendation-tool-2004-reviews-pivot",
+      "niche": "app",
+      "verified": true,
+      "sources": [
+        "https://www.npr.org/2019/06/21/734865142/yelp-jeremy-stoppelman: read via a fetch agent. Established that in 2004 two former PayPal engineers, Jeremy Stoppelman and Russ Simmons, were thinking up internet ideas; that the first idea was a site where you email friends asking for local business recommendations; that the launch was a flop, but people enjoyed writing reviews for the general public.",
+        "https://ece.illinois.edu/news/2453: read via a fetch agent. University of Illinois ECE article dated 29 March 2007. Established that Stoppelman, in pain and in need of a doctor, searched online for one, and that he and Simmons made Yelp within a few months of moving to San Francisco in 2004.",
+        "https://en.wikipedia.org/wiki/Yelp: read via a fetch agent (founding and history paragraphs only). Established that Yelp was founded at the MRL Ventures incubator in 2004, that MRL co-founder David Galbraith came up with the name, Stoppelman describing it as short, memorable and easy to spell, that early users ignored referral requests and used the Real Reviews feature (citing Fortune), and that the stock began trading on the New York Stock Exchange on 2 March 2012."
+      ],
+      "verifiedNote": "Checked 17 Dec 2026 through fetch agents. The sources disagree on the trigger (flu in Wikipedia, pain in the ECE article), so the beat says only that he needed a doctor, which both state. The co-founder is spelt Russ in NPR and Russel elsewhere, so no first name is used. The early funding split also conflicts between sources and is left out. Not claimed: a launch date (none of the pages gives one), the IPO price (only seen in a summary, not in page text), the Max Levchin amount, or the Fortune article itself, which was not read.",
+      "palette": {
+        "bg": "#160B0B",
+        "ink": "#FBEDEA",
+        "accent": "#F0584A",
+        "muted": "#A38480"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The idea",
+          "text": "Yelp began as a way to email friends for recommendations.",
+          "note": "NPR says two former PayPal engineers started with that idea in 2004."
+        },
+        {
+          "kind": "statement",
+          "lead": "The spark",
+          "text": "Jeremy Stoppelman needed a doctor and could not find a good lead online.",
+          "note": "The Illinois ECE profile and Wikipedia both tell it that way."
+        },
+        {
+          "kind": "statement",
+          "lead": "The flop",
+          "text": "The launch flopped.",
+          "note": "NPR says people did enjoy writing reviews for the general public, not just for friends."
+        },
+        {
+          "kind": "statement",
+          "lead": "The signal",
+          "text": "Users ignored the email requests.",
+          "note": "Wikipedia, citing Fortune, says they used the Real Reviews feature instead."
+        },
+        {
+          "kind": "statement",
+          "lead": "The name",
+          "text": "David Galbraith of MRL Ventures came up with it.",
+          "note": "Stoppelman said it was short, memorable and easy to spell."
+        },
+        {
+          "kind": "credit",
+          "year": "2012",
+          "name": "Yelp",
+          "role": "began trading on the New York Stock Exchange on 2 March"
+        },
+        {
+          "kind": "kicker",
+          "text": "The product users wanted was not the one planned."
+        },
+        {
+          "kind": "sign",
+          "line": "Watch what users do.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
