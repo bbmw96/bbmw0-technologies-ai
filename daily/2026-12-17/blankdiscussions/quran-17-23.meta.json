@@ -1,0 +1,40 @@
+{
+  "slug": "quran-17-23",
+  "date": "2026-12-17",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "And your Lord has decreed that you not worship except Him, and to parents, good treatment.\n\nSurah Al-Isra (17:23). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-99",
+  "slides": [
+    "quran-17-23.slide-01.json",
+    "quran-17-23.slide-02.json",
+    "quran-17-23.slide-03.json",
+    "quran-17-23.slide-04.json",
+    "quran-17-23.slide-05.json",
+    "quran-17-23.slide-06.json",
+    "quran-17-23.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah Al-Isra (17), Ayah 23",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-17) of GET /v1/ayah/17:23/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"۞ وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًا ۚ إِمَّا يَبْلُغَنَّ عِندَكَ ٱلْكِبَرَ أَحَدُهُمَآ أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفٍّۢ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًۭا كَرِيمًۭا\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"And your Lord has decreed that you not worship except Him, and to parents, good treatment. Whether one or both of them reach old age [while] with you, say not to them [so much as], \\\"uff,\\\" and do not repel them but speak to them a noble word.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"你的主曾下令说：你们应当只崇拜他，应当孝敬父母。如果他俩中的一人或者两人在你的堂上达到老迈，那末，你不要对他俩说：呸！不要喝斥他俩，你应当对他俩说有礼貌的话。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"주님이 명령하사 그분 외에는 경배하지 말라 했으며 부모에 게 효도하라 하셨으니 그들중 한 사람 또는 두 사람이 나이들 때 그들을 멸시하거나 저항치말고 고운말을 쓰라 하셨노라\". Spacing-only fix: '부모에 게' -> '부모에게'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"あなたの主は命じられる。かれの外何者をも崇拝してはならない。また両親に孝行しなさい。もし両親かまたそのどちらかが，あなたと一緒にいて老齢に達しても，かれらに「ちえっ」とか荒い言葉を使わず，親切な言葉で話しなさい。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 whole-word hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:17:23 NEW. Fixes applied: ko.korean: \"부모에 게\" -> \"부모에게\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-17/quran-17-23-slide-NN.png --props=daily/2026-12-17/blankdiscussions/quran-17-23.slide-NN.json",
+  "status": "sourced_pending_render"
+}

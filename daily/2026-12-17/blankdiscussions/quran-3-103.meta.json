@@ -1,0 +1,40 @@
+{
+  "slug": "quran-3-103",
+  "date": "2026-12-17",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "And hold firmly to the rope of Allah all together and do not become divided.\n\nSurah Ali 'Imran (3:103). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-98",
+  "slides": [
+    "quran-3-103.slide-01.json",
+    "quran-3-103.slide-02.json",
+    "quran-3-103.slide-03.json",
+    "quran-3-103.slide-04.json",
+    "quran-3-103.slide-05.json",
+    "quran-3-103.slide-06.json",
+    "quran-3-103.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah Ali 'Imran (3), Ayah 103",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-17) of GET /v1/ayah/3:103/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًۭا وَلَا تَفَرَّقُوا۟ ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءًۭ فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًۭا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍۢ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَهْتَدُونَ\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"And hold firmly to the rope of Allah all together and do not become divided. And remember the favor of Allah upon you - when you were enemies and He brought your hearts together and you became, by His favor, brothers. And you were on the edge of a pit of the Fire, and He saved you from it. Thus does Allah make clear to you His verses that you may be guided.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"你们当全体坚持真主的绳索，不要自己分裂。你们当铭记真主所赐你们的恩典，当时，你们原是仇敌，而真主联合你们的心，你们借他的恩典才变成教胞；你们原是在一个火坑的边缘上的，是真主使你们脱离那个火坑。真主如此为你们阐明他的迹象，以便你们遵循正道。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"모두가 하나님의 동아줄 을 붙잡으라 그리고 분열하지 말 라 하나님이 베푼 은혜에 감사하 라 너희가 서로 적이었다면 하나 님은 사랑으로 너희 마음들이 하 나 되어 한 형제가 되게하여 주실 것이며 만일 너희가 지옥의 문턱 에 있었다면 그로부터 구원하여 주실것이라 그렇게 하나님은 너희 에게 계시를 밝히셨나니 너희는 광명으로 인도되리라\". Spacing-only fix: '동아줄 을' -> '동아줄을'; '말 라' -> '말라'; '감사하 라' -> '감사하라'; '하나 님은' -> '하나님은'; '하 나 되어' -> '하나 되어'; '문턱 에' -> '문턱에'; '너희 에게' -> '너희에게'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"あなたがたはアッラーの絆に皆でしっかりと縋り，分裂してはならない。そしてあなたがたに対するアッラーの恩恵を心に銘じなさい。初めあなたがたが（互いに）敵であった時かれはあなたがたの心を（愛情で）結び付け，その御恵みによりあなたがたは兄弟となったのである。あなたがたが火獄の穴の辺りにいたのを，かれがそこから救い出されたのである。このようにアッラーは，あなたがたのために印を明示される。きっとあなたがたは正しく導かれるであろう。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 whole-word hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:3:103 NEW. Fixes applied: ko.korean: \"동아줄 을\" -> \"동아줄을\"; ko.korean: \"말 라\" -> \"말라\"; ko.korean: \"감사하 라\" -> \"감사하라\"; ko.korean: \"하나 님은\" -> \"하나님은\"; ko.korean: \"하 나 되어\" -> \"하나 되어\"; ko.korean: \"문턱 에\" -> \"문턱에\"; ko.korean: \"너희 에게\" -> \"너희에게\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-17/quran-3-103-slide-NN.png --props=daily/2026-12-17/blankdiscussions/quran-3-103.slide-NN.json",
+  "status": "sourced_pending_render"
+}
