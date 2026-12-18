@@ -1,0 +1,75 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (iyengar-lepper-jam-study-24-vs-6-meta-analysis-zero-2010)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#120B14",
+    "ink": "#F4E9F6",
+    "accent": "#D96FE6",
+    "muted": "#957A9B"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The claim",
+      "text": "More choice makes people buy less.",
+      "note": "The famous evidence is a jam stall in a California supermarket, published in 2000.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "The stall",
+      "text": "Shoppers saw 24 jams or just six.",
+      "note": "Iyengar and Lepper ran it at Draeger's in Menlo Park, over two five hour Saturdays.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "statement",
+      "lead": "The crowd",
+      "text": "The big display drew more shoppers.",
+      "note": "60 per cent stopped to sample at 24 jams, against 40 per cent at six.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "figure",
+      "value": "3",
+      "unit": "per cent",
+      "context": "of shoppers who stopped at the 24 jam table bought a jar. At the six jam table it was nearly 30 per cent.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "statement",
+      "lead": "The catch",
+      "text": "Those percentages count only shoppers who stopped.",
+      "note": "Four people bought at the big table and 31 at the small one.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "figure",
+      "value": "50",
+      "unit": "studies",
+      "context": "were pooled in a 2010 meta-analysis, which found a mean effect of virtually zero.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "statement",
+      "lead": "The verdict",
+      "text": "Choice overload can happen, but not reliably.",
+      "note": "The authors call a lack of prior preferences and no dominant option necessary, but not sufficient.",
+      "durationInFrames": 172
+    },
+    {
+      "kind": "kicker",
+      "text": "One jam stall became a rule of thumb.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Check the replication.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (shackleton-men-wanted-advert-no-original-found-elmore-1944)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0E1216",
+    "ink": "#EDF2F5",
+    "accent": "#8FC9E8",
+    "muted": "#8896A0"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Shackleton",
+      "text": "\"Men wanted for hazardous journey. Safe return doubtful.\"",
+      "note": "The alleged advert, and the wording varies between sources.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "statement",
+      "lead": "The search",
+      "text": "Historians searched The Times and found no trace of it.",
+      "note": "Smithsonian Magazine says other publications were checked too, and a reward was offered for the original.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "credit",
+      "year": "1944",
+      "name": "Carl Hopkins Elmore",
+      "role": "Author of Quit You Like Men, the earliest known source for the advert, says Mark Horrell.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "credit",
+      "year": "1949",
+      "name": "Julian Watkins",
+      "role": "Listed it first in The 100 Greatest Advertisements. Roland Huntford quoted it in 1985.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "statement",
+      "lead": "The real one",
+      "text": "Shackleton's actual letter to The Times reads very differently.",
+      "note": "It announced the Imperial Trans Antarctic Expedition, according to Smithsonian Magazine.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "kicker",
+      "text": "The most famous job advert in exploration may never have been printed.",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "sign",
+      "line": "Find the first source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

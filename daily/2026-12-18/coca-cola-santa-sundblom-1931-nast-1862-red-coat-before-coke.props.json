@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (coca-cola-santa-sundblom-1931-nast-1862-red-coat-before-coke)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#140A0A",
+    "ink": "#F6E8E4",
+    "accent": "#E0523F",
+    "muted": "#9C7870"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The myth",
+      "text": "Coca-Cola did not invent the red suited Santa.",
+      "note": "Coca-Cola's own UK FAQ says it did not create the legend of Santa Claus.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "statement",
+      "lead": "The earlier artist",
+      "text": "Thomas Nast drew Santa for Harper's Weekly in 1862.",
+      "note": "Coca-Cola's own history page describes a small elflike figure who supported the Union.",
+      "durationInFrames": 172
+    },
+    {
+      "kind": "statement",
+      "lead": "The standard",
+      "text": "By 1927, The New York Times described a standardised Santa.",
+      "note": "Snopes quotes it: A standardized Santa Claus appears to New York children.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "statement",
+      "lead": "Before Sundblom",
+      "text": "Fred Mizen painted a department store Santa for Coke in 1930.",
+      "note": "It ran in The Saturday Evening Post that December, the year before Sundblom.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "credit",
+      "year": "1931",
+      "name": "Haddon Sundblom",
+      "role": "painted Santa for Coca-Cola, working from Clement Moore's poem",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "figure",
+      "value": "69",
+      "unit": "years",
+      "context": "between Nast's first Santa in Harper's Weekly and Sundblom's first for Coke.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "kicker",
+      "text": "Coke did not invent the image. It helped cement it.",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "sign",
+      "line": "Check the origin story.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
