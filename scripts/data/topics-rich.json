@@ -26349,6 +26349,256 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "cuckoos-egg-75-cent-accounting-error-stoll-lbl-1986",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://nsarchive.gwu.edu/sites/default/files/documents/5626281/Clifford-Stoll-Communications-of-the-ACM.pdf: Stoll's own paper, Stalking the Wily Hacker, Communications of the ACM, May 1988, vol. 31 no. 5. Read via a fetch agent (about the first 56 per cent of the text). Established that the lab's locally developed accounting program could not balance its books because a new account had been created without a corresponding billing address; that the intruder used a bug in the Gnu Emacs text editor to gain system manager privileges; that over the next 10 months the team watched him attack about 450 computers and successfully enter more than 30; and that about 5 per cent of attempted machines allowed access through default account names and passwords.",
+        "https://en.wikipedia.org/wiki/Markus_Hess: read via a fetch agent. Established the 75 cent accounting error as Stoll's first job duty, that Hess sold information to the Soviet KGB for US$54,000, and that Hess went to trial in 1990 and was found guilty of espionage with a 20 month suspended sentence (citing an AP report of 15 February 1990, which was not read directly).",
+        "https://en.wikipedia.org/wiki/The_Cuckoo%27s_Egg_(book): read via a fetch agent. Established the accounting error of 75 cents in the computer usage accounts, that it was one day in 1986, and that the book was published by Doubleday in 1989."
+      ],
+      "verifiedNote": "Checked 18 Dec 2026 through fetch agents. The 75 cent amount rests on the two Wikipedia articles, which agree; the paper text read does not state the amount. The $54,000 figure and the 1990 sentence rest on Wikipedia alone. Not claimed: the month of the accounting error (the paper dates the attack on the lab to August 1986, a different event); the name of the intruder's account (not in any page read); the German city of the trace (Wikipedia says Hanover, the paper names Bremen and Karlsruhe universities); the bait name (SDInet in one article, Operation Showerhead in another); the clock drift explanation and the 20,000 computers figure, which appeared only in a model summary and the first contradicts the verbatim text; and the 400 break ins figure in the Hess article, which differs from the paper's 450 attacked and 30 entered. The Cybereason podcast page redirected elsewhere and was not read.",
+      "palette": {
+        "bg": "#0A130E",
+        "ink": "#E8F6EC",
+        "accent": "#4FD18B",
+        "muted": "#7A9B86"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The error",
+          "text": "A spy hunt began with a 75 cent accounting error.",
+          "note": "Wikipedia's articles on Markus Hess and The Cuckoo's Egg both give the amount as 75 cents."
+        },
+        {
+          "kind": "statement",
+          "lead": "The cause",
+          "text": "A new account existed with no billing address.",
+          "note": "Clifford Stoll's 1988 paper says the lab's own accounting program could not balance its books."
+        },
+        {
+          "kind": "statement",
+          "lead": "The way in",
+          "text": "The intruder used a bug in the Gnu Emacs text editor to become system manager.",
+          "note": "Stoll describes the bug in his paper in Communications of the ACM."
+        },
+        {
+          "kind": "figure",
+          "value": "450",
+          "unit": "computers",
+          "context": "Stoll's paper says the intruder attacked about 450 computers over ten months and got into more than 30."
+        },
+        {
+          "kind": "statement",
+          "lead": "The buyer",
+          "text": "The hacker, Markus Hess, sold what he found to the KGB.",
+          "note": "Wikipedia's article on Hess gives the price as 54,000 US dollars."
+        },
+        {
+          "kind": "credit",
+          "year": "1990",
+          "name": "Markus Hess",
+          "role": "found guilty of espionage and given a 20 month suspended sentence"
+        },
+        {
+          "kind": "kicker",
+          "text": "Somebody cared about 75 cents."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the small numbers.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "ego-depletion-23-labs-2141-people-effect-near-zero-2016",
+      "niche": "productivity",
+      "verified": true,
+      "sources": [
+        "https://www.pubmed.gov/27474142/: PubMed abstract of the multilab preregistered replication of the ego depletion effect. Read via a fetch agent. Established k = 23 laboratories and total N = 2,141, a sequential task paradigm, an effect of d = 0.04 with a 95 per cent confidence interval of minus 0.07 to 0.15, described as small with intervals that encompassed zero.",
+        "https://nature.berkeley.edu/garbelottoat/wp-content/uploads/hagger-chatzisarantis-2016.pdf: the full paper, Perspectives on Psychological Science 2016, vol. 11(4), pp. 546 to 573. Read via a fetch agent (about a third of the text verbatim). Established the journal and year, that 30 labs were approved and 23 were in the final analysis, that the tasks were a modified letter e task followed by the multi source interference task, and that an initial meta analysis found a medium effect (d = 0.62) across 198 tests.",
+        "https://en.wikipedia.org/wiki/Ego_depletion: read via a fetch agent. Established that Baumeister and colleagues in 1998 showed people who resisted tempting chocolates were less able to persist on a difficult puzzle, and that a 2010 meta analysis of 198 independent tests found a moderate effect of about d = 0.6."
+      ],
+      "verifiedNote": "Checked 18 Dec 2026 through fetch agents. The Tilburg University page returned an error and was not read. Not claimed: that the authors declared ego depletion dead (the paper's own wording about it being premature to reject the effect came from a model summary of the unread part, so it is not used); the participant count of the 1998 studies (not on any page read); the later 36 lab study with 3,531 participants and d = 0.06 that Wikipedia cites (seen on one page only); and the Carter and McCullough 2015 bias corrected estimates, which are reported differently across the pages. The 1998 task is called chocolates by Wikipedia and radishes and cookies by the paper, so the beat says only tempting sweets.",
+      "palette": {
+        "bg": "#0B1014",
+        "ink": "#E9F2F8",
+        "accent": "#4FA8E8",
+        "muted": "#7F95A3"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The idea",
+          "text": "Willpower is a fuel tank that empties.",
+          "note": "In Baumeister's 1998 studies, people who resisted tempting sweets gave up sooner on a hard puzzle."
+        },
+        {
+          "kind": "figure",
+          "value": "198",
+          "unit": "tests",
+          "context": "A 2010 meta analysis pooled 198 tests of ego depletion and found a medium effect, d of 0.62."
+        },
+        {
+          "kind": "statement",
+          "lead": "The check",
+          "text": "In 2016, 23 labs ran the same preregistered experiment.",
+          "note": "It was published in Perspectives on Psychological Science, with 2,141 participants."
+        },
+        {
+          "kind": "statement",
+          "lead": "The tasks",
+          "text": "Everyone did a modified letter e task, then a test of reaction times.",
+          "note": "The second was the multi source interference task."
+        },
+        {
+          "kind": "statement",
+          "lead": "The result",
+          "text": "The effect was d = 0.04, with an interval that included zero.",
+          "note": "The 95 per cent confidence interval ran from minus 0.07 to 0.15."
+        },
+        {
+          "kind": "kicker",
+          "text": "Many tests agreed. Then 23 labs did not."
+        },
+        {
+          "kind": "sign",
+          "line": "Replicate before you believe.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "coca-cola-santa-sundblom-1931-nast-1862-red-coat-before-coke",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://www.coca-colacompany.com/about-us/history/haddon-sundblom-and-the-coca-cola-santas.html: Coca-Cola's own history page. Read via a fetch agent. Established that Santa appeared in a red coat before Sundblom painted him; that Sundblom's Santa debuted in 1931 in Coke ads in The Saturday Evening Post, based on Clement Moore's poem; that Thomas Nast drew Santa for Harper's Weekly in 1862 as a small elflike figure who supported the Union; and that Fred Mizen painted a department store Santa in 1930, which ran in the Saturday Evening Post that December.",
+        "https://www.coca-cola.com/gb/en/about-us/faq/did-coca-cola-create-santa-claus: Coca-Cola's UK FAQ. Read via a fetch agent. Established the plain statement that Coca-Cola did not create the legend of Santa Claus, and that it commissioned Haddon Sundblom in 1931.",
+        "https://snopes.com/cokelore/santa.asp: Snopes. Read via a fetch agent. Established that red suited Santas were common long before 1931 (it cites examples from 1906, 1908 and 1925, though the image captions were not in the text read), quotes a 1927 New York Times line, A standardized Santa Claus appears to New York children, and concludes Coke popularised an image it borrowed rather than created."
+      ],
+      "verifiedNote": "Checked 18 Dec 2026 through fetch agents. Not claimed: the year of Moore's poem (the pages say 1822 and 1823); that Coke's first Santa advert was Mizen's (the US page heading says Santa has been in Coke adverts since the 1920s, while its body starts with Mizen in 1930, so no first is claimed); that Nast's 1862 Santa was red (the page says he was elflike, and the coat colour changed over later years); what the Snopes 1906, 1908 and 1925 examples actually are; and any Snopes verdict label, which the extracted text did not show. The 69 years is simple arithmetic from 1862 and 1931 and is worded as the gap between two drawings, not between two red coats.",
+      "palette": {
+        "bg": "#140A0A",
+        "ink": "#F6E8E4",
+        "accent": "#E0523F",
+        "muted": "#9C7870"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The myth",
+          "text": "Coca-Cola did not invent the red suited Santa.",
+          "note": "Coca-Cola's own UK FAQ says it did not create the legend of Santa Claus."
+        },
+        {
+          "kind": "statement",
+          "lead": "The earlier artist",
+          "text": "Thomas Nast drew Santa for Harper's Weekly in 1862.",
+          "note": "Coca-Cola's own history page describes a small elflike figure who supported the Union."
+        },
+        {
+          "kind": "statement",
+          "lead": "The standard",
+          "text": "By 1927, The New York Times described a standardised Santa.",
+          "note": "Snopes quotes it: A standardized Santa Claus appears to New York children."
+        },
+        {
+          "kind": "statement",
+          "lead": "Before Sundblom",
+          "text": "Fred Mizen painted a department store Santa for Coke in 1930.",
+          "note": "It ran in The Saturday Evening Post that December, the year before Sundblom."
+        },
+        {
+          "kind": "credit",
+          "year": "1931",
+          "name": "Haddon Sundblom",
+          "role": "painted Santa for Coca-Cola, working from Clement Moore's poem"
+        },
+        {
+          "kind": "figure",
+          "value": "69",
+          "unit": "years",
+          "context": "between Nast's first Santa in Harper's Weekly and Sundblom's first for Coke."
+        },
+        {
+          "kind": "kicker",
+          "text": "Coke did not invent the image. It helped cement it."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the origin story.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "tycho-brahe-mercury-ruled-out-exhumed-2010-eleven-days-1601",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://projekter.au.dk/en/tycho-brahe/pressreleases/mercury-poisoning-ruled-out-as-cause-of-tycho-brahes-death: Aarhus University press release. Read via a fetch agent. Established the 2010 exhumation in Prague, Jens Vellev heading the project, mercury tests by Kaare Lund Rasmussen and Jan Kučera, that mercury was not high enough to have caused death, that bones showed no abnormal mercury load in the last five to ten years of his life, that beard mercury fell from the high end of normal eight weeks before death to the low end of normal in the last two weeks, that he died on 24 October 1601 eleven days after the onset of a sudden illness, that tests on beard hair from 1901 had seemed to support poisoning, and that Kepler had been named as a possible suspect.",
+        "https://www.livescience.com/24835-astronomer-tycho-brahe-death.html: Live Science. Read via a fetch agent. Established that the team said the mercury levels were not high enough to have killed him, that scientists opening the grave in 1901 claimed to find mercury, and that he most likely died of a burst bladder.",
+        "https://www.scientificamerican.com/blog/cocktail-party-physics/cold-case-files-tycho-brahe-not-poisoned-after-all/: Scientific American blog. Read via a fetch agent. Established that Kepler was suspected because he wanted fuller access to Brahe's observations, that the analysis suggests he likely fell victim to uremia and a burst bladder, and that the teeth analysis was unfinished."
+      ],
+      "verifiedNote": "Checked 18 Dec 2026 through fetch agents. The cause of death is given as most likely, because the pages hedge it and the Aarhus release names no cause beyond ruling out mercury. Not claimed: the year the results were published (not on the pages read); who hosted the banquet (Scientific American says emperor, Live Science says royal); kidney stones; the nose as a mercury source (a Scientific American guess, and Aarhus says it was brass); and Kepler's guilt. The old test was on beard hair from 1901, not a 1990s hair test, so the beat says 1901.",
+      "palette": {
+        "bg": "#0A0E16",
+        "ink": "#E8EEF8",
+        "accent": "#6FA0F0",
+        "muted": "#7A8AA8"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The story",
+          "text": "Tycho Brahe is said to have been poisoned with mercury.",
+          "note": "Tests on beard hair from 1901 seemed to support it, and Kepler was named as a suspect."
+        },
+        {
+          "kind": "credit",
+          "year": "2010",
+          "name": "Jens Vellev",
+          "role": "headed the project that exhumed Brahe in Prague"
+        },
+        {
+          "kind": "statement",
+          "lead": "The result",
+          "text": "The mercury levels were not high enough to have killed him.",
+          "note": "Aarhus University says his bones showed no abnormal mercury load in his last five to ten years."
+        },
+        {
+          "kind": "statement",
+          "lead": "The last weeks",
+          "text": "Mercury in his beard fell to the low end of normal before he died.",
+          "note": "It had been at the high end of normal eight weeks before death, the release says."
+        },
+        {
+          "kind": "figure",
+          "value": "11",
+          "unit": "days",
+          "context": "from the start of a sudden illness to his death on 24 October 1601, says Aarhus University."
+        },
+        {
+          "kind": "statement",
+          "lead": "The likelier cause",
+          "text": "He most likely died of a burst bladder.",
+          "note": "Live Science says most likely. The teeth analysis was unfinished."
+        },
+        {
+          "kind": "kicker",
+          "text": "The murder theory did not survive the lab."
+        },
+        {
+          "kind": "sign",
+          "line": "Test the rumour.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
