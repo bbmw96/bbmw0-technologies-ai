@@ -1,0 +1,40 @@
+{
+  "slug": "quran-2-110",
+  "date": "2026-12-18",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "Whatever good you put forward for yourselves, you will find it with Allah.\n\nSurah Al-Baqarah (2:110). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-101",
+  "slides": [
+    "quran-2-110.slide-01.json",
+    "quran-2-110.slide-02.json",
+    "quran-2-110.slide-03.json",
+    "quran-2-110.slide-04.json",
+    "quran-2-110.slide-05.json",
+    "quran-2-110.slide-06.json",
+    "quran-2-110.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah Al-Baqarah (2), Ayah 110",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-18) of GET /v1/ayah/2:110/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ ۚ وَمَا تُقَدِّمُوا۟ لِأَنفُسِكُم مِّنْ خَيْرٍۢ تَجِدُوهُ عِندَ ٱللَّهِ ۗ إِنَّ ٱللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌۭ\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"And establish prayer and give zakah, and whatever good you put forward for yourselves - you will find it with Allah. Indeed, Allah of what you do, is Seeing.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"你们应当谨守拜功，完纳天课。凡你们为自己而行的善，你们将在真主那里发见其报酬。真主确是明察你们的行为的。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"예배를 드리고 이슬람세를바치라 너회 스스로를 위해 자선 을 베푸는 사람에게 하나님께서 보상 할 것이라 하나님은 너희들 이 행하는 모든 일을 알고 계시기때문이라\". Spacing-only fix: '자선 을' -> '자선을'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"礼拝の務めを守り，定めの喜捨をしなさい。あなたがたが自分の魂のためになるよう行ったどんな善事も，アッラーの御許で見出されるであろう。誠にアッラーは，あなたがたの行うことを御存知であられる。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 whole-word hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:2:110 NEW. Fixes applied: ko.korean: \"자선 을\" -> \"자선을\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-18/quran-2-110-slide-NN.png --props=daily/2026-12-18/blankdiscussions/quran-2-110.slide-NN.json",
+  "status": "sourced_pending_render"
+}
