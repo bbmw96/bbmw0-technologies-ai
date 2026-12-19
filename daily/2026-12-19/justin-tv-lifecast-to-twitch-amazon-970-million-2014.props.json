@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (justin-tv-lifecast-to-twitch-amazon-970-million-2014)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#150F24",
+    "ink": "#F1EBFF",
+    "accent": "#A970FF",
+    "muted": "#8F82AE"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Twitch",
+      "text": "A game streaming giant began as one man filming his whole life.",
+      "note": "At midnight on 19 March 2007, Justin Kan began streaming from a camera on a baseball cap, and kept going.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "credit",
+      "year": "2007",
+      "name": "Justin Kan",
+      "role": "Co-founder of Justin.tv, with Emmett Shear, Michael Seibel and Kyle Vogt, who wore a camera 24 hours a day.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "The split",
+      "text": "In June 2011, the gaming section was spun off as Twitch.",
+      "note": "Twitch opened in public beta on 6 June 2011. Justin.tv ceased operations on 5 August 2014.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "statement",
+      "lead": "The rival",
+      "text": "Google was widely reported to be buying it first.",
+      "note": "Variety reported a preliminary deal for about a billion dollars via YouTube on 18 May 2014, until Amazon's surprise announcement.",
+      "durationInFrames": 208
+    },
+    {
+      "kind": "figure",
+      "value": "970",
+      "unit": "million",
+      "context": "US dollars, the price Amazon agreed to pay for Twitch, announced on 25 August 2014.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "statement",
+      "lead": "The audience",
+      "text": "More than a million broadcasters reached 55 million visitors in a single month.",
+      "note": "That was July 2014, according to TIME, the month before the deal was announced.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "kicker",
+      "text": "The gaming corner of a lifecasting site became a 970 million dollar company.",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "sign",
+      "line": "Pivots start small.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

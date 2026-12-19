@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (cavendish-1798-density-of-earth-never-computed-g)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#12130F",
+    "ink": "#EEEBE2",
+    "accent": "#D9D2BE",
+    "muted": "#7D7F6E"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The famous gravity experiment",
+      "text": "Cavendish never measured G.",
+      "note": "His 1798 paper is titled 'Experiments to Determine the Density of the Earth'. Wikipedia says the gravitational constant does not appear explicitly in his work.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "credit",
+      "year": "1783",
+      "name": "John Michell",
+      "role": "Geologist who devised the apparatus before 1783. Wikipedia says he died in 1793 without completing the work.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "statement",
+      "lead": "What he reported",
+      "text": "The Earth is 5.448 times denser than water.",
+      "note": "Wikipedia gives the modern accepted value as 5.514. The paper is dated 21 June 1798 and appeared in Philosophical Transactions.",
+      "durationInFrames": 208
+    },
+    {
+      "kind": "figure",
+      "value": "158",
+      "unit": "kg",
+      "context": "Each large lead ball weighed about 158 kg, according to Wikipedia. The small ones weighed 0.73 kg.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "statement",
+      "lead": "Where it was done",
+      "text": "Inside a closed shed.",
+      "note": "Wikipedia says Cavendish watched through telescopes in holes in the walls. APS says the tiniest air current could ruin the experiment.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "statement",
+      "lead": "When G arrived",
+      "text": "Not until 1873.",
+      "note": "Wikipedia says the constant did not become standard until long after Cavendish, with one of the first references to G in 1873.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "kicker",
+      "text": "He weighed the world without ever naming G.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "The gravity experiment that never measured gravity's constant.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
