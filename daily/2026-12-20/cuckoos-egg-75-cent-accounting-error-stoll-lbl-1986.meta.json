@@ -1,0 +1,25 @@
+{
+  "slug": "cuckoos-egg-75-cent-accounting-error-stoll-lbl-1986",
+  "date": "2026-12-20",
+  "title": "A spy hunt began with a 75 cent accounting error.",
+  "description": "A spy hunt began with a 75 cent accounting error. Wikipedia's articles on Markus Hess and The Cuckoo's Egg both give the amount as 75 cents.\n\nA new account existed with no billing address. Clifford Stoll's 1988 paper says the lab's own accounting program could not balance its books.\n\nThe intruder used a bug in the Gnu Emacs text editor to become system manager. Stoll describes the bug in his paper in Communications of the ACM.\n\nStoll's paper says the intruder attacked about 450 computers over ten months and got into more than 30.\n\nThe hacker, Markus Hess, sold what he found to the KGB. Wikipedia's article on Hess gives the price as 54,000 US dollars.\n\nfound guilty of espionage and given a 20 month suspended sentence\n\nSomebody cared about 75 cents.\n\nSources:\n- https://nsarchive.gwu.edu/sites/default/files/documents/5626281/Clifford-Stoll-Communications-of-the-ACM.pdf: Stoll's own paper, Stalking the Wily Hacker, Communications of the ACM, May 1988, vol. 31 no. 5. Read via a fetch agent (about the first 56 per cent of the text). Established that the lab's locally developed accounting program could not balance its books because a new account had been created without a corresponding billing address; that the intruder used a bug in the Gnu Emacs text editor to gain system manager privileges; that over the next 10 months the team watched him attack about 450 computers and successfully enter more than 30; and that about 5 per cent of attempted machines allowed access through default account names and passwords.\n- https://en.wikipedia.org/wiki/Markus_Hess: read via a fetch agent. Established the 75 cent accounting error as Stoll's first job duty, that Hess sold information to the Soviet KGB for US$54,000, and that Hess went to trial in 1990 and was found guilty of espionage with a 20 month suspended sentence (citing an AP report of 15 February 1990, which was not read directly).\n- https://en.wikipedia.org/wiki/The_Cuckoo%27s_Egg_(book): read via a fetch agent. Established the accounting error of 75 cents in the computer usage accounts, that it was one day in 1986, and that the book was published by Doubleday in 1989.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+  "tags": [
+    "shorts",
+    "tech",
+    "facts",
+    "didyouknow",
+    "history"
+  ],
+  "categoryId": "28",
+  "privacy": "public",
+  "channelId": "yt-bbmw0",
+  "special": false,
+  "platform": "youtube",
+  "handle": "@bbmw.0",
+  "file": "out/daily-2026-12-20-cuckoos-egg-75-cent-accounting-error-stoll-lbl-1986.mp4",
+  "propsFile": "daily/2026-12-20/cuckoos-egg-75-cent-accounting-error-stoll-lbl-1986.props.json",
+  "durationInFrames": 1134,
+  "audioUrl": "",
+  "niche": "tech",
+  "composition": "Reel"
+}

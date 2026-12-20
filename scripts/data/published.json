@@ -477,7 +477,10 @@
     "reel:coca-cola-santa-sundblom-1931-nast-1862-red-coat-before-coke",
     "reel:visicalc-bricklin-blackboard-1978-apple-ii-1979-killer-app",
     "reel:cavendish-1798-density-of-earth-never-computed-g",
-    "reel:justin-tv-lifecast-to-twitch-amazon-970-million-2014"
+    "reel:justin-tv-lifecast-to-twitch-amazon-970-million-2014",
+    "reel:cuckoos-egg-75-cent-accounting-error-stoll-lbl-1986",
+    "reel:ego-depletion-23-labs-2141-people-effect-near-zero-2016",
+    "reel:log4shell-chen-zhaojun-alibaba-24-november-2021"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -8326,6 +8329,57 @@
       "youtubeId": "mgQMz-Qr9ls",
       "youtubeUrl": "https://youtu.be/mgQMz-Qr9ls",
       "uploadedAt": "2026-12-19T14:53:20.224Z",
+      "privacy": "public"
+    },
+    {
+      "id": "cuckoos-egg-75-cent-accounting-error-stoll-lbl-1986",
+      "date": "2026-12-20",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "A spy hunt began with a 75 cent accounting error.",
+      "description": "A spy hunt began with a 75 cent accounting error. Wikipedia's articles on Markus Hess and The Cuckoo's Egg both give the amount as 75 cents.\n\nA new account existed with no billing address. Clifford Stoll's 1988 paper says the lab's own accounting program could not balance its books.\n\nThe intruder used a bug in the Gnu Emacs text editor to become system manager. Stoll describes the bug in his paper in Communications of the ACM.\n\nStoll's paper says the intruder attacked about 450 computers over ten months and got into more than 30.\n\nThe hacker, Markus Hess, sold what he found to the KGB. Wikipedia's article on Hess gives the price as 54,000 US dollars.\n\nfound guilty of espionage and given a 20 month suspended sentence\n\nSomebody cared about 75 cents.\n\nSources:\n- https://nsarchive.gwu.edu/sites/default/files/documents/5626281/Clifford-Stoll-Communications-of-the-ACM.pdf: Stoll's own paper, Stalking the Wily Hacker, Communications of the ACM, May 1988, vol. 31 no. 5. Read via a fetch agent (about the first 56 per cent of the text). Established that the lab's locally developed accounting program could not balance its books because a new account had been created without a corresponding billing address; that the intruder used a bug in the Gnu Emacs text editor to gain system manager privileges; that over the next 10 months the team watched him attack about 450 computers and successfully enter more than 30; and that about 5 per cent of attempted machines allowed access through default account names and passwords.\n- https://en.wikipedia.org/wiki/Markus_Hess: read via a fetch agent. Established the 75 cent accounting error as Stoll's first job duty, that Hess sold information to the Soviet KGB for US$54,000, and that Hess went to trial in 1990 and was found guilty of espionage with a 20 month suspended sentence (citing an AP report of 15 February 1990, which was not read directly).\n- https://en.wikipedia.org/wiki/The_Cuckoo%27s_Egg_(book): read via a fetch agent. Established the accounting error of 75 cents in the computer usage accounts, that it was one day in 1986, and that the book was published by Doubleday in 1989.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "NgDXW9nNRHA",
+      "youtubeUrl": "https://youtu.be/NgDXW9nNRHA",
+      "uploadedAt": "2026-12-20T15:00:58.873Z",
+      "privacy": "public"
+    },
+    {
+      "id": "ego-depletion-23-labs-2141-people-effect-near-zero-2016",
+      "date": "2026-12-20",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Willpower is a fuel tank that empties.",
+      "description": "Willpower is a fuel tank that empties. In Baumeister's 1998 studies, people who resisted tempting sweets gave up sooner on a hard puzzle.\n\nA 2010 meta analysis pooled 198 tests of ego depletion and found a medium effect, d of 0.62.\n\nIn 2016, 23 labs ran the same preregistered experiment. It was published in Perspectives on Psychological Science, with 2,141 participants.\n\nEveryone did a modified letter e task, then a test of reaction times. The second was the multi source interference task.\n\nThe effect was d = 0.04, with an interval that included zero. The 95 per cent confidence interval ran from minus 0.07 to 0.15.\n\nMany tests agreed. Then 23 labs did not.\n\nSources:\n- https://www.pubmed.gov/27474142/: PubMed abstract of the multilab preregistered replication of the ego depletion effect. Read via a fetch agent. Established k = 23 laboratories and total N = 2,141, a sequential task paradigm, an effect of d = 0.04 with a 95 per cent confidence interval of minus 0.07 to 0.15, described as small with intervals that encompassed zero.\n- https://nature.berkeley.edu/garbelottoat/wp-content/uploads/hagger-chatzisarantis-2016.pdf: the full paper, Perspectives on Psychological Science 2016, vol. 11(4), pp. 546 to 573. Read via a fetch agent (about a third of the text verbatim). Established the journal and year, that 30 labs were approved and 23 were in the final analysis, that the tasks were a modified letter e task followed by the multi source interference task, and that an initial meta analysis found a medium effect (d = 0.62) across 198 tests.\n- https://en.wikipedia.org/wiki/Ego_depletion: read via a fetch agent. Established that Baumeister and colleagues in 1998 showed people who resisted tempting chocolates were less able to persist on a difficult puzzle, and that a 2010 meta analysis of 198 independent tests found a moderate effect of about d = 0.6.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "productivity",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "WnD1ymA8mv8",
+      "youtubeUrl": "https://youtu.be/WnD1ymA8mv8",
+      "uploadedAt": "2026-12-20T15:02:13.898Z",
+      "privacy": "public"
+    },
+    {
+      "id": "log4shell-chen-zhaojun-alibaba-24-november-2021",
+      "date": "2026-12-20",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "One line of logged text could take over a server. Log4j substituted text inside the messages it",
+      "description": "Log4j substituted text inside the messages it recorded. A string containing a JNDI lookup made it fetch and run code from an attacker's server. It often arrived inside an ordinary web header such as User-Agent.\n\nAlibaba Cloud's security team. He reported the flaw to Apache on 24 November 2021. It became CVE-2021-44228, scored 10 out of 10 for severity.\n\nBetween Cloudflare's chief executive seeing evidence of exploitation on 1 December and the public disclosure on 9 December 2021.\n\nWikipedia dates it to 2013. Affected versions run from Log4j2 2.0-beta9 through 2.15.0, so the fix itself needed follow-up fixes.\n\nDirector of the US Cybersecurity and Infrastructure Security Agency, who called it 'one of the most serious I've seen in my entire career, if not the most serious.'\n\nIt started as a feature for logging text.\n\nSources:\n- https://en.wikipedia.org/wiki/Log4Shell: Establishes that Chen Zhaojun of Alibaba Cloud's security team reported the flaw to Apache on 24 November 2021, CVE-2021-44228 with a CVSS score of 10, that the flaw had existed since 2013, that Cloudflare CEO Matthew Prince saw evidence of exploitation from 1 December, that logged strings such as a JNDI lookup could make Log4j fetch and run code from an attacker-chosen server (often delivered through a header such as User-Agent), and CISA director Jen Easterly's description as 'one of the most serious I've seen in my entire career, if not the most serious'.\n- https://www.csoonline.com/article/3645431/the-apache-log4j-vulnerabilities-a-timeline.html: CSO timeline dated 7 January 2022. Confirms CVE-2021-44228 at CVSS 10, public disclosure on 9 December 2021, and Apache's advisory wording that an attacker who controls log messages can execute arbitrary code loaded from LDAP servers.\n- https://www.techtarget.com/news/Log4j-explained-Everything-you-need-to-know/872269/: TechTarget explainer dated 27 January 2022. Confirms the report date of 24 November 2021 to Apache, public disclosure on 9 December, Cloudflare seeing exploitation on 1 December, and affected versions running from Log4j2 2.0-beta9 through 2.15.0.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "C34BUZUnK60",
+      "youtubeUrl": "https://youtu.be/C34BUZUnK60",
+      "uploadedAt": "2026-12-20T15:03:41.693Z",
       "privacy": "public"
     }
   ]

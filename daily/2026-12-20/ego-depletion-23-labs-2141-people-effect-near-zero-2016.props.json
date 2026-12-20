@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (ego-depletion-23-labs-2141-people-effect-near-zero-2016)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0B1014",
+    "ink": "#E9F2F8",
+    "accent": "#4FA8E8",
+    "muted": "#7F95A3"
+  },
+  "niche": "productivity",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The idea",
+      "text": "Willpower is a fuel tank that empties.",
+      "note": "In Baumeister's 1998 studies, people who resisted tempting sweets gave up sooner on a hard puzzle.",
+      "durationInFrames": 172
+    },
+    {
+      "kind": "figure",
+      "value": "198",
+      "unit": "tests",
+      "context": "A 2010 meta analysis pooled 198 tests of ego depletion and found a medium effect, d of 0.62.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "statement",
+      "lead": "The check",
+      "text": "In 2016, 23 labs ran the same preregistered experiment.",
+      "note": "It was published in Perspectives on Psychological Science, with 2,141 participants.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "The tasks",
+      "text": "Everyone did a modified letter e task, then a test of reaction times.",
+      "note": "The second was the multi source interference task.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "statement",
+      "lead": "The result",
+      "text": "The effect was d = 0.04, with an interval that included zero.",
+      "note": "The 95 per cent confidence interval ran from minus 0.07 to 0.15.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "kicker",
+      "text": "Many tests agreed. Then 23 labs did not.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Replicate before you believe.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

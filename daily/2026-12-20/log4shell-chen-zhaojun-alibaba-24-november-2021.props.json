@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (log4shell-chen-zhaojun-alibaba-24-november-2021)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0B1210",
+    "ink": "#E9F5EE",
+    "accent": "#5FE0A0",
+    "muted": "#7C9A8C"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "One line of logged text could take over a server",
+      "text": "Log4j substituted text inside the messages it recorded.",
+      "note": "A string containing a JNDI lookup made it fetch and run code from an attacker's server. It often arrived inside an ordinary web header such as User-Agent.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "credit",
+      "year": "2021",
+      "name": "Chen Zhaojun",
+      "role": "Alibaba Cloud's security team. He reported the flaw to Apache on 24 November 2021. It became CVE-2021-44228, scored 10 out of 10 for severity.",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "figure",
+      "value": "8",
+      "unit": "days",
+      "context": "Between Cloudflare's chief executive seeing evidence of exploitation on 1 December and the public disclosure on 9 December 2021.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "statement",
+      "lead": "The flaw had been sitting there for years",
+      "text": "Wikipedia dates it to 2013.",
+      "note": "Affected versions run from Log4j2 2.0-beta9 through 2.15.0, so the fix itself needed follow-up fixes.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "credit",
+      "year": "2021",
+      "name": "Jen Easterly",
+      "role": "Director of the US Cybersecurity and Infrastructure Security Agency, who called it 'one of the most serious I've seen in my entire career, if not the most serious.'",
+      "durationInFrames": 208
+    },
+    {
+      "kind": "kicker",
+      "text": "It started as a feature for logging text.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "A line of text, a server, and eight days.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 100
+    }
+  ],
+  "cta": "Subscribe for more."
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "log4shell-chen-zhaojun-alibaba-24-november-2021",
+  "date": "2026-12-20",
+  "title": "One line of logged text could take over a server. Log4j substituted text inside the messages it",
+  "description": "Log4j substituted text inside the messages it recorded. A string containing a JNDI lookup made it fetch and run code from an attacker's server. It often arrived inside an ordinary web header such as User-Agent.\n\nAlibaba Cloud's security team. He reported the flaw to Apache on 24 November 2021. It became CVE-2021-44228, scored 10 out of 10 for severity.\n\nBetween Cloudflare's chief executive seeing evidence of exploitation on 1 December and the public disclosure on 9 December 2021.\n\nWikipedia dates it to 2013. Affected versions run from Log4j2 2.0-beta9 through 2.15.0, so the fix itself needed follow-up fixes.\n\nDirector of the US Cybersecurity and Infrastructure Security Agency, who called it 'one of the most serious I've seen in my entire career, if not the most serious.'\n\nIt started as a feature for logging text.\n\nSources:\n- https://en.wikipedia.org/wiki/Log4Shell: Establishes that Chen Zhaojun of Alibaba Cloud's security team reported the flaw to Apache on 24 November 2021, CVE-2021-44228 with a CVSS score of 10, that the flaw had existed since 2013, that Cloudflare CEO Matthew Prince saw evidence of exploitation from 1 December, that logged strings such as a JNDI lookup could make Log4j fetch and run code from an attacker-chosen server (often delivered through a header such as User-Agent), and CISA director Jen Easterly's description as 'one of the most serious I've seen in my entire career, if not the most serious'.\n- https://www.csoonline.com/article/3645431/the-apache-log4j-vulnerabilities-a-timeline.html: CSO timeline dated 7 January 2022. Confirms CVE-2021-44228 at CVSS 10, public disclosure on 9 December 2021, and Apache's advisory wording that an attacker who controls log messages can execute arbitrary code loaded from LDAP servers.\n- https://www.techtarget.com/news/Log4j-explained-Everything-you-need-to-know/872269/: TechTarget explainer dated 27 January 2022. Confirms the report date of 24 November 2021 to Apache, public disclosure on 9 December, Cloudflare seeing exploitation on 1 December, and affected versions running from Log4j2 2.0-beta9 through 2.15.0.\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+  "tags": [
+    "shorts",
+    "tech",
+    "facts",
+    "didyouknow",
+    "history"
+  ],
+  "categoryId": "28",
+  "privacy": "public",
+  "channelId": "yt-bbmw0",
+  "special": false,
+  "platform": "youtube",
+  "handle": "@bbmw.0",
+  "file": "out/daily-2026-12-20-log4shell-chen-zhaojun-alibaba-24-november-2021.mp4",
+  "propsFile": "daily/2026-12-20/log4shell-chen-zhaojun-alibaba-24-november-2021.props.json",
+  "durationInFrames": 1120,
+  "audioUrl": "",
+  "niche": "tech",
+  "composition": "Reel"
+}

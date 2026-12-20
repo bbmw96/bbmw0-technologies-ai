@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (cuckoos-egg-75-cent-accounting-error-stoll-lbl-1986)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0A130E",
+    "ink": "#E8F6EC",
+    "accent": "#4FD18B",
+    "muted": "#7A9B86"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The error",
+      "text": "A spy hunt began with a 75 cent accounting error.",
+      "note": "Wikipedia's articles on Markus Hess and The Cuckoo's Egg both give the amount as 75 cents.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "statement",
+      "lead": "The cause",
+      "text": "A new account existed with no billing address.",
+      "note": "Clifford Stoll's 1988 paper says the lab's own accounting program could not balance its books.",
+      "durationInFrames": 172
+    },
+    {
+      "kind": "statement",
+      "lead": "The way in",
+      "text": "The intruder used a bug in the Gnu Emacs text editor to become system manager.",
+      "note": "Stoll describes the bug in his paper in Communications of the ACM.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "figure",
+      "value": "450",
+      "unit": "computers",
+      "context": "Stoll's paper says the intruder attacked about 450 computers over ten months and got into more than 30.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "statement",
+      "lead": "The buyer",
+      "text": "The hacker, Markus Hess, sold what he found to the KGB.",
+      "note": "Wikipedia's article on Hess gives the price as 54,000 US dollars.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "credit",
+      "year": "1990",
+      "name": "Markus Hess",
+      "role": "found guilty of espionage and given a 20 month suspended sentence",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "kicker",
+      "text": "Somebody cared about 75 cents.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Check the small numbers.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
