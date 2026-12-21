@@ -1,0 +1,75 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (nasa-space-pen-fisher-own-money-pencils)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#070A14",
+    "ink": "#ECEFF8",
+    "accent": "#E0A54A",
+    "muted": "#6D748C"
+  },
+  "niche": "space",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The story",
+      "text": "NASA spent millions on a space pen while the Soviets used a pencil.",
+      "note": "The money is wrong. Both sides began with pencils.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "statement",
+      "lead": "First",
+      "text": "NASA astronauts used pencils too.",
+      "note": "The snag, NASA says, was lead breaking off and floating away.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "figure",
+      "value": "129",
+      "unit": "dollars",
+      "context": "about what NASA paid for each mechanical pencil in 1965, says the Smithsonian.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "credit",
+      "year": "1965",
+      "name": "Paul Fisher",
+      "role": "offered NASA the AG-7, his pressurised pen",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "statement",
+      "lead": "Who paid",
+      "text": "NASA did not pay to develop it.",
+      "note": "Fisher reportedly put in 1 million dollars through his own company.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "statement",
+      "lead": "How it works",
+      "text": "Nitrogen pushes a thick ink towards the ball.",
+      "note": "The ink turns liquid when the moving ball works it.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "statement",
+      "lead": "And the Soviets?",
+      "text": "They bought the pen as well.",
+      "note": "100 pens and 1,000 ink cartridges for Soyuz, says the Smithsonian.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "kicker",
+      "text": "Both sides ended up with the same pen.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Check the tidy story.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

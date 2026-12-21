@@ -483,7 +483,10 @@
     "reel:log4shell-chen-zhaojun-alibaba-24-november-2021",
     "reel:yelp-began-as-email-recommendation-tool-2004-reviews-pivot",
     "reel:jikji-1377-oldest-metal-type-book-78-years-before-gutenberg",
-    "reel:tycho-brahe-mercury-ruled-out-exhumed-2010-eleven-days-1601"
+    "reel:tycho-brahe-mercury-ruled-out-exhumed-2010-eleven-days-1601",
+    "reel:chameleon-colour-guanine-crystal-spacing-teyssier-2015",
+    "reel:barrow-island-253mph-gust-cyclone-olivia-1996",
+    "reel:nasa-space-pen-fisher-own-money-pencils"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -8427,6 +8430,57 @@
       "channelId": "yt-bbmw0",
       "special": false,
       "platform": "youtube"
+    },
+    {
+      "id": "chameleon-colour-guanine-crystal-spacing-teyssier-2015",
+      "date": "2026-12-21",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The usual story. A chameleon changes colour by moving pigment around.",
+      "description": "A chameleon changes colour by moving pigment around. A 2015 study found pigment alone struggles to explain it.\n\nTeyssier and Milinkovitch (2015): co-authors of a Nature Communications study of panther chameleons\n\nTiny guanine crystals sit in an ordered lattice. The lattice creates colour through its structure.\n\nChanging the gaps between crystals changes the hue. Pigment still affects brightness and some of the red and dark areas.\n\n30 per cent: closer together, on average: the crystals in resting skin compared with excited skin.\n\nMales shift colour on meeting a rival or a possible mate. It takes a couple of minutes and is fully reversible.\n\nDeeper crystals reflect near-infrared light. The authors say this could help protect against heat.\n\nMuch of the trick is spacing, not paint.\n\nSources:\n- https://pmc.ncbi.nlm.nih.gov/articles/PMC4366488/\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "biology",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "jKMujbrdio4",
+      "youtubeUrl": "https://youtu.be/jKMujbrdio4",
+      "uploadedAt": "2026-12-21T18:31:44.216Z",
+      "privacy": "public"
+    },
+    {
+      "id": "barrow-island-253mph-gust-cyclone-olivia-1996",
+      "date": "2026-12-21",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The old record. For 62 years the fastest gust belonged to Mount Washington.",
+      "description": "For 62 years the fastest gust belonged to Mount Washington. 231 mph, measured in 1934.\n\nCyclone Olivia (1996): passed over Barrow Island, off north-west Australia, on 10 April\n\n253 mph: the three-second gust measured on Barrow Island, about 408 km/h.\n\nThe reading lay dormant until 2009. Forecasters had first treated it as suspect.\n\nA World Meteorological Organization panel (2010): confirmed the record, announced that January\n\nA small, intense vortex inside the eyewall. The WMO record page points to a mesovortex.\n\nThe record waited almost 14 years to be announced.\n\nSources:\n- https://wmo.int/fr/asu-map?map=Wind_028\n- https://www.mprnews.org/story/2010/01/27/new-world-wind-record-verified\n- https://www.wunderground.com/blog/JeffMasters/a-new-world-record-wind-gust-253-mph-in-australias-tropical-cyclone-.html\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "weather",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "YBZ7YMs-La8",
+      "youtubeUrl": "https://youtu.be/YBZ7YMs-La8",
+      "uploadedAt": "2026-12-21T18:30:30.434Z",
+      "privacy": "public"
+    },
+    {
+      "id": "nasa-space-pen-fisher-own-money-pencils",
+      "date": "2026-12-21",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "NASA spent millions on a space pen while the Soviets used a pencil.",
+      "description": "NASA spent millions on a space pen while the Soviets used a pencil. The money is wrong. Both sides began with pencils.\n\nNASA astronauts used pencils too. The snag, NASA says, was lead breaking off and floating away.\n\n129 dollars: about what NASA paid for each mechanical pencil in 1965, says the Smithsonian.\n\nPaul Fisher (1965): offered NASA the AG-7, his pressurised pen\n\nNASA did not pay to develop it. Fisher reportedly put in 1 million dollars through his own company.\n\nNitrogen pushes a thick ink towards the ball. The ink turns liquid when the moving ball works it.\n\nThey bought the pen as well. 100 pens and 1,000 ink cartridges for Soyuz, says the Smithsonian.\n\nBoth sides ended up with the same pen.\n\nSources:\n- https://www.scientificamerican.com/article/fact-or-fiction-nasa-spen/\n- https://airandspace.si.edu/stories/editorial/saga-writing-space\n- https://www.nasa.gov/technology/tech-transfer-spinoffs/space-pens-pencils-and-how-nasa-takes-notes-in-space/\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "space",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "_tydfL_Bf5A",
+      "youtubeUrl": "https://youtu.be/_tydfL_Bf5A",
+      "uploadedAt": "2026-12-21T18:32:51.521Z",
+      "privacy": "public"
     }
   ]
 }

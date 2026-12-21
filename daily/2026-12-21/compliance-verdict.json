@@ -4,7 +4,10 @@
   "policyVersion": "1.0.0",
   "strictMode": false,
   "allowed": [
-    "yelp-began-as-email-recommendation-tool-2004-reviews-pivot"
+    "yelp-began-as-email-recommendation-tool-2004-reviews-pivot",
+    "barrow-island-253mph-gust-cyclone-olivia-1996",
+    "chameleon-colour-guanine-crystal-spacing-teyssier-2015",
+    "nasa-space-pen-fisher-own-money-pencils"
   ],
   "blocked": [
     "jikji-1377-oldest-metal-type-book-78-years-before-gutenberg",
@@ -200,6 +203,150 @@
         "worstTitleAgainst": "netflix-prize-winning-blend-never-deployed-2012",
         "worstDescriptionSimilarity": 0.225,
         "combo": "reel:#160B0B:#F0584A:#FBEDEA",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "barrow-island-253mph-gust-cyclone-olivia-1996",
+      "channelId": "yt-bbm0902",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "The old record. For 62 years the fastest gust belonged to Mount Washington.",
+      "niche": "weather",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "legal.attributed_quote",
+          "message": "Text may attribute a statement to a named person. Verify before publishing.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.092,
+        "worstTitleAgainst": "krakatoa-1883-loudest-sound-tsunamis-killed-most",
+        "worstDescriptionSimilarity": 0.215,
+        "combo": "reel:#08101A:#57B6E8:#E9F1FA",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "chameleon-colour-guanine-crystal-spacing-teyssier-2015",
+      "channelId": "yt-bbm0902",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "The usual story. A chameleon changes colour by moving pigment around.",
+      "niche": "biology",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.098,
+        "worstTitleAgainst": "hawaii-false-missile-alert-38-minutes-2018",
+        "worstDescriptionSimilarity": 0.24,
+        "combo": "reel:#08140F:#4FD08A:#ECF6EF",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "nasa-space-pen-fisher-own-money-pencils",
+      "channelId": "yt-bbm0902",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "NASA spent millions on a space pen while the Soviets used a pencil.",
+      "niche": "space",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "legal.attributed_quote",
+          "message": "Text may attribute a statement to a named person. Verify before publishing.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.107,
+        "worstTitleAgainst": "sydney-opera-house-planning-fallacy-7-to-102-million",
+        "worstDescriptionSimilarity": 0.202,
+        "combo": "reel:#070A14:#E0A54A:#ECEFF8",
         "themeGap": null,
         "audioGap": 0
       },

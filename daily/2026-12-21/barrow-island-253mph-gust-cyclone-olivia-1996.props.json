@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (barrow-island-253mph-gust-cyclone-olivia-1996)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#08101A",
+    "ink": "#E9F1FA",
+    "accent": "#57B6E8",
+    "muted": "#647A91"
+  },
+  "niche": "weather",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The old record",
+      "text": "For 62 years the fastest gust belonged to Mount Washington.",
+      "note": "231 mph, measured in 1934.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "credit",
+      "year": "1996",
+      "name": "Cyclone Olivia",
+      "role": "passed over Barrow Island, off north-west Australia, on 10 April",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "figure",
+      "value": "253",
+      "unit": "mph",
+      "context": "the three-second gust measured on Barrow Island, about 408 km/h.",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "statement",
+      "lead": "The delay",
+      "text": "The reading lay dormant until 2009.",
+      "note": "Forecasters had first treated it as suspect.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "credit",
+      "year": "2010",
+      "name": "A World Meteorological Organization panel",
+      "role": "confirmed the record, announced that January",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "statement",
+      "lead": "The likely cause",
+      "text": "A small, intense vortex inside the eyewall.",
+      "note": "The WMO record page points to a mesovortex.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "kicker",
+      "text": "The record waited almost 14 years to be announced.",
+      "durationInFrames": 76
+    },
+    {
+      "kind": "sign",
+      "line": "Read the old data.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

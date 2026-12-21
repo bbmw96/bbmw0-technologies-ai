@@ -1,0 +1,75 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (chameleon-colour-guanine-crystal-spacing-teyssier-2015)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#08140F",
+    "ink": "#ECF6EF",
+    "accent": "#4FD08A",
+    "muted": "#5F8270"
+  },
+  "niche": "biology",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The usual story",
+      "text": "A chameleon changes colour by moving pigment around.",
+      "note": "A 2015 study found pigment alone struggles to explain it.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "credit",
+      "year": "2015",
+      "name": "Teyssier and Milinkovitch",
+      "role": "co-authors of a Nature Communications study of panther chameleons",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "statement",
+      "lead": "Inside the skin",
+      "text": "Tiny guanine crystals sit in an ordered lattice.",
+      "note": "The lattice creates colour through its structure.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "statement",
+      "lead": "The switch",
+      "text": "Changing the gaps between crystals changes the hue.",
+      "note": "Pigment still affects brightness and some of the red and dark areas.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "figure",
+      "value": "30",
+      "unit": "per cent",
+      "context": "closer together, on average: the crystals in resting skin compared with excited skin.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "statement",
+      "lead": "The trigger",
+      "text": "Males shift colour on meeting a rival or a possible mate.",
+      "note": "It takes a couple of minutes and is fully reversible.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "statement",
+      "lead": "A second layer",
+      "text": "Deeper crystals reflect near-infrared light.",
+      "note": "The authors say this could help protect against heat.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "kicker",
+      "text": "Much of the trick is spacing, not paint.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Look beneath the skin.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
