@@ -1,0 +1,40 @@
+{
+  "slug": "quran-16-18",
+  "date": "2026-12-21",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "And if you should count the favors of Allah, you could not enumerate them.\n\nSurah An-Nahl (16:18). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-102",
+  "slides": [
+    "quran-16-18.slide-01.json",
+    "quran-16-18.slide-02.json",
+    "quran-16-18.slide-03.json",
+    "quran-16-18.slide-04.json",
+    "quran-16-18.slide-05.json",
+    "quran-16-18.slide-06.json",
+    "quran-16-18.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah An-Nahl (16), Ayah 18",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-21) of GET /v1/ayah/16:18/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"وَإِن تَعُدُّوا۟ نِعْمَةَ ٱللَّهِ لَا تُحْصُوهَآ ۗ إِنَّ ٱللَّهَ لَغَفُورٌۭ رَّحِيمٌۭ\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"And if you should count the favors of Allah, you could not enumerate them. Indeed, Allah is Forgiving and Merciful.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"如果你们要计算真主的恩惠，你们是无法统计的。真主确是至赦的，确是至慈的。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"너희가 하나님의 은혜를 계산한다 해도 너희는 그것을 헤아 릴 수 없으니 실로 하나님은 관용과 자비로 충만하심이라\". Spacing-only fix: '헤아 릴' -> '헤아릴'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"あなたがたは，仮令アッラーの恩恵を数えても，到底数え尽くすことは出来ない。本当にアッラーは寛容にして慈悲深くあられる。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 whole-word hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:16:18 NEW. Fixes applied: ko.korean: \"헤아 릴\" -> \"헤아릴\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-21/quran-16-18-slide-NN.png --props=daily/2026-12-21/blankdiscussions/quran-16-18.slide-NN.json",
+  "status": "sourced_pending_render"
+}

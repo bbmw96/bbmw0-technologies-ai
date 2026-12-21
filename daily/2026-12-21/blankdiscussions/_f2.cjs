@@ -1,0 +1,10 @@
+const fs=require('fs');
+const D='daily/2026-12-21/blankdiscussions';
+let b=fs.readFileSync(D+'/_build.cjs','utf8');
+const a='["\ud558\uace0\ubc24\uc774","\ud558\uace0 \ubc24\uc774"]';
+if(!b.includes(a)) throw new Error('anchor');
+b=b.replace(a,a+',["\ub4dc \ub9ac\ub77c","\ub4dc\ub9ac\ub77c"],["\uc704 \ud55c","\uc704\ud55c"]');
+fs.writeFileSync(D+'/_build.cjs',b);
+let r=fs.readFileSync(D+'/_render.cjs','utf8');
+r=r.replace("['quran-16-18','quran-11-114']","['quran-11-114']").replace('for(let n=1;n<=7;n++)','for(let n of [5])');
+fs.writeFileSync(D+'/_render5.cjs',r);

@@ -1,0 +1,25 @@
+const fs=require('fs');
+const S='daily/2026-12-18/blankdiscussions', D='daily/2026-12-21/blankdiscussions';
+const sub=(t,a,b)=>{if(!t.includes(a))throw new Error('missing '+a);return t.split(a).join(b)};
+let f=fs.readFileSync(S+'/_fetch.cjs','utf8');
+f=sub(f,"refs=['3:31','2:216']","refs=['16:18','11:114']");
+fs.writeFileSync(D+'/_fetch.cjs',f);
+let b=fs.readFileSync(S+'/_build.cjs','utf8');
+b=b.split('2026-12-18').join('2026-12-21');
+const posts=`const posts=[{ref:"16:18",slug:"quran-16-18",surah:"An-Nahl",theme:"chaste-102",cap:"And if you should count the favors of Allah, you could not enumerate them.",fixes:{"ko.korean":[["\ud5e4\uc544 \ub9b4","\ud5e4\uc544\ub9b4"]]}},{ref:"11:114",slug:"quran-11-114",surah:"Hud",theme:"chaste-103",cap:"Indeed, good deeds do away with misdeeds. That is a reminder for those who remember.",fixes:{"ko.korean":[["\ud558\uace0\ubc24\uc774","\ud558\uace0 \ubc24\uc774"]]}}];`;
+const i=b.indexOf('const posts=['), j=b.indexOf('\nfor(const p of posts){');
+if(i<0||j<0) throw new Error('posts block');
+b=b.slice(0,i)+posts+b.slice(j);
+// real duplicate check against every earlier meta file
+b=sub(b,"for(const p of posts){\n if(","for(const p of posts){\n for(const d of fs.readdirSync('daily')){const q='daily/'+d+'/blankdiscussions/'+p.slug+'.meta.json';if(d!=='2026-12-21'&&fs.existsSync(q))throw new Error('duplicate '+q);}\n if(");
+fs.writeFileSync(D+'/_build.cjs',b);
+let r=fs.readFileSync(S+'/_render.cjs','utf8');
+r=sub(r,"D='2026-12-18'","D='2026-12-21'");r=sub(r,"['quran-30-21','quran-2-110']","['quran-16-18','quran-11-114']");
+fs.writeFileSync(D+'/_render.cjs',r);
+const T='src/compositions/IslamicCarouselSlide.tsx';
+let s=fs.readFileSync(T,'utf8');
+s=sub(s,'| "chaste-101";','| "chaste-101" | "chaste-102" | "chaste-103";');
+const k=s.indexOf('  "chaste-101": {'), e=s.indexOf('\n',k);
+s=s.slice(0,e)+'\n  "chaste-102": { bg: "#1e2633", ink: "#eef2f7", accent: "#e0b96a", muted: "#97a3b6", label: "Chastity series 102" },\n  "chaste-103": { bg: "#2a2419", ink: "#f6f2e9", accent: "#8ec5d6", muted: "#aaa08b", label: "Chastity series 103" },'+s.slice(e);
+fs.writeFileSync(T,s);
+console.log('setup ok');
