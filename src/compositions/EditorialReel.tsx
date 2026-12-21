@@ -378,26 +378,38 @@ const CodeBeat: React.FC<{ b: Extract<ReelBeat, { kind: "code" }>; p: ReelProps[
   );
 };
 
-const StatementBeat: React.FC<{ b: Extract<ReelBeat, { kind: "statement" }>; p: ReelProps["palette"] }> = ({ b, p }) => (
-  // bg is p.accent directly. It used to be p.bg with a full-height accent
-  // Wipe painted over it, but that wipe sat above the drift layer and hid it
-  // completely — the shell's own entry wipe does the same reveal job.
-  <BeatShell bg={p.accent} ink={p.bg} accent={p.bg} dur={b.durationInFrames}>
-    <div style={{ position: "absolute", inset: `${PAD}px ${PAD}px`, display: "flex", flexDirection: "column", justifyContent: "center" }}>
-      {b.lead ? (
-        <div style={{ fontFamily: MONO, fontSize: 30, letterSpacing: "0.22em", color: p.bg, opacity: 0.72, marginBottom: 34 }}>
-          {b.lead.toUpperCase()}
-        </div>
-      ) : null}
-      <Words text={b.text} size={104} colour={p.bg} weight={900} delay={4} />
-      {b.note ? (
-        <div style={{ marginTop: 44, maxWidth: "86%" }}>
-          <Words text={b.note} size={40} colour={p.bg} weight={500} delay={20} lineHeight={1.25} tracking={0} />
-        </div>
-      ) : null}
-    </div>
-  </BeatShell>
-);
+const StatementBeat: React.FC<{ b: Extract<ReelBeat, { kind: "statement" }>; p: ReelProps["palette"]; opening?: boolean }> = ({ b, p, opening }) => {
+  // On the opening beat, a lead of three words or more IS the hook. It used to
+  // render as a 30px mono eyebrow, unreadable on a phone in the seconds that
+  // decide whether anyone stays. There it is now the largest thing on screen,
+  // fully visible as soon as the flash-snap clears, and the body steps down.
+  // One or two word leads ("The myth") remain eyebrow labels.
+  const hook = opening && (b.lead ?? "").trim().split(/\s+/).length >= 3;
+  return (
+    // bg is p.accent directly. It used to be p.bg with a full-height accent
+    // Wipe painted over it, but that wipe sat above the drift layer and hid it
+    // completely - the shell's own entry wipe does the same reveal job.
+    <BeatShell bg={p.accent} ink={p.bg} accent={p.bg} dur={b.durationInFrames}>
+      <div style={{ position: "absolute", inset: `${PAD}px ${PAD}px`, display: "flex", flexDirection: "column", justifyContent: "center" }}>
+        {hook ? (
+          <div style={{ fontFamily: SANS, fontSize: (b.lead ?? "").length > 90 ? 70 : 88, fontWeight: 900, lineHeight: 1.04, letterSpacing: "-0.025em", color: p.bg, marginBottom: 48, paddingBottom: 40, borderBottom: `6px solid ${p.bg}` }}>
+            {b.lead}
+          </div>
+        ) : b.lead ? (
+          <div style={{ fontFamily: MONO, fontSize: 30, letterSpacing: "0.22em", color: p.bg, opacity: 0.72, marginBottom: 34 }}>
+            {b.lead.toUpperCase()}
+          </div>
+        ) : null}
+        <Words text={b.text} size={hook ? 62 : 104} colour={p.bg} weight={hook ? 700 : 900} delay={hook ? 10 : 4} />
+        {b.note ? (
+          <div style={{ marginTop: 44, maxWidth: "86%" }}>
+            <Words text={b.note} size={40} colour={p.bg} weight={500} delay={20} lineHeight={1.25} tracking={0} />
+          </div>
+        ) : null}
+      </div>
+    </BeatShell>
+  );
+};
 
 const CreditBeat: React.FC<{ b: Extract<ReelBeat, { kind: "credit" }>; p: ReelProps["palette"] }> = ({ b, p }) => {
   const a = useSnap(4);
@@ -564,10 +576,10 @@ const SignBeat: React.FC<{
 
 // ---------------------------------------------------------------- shell
 
-const renderBeat = (b: ReelBeat, p: ReelProps["palette"], cta: string) => {
+const renderBeat = (b: ReelBeat, p: ReelProps["palette"], cta: string, opening: boolean) => {
   switch (b.kind) {
     case "code":      return <CodeBeat b={b} p={p} />;
-    case "statement": return <StatementBeat b={b} p={p} />;
+    case "statement": return <StatementBeat b={b} p={p} opening={opening} />;
     case "credit":    return <CreditBeat b={b} p={p} />;
     case "figure":    return <FigureBeat b={b} p={p} />;
     case "kicker":    return <KickerBeat b={b} p={p} />;
@@ -645,7 +657,7 @@ export const EditorialReel: React.FC<ReelProps> = ({
         cursor += b.durationInFrames;
         return (
           <Sequence key={i} from={from} durationInFrames={b.durationInFrames}>
-            {renderBeat(b, palette, cta)}
+            {renderBeat(b, palette, cta, i === 0)}
           </Sequence>
         );
       })}

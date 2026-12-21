@@ -303,6 +303,32 @@
       "source": "BLOCKED",
       "channels": null,
       "note": "YOUTUBE_GET_CHANNEL_STATISTICS returned 403 quotaExceeded for both accounts (bbmw0, bbmw96). Public About pages show no counts. Last good read is 2026-12-08: 10 combined subs. Retry next run or read YouTube Studio manually."
+    },
+    {
+      "date": "2026-12-21",
+      "week": "2026-W52",
+      "source": "Composio YOUTUBE_GET_CHANNEL_STATISTICS",
+      "channels": {
+        "yt-bbmw0": {
+          "handle": "@bbmw.0",
+          "channelId": "UCSRkqZ0PckW8ae-cnZcN1hw",
+          "subscribers": 8,
+          "views": 18260,
+          "videoCountIncludingUnlistedAndPrivate": 245
+        },
+        "yt-bbm0902": {
+          "handle": "@bbm0902",
+          "channelId": "UC5O9s1vte7UiLICKP1pHiIQ",
+          "subscribers": 2,
+          "views": 2148,
+          "videoCountIncludingUnlistedAndPrivate": 31
+        }
+      },
+      "totals": {
+        "subscribers": 10,
+        "views": 20408
+      },
+      "note": "Versus 2026-12-08 (13 days): yt-bbmw0 views +612 (about 47 a day, up from about 29), yt-bbm0902 +11 with no uploads, subscribers flat at 10 combined. Instagram not read."
     }
   ]
 }

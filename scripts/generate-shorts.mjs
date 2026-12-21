@@ -29,6 +29,7 @@
 // runs out (you've published every topic .  add more to topics.json).
 
 import fs from "node:fs";
+import { beatLine, reelTitle, sourceList } from "./reel-metadata.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import crypto from "node:crypto";
@@ -488,26 +489,8 @@ for (const topic of richChosen) {
     // first, then text, cut at a word boundary so the 100-char limit never
     // slices a word in half.
     const firstBeat = props.beats.find((b) => b.text || b.caption) || {};
-    const clip = (s, n) => {
-      if (s.length <= n) return s;
-      const cut = s.slice(0, n + 1);
-      const sp = cut.lastIndexOf(" ");
-      return (sp > n * 0.6 ? cut.slice(0, sp) : s.slice(0, n)).replace(/[\s,;:.]+$/, "");
-    };
-    // Some topics use `lead` as a hook ("Bananas are radioactive"), others as a
-    // one or two word eyebrow label ("Tech", "Image processing"). Only a hook
-    // belongs in the title; 2 Oct shipped "Tech. Linux was announced..." when
-    // labels were prepended too. Three words or more reads as a hook.
-    const rawLead = String(firstBeat.lead || "").trim().replace(/[.:,;\s]+$/, "");
-    const leadText = rawLead.split(/\s+/).filter(Boolean).length >= 3 ? rawLead : "";
-    const bodyText = String(firstBeat.text || firstBeat.caption || "").trim();
-    const firstText = clip(
-      leadText && bodyText ? `${leadText}. ${bodyText}` : (leadText || bodyText || topic.id),
-      100,
-    );
-    const bodyLines = props.beats
-      .map((b) => [b.text || b.caption, b.note || b.role || b.context].filter(Boolean).join(" "))
-      .filter(Boolean);
+    const firstText = reelTitle(firstBeat, topic.id);
+    const bodyLines = props.beats.map(beatLine).filter(Boolean);
 
     // House style forbids em-dashes in the title and description. They read
     // well on screen, so the beats keep them; this only rewrites the copy
@@ -520,7 +503,7 @@ for (const topic of richChosen) {
       title: noDash(pub.title || firstText).slice(0, 100),
       description: noDash(pub.description || (
         `${bodyLines.join("\n\n")}\n\n` +
-        `Sources:\n${(topic.sources || []).map((s) => `- ${String(s).split(" — ")[0]}`).join("\n")}\n\n` +
+        `Sources:\n${sourceList(topic.sources)}\n\n` +
         `Made with BBMW0 Technologies AI. Open-source, mobile-first video editor.\n` +
         `https://bbmw0-technologies-ai.vercel.app`
       )),
