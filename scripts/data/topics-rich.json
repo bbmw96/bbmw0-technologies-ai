@@ -26599,6 +26599,531 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "lemmings-suicide-white-wilderness-staged-1958",
+      "niche": "animals",
+      "verified": true,
+      "sources": [
+        "https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=56 - Alaska Department of Fish and Game, 2003. Lemmings do not commit mass suicide; they disperse when food runs out, can swim and sometimes drown; the 1958 Disney film White Wilderness was filmed in Alberta, used lemmings bought from Inuit children in Manitoba, a snow-covered turntable, threw them off a cliff into what was a river, and a Canadian Broadcasting Corporation investigation exposed it.",
+        "https://en.wikipedia.org/wiki/White_Wilderness_(film) - Released 1958, won the Academy Award for Best Documentary Feature, lemmings jostled on turntables and shoved off a cliff; staging credited to James R. Simon."
+      ],
+      "verifiedNote": "Checked 21 Dec 2026 through fetch agents. Not claimed: the year of the CBC exposure (1982 and 1983 both appear); that Walt Disney knew; the number of lemmings; where the myth first began.",
+      "palette": {
+        "bg": "#0C1216",
+        "ink": "#EEF3F5",
+        "accent": "#8FC7D9",
+        "muted": "#6E828C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The story",
+          "text": "Lemmings throw themselves off cliffs in mass suicide.",
+          "note": "Alaska Fish and Game says they do not."
+        },
+        {
+          "kind": "statement",
+          "lead": "What they really do",
+          "text": "When food runs out, lemmings disperse.",
+          "note": "They can swim, and some drown on the way."
+        },
+        {
+          "kind": "credit",
+          "year": "1958",
+          "name": "White Wilderness",
+          "role": "a Disney nature film that won the Oscar for best documentary feature"
+        },
+        {
+          "kind": "statement",
+          "lead": "The set",
+          "text": "Lemmings were filmed on a snow-covered turntable.",
+          "note": "They had been bought from Inuit children in Manitoba, the department says."
+        },
+        {
+          "kind": "statement",
+          "lead": "The cliff",
+          "text": "Then the filmmakers threw them off it.",
+          "note": "The sea below was actually a river."
+        },
+        {
+          "kind": "statement",
+          "lead": "The exposure",
+          "text": "A Canadian broadcaster later revealed the staging.",
+          "note": "The CBC investigated the film in the early 1980s."
+        },
+        {
+          "kind": "kicker",
+          "text": "The lemmings did not jump. They were thrown."
+        },
+        {
+          "kind": "sign",
+          "line": "Question the footage.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "nasa-space-pen-fisher-own-money-pencils",
+      "niche": "space",
+      "verified": true,
+      "sources": [
+        "https://www.scientificamerican.com/article/fact-or-fiction-nasa-spen/ - The expensive-pen story is a myth; NASA astronauts first used pencils; Paul Fisher and his company reportedly invested 1 million dollars and NASA did not fund it; Fisher offered the AG-7 to NASA in 1965; the Soviet Union also ordered pens; nitrogen pushes gel-like ink that liquefies under the ball.",
+        "https://airandspace.si.edu/stories/editorial/saga-writing-space - Smithsonian: NASA paid 4,382.50 dollars for 34 mechanical pencils in 1965 (128.89 dollars each); the Soviet Union bought 100 Fisher pens and 1,000 ink cartridges for Soyuz.",
+        "https://www.nasa.gov/technology/tech-transfer-spinoffs/space-pens-pencils-and-how-nasa-takes-notes-in-space/ - NASA: it did not cost taxpayers millions; pencil lead could break off and float away; thixotropic ink and a nitrogen-driven piston."
+      ],
+      "verifiedNote": "Checked 21 Dec 2026 through fetch agents. Not claimed: price per pen (2.39 and 6 dollars both appear), the year of first flight use, and the 1 million dollar figure is given as reported.",
+      "palette": {
+        "bg": "#070A14",
+        "ink": "#ECEFF8",
+        "accent": "#E0A54A",
+        "muted": "#6D748C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The story",
+          "text": "NASA spent millions on a space pen while the Soviets used a pencil.",
+          "note": "The money is wrong. Both sides began with pencils."
+        },
+        {
+          "kind": "statement",
+          "lead": "First",
+          "text": "NASA astronauts used pencils too.",
+          "note": "The snag, NASA says, was lead breaking off and floating away."
+        },
+        {
+          "kind": "figure",
+          "value": "129",
+          "unit": "dollars",
+          "context": "about what NASA paid for each mechanical pencil in 1965, says the Smithsonian."
+        },
+        {
+          "kind": "credit",
+          "year": "1965",
+          "name": "Paul Fisher",
+          "role": "offered NASA the AG-7, his pressurised pen"
+        },
+        {
+          "kind": "statement",
+          "lead": "Who paid",
+          "text": "NASA did not pay to develop it.",
+          "note": "Fisher reportedly put in 1 million dollars through his own company."
+        },
+        {
+          "kind": "statement",
+          "lead": "How it works",
+          "text": "Nitrogen pushes a thick ink towards the ball.",
+          "note": "The ink turns liquid when the moving ball works it."
+        },
+        {
+          "kind": "statement",
+          "lead": "And the Soviets?",
+          "text": "They bought the pen as well.",
+          "note": "100 pens and 1,000 ink cartridges for Soyuz, says the Smithsonian."
+        },
+        {
+          "kind": "kicker",
+          "text": "Both sides ended up with the same pen."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the tidy story.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "chameleon-colour-guanine-crystal-spacing-teyssier-2015",
+      "niche": "biology",
+      "verified": true,
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4366488/ - Teyssier, Saenko, van der Marel and Milinkovitch, Nature Communications, 2015. Panther chameleon skin holds guanine nanocrystals forming a photonic lattice; crystal distance is on average 30 per cent smaller in resting than excited skin; pigment movement alone struggles to explain the shift; males change on meeting a rival or receptive female, over a couple of minutes, reversibly; a deeper layer reflects near-infrared and may help with thermal protection."
+      ],
+      "verifiedNote": "Checked 21 Dec 2026 through fetch agents. The fetch returned the first part of the article only; every beat rests on that text. Not claimed: that pigment plays no part, anything about camouflage, and the thermal role is given as possible.",
+      "palette": {
+        "bg": "#08140F",
+        "ink": "#ECF6EF",
+        "accent": "#4FD08A",
+        "muted": "#5F8270"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The usual story",
+          "text": "A chameleon changes colour by moving pigment around.",
+          "note": "A 2015 study found pigment alone struggles to explain it."
+        },
+        {
+          "kind": "credit",
+          "year": "2015",
+          "name": "Teyssier and Milinkovitch",
+          "role": "co-authors of a Nature Communications study of panther chameleons"
+        },
+        {
+          "kind": "statement",
+          "lead": "Inside the skin",
+          "text": "Tiny guanine crystals sit in an ordered lattice.",
+          "note": "The lattice creates colour through its structure."
+        },
+        {
+          "kind": "statement",
+          "lead": "The switch",
+          "text": "Changing the gaps between crystals changes the hue.",
+          "note": "Pigment still affects brightness and some of the red and dark areas."
+        },
+        {
+          "kind": "figure",
+          "value": "30",
+          "unit": "per cent",
+          "context": "closer together, on average: the crystals in resting skin compared with excited skin."
+        },
+        {
+          "kind": "statement",
+          "lead": "The trigger",
+          "text": "Males shift colour on meeting a rival or a possible mate.",
+          "note": "It takes a couple of minutes and is fully reversible."
+        },
+        {
+          "kind": "statement",
+          "lead": "A second layer",
+          "text": "Deeper crystals reflect near-infrared light.",
+          "note": "The authors say this could help protect against heat."
+        },
+        {
+          "kind": "kicker",
+          "text": "Much of the trick is spacing, not paint."
+        },
+        {
+          "kind": "sign",
+          "line": "Look beneath the skin.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "carrots-night-vision-cats-eyes-cunningham-radar-1940",
+      "niche": "food",
+      "verified": true,
+      "sources": [
+        "https://www.smithsonianmag.com/arts-culture/a-wwii-propaganda-campaign-popularized-the-myth-that-carrots-help-you-see-in-the-dark-28812484/ - The government told newspapers RAF success came from pilots eating carrots; John Cunningham, Cat's Eyes, 20 kills, 19 at night; John Stolarczyk of the World Carrot Museum: \"I have no evidence they fell for it\"; beta carotene becomes vitamin A, which corrects deficiency but does not improve healthy eyesight.",
+        "https://www.smithsonianmag.com/air-space-magazine/cats-eyes-72622832/ - Cunningham's first radar kill was on 19 November 1940 in a Beaufighter; he said the nickname was to cover up that they were flying aircraft with radar.",
+        "https://www.livescience.com/38861-carrots-eyesight-myth-origins.html - The campaign was aimed more at the British public than at the Germans."
+      ],
+      "verifiedNote": "Checked 21 Dec 2026 through fetch agents. Not claimed: which ministry ran the story (sources differ), that Germany believed it, or that the story was invented only to hide radar.",
+      "palette": {
+        "bg": "#160D06",
+        "ink": "#FBF0E4",
+        "accent": "#F28C28",
+        "muted": "#8F7560"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The story",
+          "text": "Carrots help you see in the dark.",
+          "note": "A wartime British campaign helped to spread it."
+        },
+        {
+          "kind": "credit",
+          "year": "1940",
+          "name": "John Cunningham",
+          "role": "an RAF night fighter pilot nicknamed Cat's Eyes"
+        },
+        {
+          "kind": "statement",
+          "lead": "The secret",
+          "text": "His Beaufighter carried airborne radar.",
+          "note": "He said the nickname was meant to cover that up."
+        },
+        {
+          "kind": "statement",
+          "lead": "The cover",
+          "text": "Newspapers were told carrots explained the success.",
+          "note": "The message was aimed largely at people at home."
+        },
+        {
+          "kind": "figure",
+          "value": "20",
+          "unit": "kills",
+          "context": "Cunningham's total by the Smithsonian's account, 19 of them at night."
+        },
+        {
+          "kind": "statement",
+          "lead": "What carrots do",
+          "text": "The body turns their beta carotene into vitamin A.",
+          "note": "That helps if you lack it. It does not sharpen healthy eyes."
+        },
+        {
+          "kind": "statement",
+          "lead": "Did Germany fall for it?",
+          "text": "\"I have no evidence they fell for it.\"",
+          "note": "John Stolarczyk, curator of the World Carrot Museum."
+        },
+        {
+          "kind": "kicker",
+          "text": "The secret was not in the vegetable."
+        },
+        {
+          "kind": "sign",
+          "line": "Still eat your carrots.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "barrow-island-253mph-gust-cyclone-olivia-1996",
+      "niche": "weather",
+      "verified": true,
+      "sources": [
+        "https://wmo.int/fr/asu-map?map=Wind_028 - WMO: maximum surface wind gust (3-second) 113.2 m/s, 253 mph, 408 km/h, Barrow Island, Australia, 10 April 1996, Tropical Cyclone Olivia, mesovortex given as the mechanism.",
+        "https://www.mprnews.org/story/2010/01/27/new-world-wind-record-verified - January 2010: a WMO panel confirmed the record; the previous 231 mph on Mount Washington in 1934 had stood for 62 years.",
+        "https://www.wunderground.com/blog/JeffMasters/a-new-world-record-wind-gust-253-mph-in-australias-tropical-cyclone-.html - The data did not reach forecasters during the storm, was afterwards viewed as suspect, and lay dormant until 2009."
+      ],
+      "verifiedNote": "Checked 21 Dec 2026 through fetch agents. Not claimed: time of day, tornado winds (the record is a surface gust measured by anemometer), or the current status of the Mount Washington non-cyclone figure.",
+      "palette": {
+        "bg": "#08101A",
+        "ink": "#E9F1FA",
+        "accent": "#57B6E8",
+        "muted": "#647A91"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The old record",
+          "text": "For 62 years the fastest gust belonged to Mount Washington.",
+          "note": "231 mph, measured in 1934."
+        },
+        {
+          "kind": "credit",
+          "year": "1996",
+          "name": "Cyclone Olivia",
+          "role": "passed over Barrow Island, off north-west Australia, on 10 April"
+        },
+        {
+          "kind": "figure",
+          "value": "253",
+          "unit": "mph",
+          "context": "the three-second gust measured on Barrow Island, about 408 km/h."
+        },
+        {
+          "kind": "statement",
+          "lead": "The delay",
+          "text": "The reading lay dormant until 2009.",
+          "note": "Forecasters had first treated it as suspect."
+        },
+        {
+          "kind": "credit",
+          "year": "2010",
+          "name": "A World Meteorological Organization panel",
+          "role": "confirmed the record, announced that January"
+        },
+        {
+          "kind": "statement",
+          "lead": "The likely cause",
+          "text": "A small, intense vortex inside the eyewall.",
+          "note": "The WMO record page points to a mesovortex."
+        },
+        {
+          "kind": "kicker",
+          "text": "The record waited almost 14 years to be announced."
+        },
+        {
+          "kind": "sign",
+          "line": "Read the old data.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "sphinx-nose-not-napoleon-norden-1737",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Sphinx - Norden's 1737 drawings show the nose missing; the nose was not destroyed by Napoleon's troops during the 1798 campaign; al-Maqrizi, writing in the early 15th century, blamed Muhammad Sa'im al-Dahr in 1378; rod or chisel marks at the bridge of the nose and below the nostril; other accounts name other attackers.",
+        "https://www.smithsonianjourneys.org/blogs/blog/2022/09/15/photo-what-happened-to-the-sphinxs-nose - Norden sketched the Sphinx in 1737 without a nose; scholars debate the al-Dahr account.",
+        "https://www.historyhit.com/who-broke-the-giant-sphinxs-nose/ - Napoleon story disproven; rods or chisels used to pry the nose off; Norden drawing published 1755."
+      ],
+      "verifiedNote": "Checked 21 Dec 2026 through fetch agents. Norden's year is given as 1737 by two pages and 1738 by Artnet. Not claimed: who broke it, the century of the break from Lehner, or the fate of al-Dahr.",
+      "palette": {
+        "bg": "#17110A",
+        "ink": "#F6EDDC",
+        "accent": "#D9A441",
+        "muted": "#8F7D5F"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The story",
+          "text": "Napoleon's soldiers shot the nose off the Sphinx.",
+          "note": "His Egyptian campaign began in 1798."
+        },
+        {
+          "kind": "credit",
+          "year": "1737",
+          "name": "Frederic Louis Norden",
+          "role": "a Danish explorer whose drawings show the nose already gone"
+        },
+        {
+          "kind": "figure",
+          "value": "61",
+          "unit": "years",
+          "context": "between Norden's drawings and Napoleon's arrival in Egypt."
+        },
+        {
+          "kind": "statement",
+          "lead": "An older account",
+          "text": "The historian al-Maqrizi blamed a Sufi named Sa'im al-Dahr.",
+          "note": "He dated the attack to 1378."
+        },
+        {
+          "kind": "statement",
+          "lead": "The marks",
+          "text": "Rods or chisels were hammered in to force the nose off.",
+          "note": "Marks remain at the bridge and below the nostril."
+        },
+        {
+          "kind": "statement",
+          "lead": "Still open",
+          "text": "Who did it is still debated.",
+          "note": "Other accounts blame different attackers."
+        },
+        {
+          "kind": "kicker",
+          "text": "Napoleon met a Sphinx with no nose."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the drawing date.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "open-plan-offices-face-to-face-fell-70-bernstein-turban-2018",
+      "niche": "productivity",
+      "verified": true,
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6030579 - Bernstein and Turban, Philosophical Transactions of the Royal Society B, 2018. 52 participants at one firm and 100 at another wore sociometric badges before and after moving to open workspaces; face-to-face interaction fell by about 70 per cent; instant messages rose 67 per cent in the first study; email rose 22 to 50 per cent in the second."
+      ],
+      "verifiedNote": "Checked 21 Dec 2026 through fetch agents. The fetch returned the first part of the article only; every beat rests on that text. Not claimed: any measured productivity fall (only executives reported one), or that the result applies to every office.",
+      "palette": {
+        "bg": "#0E1013",
+        "ink": "#F0F2F4",
+        "accent": "#5CC8B0",
+        "muted": "#747D86"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The pitch",
+          "text": "Take down the walls and people will talk more.",
+          "note": "Two companies tested that in real life."
+        },
+        {
+          "kind": "credit",
+          "year": "2018",
+          "name": "Ethan Bernstein and Stephen Turban",
+          "role": "Harvard researchers who measured staff before and after the move"
+        },
+        {
+          "kind": "statement",
+          "lead": "The method",
+          "text": "Staff wore badges that sensed face-to-face contact.",
+          "note": "They noted talking and facing, not what was said."
+        },
+        {
+          "kind": "figure",
+          "value": "70",
+          "unit": "per cent",
+          "context": "roughly the fall in face-to-face interaction in both studies."
+        },
+        {
+          "kind": "statement",
+          "lead": "Where it went",
+          "text": "Electronic messages went up.",
+          "note": "Instant messages rose 67 per cent in the first study, email 22 to 50 per cent in the second."
+        },
+        {
+          "kind": "statement",
+          "lead": "The limits",
+          "text": "This was two firms, not every office.",
+          "note": "52 people took part in the first study and 100 in the second."
+        },
+        {
+          "kind": "kicker",
+          "text": "The walls came down and the talk moved to screens."
+        },
+        {
+          "kind": "sign",
+          "line": "Measure before you knock through.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "watson-five-computers-quote-no-evidence-ibm-701-1953",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://quoteinvestigator.com/2026/08/29/market-five/ - No substantive evidence that Thomas J. Watson Sr. or Jr. said it; IBM searched its documents and found nothing; earliest print found is 1981, Facts and Fallacies, without precise citation; at the 28 April 1953 stockholders meeting Watson Jr. said of the IBM 701, \"we expected to get orders for five machines, we came home with orders for 18.\"",
+        "https://freakonomics.com/2008/04/17/our-daily-bleg-did-ibm-really-see-a-world-market-for-about-five-computers/ - Yale Book of Quotations editor Fred Shapiro: same 1953 wording and 1981 earliest attestation.",
+        "https://history.computer.org/watson-sr.html - IEEE Computer Society lists the line as attributed, 1943, probably apocryphal."
+      ],
+      "verifiedNote": "Checked 21 Dec 2026 through fetch agents. Not claimed: that the 1953 remark is certainly the origin (it is a suggestion), or anything about Aiken or Hartree.",
+      "palette": {
+        "bg": "#0A0D12",
+        "ink": "#E9EEF5",
+        "accent": "#4D8DF0",
+        "muted": "#69758A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The quote",
+          "text": "\"I think there is a world market for about five computers.\"",
+          "note": "It is usually pinned on IBM's Thomas Watson, in 1943."
+        },
+        {
+          "kind": "statement",
+          "lead": "The problem",
+          "text": "There is no solid evidence he ever said it.",
+          "note": "IBM searched its own documents and found nothing, says Quote Investigator."
+        },
+        {
+          "kind": "credit",
+          "year": "1953",
+          "name": "Thomas J. Watson Jr.",
+          "role": "told IBM stockholders about sales of the new IBM 701"
+        },
+        {
+          "kind": "statement",
+          "lead": "What he did say",
+          "text": "\"We expected to get orders for five machines.\"",
+          "note": "The sentence went on: \"we came home with orders for 18.\""
+        },
+        {
+          "kind": "figure",
+          "value": "18",
+          "unit": "orders",
+          "context": "for the IBM 701, after a sales trip that expected five."
+        },
+        {
+          "kind": "statement",
+          "lead": "In print",
+          "text": "The earliest version found dates from 1981.",
+          "note": "It appeared in Facts and Fallacies, with no precise citation."
+        },
+        {
+          "kind": "kicker",
+          "text": "A sales success may have been garbled into a bad forecast."
+        },
+        {
+          "kind": "sign",
+          "line": "Ask for the source.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
