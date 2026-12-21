@@ -27124,6 +27124,299 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "powerpoint-presenter-mac-only-microsoft-14-million-1987",
+      "niche": "app",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Microsoft_PowerPoint - the product was called Presenter until that name was rejected for trademark use; 1.0 released April 1987 for Macintosh only; it printed black and white pages to be photocopied onto transparencies; Microsoft paid 14 million dollars, announced 30 July 1987 as its first significant software acquisition; colour 35mm slides came with 2.0 in 1988 and Windows in 1990.",
+        "https://www.computerhistory.org/collections/catalog/102733943/ - originally called Presenter; dated 20 April 1987; Dennis Austin designed and developed it at Forethought.",
+        "https://boingboing.net/2017/11/01/how-powerpoint-was-created.html - Forethought was the maker; Microsoft bought it just over three months after launch; notes conflicting accounts of the name change."
+      ],
+      "verifiedNote": "Checked 21 Dec 2026 through fetch agents. Not claimed: first day or first month sales figures (sources differ), who first thought of the replacement name, or the exact month of the Windows version (May and mid 1990 both appear).",
+      "palette": {
+        "bg": "#1A0F0A",
+        "ink": "#FBEFE6",
+        "accent": "#E8734A",
+        "muted": "#96796A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Before the name",
+          "text": "PowerPoint was called Presenter.",
+          "note": "The name was rejected for trademark use."
+        },
+        {
+          "kind": "statement",
+          "lead": "Version 1.0",
+          "text": "It ran only on the Macintosh.",
+          "note": "Released in April 1987."
+        },
+        {
+          "kind": "statement",
+          "lead": "No projector link",
+          "text": "It printed black and white pages.",
+          "note": "You photocopied them onto transparencies."
+        },
+        {
+          "kind": "credit",
+          "year": "1987",
+          "name": "Dennis Austin",
+          "role": "who designed and developed it at the small firm Forethought"
+        },
+        {
+          "kind": "figure",
+          "value": "14",
+          "unit": "million",
+          "context": "dollars Microsoft paid for it, announced in July 1987."
+        },
+        {
+          "kind": "kicker",
+          "text": "Microsoft did not start PowerPoint. It bought it."
+        },
+        {
+          "kind": "sign",
+          "line": "The slides began on paper.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "photoshop-display-thesis-barneyscan-licensed-not-bought-1988",
+      "niche": "app",
+      "verified": true,
+      "sources": [
+        "https://ptgmedia.pearsoncmg.com/images/0321115643/excerpts/0321115643_pp117-122.pdf - began in 1987 as a private project of Thomas Knoll, a doctoral candidate at Michigan; Display showed greyscale images on a black and white monitor; Barneyscan shipped version 0.87 with its scanner; Adobe licensed rather than bought it, after a September 1988 meeting.",
+        "https://www.historyofinformation.com/detail.php?id=1012 - roughly 200 copies shipped with Barneyscan; renamed ImagePro, a name already taken; Photoshop 1.0 released for Macintosh in February 1990.",
+        "https://lowendmac.com/2014/the-origin-of-photoshop/ - Display written while Thomas worked on his thesis; his brother John at Industrial Light and Magic pushed him to make it an image editor; about 200 copies."
+      ],
+      "verifiedNote": "Checked 21 Dec 2026 through fetch agents. Not claimed: the royalty terms, that Adobe bought the program outright (the pages conflict and the book excerpt says licensed), or that the 200 copies were sales rather than shipments.",
+      "palette": {
+        "bg": "#08121F",
+        "ink": "#EAF2FC",
+        "accent": "#4DA3FF",
+        "muted": "#667A94"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The first name",
+          "text": "Photoshop started as Display.",
+          "note": "It showed greys on a black and white screen."
+        },
+        {
+          "kind": "credit",
+          "year": "1987",
+          "name": "Thomas Knoll",
+          "role": "a doctoral student at Michigan who wrote it as a private project"
+        },
+        {
+          "kind": "statement",
+          "lead": "The push",
+          "text": "His brother John wanted an image editor.",
+          "note": "John worked at Industrial Light and Magic."
+        },
+        {
+          "kind": "figure",
+          "value": "200",
+          "unit": "copies",
+          "context": "roughly, shipped with Barneyscan scanners before Adobe sold it."
+        },
+        {
+          "kind": "statement",
+          "lead": "The deal",
+          "text": "Adobe licensed it. It did not buy it.",
+          "note": "The handshake came in autumn 1988."
+        },
+        {
+          "kind": "kicker",
+          "text": "A side project became a verb."
+        },
+        {
+          "kind": "sign",
+          "line": "Version 1.0 arrived in February 1990.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "pdf-camelot-paper-1991-reader-cost-money-1993",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://knowledge.wharton.upenn.edu/article/adobe-acrobat-at-20-successes-second-guesses-and-a-few-miscues/ - Warnock says he wrote the Camelot paper in 1991; the Reader became free with Acrobat 2.0 in autumn 1994; the board questioned giving it away; Acrobat lost money for about four years.",
+        "https://www.theregister.com/2018/06/21/how_a_tax_form_kludge_gave_us_25_years_of_pdf/ - Acrobat launched 15 June 1993; people who only wanted Reader were charged 50 dollars; ISO 32000-1 in 2008.",
+        "https://en.wikipedia.org/wiki/History_of_PDF - the Camelot code name, the board attempting to cancel the format, free Reader from version 2.0, ISO 32000-1:2008.",
+        "https://blog.adobe.com/en/publish/2015/06/18/who-created-pdf - launch on 15 June 1993; dates the Camelot report to 1990."
+      ],
+      "verifiedNote": "Checked 21 Dec 2026 through fetch agents. Adobe pages date the Camelot paper to 1990, while Warnock himself says 1991; his date is used. Not claimed: the Acrobat tool prices, or any single price for the Reader beyond the 50 dollars The Register reports.",
+      "palette": {
+        "bg": "#160A0C",
+        "ink": "#FBEDEF",
+        "accent": "#F0525F",
+        "muted": "#96686E"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The code name",
+          "text": "PDF began as Camelot.",
+          "note": "John Warnock says he wrote the paper in 1991."
+        },
+        {
+          "kind": "statement",
+          "lead": "The problem",
+          "text": "Documents did not travel between machines.",
+          "note": "Acrobat launched in June 1993."
+        },
+        {
+          "kind": "figure",
+          "value": "50",
+          "unit": "dollars",
+          "context": "charged at launch to people who only wanted to read, The Register reports."
+        },
+        {
+          "kind": "statement",
+          "lead": "The turn",
+          "text": "The Reader became free in 1994.",
+          "note": "Warnock says the board questioned giving it away."
+        },
+        {
+          "kind": "statement",
+          "lead": "Slow start",
+          "text": "Acrobat lost money for about four years.",
+          "note": "PDF became an ISO standard in 2008."
+        },
+        {
+          "kind": "kicker",
+          "text": "The free reader was once a paid one."
+        },
+        {
+          "kind": "sign",
+          "line": "Camelot took a while.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "archimedes-eureka-vitruvius-two-centuries-later-galileo-balance-1586",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://math.nyu.edu/Archimedes/Crown/Vitruvius.html - Vitruvius, Book IX: King Hiero, a golden crown, suspected silver, the bath, running home naked shouting Eureka, and comparing water displaced by gold, silver and the crown.",
+        "https://math.nyu.edu/Archimedes/Crown/CrownIntro.html - worked example of a 1000 g wreath with 30 per cent silver in a 20 cm opening: the water levels differ by 0.41 mm; a balance method would be far easier to detect.",
+        "https://math.nyu.edu/Archimedes/Crown/bilancetta.html - Galileo, La Bilancetta, 1586: doubted the account and proposed weighing in water, which he thought likely to be what Archimedes did.",
+        "https://www.scientificamerican.com/article/fact-or-fiction-archimede - Vitruvius wrote nearly 200 years after the supposed event; Archimedes never wrote about the episode."
+      ],
+      "verifiedNote": "Checked 21 Dec 2026 through fetch agents. Not claimed: that the story is false, or that Archimedes used a balance. The 0.41 mm is from a worked example with assumed sizes, stated as such. No figure beat because it is not a whole number.",
+      "palette": {
+        "bg": "#07161A",
+        "ink": "#E9F6F8",
+        "accent": "#38BDD4",
+        "muted": "#5F848C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The story",
+          "text": "A bath, a shout, a naked run.",
+          "note": "The king wanted to know if silver was in his gold."
+        },
+        {
+          "kind": "statement",
+          "lead": "The teller",
+          "text": "It comes from the Roman writer Vitruvius.",
+          "note": "He wrote nearly two centuries later."
+        },
+        {
+          "kind": "statement",
+          "lead": "The silence",
+          "text": "Archimedes left no account of it.",
+          "note": "Not in any of his own writing."
+        },
+        {
+          "kind": "statement",
+          "lead": "The snag",
+          "text": "The water levels would barely differ.",
+          "note": "One worked example gives 0.41 millimetres."
+        },
+        {
+          "kind": "credit",
+          "year": "1586",
+          "name": "Galileo Galilei",
+          "role": "who doubted it and proposed weighing the metals in water instead"
+        },
+        {
+          "kind": "kicker",
+          "text": "Eureka is easier to tell than to measure."
+        },
+        {
+          "kind": "sign",
+          "line": "Try the balance.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "vomitorium-was-an-exit-macrobius-not-a-vomiting-room",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://scientificamerican.com/article/purging-the-myth-of-the-vomitorium - vomitoria were passages in amphitheatres through which crowds poured to their seats; the mistaken meaning arose in the late 19th or early 20th century.",
+        "https://hpi.uq.edu.au/node/1686 - Macrobius used the word in the Saturnalia; examples of the mistake in 1871 from Felix Pyat and Augustus Hare; Seneca on vomiting and eating as moral criticism, not ordinary Roman practice.",
+        "https://www.livescience.com/55899-what-is-a-vomitorium.html - a fifth century writer used the word for amphitheatre alcoves; quotes Seneca, They vomit so they may eat, and eat so that they may vomit.",
+        "https://www.history.com/articles/vomitoriums-fact-or-fiction - the Oxford English Dictionary points to Aldous Huxley, Antic Hay, 1923, for the popular meaning."
+      ],
+      "verifiedNote": "Checked 21 Dec 2026 through fetch agents. The pages differ on whether Macrobius wrote at the end of the fourth century or in the fifth, so the beat says around 400. Not claimed: that no Roman ever vomited at a feast, or that any one writer started the myth.",
+      "palette": {
+        "bg": "#14101C",
+        "ink": "#F3EEFA",
+        "accent": "#A987F0",
+        "muted": "#7A6E94"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The myth",
+          "text": "Romans did not build rooms for being sick.",
+          "note": "A vomitorium was something else."
+        },
+        {
+          "kind": "statement",
+          "lead": "The real thing",
+          "text": "It was an exit passage.",
+          "note": "Crowds poured through it to reach their seats."
+        },
+        {
+          "kind": "credit",
+          "year": "400",
+          "name": "Macrobius",
+          "role": "a Roman writer who used the word in his Saturnalia, around this date"
+        },
+        {
+          "kind": "statement",
+          "lead": "The mix up",
+          "text": "The food meaning is modern.",
+          "note": "It was already in print by 1871."
+        },
+        {
+          "kind": "statement",
+          "lead": "The grain of truth",
+          "text": "Seneca mocked diners who vomited to eat more.",
+          "note": "He described no special room."
+        },
+        {
+          "kind": "kicker",
+          "text": "The word was about crowds, not dinner."
+        },
+        {
+          "kind": "sign",
+          "line": "Check what the room was for.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
