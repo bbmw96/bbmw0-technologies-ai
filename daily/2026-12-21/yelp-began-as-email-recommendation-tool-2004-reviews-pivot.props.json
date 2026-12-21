@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (yelp-began-as-email-recommendation-tool-2004-reviews-pivot)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#160B0B",
+    "ink": "#FBEDEA",
+    "accent": "#F0584A",
+    "muted": "#A38480"
+  },
+  "niche": "app",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The idea",
+      "text": "Yelp began as a way to email friends for recommendations.",
+      "note": "NPR says two former PayPal engineers started with that idea in 2004.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "statement",
+      "lead": "The spark",
+      "text": "Jeremy Stoppelman needed a doctor and could not find a good lead online.",
+      "note": "The Illinois ECE profile and Wikipedia both tell it that way.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "statement",
+      "lead": "The flop",
+      "text": "The launch flopped.",
+      "note": "NPR says people did enjoy writing reviews for the general public, not just for friends.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "statement",
+      "lead": "The signal",
+      "text": "Users ignored the email requests.",
+      "note": "Wikipedia, citing Fortune, says they used the Real Reviews feature instead.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "statement",
+      "lead": "The name",
+      "text": "David Galbraith of MRL Ventures came up with it.",
+      "note": "Stoppelman said it was short, memorable and easy to spell.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "credit",
+      "year": "2012",
+      "name": "Yelp",
+      "role": "began trading on the New York Stock Exchange on 2 March",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "kicker",
+      "text": "The product users wanted was not the one planned.",
+      "durationInFrames": 76
+    },
+    {
+      "kind": "sign",
+      "line": "Watch what users do.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

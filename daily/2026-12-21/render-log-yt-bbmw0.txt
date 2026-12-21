@@ -1,0 +1,20 @@
+Rendering 3 Shorts for 2026-12-21 (concurrency=3, GL=default)
+Compliance: 1 cleared, 2 blocked (policy v1.0.0).
+Blocked by compliance: jikji-1377-oldest-metal-type-book-78-years-before-gutenberg, tycho-brahe-mercury-ruled-out-exhumed-2010-eleven-days-1601
+
+--- jikji-1377-oldest-metal-type-book-78-years-before-gutenberg ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-21-jikji-1377-oldest-metal-type-book-78-years-before-gutenberg.mp4
+  BLOCKED BY COMPLIANCE: not uploaded. See daily/2026-12-21/compliance-verdict.json.
+
+--- tycho-brahe-mercury-ruled-out-exhumed-2010-eleven-days-1601 ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-21-tycho-brahe-mercury-ruled-out-exhumed-2010-eleven-days-1601.mp4
+  BLOCKED BY COMPLIANCE: not uploaded. See daily/2026-12-21/compliance-verdict.json.
+
+--- yelp-began-as-email-recommendation-tool-2004-reviews-pivot ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-21-yelp-began-as-email-recommendation-tool-2004-reviews-pivot.mp4
+  uploaded public: https://youtu.be/nEIXm1AXE50
+
+=== Done. 3 rendered, 1 uploaded, 0 skipped, 2 blocked by compliance, 0 failed. ===

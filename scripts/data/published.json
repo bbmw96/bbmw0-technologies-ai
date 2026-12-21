@@ -480,7 +480,10 @@
     "reel:justin-tv-lifecast-to-twitch-amazon-970-million-2014",
     "reel:cuckoos-egg-75-cent-accounting-error-stoll-lbl-1986",
     "reel:ego-depletion-23-labs-2141-people-effect-near-zero-2016",
-    "reel:log4shell-chen-zhaojun-alibaba-24-november-2021"
+    "reel:log4shell-chen-zhaojun-alibaba-24-november-2021",
+    "reel:yelp-began-as-email-recommendation-tool-2004-reviews-pivot",
+    "reel:jikji-1377-oldest-metal-type-book-78-years-before-gutenberg",
+    "reel:tycho-brahe-mercury-ruled-out-exhumed-2010-eleven-days-1601"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -8381,6 +8384,49 @@
       "youtubeUrl": "https://youtu.be/C34BUZUnK60",
       "uploadedAt": "2026-12-20T15:03:41.693Z",
       "privacy": "public"
+    },
+    {
+      "id": "yelp-began-as-email-recommendation-tool-2004-reviews-pivot",
+      "date": "2026-12-21",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Yelp began as a way to email friends for recommendations.",
+      "description": "Yelp began as a way to email friends for recommendations. NPR says two former PayPal engineers started with that idea in 2004.\n\nJeremy Stoppelman needed a doctor and could not find a good lead online. The Illinois ECE profile and Wikipedia both tell it that way.\n\nThe launch flopped. NPR says people did enjoy writing reviews for the general public, not just for friends.\n\nUsers ignored the email requests. Wikipedia, citing Fortune, says they used the Real Reviews feature instead.\n\nDavid Galbraith of MRL Ventures came up with it. Stoppelman said it was short, memorable and easy to spell.\n\nYelp (2012): began trading on the New York Stock Exchange on 2 March\n\nThe product users wanted was not the one planned.\n\nSources:\n- https://www.npr.org/2019/06/21/734865142/yelp-jeremy-stoppelman\n- https://ece.illinois.edu/news/2453\n- https://en.wikipedia.org/wiki/Yelp\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "app",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "nEIXm1AXE50",
+      "youtubeUrl": "https://youtu.be/nEIXm1AXE50",
+      "uploadedAt": "2026-12-21T18:27:44.777Z",
+      "privacy": "public"
+    },
+    {
+      "id": "jikji-1377-oldest-metal-type-book-78-years-before-gutenberg",
+      "date": "2026-12-21",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The popular version. Gutenberg made the first book with movable metal type.",
+      "description": "Gutenberg made the first book with movable metal type. The oldest one that survives is Korean. It is called Jikji, and it was printed in 1377.\n\nHeungdeok Temple, Cheongju (1377): Printed Jikji, an anthology of Zen teachings attributed to the monk Baegun and his disciples, using cast metal characters. The last page records the temple and the method.\n\n78 years: before the Gutenberg Bible, which the BnF dates to about 1455. The Library of Congress says 77, but the sum is 78.\n\nOne volume is left, and it is in Paris. It is the second volume, held by the National Library of France. A woodblock edition of 1378 is kept in Korea.\n\nHenri Vever (1911): A collector who bought it that year, reportedly for 180 francs, after Victor Collin de Plancy had taken it to France. He left it to the national library, which received it in 1952.\n\nThe oldest surviving metal type book was printed in Korea.\n\nSources:\n- https://en.wikipedia.org/wiki/Jikji\n- https://www.bnf.fr/en/jikji-treasure-world-printing\n- https://blogs.loc.gov/preservation/2023/05/jikji-gutenberg/\n- https://www.deseret.com/education/2026/11/13/university-utah-gutenberg-printing-korea/\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "history",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube"
+    },
+    {
+      "id": "tycho-brahe-mercury-ruled-out-exhumed-2010-eleven-days-1601",
+      "date": "2026-12-21",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Tycho Brahe is said to have been poisoned with mercury.",
+      "description": "Tycho Brahe is said to have been poisoned with mercury. Tests on beard hair from 1901 seemed to support it, and Kepler was named as a suspect.\n\nJens Vellev (2010): headed the project that exhumed Brahe in Prague\n\nThe mercury levels were not high enough to have killed him. Aarhus University says his bones showed no abnormal mercury load in his last five to ten years.\n\nMercury in his beard fell to the low end of normal before he died. It had been at the high end of normal eight weeks before death, the release says.\n\n11 days: from the start of a sudden illness to his death on 24 October 1601, says Aarhus University.\n\nHe most likely died of a burst bladder. Live Science says most likely. The teeth analysis was unfinished.\n\nThe murder theory did not survive the lab.\n\nSources:\n- https://projekter.au.dk/en/tycho-brahe/pressreleases/mercury-poisoning-ruled-out-as-cause-of-tycho-brahes-death\n- https://www.livescience.com/24835-astronomer-tycho-brahe-death.html\n- https://www.scientificamerican.com/blog/cocktail-party-physics/cold-case-files-tycho-brahe-not-poisoned-after-all/\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "science",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube"
     }
   ]
 }

@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (tycho-brahe-mercury-ruled-out-exhumed-2010-eleven-days-1601)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0A0E16",
+    "ink": "#E8EEF8",
+    "accent": "#6FA0F0",
+    "muted": "#7A8AA8"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The story",
+      "text": "Tycho Brahe is said to have been poisoned with mercury.",
+      "note": "Tests on beard hair from 1901 seemed to support it, and Kepler was named as a suspect.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "credit",
+      "year": "2010",
+      "name": "Jens Vellev",
+      "role": "headed the project that exhumed Brahe in Prague",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "statement",
+      "lead": "The result",
+      "text": "The mercury levels were not high enough to have killed him.",
+      "note": "Aarhus University says his bones showed no abnormal mercury load in his last five to ten years.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "statement",
+      "lead": "The last weeks",
+      "text": "Mercury in his beard fell to the low end of normal before he died.",
+      "note": "It had been at the high end of normal eight weeks before death, the release says.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "figure",
+      "value": "11",
+      "unit": "days",
+      "context": "from the start of a sudden illness to his death on 24 October 1601, says Aarhus University.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "statement",
+      "lead": "The likelier cause",
+      "text": "He most likely died of a burst bladder.",
+      "note": "Live Science says most likely. The teeth analysis was unfinished.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "kicker",
+      "text": "The murder theory did not survive the lab.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Test the rumour.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

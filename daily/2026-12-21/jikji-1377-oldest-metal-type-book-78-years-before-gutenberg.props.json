@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (jikji-1377-oldest-metal-type-book-78-years-before-gutenberg)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#120F10",
+    "ink": "#F6ECEA",
+    "accent": "#E2705A",
+    "muted": "#9A8582"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The popular version",
+      "text": "Gutenberg made the first book with movable metal type.",
+      "note": "The oldest one that survives is Korean. It is called Jikji, and it was printed in 1377.",
+      "durationInFrames": 196
+    },
+    {
+      "kind": "credit",
+      "year": "1377",
+      "name": "Heungdeok Temple, Cheongju",
+      "role": "Printed Jikji, an anthology of Zen teachings attributed to the monk Baegun and his disciples, using cast metal characters. The last page records the temple and the method.",
+      "durationInFrames": 214
+    },
+    {
+      "kind": "figure",
+      "value": "78",
+      "unit": "years",
+      "context": "before the Gutenberg Bible, which the BnF dates to about 1455. The Library of Congress says 77, but the sum is 78.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "statement",
+      "lead": "Only half survives",
+      "text": "One volume is left, and it is in Paris.",
+      "note": "It is the second volume, held by the National Library of France. A woodblock edition of 1378 is kept in Korea.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "credit",
+      "year": "1911",
+      "name": "Henri Vever",
+      "role": "A collector who bought it that year, reportedly for 180 francs, after Victor Collin de Plancy had taken it to France. He left it to the national library, which received it in 1952.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "kicker",
+      "text": "The oldest surviving metal type book was printed in Korea.",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "sign",
+      "line": "Gutenberg changed Europe. He was not the oldest.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
