@@ -1,0 +1,75 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (carrots-night-vision-cats-eyes-cunningham-radar-1940)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#160D06",
+    "ink": "#FBF0E4",
+    "accent": "#F28C28",
+    "muted": "#8F7560"
+  },
+  "niche": "food",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The story",
+      "text": "Carrots help you see in the dark.",
+      "note": "A wartime British campaign helped to spread it.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "credit",
+      "year": "1940",
+      "name": "John Cunningham",
+      "role": "an RAF night fighter pilot nicknamed Cat's Eyes",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "statement",
+      "lead": "The secret",
+      "text": "His Beaufighter carried airborne radar.",
+      "note": "He said the nickname was meant to cover that up.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "statement",
+      "lead": "The cover",
+      "text": "Newspapers were told carrots explained the success.",
+      "note": "The message was aimed largely at people at home.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "figure",
+      "value": "20",
+      "unit": "kills",
+      "context": "Cunningham's total by the Smithsonian's account, 19 of them at night.",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "statement",
+      "lead": "What carrots do",
+      "text": "The body turns their beta carotene into vitamin A.",
+      "note": "That helps if you lack it. It does not sharpen healthy eyes.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "statement",
+      "lead": "Did Germany fall for it?",
+      "text": "\"I have no evidence they fell for it.\"",
+      "note": "John Stolarczyk, curator of the World Carrot Museum.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "kicker",
+      "text": "The secret was not in the vegetable.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Still eat your carrots.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

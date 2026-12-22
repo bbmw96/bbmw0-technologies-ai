@@ -6,7 +6,10 @@
   "allowed": [
     "iceland-shorter-week-35-36-hours-2500-workers-2015-2019",
     "pdf-camelot-paper-1991-reader-cost-money-1993",
-    "vomitorium-was-an-exit-macrobius-not-a-vomiting-room"
+    "vomitorium-was-an-exit-macrobius-not-a-vomiting-room",
+    "bulls-red-cape-colour-blind-movement",
+    "carrots-night-vision-cats-eyes-cunningham-radar-1940",
+    "raindrops-hamburger-bun-not-teardrop"
   ],
   "blocked": [],
   "results": [
@@ -144,6 +147,154 @@
         "worstTitleAgainst": "pluto-named-by-venetia-burney-oxford-1930",
         "worstDescriptionSimilarity": 0.203,
         "combo": "reel:#14101C:#A987F0:#F3EEFA",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "bulls-red-cape-colour-blind-movement",
+      "channelId": "yt-bbm0902",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "The bullring story. Red does not make a bull angry.",
+      "niche": "animals",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "safety.context_review",
+          "message": "Context-sensitive term(s) present: blood. Legitimate in educational science and history, referred to the AI safety reviewer.",
+          "detail": {
+            "terms": [
+              "blood"
+            ]
+          }
+        },
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.096,
+        "worstTitleAgainst": "salem-1692-nineteen-hanged-none-burned",
+        "worstDescriptionSimilarity": 0.212,
+        "combo": "reel:#170C0C:#E2574C:#F8ECEA",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "carrots-night-vision-cats-eyes-cunningham-radar-1940",
+      "channelId": "yt-bbm0902",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "Carrots help you see in the dark.",
+      "niche": "food",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "legal.attributed_quote",
+          "message": "Text may attribute a statement to a named person. Verify before publishing.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.098,
+        "worstTitleAgainst": "eddington-1919-eclipse-sobral-plates-not-fudged",
+        "worstDescriptionSimilarity": 0.215,
+        "combo": "reel:#160D06:#F28C28:#FBF0E4",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "raindrops-hamburger-bun-not-teardrop",
+      "channelId": "yt-bbm0902",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "Every weather icon. Raindrops are not shaped like tears.",
+      "niche": "weather",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.091,
+        "worstTitleAgainst": "apollo-13-mail-box-cube-canister-cylinder-socket-1970",
+        "worstDescriptionSimilarity": 0.195,
+        "combo": "reel:#0A131C:#4FB3E8:#EAF4FB",
         "themeGap": null,
         "audioGap": 0
       },

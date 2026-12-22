@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (bulls-red-cape-colour-blind-movement)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#170C0C",
+    "ink": "#F8ECEA",
+    "accent": "#E2574C",
+    "muted": "#8F6A66"
+  },
+  "niche": "animals",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The bullring story",
+      "text": "Red does not make a bull angry.",
+      "note": "To a bull, red does not stand out.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "statement",
+      "lead": "The eyes",
+      "text": "Cattle are red and green colour blind.",
+      "note": "The colour we notice is lost on them.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "credit",
+      "year": "2007",
+      "name": "MythBusters",
+      "role": "a television test that put a live bull in front of red, blue and white",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "statement",
+      "lead": "The result",
+      "text": "It charged every colour.",
+      "note": "A still person in red was left alone while others moved.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "statement",
+      "lead": "So why red?",
+      "text": "The red cloth helps to hide blood.",
+      "note": "It is there for the audience.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "kicker",
+      "text": "The bull goes for movement, not red.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Watch what moves.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

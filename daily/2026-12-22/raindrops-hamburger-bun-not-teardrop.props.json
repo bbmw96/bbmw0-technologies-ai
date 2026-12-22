@@ -1,0 +1,54 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (raindrops-hamburger-bun-not-teardrop)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0A131C",
+    "ink": "#EAF4FB",
+    "accent": "#4FB3E8",
+    "muted": "#62798A"
+  },
+  "niche": "weather",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Every weather icon",
+      "text": "Raindrops are not shaped like tears.",
+      "note": "The drawing has it wrong.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "statement",
+      "lead": "Small drops",
+      "text": "The tiny ones are round.",
+      "note": "Surface tension pulls them into balls.",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "statement",
+      "lead": "Bigger drops",
+      "text": "They flatten like the top of a bun.",
+      "note": "Air pushes up on them as they fall.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "statement",
+      "lead": "Too big",
+      "text": "The base caves in, like a parachute.",
+      "note": "Then the drop breaks into smaller ones.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "kicker",
+      "text": "Rain falls as little buns, not tears.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Redraw the raindrop.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
