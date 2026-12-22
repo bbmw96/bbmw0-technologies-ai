@@ -1,0 +1,75 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (iceland-shorter-week-35-36-hours-2500-workers-2015-2019)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0A1214",
+    "ink": "#E6F6F8",
+    "accent": "#4FD1E0",
+    "muted": "#6F9AA0"
+  },
+  "niche": "productivity",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The headline",
+      "text": "Iceland tested a four day week.",
+      "note": "That is the label many headlines used. The researchers describe a reduced week of 35 to 36 hours.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "statement",
+      "lead": "The trials",
+      "text": "Two trials ran from 2015 to 2019.",
+      "note": "About 2,500 workers took part, roughly 1 per cent of the working population.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "The change",
+      "text": "Many moved from 40 hours to 35 or 36, on the same pay.",
+      "note": "IZA World of Labor says many employees did, not every participant.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "statement",
+      "lead": "The result",
+      "text": "Productivity stayed the same or improved in most workplaces.",
+      "note": "Autonomy also reported better wellbeing, from stress and burnout to health and work life balance.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "statement",
+      "lead": "The cost",
+      "text": "The trials were revenue neutral.",
+      "note": "Autonomy says that held for both the city council and the government.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "figure",
+      "value": "86",
+      "unit": "per cent",
+      "context": "of Iceland's workforce now work shorter hours or have gained the right to, according to the 2021 report.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "credit",
+      "year": "2021",
+      "name": "Autonomy and Alda",
+      "role": "published the findings on 4 July",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "kicker",
+      "text": "The week got shorter. The label got bigger.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Count the hours, not the days.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (pdf-camelot-paper-1991-reader-cost-money-1993)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#160A0C",
+    "ink": "#FBEDEF",
+    "accent": "#F0525F",
+    "muted": "#96686E"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The code name",
+      "text": "PDF began as Camelot.",
+      "note": "John Warnock says he wrote the paper in 1991.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "statement",
+      "lead": "The problem",
+      "text": "Documents did not travel between machines.",
+      "note": "Acrobat launched in June 1993.",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "figure",
+      "value": "50",
+      "unit": "dollars",
+      "context": "charged at launch to people who only wanted to read, The Register reports.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "statement",
+      "lead": "The turn",
+      "text": "The Reader became free in 1994.",
+      "note": "Warnock says the board questioned giving it away.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "statement",
+      "lead": "Slow start",
+      "text": "Acrobat lost money for about four years.",
+      "note": "PDF became an ISO standard in 2008.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "kicker",
+      "text": "The free reader was once a paid one.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Camelot took a while.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

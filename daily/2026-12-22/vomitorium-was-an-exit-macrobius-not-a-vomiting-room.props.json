@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (vomitorium-was-an-exit-macrobius-not-a-vomiting-room)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#14101C",
+    "ink": "#F3EEFA",
+    "accent": "#A987F0",
+    "muted": "#7A6E94"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The myth",
+      "text": "Romans did not build rooms for being sick.",
+      "note": "A vomitorium was something else.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "statement",
+      "lead": "The real thing",
+      "text": "It was an exit passage.",
+      "note": "Crowds poured through it to reach their seats.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "credit",
+      "year": "400",
+      "name": "Macrobius",
+      "role": "a Roman writer who used the word in his Saturnalia, around this date",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "statement",
+      "lead": "The mix up",
+      "text": "The food meaning is modern.",
+      "note": "It was already in print by 1871.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "statement",
+      "lead": "The grain of truth",
+      "text": "Seneca mocked diners who vomited to eat more.",
+      "note": "He described no special room.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "kicker",
+      "text": "The word was about crowds, not dinner.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Check what the room was for.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
