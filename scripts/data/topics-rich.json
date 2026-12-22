@@ -27417,6 +27417,789 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "ostrich-head-in-sand-nest-turning-eggs",
+      "niche": "animals",
+      "verified": true,
+      "sources": [
+        "https://www.mcgill.ca/oss/article/did-you-know/ostriches-their-heads-sand: ostriches do not stick their heads in the sand; they keep eggs in a hole in the ground and turn them with their beaks; the myth is traced to ancient Rome.",
+        "https://www.nationalzoo.si.edu/node/16512: nests are dug in the ground, birds poke their heads in to check or move eggs, lie low with necks pressed down, and sprint up to 43 mph.",
+        "https://www.livescience.com/animals/birds/do-ostriches-really-bury-their-heads-in-the-sand: the idea is thought to come from Pliny the Elder, about 2,000 years ago."
+      ],
+      "verifiedNote": "Checked 22 Dec 2026 through fetch agents, which returned quotes from each page. Pliny is stated as thought to be the source, not proven. Not claimed: any figure for egg temperature or how often eggs are turned.",
+      "palette": {
+        "bg": "#17120C",
+        "ink": "#F6EFE2",
+        "accent": "#E0A458",
+        "muted": "#8D7B62"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The old story",
+          "text": "Ostriches do not hide their heads in sand.",
+          "note": "The truth is down at nest level."
+        },
+        {
+          "kind": "statement",
+          "lead": "The nest",
+          "text": "They lay their eggs in a hole in the ground.",
+          "note": "Heads go in to check on the eggs and move them."
+        },
+        {
+          "kind": "statement",
+          "lead": "In danger",
+          "text": "They may lie low and press their necks flat.",
+          "note": "From a distance the head is easy to lose."
+        },
+        {
+          "kind": "figure",
+          "value": "43",
+          "unit": "mph",
+          "context": "the top sprint the Smithsonian National Zoo gives for an ostrich"
+        },
+        {
+          "kind": "statement",
+          "lead": "Where from?",
+          "text": "The idea may go back to Pliny the Elder.",
+          "note": "He was a Roman writer, about 2,000 years ago."
+        },
+        {
+          "kind": "kicker",
+          "text": "It is not hiding. It is checking the eggs."
+        },
+        {
+          "kind": "sign",
+          "line": "Look again before you repeat it.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "bats-not-blind-small-sensitive-eyes",
+      "niche": "animals",
+      "verified": true,
+      "sources": [
+        "https://www.usgs.gov/faqs/are-bats-blind: bats are not blind; small eyes with very sensitive vision help them see in conditions we might consider pitch black.",
+        "https://www.livescience.com/55986-are-bats-really-blind.html: at least 1,300 bat species (Bat Conservation International); a 2015 study found Egyptian fruit bats echolocate more the darker it is; some bats have receptors for daylight and some colour."
+      ],
+      "verifiedNote": "Checked 22 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: that every species uses both senses equally, or that bats see better than people.",
+      "palette": {
+        "bg": "#0E0D16",
+        "ink": "#EFECF8",
+        "accent": "#B48CF2",
+        "muted": "#73708A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "You have heard it",
+          "text": "Bats are not blind.",
+          "note": "The saying has it backwards."
+        },
+        {
+          "kind": "statement",
+          "lead": "The eyes",
+          "text": "Their eyes are small and very sensitive.",
+          "note": "They help in light we might call pitch black."
+        },
+        {
+          "kind": "figure",
+          "value": "1300",
+          "unit": "species",
+          "context": "at least this many kinds of bat, according to Bat Conservation International"
+        },
+        {
+          "kind": "statement",
+          "lead": "The test",
+          "text": "Egyptian fruit bats call more when it is darker.",
+          "note": "A 2015 study found they lean on echoes as light fades."
+        },
+        {
+          "kind": "statement",
+          "lead": "Colour too",
+          "text": "Some bats have eyes built for daylight and colour.",
+          "note": "Sound is one tool, not the only one."
+        },
+        {
+          "kind": "kicker",
+          "text": "Blind as a bat means seeing quite well."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the saying.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "bulls-red-cape-colour-blind-movement",
+      "niche": "animals",
+      "verified": true,
+      "sources": [
+        "https://www.livescience.com/33700-bulls-charge-red.html: cattle cannot see red; in 2007 MythBusters tested a live bull, which charged red, blue and white flags and went after moving cowboys, not a still person in red.",
+        "https://www.scienceabc.com/nature/animals/do-bulls-really-hate-red-colour-blind: bulls are red green colour blind; the red cape helps mask blood."
+      ],
+      "verifiedNote": "Checked 22 Dec 2026 through fetch agents, which returned quotes from each page. The test is a television experiment with one live bull, not a controlled study, and the beats say television. Not claimed: that bulls cannot tell any colours apart.",
+      "palette": {
+        "bg": "#170C0C",
+        "ink": "#F8ECEA",
+        "accent": "#E2574C",
+        "muted": "#8F6A66"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The bullring story",
+          "text": "Red does not make a bull angry.",
+          "note": "To a bull, red does not stand out."
+        },
+        {
+          "kind": "statement",
+          "lead": "The eyes",
+          "text": "Cattle are red and green colour blind.",
+          "note": "The colour we notice is lost on them."
+        },
+        {
+          "kind": "credit",
+          "year": "2007",
+          "name": "MythBusters",
+          "role": "a television test that put a live bull in front of red, blue and white"
+        },
+        {
+          "kind": "statement",
+          "lead": "The result",
+          "text": "It charged every colour.",
+          "note": "A still person in red was left alone while others moved."
+        },
+        {
+          "kind": "statement",
+          "lead": "So why red?",
+          "text": "The red cloth helps to hide blood.",
+          "note": "It is there for the audience."
+        },
+        {
+          "kind": "kicker",
+          "text": "The bull goes for movement, not red."
+        },
+        {
+          "kind": "sign",
+          "line": "Watch what moves.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "polar-bear-hair-not-fibre-optic-koon-1998",
+      "niche": "animals",
+      "verified": true,
+      "sources": [
+        "https://www.gi.alaska.edu/alaska-science-forum/debunking-myth-polar-bear-hair: a fibre optic idea grew from 1970s work on ultraviolet light; Daniel Koon and student Reid Hutchins found less than 0.001 per cent of red light travelled an inch down a hair.",
+        "https://bear.org/myth-polar-bears-are-solar/: hairs are translucent with hollow centres; keratin absorbs ultraviolet light, which explains why bears look dark in it.",
+        "https://opg.optica.org/abstract.cfm?URI=ao-37-15-3198: Koon, Applied Optics, 1998; high measured loss in the hairs seems to rule out the proposed ultraviolet waveguiding."
+      ],
+      "verifiedNote": "Checked 22 Dec 2026 through fetch agents, which returned quotes from each page. Only the abstract of the 1998 paper was readable. Not claimed: skin colour, or how polar bears keep warm instead.",
+      "palette": {
+        "bg": "#0B1419",
+        "ink": "#EEF6F9",
+        "accent": "#7FD1E8",
+        "muted": "#6A808A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "A popular fact",
+          "text": "Polar bear hairs are not optical fibres.",
+          "note": "They do not pipe sunlight down to the skin."
+        },
+        {
+          "kind": "statement",
+          "lead": "The idea",
+          "text": "Bears looked dark under ultraviolet light.",
+          "note": "People guessed the hairs carried that light inwards."
+        },
+        {
+          "kind": "credit",
+          "year": "1998",
+          "name": "Daniel Koon",
+          "role": "a physicist who measured how much light gets down a polar bear hair"
+        },
+        {
+          "kind": "statement",
+          "lead": "The result",
+          "text": "Almost no light made the trip.",
+          "note": "Under 0.001 per cent of red light went one inch."
+        },
+        {
+          "kind": "statement",
+          "lead": "The real cause",
+          "text": "The hair protein itself soaks up ultraviolet.",
+          "note": "That is keratin, the stuff in your nails."
+        },
+        {
+          "kind": "kicker",
+          "text": "A lovely theory, stopped by one inch of hair."
+        },
+        {
+          "kind": "sign",
+          "line": "Measure before you marvel.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "seasons-tilt-not-distance-perihelion-january",
+      "niche": "space",
+      "verified": true,
+      "sources": [
+        "https://spaceplace.nasa.gov/seasons/en: the tilted axis causes the seasons; perihelion, about 91,400,000 miles, falls in January and aphelion, about 94,500,000 miles, in July.",
+        "https://aa.usno.navy.mil/faq/seasons_orbit: axis tilt 23.4 degrees; perihelion is in early January; the distance is only about 3 per cent less than at aphelion."
+      ],
+      "verifiedNote": "Checked 22 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: that distance has no effect at all, only that the tilt causes the seasons.",
+      "palette": {
+        "bg": "#0C1020",
+        "ink": "#EEF1FB",
+        "accent": "#F2B84B",
+        "muted": "#6F7794"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Northern winter secret",
+          "text": "Earth is closest to the Sun in January.",
+          "note": "In the north, that is the cold part of the year."
+        },
+        {
+          "kind": "figure",
+          "value": "3",
+          "unit": "per cent",
+          "context": "about how much closer Earth is in early January than in July"
+        },
+        {
+          "kind": "statement",
+          "lead": "The real cause",
+          "text": "The seasons come from a tilted axis.",
+          "note": "Earth leans by about 23 degrees."
+        },
+        {
+          "kind": "statement",
+          "lead": "What tilt does",
+          "text": "Each half of the planet takes turns facing the Sun.",
+          "note": "That is why north and south have opposite seasons."
+        },
+        {
+          "kind": "statement",
+          "lead": "July",
+          "text": "Earth is farthest away in the northern summer.",
+          "note": "About 94 million miles, against 91 million in January."
+        },
+        {
+          "kind": "kicker",
+          "text": "Summer is about angle, not distance."
+        },
+        {
+          "kind": "sign",
+          "line": "Think tilt.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "astronauts-float-free-fall-90-per-cent-gravity",
+      "niche": "space",
+      "verified": true,
+      "sources": [
+        "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/: the station orbits between 200 and 250 miles up, where gravity is about 90 per cent of surface gravity; it moves at 17,500 mph and astronauts float because they are in free fall."
+      ],
+      "verifiedNote": "Checked 22 Dec 2026 through fetch agents, which returned quotes from each page. Both NASA microgravity pages carry the same wording, so only one is cited.",
+      "palette": {
+        "bg": "#080B18",
+        "ink": "#E9EEFA",
+        "accent": "#6EA8FF",
+        "muted": "#66708C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Floating astronauts",
+          "text": "There is plenty of gravity up there.",
+          "note": "So why does everything float?"
+        },
+        {
+          "kind": "figure",
+          "value": "90",
+          "unit": "per cent",
+          "context": "of surface gravity still pulls at the height of the International Space Station"
+        },
+        {
+          "kind": "statement",
+          "lead": "The answer",
+          "text": "The station is falling all the time.",
+          "note": "NASA calls it free fall."
+        },
+        {
+          "kind": "statement",
+          "lead": "Why it never lands",
+          "text": "It moves sideways at 17,500 miles an hour.",
+          "note": "As it falls, the Earth curves away beneath it."
+        },
+        {
+          "kind": "statement",
+          "lead": "Inside",
+          "text": "Crew and cabin fall together.",
+          "note": "So nothing presses against the floor."
+        },
+        {
+          "kind": "kicker",
+          "text": "They are not beyond gravity. They are falling with it."
+        },
+        {
+          "kind": "sign",
+          "line": "Look down, then think.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "moon-far-side-not-dark-luna-3-1959",
+      "niche": "space",
+      "verified": true,
+      "sources": [
+        "https://starchild.gsfc.nasa.gov/docs/StarChild/solar_system_level2/dark_side.html: the side we do not see gets just as much sunlight as the side we do see; far side is the more accurate name.",
+        "https://www.pbs.org/newshour/science/never-see-far-side-moon: the far side gets plenty of sunlight; the Moon is tidally locked; the Soviet Luna 3 took the first images in 1959.",
+        "https://science.nasa.gov/moon/tidal-locking/: we only ever see one half of the Moon in the sky."
+      ],
+      "verifiedNote": "Checked 22 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: the exact share of the surface visible from Earth, which none of these pages gives.",
+      "palette": {
+        "bg": "#0F0F12",
+        "ink": "#F1F0EC",
+        "accent": "#D8CFA8",
+        "muted": "#75736C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Not so dark",
+          "text": "The Moon has no permanently dark side.",
+          "note": "It has a far side."
+        },
+        {
+          "kind": "statement",
+          "lead": "Sunlight",
+          "text": "The far side gets as much sun as ours.",
+          "note": "It is hidden from us, not from the Sun."
+        },
+        {
+          "kind": "statement",
+          "lead": "Why hidden",
+          "text": "The Moon is tidally locked to Earth.",
+          "note": "It keeps the same face turned our way."
+        },
+        {
+          "kind": "credit",
+          "year": "1959",
+          "name": "Luna 3",
+          "role": "the Soviet spacecraft that took the first images of the far side"
+        },
+        {
+          "kind": "kicker",
+          "text": "Unseen is not the same as unlit."
+        },
+        {
+          "kind": "sign",
+          "line": "Say far side.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "hair-nails-do-not-grow-after-death-skin-retracts",
+      "niche": "biology",
+      "verified": true,
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2151163/: Vreeman and Carroll, BMJ, 2007: skin dries and pulls back around hair and nails; real growth needs hormonal regulation that stops at death; forensic anthropologist William Maples calls the idea pure moonshine."
+      ],
+      "verifiedNote": "Checked 22 Dec 2026 through fetch agents, which returned quotes from each page. One review article, published in the BMJ. Not claimed: how long after death the change appears.",
+      "palette": {
+        "bg": "#12100F",
+        "ink": "#F4EFEA",
+        "accent": "#C9A27E",
+        "muted": "#857A70"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "A grim old belief",
+          "text": "Hair and nails do not grow after death.",
+          "note": "They only look as if they do."
+        },
+        {
+          "kind": "statement",
+          "lead": "What happens",
+          "text": "The skin dries out and pulls back.",
+          "note": "More of each nail and hair is left showing."
+        },
+        {
+          "kind": "statement",
+          "lead": "Why growth stops",
+          "text": "Growing needs a supply of hormones and energy.",
+          "note": "A body that has died cannot keep that going."
+        },
+        {
+          "kind": "credit",
+          "year": "2007",
+          "name": "Vreeman and Carroll",
+          "role": "two doctors who tested common medical myths in the BMJ"
+        },
+        {
+          "kind": "kicker",
+          "text": "The nails stay put. The skin moves."
+        },
+        {
+          "kind": "sign",
+          "line": "Check what really changed.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "knuckle-cracking-unger-one-hand-sixty-years",
+      "niche": "biology",
+      "verified": true,
+      "sources": [
+        "https://improbable.com/2010/02/15/ig-nobel-acceptance-speech-knuckle-cracking/: Donald Unger cracked the knuckles of his left hand, not his right, every day for more than 60 years; 2009 Ig Nobel.",
+        "https://www.scientificamerican.com/article/crack-research/: published in Arthritis and Rheumatism in 1998; no arthritis in either hand; a 1990 study of 300 outpatients also found no increase; a statistician noted the test was not blinded."
+      ],
+      "verifiedNote": "Checked 22 Dec 2026 through fetch agents, which returned quotes from each page. One man testing himself is weak evidence, and the beats say so. Not claimed: that cracking is free of every other effect.",
+      "palette": {
+        "bg": "#0F1511",
+        "ink": "#EDF5EF",
+        "accent": "#8FD19E",
+        "muted": "#6B7F70"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "A one man trial",
+          "text": "He cracked the knuckles of one hand only.",
+          "note": "The other hand was left alone to compare."
+        },
+        {
+          "kind": "figure",
+          "value": "60",
+          "unit": "years",
+          "context": "more than this long, by Donald Unger’s own account, left hand only"
+        },
+        {
+          "kind": "statement",
+          "lead": "The finding",
+          "text": "Neither hand had arthritis.",
+          "note": "He published it in a medical journal in 1998."
+        },
+        {
+          "kind": "credit",
+          "year": "2009",
+          "name": "Donald Unger",
+          "role": "winner of an Ig Nobel Prize for the experiment"
+        },
+        {
+          "kind": "statement",
+          "lead": "The catch",
+          "text": "One person is not a proper trial.",
+          "note": "A study of 300 patients also found no extra arthritis."
+        },
+        {
+          "kind": "kicker",
+          "text": "A warning tested for decades, on one hand."
+        },
+        {
+          "kind": "sign",
+          "line": "Test the advice.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "spinach-decimal-point-myth-about-a-myth",
+      "niche": "food",
+      "verified": true,
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4232290: Rekdal, 2014: Hamblin told the decimal point story in the BMJ in 1981 with no source; Mike Sutton searched and found no trace of any such error.",
+        "https://www.mcgill.ca/oss/node/2040: Joe Schwarcz admits repeating the story; there was never a decimal point error; spinach contains oxalic acid, which hinders iron absorption."
+      ],
+      "verifiedNote": "Checked 22 Dec 2026 through fetch agents, which returned quotes from each page. Arnold Bender floated the story before 1981, so Hamblin is not called its inventor. Not claimed: any iron figure for raw or cooked spinach, or what Popeye’s creator intended.",
+      "palette": {
+        "bg": "#0C140C",
+        "ink": "#EEF6EA",
+        "accent": "#7BC65A",
+        "muted": "#687D5F"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The clever correction",
+          "text": "No slipped decimal point made spinach famous.",
+          "note": "The debunking was itself wrong."
+        },
+        {
+          "kind": "statement",
+          "lead": "The story",
+          "text": "A scientist put the point in the wrong place.",
+          "note": "So spinach seemed to hold ten times the iron."
+        },
+        {
+          "kind": "credit",
+          "year": "1981",
+          "name": "T J Hamblin",
+          "role": "a doctor who told the story in the British Medical Journal, giving no source"
+        },
+        {
+          "kind": "statement",
+          "lead": "The search",
+          "text": "No record of the error has turned up.",
+          "note": "Mike Sutton went looking and found none."
+        },
+        {
+          "kind": "statement",
+          "lead": "Spinach itself",
+          "text": "It does contain iron.",
+          "note": "Its oxalic acid makes that iron harder to absorb."
+        },
+        {
+          "kind": "kicker",
+          "text": "Even the myth buster needs checking."
+        },
+        {
+          "kind": "sign",
+          "line": "Ask for the source.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "msg-scare-began-with-1968-letter",
+      "niche": "food",
+      "verified": true,
+      "sources": [
+        "https://www.sciencehistory.org/stories/magazine/the-rotten-science-behind-the-msg-scare/: Robert Ho Man Kwok wrote to the New England Journal of Medicine in April 1968, naming salt, cooking wine or perhaps MSG; most later evidence suggests MSG causes no harm.",
+        "https://medlineplus.gov/ency/article/001126.htm: the FDA rates MSG generally safe and found no evidence that MSG in food caused symptoms; minor reactions followed 3 grams or more taken alone; most foods with it have under 0.5 grams."
+      ],
+      "verifiedNote": "Checked 22 Dec 2026 through fetch agents, which returned quotes from each page. The later claim that the letter was a hoax is disputed and left out. Not claimed: that nobody ever reacts to MSG.",
+      "palette": {
+        "bg": "#15100A",
+        "ink": "#F7F0E4",
+        "accent": "#F08A3C",
+        "muted": "#8C7658"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "How it began",
+          "text": "The great MSG scare started with a letter.",
+          "note": "A doctor wrote in about feeling unwell after a meal."
+        },
+        {
+          "kind": "credit",
+          "year": "1968",
+          "name": "Robert Ho Man Kwok",
+          "role": "whose letter to the New England Journal of Medicine started the alarm"
+        },
+        {
+          "kind": "statement",
+          "lead": "His guesses",
+          "text": "He named three possible causes.",
+          "note": "Salt, cooking wine, or perhaps MSG."
+        },
+        {
+          "kind": "statement",
+          "lead": "The verdict",
+          "text": "The American regulator rates it generally safe.",
+          "note": "It found no evidence that MSG in food caused symptoms."
+        },
+        {
+          "kind": "figure",
+          "value": "3",
+          "unit": "grams",
+          "context": "of MSG taken alone, without food, before minor reactions were seen"
+        },
+        {
+          "kind": "kicker",
+          "text": "One guess out of three took the blame."
+        },
+        {
+          "kind": "sign",
+          "line": "Read the letter, not the rumour.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "searing-does-not-seal-in-juices-1930",
+      "niche": "food",
+      "verified": true,
+      "sources": [
+        "https://www.ipm.org/show/amomentofscience/2019-09-13/seared-meat: the idea was revived by Justus von Liebig in the 19th century; a 1930 study found seared meat lost more moisture; searing browns meat.",
+        "https://www.cooksinfo.com/searing-meat: research by the 1930s, including a 1930 University of Missouri study, showed the opposite; Harold McGee wrote that searing does not seal in juices.",
+        "https://en.wikipedia.org/wiki/Searing: experiments from the 1930s found seared roasts lost the same moisture or more."
+      ],
+      "verifiedNote": "Checked 22 Dec 2026 through fetch agents, which returned quotes from each page. The pages give different years for Liebig’s book, so no year is stated. Because results say the same or more, the beat says no less.",
+      "palette": {
+        "bg": "#160E0B",
+        "ink": "#F7EDE8",
+        "accent": "#D96B43",
+        "muted": "#8B6E62"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Kitchen rule",
+          "text": "Searing does not seal in the juices.",
+          "note": "A brown crust is not a lid."
+        },
+        {
+          "kind": "statement",
+          "lead": "Where it spread",
+          "text": "A German chemist gave the idea new life.",
+          "note": "Justus von Liebig, in the 1800s."
+        },
+        {
+          "kind": "credit",
+          "year": "1930",
+          "name": "University of Missouri",
+          "role": "where cooking research put the sealing idea to the test"
+        },
+        {
+          "kind": "statement",
+          "lead": "The result",
+          "text": "Seared meat lost no less juice.",
+          "note": "Some tests found it lost more."
+        },
+        {
+          "kind": "statement",
+          "lead": "Why sear at all?",
+          "text": "Browning still changes the taste.",
+          "note": "That is the real reason to do it."
+        },
+        {
+          "kind": "kicker",
+          "text": "Sear for flavour, not for juice."
+        },
+        {
+          "kind": "sign",
+          "line": "Taste the difference.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "raindrops-hamburger-bun-not-teardrop",
+      "niche": "weather",
+      "verified": true,
+      "sources": [
+        "https://www.usgs.gov/water-science-school/science/are-raindrops-shaped-teardrops: raindrops are not teardrop shaped; small ones under 1 mm radius are spheres; larger ones look like a hamburger bun and distort further past about 4.5 mm.",
+        "https://gpm.nasa.gov/education/node/198: round on top and flat on the bottom; air pushes on falling drops; very large ones turn parachute shaped and break up."
+      ],
+      "verifiedNote": "Checked 22 Dec 2026 through fetch agents, which returned quotes from each page. USGS measures by radius and NASA says size, so no size figure is put on screen.",
+      "palette": {
+        "bg": "#0A131C",
+        "ink": "#EAF4FB",
+        "accent": "#4FB3E8",
+        "muted": "#62798A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Every weather icon",
+          "text": "Raindrops are not shaped like tears.",
+          "note": "The drawing has it wrong."
+        },
+        {
+          "kind": "statement",
+          "lead": "Small drops",
+          "text": "The tiny ones are round.",
+          "note": "Surface tension pulls them into balls."
+        },
+        {
+          "kind": "statement",
+          "lead": "Bigger drops",
+          "text": "They flatten like the top of a bun.",
+          "note": "Air pushes up on them as they fall."
+        },
+        {
+          "kind": "statement",
+          "lead": "Too big",
+          "text": "The base caves in, like a parachute.",
+          "note": "Then the drop breaks into smaller ones."
+        },
+        {
+          "kind": "kicker",
+          "text": "Rain falls as little buns, not tears."
+        },
+        {
+          "kind": "sign",
+          "line": "Redraw the raindrop.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "car-lightning-metal-shell-not-rubber-tyres",
+      "niche": "weather",
+      "verified": true,
+      "sources": [
+        "https://www.weather.gov/okx/LightningSafetyAwarenessWeek: the metal roof and sides protect, not the tyres; convertibles and fibreglass shells give no protection; do not lean on doors.",
+        "https://www.fs.usda.gov/r02/sanjuan/safety-ethics/lightning-safety: the same, with windows up.",
+        "https://www.canada.ca/en/environment-climate-change/services/lightning/learn-more/facts-myths.html: rubber tyres give no protection; a hardtop car does not give absolute protection but is much safer than outside."
+      ],
+      "verifiedNote": "Checked 22 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: that a car is completely safe.",
+      "palette": {
+        "bg": "#101018",
+        "ink": "#F0F0FA",
+        "accent": "#FFD23F",
+        "muted": "#72728A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "In a thunderstorm",
+          "text": "Your tyres do not protect you from lightning.",
+          "note": "The metal around you does the work."
+        },
+        {
+          "kind": "statement",
+          "lead": "The shell",
+          "text": "A metal roof and sides carry the strike.",
+          "note": "It passes through the frame into the ground."
+        },
+        {
+          "kind": "statement",
+          "lead": "No protection",
+          "text": "A convertible will not do, even with the top up.",
+          "note": "Nor will a car with a fibreglass shell."
+        },
+        {
+          "kind": "statement",
+          "lead": "Inside",
+          "text": "Shut the windows and do not lean on the doors.",
+          "note": "Keep your hands off anything that conducts."
+        },
+        {
+          "kind": "statement",
+          "lead": "The limit",
+          "text": "A car is safer, not perfectly safe.",
+          "note": "A solid building is a better shelter."
+        },
+        {
+          "kind": "kicker",
+          "text": "Thank the metal, not the rubber."
+        },
+        {
+          "kind": "sign",
+          "line": "When thunder roars, get inside.",
+          "handle": "@bbm0902"
+        }
+      ]
     }
   ]
 }
