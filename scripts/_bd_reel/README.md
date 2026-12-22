@@ -1,0 +1,5 @@
+# @blankdiscussions reel builder (22 Dec 2026)
+Pipeline: fetch.py (alquran.cloud, 8 editions, each verse twice, diffed) -> make_data.py (spacing-only fixes, whitespace-equality asserted; edit FIX/refs per reel) -> scene.py (original procedural night scene: dunes | skyline) -> cards.py <cfg.json> <dir> (HTML cards via Playwright, fonts embedded as data URIs) -> compose.py <cfg> <cards> <scene> <out.mp4> [audio_vol=0.53] [scrim=0.5] (ffmpeg, about 1.5 min per reel).
+Lessons: (1) @font-face file:// URLs do not load from page.set_content, so embed fonts as base64. (2) Use the full AmiriQuran.ttf, not the fontsource subset: the subset drops letters carrying tanween plus U+06ED. (3) Korean source text has mid-word stray spaces: fix with an explicit list, never reword. (4) Skyline scene needs scrim 0.66 for readability.
+Audio: brown noise at vol 0.53 measures mean -27.6 dB, peak -14.5 dB.
+Run fetch.py from the scratch dir; it writes raw.json (the build used raw1.json/raw2.json copies, rename as needed).
