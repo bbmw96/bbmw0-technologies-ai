@@ -1,0 +1,40 @@
+{
+  "slug": "quran-31-12",
+  "date": "2026-12-22",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "Be grateful to Allah. And whoever is grateful is grateful for [the benefit of] himself.\n\nSurah Luqman (31:12). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-105",
+  "slides": [
+    "quran-31-12.slide-01.json",
+    "quran-31-12.slide-02.json",
+    "quran-31-12.slide-03.json",
+    "quran-31-12.slide-04.json",
+    "quran-31-12.slide-05.json",
+    "quran-31-12.slide-06.json",
+    "quran-31-12.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah Luqman (31), Ayah 12",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-22) of GET /v1/ayah/31:12/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"وَلَقَدْ ءَاتَيْنَا لُقْمَٰنَ ٱلْحِكْمَةَ أَنِ ٱشْكُرْ لِلَّهِ ۚ وَمَن يَشْكُرْ فَإِنَّمَا يَشْكُرُ لِنَفْسِهِۦ ۖ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ حَمِيدٌۭ\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"And We had certainly given Luqman wisdom [and said], \\\"Be grateful to Allah.\\\" And whoever is grateful is grateful for [the benefit of] himself. And whoever denies [His favor] - then indeed, Allah is Free of need and Praiseworthy.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"我确已把智慧赏赐鲁格曼，（我说）：你当感谢真主。感谢的人，只为自己而感谢，孤负的人，须知真主确是无求的，确是可颂的。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"하나님은 루끄만에게 지혜를주며 하나님께 감사드리라 했거늘 감사를 드리는 자는 곧 자기 자신 을 위한 것이며 감사할 줄 모르는 자가 있다면 실로 하나님께서는 자족하시며 은혜로우시니라\". Spacing-only fix: '지혜를주며' -> '지혜를 주며'; '자신 을' -> '자신을'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"われは（以前に）ルクマーンに，アッラーに感謝するよう英知を授けた。誰でも感謝する者は，自分の魂のために感謝するのである。だが恩を忘れる者がいたところで，本当にアッラーには，何の問題もない。かれは讃美される方である。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 whole-word hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:31:12 NEW. Fixes applied: ko.korean: \"지혜를주며\" -> \"지혜를 주며\"; ko.korean: \"자신 을\" -> \"자신을\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-22/quran-31-12-slide-NN.png --props=daily/2026-12-22/blankdiscussions/quran-31-12.slide-NN.json",
+  "status": "sourced_pending_render"
+}
