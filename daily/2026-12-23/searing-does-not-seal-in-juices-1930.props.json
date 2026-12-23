@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (searing-does-not-seal-in-juices-1930)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#160E0B",
+    "ink": "#F7EDE8",
+    "accent": "#D96B43",
+    "muted": "#8B6E62"
+  },
+  "niche": "food",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Kitchen rule",
+      "text": "Searing does not seal in the juices.",
+      "note": "A brown crust is not a lid.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "statement",
+      "lead": "Where it spread",
+      "text": "A German chemist gave the idea new life.",
+      "note": "Justus von Liebig, in the 1800s.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "credit",
+      "year": "1930",
+      "name": "University of Missouri",
+      "role": "where cooking research put the sealing idea to the test",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "statement",
+      "lead": "The result",
+      "text": "Seared meat lost no less juice.",
+      "note": "Some tests found it lost more.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "statement",
+      "lead": "Why sear at all?",
+      "text": "Browning still changes the taste.",
+      "note": "That is the real reason to do it.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "kicker",
+      "text": "Sear for flavour, not for juice.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Taste the difference.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

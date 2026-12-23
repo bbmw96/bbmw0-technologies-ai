@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (seasons-tilt-not-distance-perihelion-january)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0C1020",
+    "ink": "#EEF1FB",
+    "accent": "#F2B84B",
+    "muted": "#6F7794"
+  },
+  "niche": "space",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Northern winter secret",
+      "text": "Earth is closest to the Sun in January.",
+      "note": "In the north, that is the cold part of the year.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "figure",
+      "value": "3",
+      "unit": "per cent",
+      "context": "about how much closer Earth is in early January than in July",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "statement",
+      "lead": "The real cause",
+      "text": "The seasons come from a tilted axis.",
+      "note": "Earth leans by about 23 degrees.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "statement",
+      "lead": "What tilt does",
+      "text": "Each half of the planet takes turns facing the Sun.",
+      "note": "That is why north and south have opposite seasons.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "July",
+      "text": "Earth is farthest away in the northern summer.",
+      "note": "About 94 million miles, against 91 million in January.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "kicker",
+      "text": "Summer is about angle, not distance.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Think tilt.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

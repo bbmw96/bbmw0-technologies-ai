@@ -6,7 +6,10 @@
   "allowed": [
     "galileo-and-yet-it-moves-baretti-1757",
     "lightning-same-place-twice-empire-state-23-to-25-times-a-year-nws",
-    "sphinx-nose-not-napoleon-norden-1737"
+    "sphinx-nose-not-napoleon-norden-1737",
+    "bats-not-blind-small-sensitive-eyes",
+    "searing-does-not-seal-in-juices-1930",
+    "seasons-tilt-not-distance-perihelion-january"
   ],
   "blocked": [],
   "results": [
@@ -148,6 +151,138 @@
         "worstTitleAgainst": "apollo-guidance-computer-core-rope-software-woven-wire",
         "worstDescriptionSimilarity": 0.209,
         "combo": "reel:#17110A:#D9A441:#F6EDDC",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "bats-not-blind-small-sensitive-eyes",
+      "channelId": "yt-bbm0902",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "You have heard it. Bats are not blind.",
+      "niche": "animals",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.109,
+        "worstTitleAgainst": "raindrops-hamburger-bun-not-teardrop",
+        "worstDescriptionSimilarity": 0.217,
+        "combo": "reel:#0E0D16:#B48CF2:#EFECF8",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "searing-does-not-seal-in-juices-1930",
+      "channelId": "yt-bbm0902",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "Searing does not seal in the juices.",
+      "niche": "food",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.148,
+        "worstTitleAgainst": "bulls-red-cape-colour-blind-movement",
+        "worstDescriptionSimilarity": 0.234,
+        "combo": "reel:#160E0B:#D96B43:#F7EDE8",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "seasons-tilt-not-distance-perihelion-january",
+      "channelId": "yt-bbm0902",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "Northern winter secret. Earth is closest to the Sun in January.",
+      "niche": "space",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.119,
+        "worstTitleAgainst": "dewey-defeats-truman-strike-early-deadline-150000-1948",
+        "worstDescriptionSimilarity": 0.221,
+        "combo": "reel:#0C1020:#F2B84B:#EEF1FB",
         "themeGap": null,
         "audioGap": 0
       },

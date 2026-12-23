@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (bats-not-blind-small-sensitive-eyes)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0E0D16",
+    "ink": "#EFECF8",
+    "accent": "#B48CF2",
+    "muted": "#73708A"
+  },
+  "niche": "animals",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "You have heard it",
+      "text": "Bats are not blind.",
+      "note": "The saying has it backwards.",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "statement",
+      "lead": "The eyes",
+      "text": "Their eyes are small and very sensitive.",
+      "note": "They help in light we might call pitch black.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "figure",
+      "value": "1300",
+      "unit": "species",
+      "context": "at least this many kinds of bat, according to Bat Conservation International",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "statement",
+      "lead": "The test",
+      "text": "Egyptian fruit bats call more when it is darker.",
+      "note": "A 2015 study found they lean on echoes as light fades.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "Colour too",
+      "text": "Some bats have eyes built for daylight and colour.",
+      "note": "Sound is one tool, not the only one.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "kicker",
+      "text": "Blind as a bat means seeing quite well.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Check the saying.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

@@ -495,7 +495,10 @@
     "reel:raindrops-hamburger-bun-not-teardrop",
     "reel:lightning-same-place-twice-empire-state-23-to-25-times-a-year-nws",
     "reel:galileo-and-yet-it-moves-baretti-1757",
-    "reel:sphinx-nose-not-napoleon-norden-1737"
+    "reel:sphinx-nose-not-napoleon-norden-1737",
+    "reel:seasons-tilt-not-distance-perihelion-january",
+    "reel:searing-does-not-seal-in-juices-1930",
+    "reel:bats-not-blind-small-sensitive-eyes"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -8642,6 +8645,57 @@
       "youtubeId": "uhTct8pla40",
       "youtubeUrl": "https://youtu.be/uhTct8pla40",
       "uploadedAt": "2026-12-23T16:13:14.390Z",
+      "privacy": "public"
+    },
+    {
+      "id": "seasons-tilt-not-distance-perihelion-january",
+      "date": "2026-12-23",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Northern winter secret. Earth is closest to the Sun in January.",
+      "description": "Earth is closest to the Sun in January. In the north, that is the cold part of the year.\n\n3 per cent: about how much closer Earth is in early January than in July\n\nThe seasons come from a tilted axis. Earth leans by about 23 degrees.\n\nEach half of the planet takes turns facing the Sun. That is why north and south have opposite seasons.\n\nEarth is farthest away in the northern summer. About 94 million miles, against 91 million in January.\n\nSummer is about angle, not distance.\n\nSources:\n- https://spaceplace.nasa.gov/seasons/en\n- https://aa.usno.navy.mil/faq/seasons_orbit\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "space",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "xggJpIhygAg",
+      "youtubeUrl": "https://youtu.be/xggJpIhygAg",
+      "uploadedAt": "2026-12-23T16:20:02.892Z",
+      "privacy": "public"
+    },
+    {
+      "id": "searing-does-not-seal-in-juices-1930",
+      "date": "2026-12-23",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Searing does not seal in the juices.",
+      "description": "Searing does not seal in the juices. A brown crust is not a lid.\n\nA German chemist gave the idea new life. Justus von Liebig, in the 1800s.\n\nUniversity of Missouri (1930): where cooking research put the sealing idea to the test\n\nSeared meat lost no less juice. Some tests found it lost more.\n\nBrowning still changes the taste. That is the real reason to do it.\n\nSear for flavour, not for juice.\n\nSources:\n- https://www.ipm.org/show/amomentofscience/2019-09-13/seared-meat\n- https://www.cooksinfo.com/searing-meat\n- https://en.wikipedia.org/wiki/Searing\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "food",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "0pH0J69EBOM",
+      "youtubeUrl": "https://youtu.be/0pH0J69EBOM",
+      "uploadedAt": "2026-12-23T16:18:34.212Z",
+      "privacy": "public"
+    },
+    {
+      "id": "bats-not-blind-small-sensitive-eyes",
+      "date": "2026-12-23",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "You have heard it. Bats are not blind.",
+      "description": "Bats are not blind. The saying has it backwards.\n\nTheir eyes are small and very sensitive. They help in light we might call pitch black.\n\n1300 species: at least this many kinds of bat, according to Bat Conservation International\n\nEgyptian fruit bats call more when it is darker. A 2015 study found they lean on echoes as light fades.\n\nSome bats have eyes built for daylight and colour. Sound is one tool, not the only one.\n\nBlind as a bat means seeing quite well.\n\nSources:\n- https://www.usgs.gov/faqs/are-bats-blind\n- https://www.livescience.com/55986-are-bats-really-blind.html\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "animals",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "AwTLTsw5JZE",
+      "youtubeUrl": "https://youtu.be/AwTLTsw5JZE",
+      "uploadedAt": "2026-12-23T16:17:12.756Z",
       "privacy": "public"
     }
   ]
