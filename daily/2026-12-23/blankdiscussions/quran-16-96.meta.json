@@ -1,0 +1,40 @@
+{
+  "slug": "quran-16-96",
+  "date": "2026-12-23",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "Whatever you have will end, but what Allah has is lasting.\n\nSurah An-Nahl (16:96). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-106",
+  "slides": [
+    "quran-16-96.slide-01.json",
+    "quran-16-96.slide-02.json",
+    "quran-16-96.slide-03.json",
+    "quran-16-96.slide-04.json",
+    "quran-16-96.slide-05.json",
+    "quran-16-96.slide-06.json",
+    "quran-16-96.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah An-Nahl (16), Ayah 96",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-23) of GET /v1/ayah/16:96/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"مَا عِندَكُمْ يَنفَدُ ۖ وَمَا عِندَ ٱللَّهِ بَاقٍۢ ۗ وَلَنَجْزِيَنَّ ٱلَّذِينَ صَبَرُوٓا۟ أَجْرَهُم بِأَحْسَنِ مَا كَانُوا۟ يَعْمَلُونَ\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"Whatever you have will end, but what Allah has is lasting. And We will surely give those who were patient their reward according to the best of what they used to do.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"你们所有的是要耗尽的，在真主那里的是无穷的。我誓必要以坚忍者所行的最大善功报酬他们。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"너희에게 있는 것은 사라지 나 하나님께 있는 것은 영원하노 라 하나님은 인내하는 이들에게 그들이 행하던 선행에 최선의 것 으로 보상하리라\". Spacing-only fix: '사라지 나' -> '사라지나'; '영원하노 라' -> '영원하노라'; '것 으로' -> '것으로'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"あなたがたの持つものは凡て消滅する。だがアッラーの御許のものは残る。われは耐え忍ぶ者に対し，かれらが行った最も優れた行為によって，報奨を与える。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 whole-word hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:16:96 NEW. Fixes applied: ko.korean: \"사라지 나\" -> \"사라지나\"; ko.korean: \"영원하노 라\" -> \"영원하노라\"; ko.korean: \"것 으로\" -> \"것으로\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-23/quran-16-96-slide-NN.png --props=daily/2026-12-23/blankdiscussions/quran-16-96.slide-NN.json",
+  "status": "rendered_and_hosted"
+}

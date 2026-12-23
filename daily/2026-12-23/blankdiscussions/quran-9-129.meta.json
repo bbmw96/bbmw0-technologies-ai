@@ -1,0 +1,40 @@
+{
+  "slug": "quran-9-129",
+  "date": "2026-12-23",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "Sufficient for me is Allah; there is no deity except Him. On Him I have relied.\n\nSurah At-Tawbah (9:129). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-107",
+  "slides": [
+    "quran-9-129.slide-01.json",
+    "quran-9-129.slide-02.json",
+    "quran-9-129.slide-03.json",
+    "quran-9-129.slide-04.json",
+    "quran-9-129.slide-05.json",
+    "quran-9-129.slide-06.json",
+    "quran-9-129.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah At-Tawbah (9), Ayah 129",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-23) of GET /v1/ayah/9:129/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"فَإِن تَوَلَّوْا۟ فَقُلْ حَسْبِىَ ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ ٱلْعَرْشِ ٱلْعَظِيمِ\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"But if they turn away, [O Muhammad], say, \\\"Sufficient for me is Allah; there is no deity except Him. On Him I have relied, and He is the Lord of the Great Throne.\\\"\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"如果他们违背正道，你就说：真主是能使我满足的，除他外，绝无应受崇拜的。我只信托他，他是有伟大的宝座的。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"만일 그들이 돌아선다면 일러가로되 내게는 하나님만으로 충분하니라 그분 외에는 신이 없 으며 나는 가장 높은 권자에 계 시는 그분에게 의탁함이라\". Spacing-only fix: '없 으며' -> '없으며'; '계 시는' -> '계시는'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"だからかれらが背き去っても言ってやるがいい。「わたしには，アッラーがいれば十分である。かれの外に神はない。わたしはかれを信頼する。かれこそは，（栄光に満ちた）至高の玉座の主であられる。」\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 whole-word hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:9:129 NEW. Fixes applied: ko.korean: \"없 으며\" -> \"없으며\"; ko.korean: \"계 시는\" -> \"계시는\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-23/quran-9-129-slide-NN.png --props=daily/2026-12-23/blankdiscussions/quran-9-129.slide-NN.json",
+  "status": "rendered_and_hosted"
+}
