@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (sphinx-nose-not-napoleon-norden-1737)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#17110A",
+    "ink": "#F6EDDC",
+    "accent": "#D9A441",
+    "muted": "#8F7D5F"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The story",
+      "text": "Napoleon's soldiers shot the nose off the Sphinx.",
+      "note": "His Egyptian campaign began in 1798.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "credit",
+      "year": "1737",
+      "name": "Frederic Louis Norden",
+      "role": "a Danish explorer whose drawings show the nose already gone",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "figure",
+      "value": "61",
+      "unit": "years",
+      "context": "between Norden's drawings and Napoleon's arrival in Egypt.",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "statement",
+      "lead": "An older account",
+      "text": "The historian al-Maqrizi blamed a Sufi named Sa'im al-Dahr.",
+      "note": "He dated the attack to 1378.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "statement",
+      "lead": "The marks",
+      "text": "Rods or chisels were hammered in to force the nose off.",
+      "note": "Marks remain at the bridge and below the nostril.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "Still open",
+      "text": "Who did it is still debated.",
+      "note": "Other accounts blame different attackers.",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "kicker",
+      "text": "Napoleon met a Sphinx with no nose.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Check the drawing date.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

@@ -1,0 +1,54 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (lightning-same-place-twice-empire-state-23-to-25-times-a-year-nws)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0B0F1A",
+    "ink": "#ECEFF8",
+    "accent": "#F2D14B",
+    "muted": "#7A8196"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Lightning never strikes the same place twice",
+      "text": "The Empire State Building is hit about 23 to 25 times a year.",
+      "note": "The National Weather Service gives an average of 23 a year. NOAA and Fox Weather say about 25.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "statement",
+      "lead": "What decides where it lands",
+      "text": "Height, pointy shape and isolation.",
+      "note": "The National Weather Service calls those the dominant factors controlling where a bolt will strike.",
+      "durationInFrames": 172
+    },
+    {
+      "kind": "statement",
+      "lead": "Tall natural objects get hit as well",
+      "text": "Trees and mountains are struck many times a year.",
+      "note": "Fox Weather says Chicago's Willis Tower can be hit as many as 100 times a year.",
+      "durationInFrames": 214
+    },
+    {
+      "kind": "statement",
+      "lead": "One man was hit seven times",
+      "text": "Roy Sullivan, the Human Lightning Rod.",
+      "note": "Fox Weather credits Sullivan with seven strikes in his lifetime and attributes the record to Guinness World Records.",
+      "durationInFrames": 202
+    },
+    {
+      "kind": "kicker",
+      "text": "The saying is wrong, and the Empire State Building proves it.",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "sign",
+      "line": "Lightning goes where the tall things are.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

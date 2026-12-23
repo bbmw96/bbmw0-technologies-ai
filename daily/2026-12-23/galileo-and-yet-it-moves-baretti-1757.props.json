@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (galileo-and-yet-it-moves-baretti-1757)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#07161A",
+    "ink": "#E9F6F8",
+    "accent": "#38BDD4",
+    "muted": "#5F848C"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The famous line",
+      "text": "Galileo probably never muttered \"And yet it moves\" at his trial.",
+      "note": "No record from the trial has it.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "credit",
+      "year": "1633",
+      "name": "Galileo Galilei",
+      "role": "tried in Rome and made to renounce the moving Earth",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "statement",
+      "lead": "The first biography",
+      "text": "His own disciple left the line out.",
+      "note": "Vincenzo Viviani wrote the life in the 1650s.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "credit",
+      "year": "1757",
+      "name": "Giuseppe Baretti",
+      "role": "put the story into English print, in London",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "statement",
+      "lead": "The loose end",
+      "text": "A painting bearing the words may be older.",
+      "note": "Experts doubt both its date and its painter.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "kicker",
+      "text": "The best line of the trial reached print over a century late.",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "sign",
+      "line": "Check who wrote it down first.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
