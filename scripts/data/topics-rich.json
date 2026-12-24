@@ -28663,6 +28663,354 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "celsius-scale-upside-down-boiling-zero-1742",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://www.uu.se/en/about-uu/history/celsius: Celsius set boiling at 0 and freezing at 100; he measured how the boiling point varies with air pressure; Christin designed a 1743 scale with freezing at 0; the name Celsius was made official in 1948.",
+        "https://www.astro.uu.se/history/celsius_scale.html: direct scales appeared after his death in 1744; no single person can be given the credit for the reversal.",
+        "https://www.lindahall.org/about/news/scientist-of-the-day/anders-celsius: scale introduced in 1742 with boiling at 0 and freezing at 100."
+      ],
+      "verifiedNote": "Checked 24 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: that Linnaeus, Strömer or Ekström reversed the scale, since Uppsala says no single person can be credited. Not claimed: that Christin copied or did not copy Celsius.",
+      "palette": {
+        "bg": "#0E1418",
+        "ink": "#EEF6FA",
+        "accent": "#6FD0E8",
+        "muted": "#6C8088"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Upside down",
+          "text": "On the first Celsius scale, water boiled at 0.",
+          "note": "And it froze at 100."
+        },
+        {
+          "kind": "credit",
+          "year": "1742",
+          "name": "Anders Celsius",
+          "role": "the Swedish astronomer who put forward the scale"
+        },
+        {
+          "kind": "statement",
+          "lead": "Careful work",
+          "text": "He measured how boiling point shifts with air pressure.",
+          "note": "The direction of the numbers was the odd part."
+        },
+        {
+          "kind": "statement",
+          "lead": "After 1744",
+          "text": "Flipped versions appeared after he died.",
+          "note": "No single person can be given the credit."
+        },
+        {
+          "kind": "credit",
+          "year": "1948",
+          "name": "The name Celsius",
+          "role": "made official, in place of centigrade"
+        },
+        {
+          "kind": "kicker",
+          "text": "The man on your thermometer had it the other way up."
+        },
+        {
+          "kind": "sign",
+          "line": "Check which way is up.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "greenwich-meridian-102-metres-east-gps-2015",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://link.springer.com/article/10.1007/s00190-015-0844-y: Malys and others, Why the Greenwich meridian moved, Journal of Geodesy 2015; about 102 m east; caused by deflection of the vertical.",
+        "https://www.rmg.co.uk/stories/time/what-prime-meridian-why-it-greenwich: the Airy Transit Circle defined the meridian from January 1851; the 1884 conference chose Greenwich; the modern reference passes 102.5 m east.",
+        "https://astronomynow.com/2015/08/13/researchers-explain-why-the-greenwich-prime-meridian-moved/: University of Virginia release, nearly 102 metres."
+      ],
+      "verifiedNote": "Checked 24 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: that GPS is wrong or that the old line was surveyed carelessly. It is a different definition of zero longitude.",
+      "palette": {
+        "bg": "#0C1020",
+        "ink": "#EEF0FA",
+        "accent": "#F2C14E",
+        "muted": "#6E7490"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Stand on the line",
+          "text": "At Greenwich, your phone says you are not at zero.",
+          "note": "The famous brass line and GPS disagree."
+        },
+        {
+          "kind": "figure",
+          "value": "102",
+          "unit": "metres",
+          "context": "roughly how far east of the historic line the GPS zero runs"
+        },
+        {
+          "kind": "credit",
+          "year": "1884",
+          "name": "Washington conference",
+          "role": "chose Greenwich as the prime meridian of the world"
+        },
+        {
+          "kind": "statement",
+          "lead": "The cause",
+          "text": "Local gravity tilts what counts as straight up.",
+          "note": "The old telescope relied on that local vertical."
+        },
+        {
+          "kind": "statement",
+          "lead": "Not a fault",
+          "text": "Satellites measure from a model of the whole Earth.",
+          "note": "A 2015 study set out the difference."
+        },
+        {
+          "kind": "kicker",
+          "text": "The line did not move. The way we measure did."
+        },
+        {
+          "kind": "sign",
+          "line": "Walk east to find zero.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "harrison-longitude-prize-never-formally-awarded-1773",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Board_of_Longitude: 1714 Act with a top prize of 20,000 pounds; the board never awarded the prize to Harrison or anyone else.",
+        "https://en.wikipedia.org/wiki/John_Harrison: H4 was 5 seconds slow on arrival in Jamaica; George III tested H5 in 1772; Parliament paid 8,750 pounds in 1773 when Harrison was 80.",
+        "https://www.rmg.co.uk/stories/time/harrisons-clocks-longitude-problem: Harrison eventually received generous compensation, but not all he felt he was owed."
+      ],
+      "verifiedNote": "Checked 24 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: that Harrison went unpaid; he received large sums. The running total from the Board differs between pages, so it is left out.",
+      "palette": {
+        "bg": "#151008",
+        "ink": "#FAF4E8",
+        "accent": "#E0A458",
+        "muted": "#8A7C68"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The famous win",
+          "text": "John Harrison never formally won the Longitude Prize.",
+          "note": "Nor did anyone else."
+        },
+        {
+          "kind": "credit",
+          "year": "1714",
+          "name": "The Longitude Act",
+          "role": "offered up to 20,000 pounds for finding longitude at sea"
+        },
+        {
+          "kind": "statement",
+          "lead": "Sea trial",
+          "text": "His watch reached Jamaica just 5 seconds slow.",
+          "note": "The Board still did not hand over the prize."
+        },
+        {
+          "kind": "credit",
+          "year": "1772",
+          "name": "King George III",
+          "role": "tested a later Harrison watch himself and backed him"
+        },
+        {
+          "kind": "figure",
+          "value": "8750",
+          "unit": "pounds",
+          "context": "what Parliament paid him in 1773, when he was 80"
+        },
+        {
+          "kind": "kicker",
+          "text": "He was paid in the end. He was not declared the winner."
+        },
+        {
+          "kind": "sign",
+          "line": "Read the small print.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "bbc-domesday-1986-discs-rescued-not-lost",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/BBC_Domesday_Project: marked 900 years since the Domesday Book; over a million people took part; LaserDisc format on a BBC Master; 2002 press said it was unreadable; web version 2004.",
+        "http://www.ariadne.ac.uk/issue/36/tna/: published November 1986; some original hardware still worked; CAMiLEON emulator shown December 2002; Adrian Pearce recovered the data over 16 months.",
+        "https://www.technologyreview.com/2003/12/03/233535/the-myth-of-doomed-data/amp/: argues the claim that the data was gone forever was wrong."
+      ],
+      "verifiedNote": "Checked 24 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: that nothing was at risk; the hardware was ageing and the rescue was timely. The launch price is left out because sources give figures from different dates.",
+      "palette": {
+        "bg": "#120E18",
+        "ink": "#F4F0FA",
+        "accent": "#B48CFF",
+        "muted": "#7C728C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The warning tale",
+          "text": "The 1986 digital Domesday Book was never lost.",
+          "note": "It is often told as a disc nobody could read."
+        },
+        {
+          "kind": "credit",
+          "year": "1986",
+          "name": "BBC Domesday Project",
+          "role": "published on LaserDisc, 900 years after the original"
+        },
+        {
+          "kind": "statement",
+          "lead": "The scale",
+          "text": "Over a million people helped to build it.",
+          "note": "Schools across the country surveyed their area."
+        },
+        {
+          "kind": "statement",
+          "lead": "The real problem",
+          "text": "The players and computers were becoming rare.",
+          "note": "Some original machines still worked."
+        },
+        {
+          "kind": "credit",
+          "year": "2002",
+          "name": "CAMiLEON team",
+          "role": "showed it running again on emulation software"
+        },
+        {
+          "kind": "kicker",
+          "text": "The data survived. The danger was the hardware."
+        },
+        {
+          "kind": "sign",
+          "line": "Copy it before you must.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "einstein-nobel-1921-photoelectric-not-relativity",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1921/summary/: citation for services to theoretical physics and especially the law of the photoelectric effect; the 1921 prize was reserved and awarded the following year.",
+        "https://www.nobelprize.org/prizes/physics/1921/einstein/questions-and-answers/: announced 9 November 1922; Einstein was too far from Sweden to attend; lecture given 11 July 1923 in Gothenburg.",
+        "https://arxiv.org/pdf/2112.13519: Pal, preprint: Gullstrand wrote a highly critical report on relativity; the Gothenburg lecture was about relativity; Einstein was on a ship to Japan."
+      ],
+      "verifiedNote": "Checked 24 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: that the committee rejected relativity as false, or anything about its members’ motives. The Gullstrand detail rests on a preprint.",
+      "palette": {
+        "bg": "#0A1412",
+        "ink": "#ECFAF4",
+        "accent": "#5FD6A8",
+        "muted": "#688078"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Not that theory",
+          "text": "Einstein did not win the Nobel Prize for relativity.",
+          "note": "The citation never names it."
+        },
+        {
+          "kind": "statement",
+          "lead": "The citation",
+          "text": "It singles out the law of the photoelectric effect.",
+          "note": "Light knocking electrons out of metal."
+        },
+        {
+          "kind": "credit",
+          "year": "1922",
+          "name": "The 1921 prize",
+          "role": "held over for a year, then announced that November"
+        },
+        {
+          "kind": "statement",
+          "lead": "The doubter",
+          "text": "Allvar Gullstrand of the committee doubted relativity.",
+          "note": "His report was highly critical."
+        },
+        {
+          "kind": "credit",
+          "year": "1923",
+          "name": "Albert Einstein",
+          "role": "gave his Gothenburg lecture on relativity anyway"
+        },
+        {
+          "kind": "kicker",
+          "text": "Honoured for one idea, he talked about the other."
+        },
+        {
+          "kind": "sign",
+          "line": "Read the citation.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "nightingale-rose-diagram-guerry-1829-coxcomb",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://www.york.ac.uk/depts/maths/histstat/small.htm: Hugh Small: coxcomb referred to her booklet, not the diagram; she changed to using area for death rates; dated late 1858.",
+        "https://datavis.ca/papers/Nightingale-radiant.pdf: Friendly and Andrews 2021: earliest direct precursor by André-Michel Guerry in 1829; area of each wedge reflects deaths; she saw William Farr polar diagram of 1852.",
+        "https://www.historyofinformation.com/detail.php?entryid=3815: the diagram dates from 1858 to January 1859."
+      ],
+      "verifiedNote": "Checked 24 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: that Nightingale copied Guerry. Some writers still call the chart a coxcomb; the beat rests on Small.",
+      "palette": {
+        "bg": "#180C10",
+        "ink": "#FAEEF2",
+        "accent": "#F08098",
+        "muted": "#8C6C74"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Not the first",
+          "text": "Florence Nightingale did not invent the circular chart.",
+          "note": "She made it famous."
+        },
+        {
+          "kind": "credit",
+          "year": "1829",
+          "name": "André-Michel Guerry",
+          "role": "had already drawn wedges around a circle in France"
+        },
+        {
+          "kind": "credit",
+          "year": "1858",
+          "name": "Florence Nightingale",
+          "role": "used wedges to show how soldiers died in the Crimean War"
+        },
+        {
+          "kind": "statement",
+          "lead": "Her fix",
+          "text": "She let the area of each wedge carry the number.",
+          "note": "Stretching the radius misleads the eye."
+        },
+        {
+          "kind": "statement",
+          "lead": "The nickname",
+          "text": "Her word \"coxcomb\" meant a booklet, not the chart.",
+          "note": "Historian Hugh Small traced it."
+        },
+        {
+          "kind": "kicker",
+          "text": "The design was borrowed. The argument was hers."
+        },
+        {
+          "kind": "sign",
+          "line": "Make the numbers seen.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
