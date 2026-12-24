@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T16:01:27.103Z",
+  "policyVersion": "1.0.0",
+  "strictMode": false,
+  "allowed": [
+    "photoshop-display-thesis-barneyscan-licensed-not-bought-1988"
+  ],
+  "blocked": [
+    "microwave-oven-first-radarange-750-pounds-1947",
+    "watson-five-computers-quote-no-evidence-ibm-701-1953"
+  ],
+  "results": [
+    {
+      "slug": "microwave-oven-first-radarange-750-pounds-1947",
+      "channelId": "yt-bbmw0",
+      "platform": "youtube",
+      "verdict": "BLOCK",
+      "title": "A melted snack. A chocolate bar in an engineer's pocket led to the microwave oven.",
+      "niche": "tech",
+      "blocks": [
+        {
+          "severity": "BLOCK",
+          "rule": "repetition.combo_batch",
+          "message": "Same theme/font/audio as \"watson-five-computers-quote-no-evidence-ibm-701-1953\" in this batch.",
+          "detail": {
+            "combo": "reel:#0A0D12:#4D8DF0:#E9EEF5"
+          }
+        }
+      ],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.083,
+        "worstTitleAgainst": "cd-74-minutes-beethoven-ninth-immink-doi-good-story-1979",
+        "worstDescriptionSimilarity": 0.193,
+        "combo": "reel:#0A0D12:#4D8DF0:#E9EEF5",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "photoshop-display-thesis-barneyscan-licensed-not-bought-1988",
+      "channelId": "yt-bbmw0",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "The first name. Photoshop started as Display.",
+      "niche": "app",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.155,
+        "worstTitleAgainst": "chicago-fire-1871-reporter-invented-cow-oleary-exonerated-1997",
+        "worstDescriptionSimilarity": 0.203,
+        "combo": "reel:#08121F:#4DA3FF:#EAF2FC",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "watson-five-computers-quote-no-evidence-ibm-701-1953",
+      "channelId": "yt-bbmw0",
+      "platform": "youtube",
+      "verdict": "BLOCK",
+      "title": "\"I think there is a world market for about five computers.\"",
+      "niche": "tech",
+      "blocks": [
+        {
+          "severity": "BLOCK",
+          "rule": "repetition.combo_batch",
+          "message": "Same theme/font/audio as \"microwave-oven-first-radarange-750-pounds-1947\" in this batch.",
+          "detail": {
+            "combo": "reel:#0A0D12:#4D8DF0:#E9EEF5"
+          }
+        }
+      ],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "legal.attributed_quote",
+          "message": "Text may attribute a statement to a named person. Verify before publishing.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.094,
+        "worstTitleAgainst": "netflix-prize-winning-blend-never-deployed-2012",
+        "worstDescriptionSimilarity": 0.238,
+        "combo": "reel:#0A0D12:#4D8DF0:#E9EEF5",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    }
+  ]
+}

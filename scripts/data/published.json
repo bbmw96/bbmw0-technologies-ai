@@ -498,7 +498,10 @@
     "reel:sphinx-nose-not-napoleon-norden-1737",
     "reel:seasons-tilt-not-distance-perihelion-january",
     "reel:searing-does-not-seal-in-juices-1930",
-    "reel:bats-not-blind-small-sensitive-eyes"
+    "reel:bats-not-blind-small-sensitive-eyes",
+    "reel:watson-five-computers-quote-no-evidence-ibm-701-1953",
+    "reel:microwave-oven-first-radarange-750-pounds-1947",
+    "reel:photoshop-display-thesis-barneyscan-licensed-not-bought-1988"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -8696,6 +8699,49 @@
       "youtubeId": "AwTLTsw5JZE",
       "youtubeUrl": "https://youtu.be/AwTLTsw5JZE",
       "uploadedAt": "2026-12-23T16:17:12.756Z",
+      "privacy": "public"
+    },
+    {
+      "id": "watson-five-computers-quote-no-evidence-ibm-701-1953",
+      "date": "2026-12-24",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "\"I think there is a world market for about five computers.\"",
+      "description": "\"I think there is a world market for about five computers.\" It is usually pinned on IBM's Thomas Watson, in 1943.\n\nThere is no solid evidence he ever said it. IBM searched its own documents and found nothing, says Quote Investigator.\n\nThomas J. Watson Jr. (1953): told IBM stockholders about sales of the new IBM 701\n\n\"We expected to get orders for five machines.\" The sentence went on: \"we came home with orders for 18.\"\n\n18 orders: for the IBM 701, after a sales trip that expected five.\n\nThe earliest version found dates from 1981. It appeared in Facts and Fallacies, with no precise citation.\n\nA sales success may have been garbled into a bad forecast.\n\nSources:\n- https://quoteinvestigator.com/2026/08/29/market-five/\n- https://freakonomics.com/2008/04/17/our-daily-bleg-did-ibm-really-see-a-world-market-for-about-five-computers/\n- https://history.computer.org/watson-sr.html\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube"
+    },
+    {
+      "id": "microwave-oven-first-radarange-750-pounds-1947",
+      "date": "2026-12-24",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "A melted snack. A chocolate bar in an engineer's pocket led to the microwave oven.",
+      "description": "A chocolate bar in an engineer's pocket led to the microwave oven. Percy Spencer then tried popcorn.\n\nPercy Spencer (1945): a Raytheon engineer who had left grammar school at 12\n\nThe first Radarange of 1947 was built for businesses. It stood nearly six feet tall.\n\n750 pounds: roughly what that first commercial oven weighed.\n\nA countertop model for homes arrived in 1967. Amana sold it for 495 dollars.\n\nYour microwave started out taller than most cooks.\n\nSources:\n- https://blogs.loc.gov/inside_adams/2021/01/microwaves/\n- https://lemelson.mit.edu/resources/percy-spencer\n- https://spectrum.ieee.org/a-history-of-the-microwave-oven\n- https://www.history.com/topics/inventions/microwave-oven-invention\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube"
+    },
+    {
+      "id": "photoshop-display-thesis-barneyscan-licensed-not-bought-1988",
+      "date": "2026-12-24",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The first name. Photoshop started as Display.",
+      "description": "Photoshop started as Display. It showed greys on a black and white screen.\n\nThomas Knoll (1987): a doctoral student at Michigan who wrote it as a private project\n\nHis brother John wanted an image editor. John worked at Industrial Light and Magic.\n\n200 copies: roughly, shipped with Barneyscan scanners before Adobe sold it.\n\nAdobe licensed it. It did not buy it. The handshake came in autumn 1988.\n\nA side project became a verb.\n\nSources:\n- https://ptgmedia.pearsoncmg.com/images/0321115643/excerpts/0321115643_pp117-122.pdf\n- https://www.historyofinformation.com/detail.php?id=1012\n- https://lowendmac.com/2014/the-origin-of-photoshop/\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "app",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "20w9TEZEF64",
+      "youtubeUrl": "https://youtu.be/20w9TEZEF64",
+      "uploadedAt": "2026-12-24T16:03:28.731Z",
       "privacy": "public"
     }
   ]

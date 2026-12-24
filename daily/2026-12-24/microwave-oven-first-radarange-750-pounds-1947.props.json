@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (microwave-oven-first-radarange-750-pounds-1947)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0A0D12",
+    "ink": "#E9EEF5",
+    "accent": "#4D8DF0",
+    "muted": "#69758A"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "A melted snack",
+      "text": "A chocolate bar in an engineer's pocket led to the microwave oven.",
+      "note": "Percy Spencer then tried popcorn.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "credit",
+      "year": "1945",
+      "name": "Percy Spencer",
+      "role": "a Raytheon engineer who had left grammar school at 12",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "statement",
+      "lead": "Not for your kitchen",
+      "text": "The first Radarange of 1947 was built for businesses.",
+      "note": "It stood nearly six feet tall.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "figure",
+      "value": "750",
+      "unit": "pounds",
+      "context": "roughly what that first commercial oven weighed.",
+      "durationInFrames": 76
+    },
+    {
+      "kind": "statement",
+      "lead": "Twenty years on",
+      "text": "A countertop model for homes arrived in 1967.",
+      "note": "Amana sold it for 495 dollars.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "kicker",
+      "text": "Your microwave started out taller than most cooks.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Mind the chocolate.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (photoshop-display-thesis-barneyscan-licensed-not-bought-1988)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#08121F",
+    "ink": "#EAF2FC",
+    "accent": "#4DA3FF",
+    "muted": "#667A94"
+  },
+  "niche": "app",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The first name",
+      "text": "Photoshop started as Display.",
+      "note": "It showed greys on a black and white screen.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "credit",
+      "year": "1987",
+      "name": "Thomas Knoll",
+      "role": "a doctoral student at Michigan who wrote it as a private project",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "statement",
+      "lead": "The push",
+      "text": "His brother John wanted an image editor.",
+      "note": "John worked at Industrial Light and Magic.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "figure",
+      "value": "200",
+      "unit": "copies",
+      "context": "roughly, shipped with Barneyscan scanners before Adobe sold it.",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "statement",
+      "lead": "The deal",
+      "text": "Adobe licensed it. It did not buy it.",
+      "note": "The handshake came in autumn 1988.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "kicker",
+      "text": "A side project became a verb.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Version 1.0 arrived in February 1990.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
