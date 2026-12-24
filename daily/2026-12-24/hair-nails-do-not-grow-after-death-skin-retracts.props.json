@@ -1,0 +1,54 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (hair-nails-do-not-grow-after-death-skin-retracts)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#12100F",
+    "ink": "#F4EFEA",
+    "accent": "#C9A27E",
+    "muted": "#857A70"
+  },
+  "niche": "biology",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "A grim old belief",
+      "text": "Hair and nails do not grow after death.",
+      "note": "They only look as if they do.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "statement",
+      "lead": "What happens",
+      "text": "The skin dries out and pulls back.",
+      "note": "More of each nail and hair is left showing.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "statement",
+      "lead": "Why growth stops",
+      "text": "Growing needs a supply of hormones and energy.",
+      "note": "A body that has died cannot keep that going.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "credit",
+      "year": "2007",
+      "name": "Vreeman and Carroll",
+      "role": "two doctors who tested common medical myths in the BMJ",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "kicker",
+      "text": "The nails stay put. The skin moves.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Check what really changed.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

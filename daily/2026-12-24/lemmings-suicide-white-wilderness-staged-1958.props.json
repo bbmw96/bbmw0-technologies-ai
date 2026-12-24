@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (lemmings-suicide-white-wilderness-staged-1958)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0C1216",
+    "ink": "#EEF3F5",
+    "accent": "#8FC7D9",
+    "muted": "#6E828C"
+  },
+  "niche": "animals",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The story",
+      "text": "Lemmings throw themselves off cliffs in mass suicide.",
+      "note": "Alaska Fish and Game says they do not.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "statement",
+      "lead": "What they really do",
+      "text": "When food runs out, lemmings disperse.",
+      "note": "They can swim, and some drown on the way.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "credit",
+      "year": "1958",
+      "name": "White Wilderness",
+      "role": "a Disney nature film that won the Oscar for best documentary feature",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "statement",
+      "lead": "The set",
+      "text": "Lemmings were filmed on a snow-covered turntable.",
+      "note": "They had been bought from Inuit children in Manitoba, the department says.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "statement",
+      "lead": "The cliff",
+      "text": "Then the filmmakers threw them off it.",
+      "note": "The sea below was actually a river.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "statement",
+      "lead": "The exposure",
+      "text": "A Canadian broadcaster later revealed the staging.",
+      "note": "The CBC investigated the film in the early 1980s.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "kicker",
+      "text": "The lemmings did not jump. They were thrown.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Question the footage.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
