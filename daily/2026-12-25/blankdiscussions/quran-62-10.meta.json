@@ -36,5 +36,20 @@
     "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 whole-word hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:62:10 NEW. Fixes applied: ko.korean: \"너 희가\" -> \"너희가\"."
   },
   "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-25/quran-62-10-slide-NN.png --props=daily/2026-12-25/blankdiscussions/quran-62-10.slide-NN.json",
-  "status": "rendered_and_hosted"
+  "status": "published",
+  "published": {
+    "mediaId": "18121729658124961",
+    "permalink": "https://www.instagram.com/p/DhYFTDQlLDO/",
+    "publishedAt": "2026-12-25T15:18:51Z",
+    "hostingUrls": [
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-25/blankdiscussions/renders/quran-62-10-slide-01.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-25/blankdiscussions/renders/quran-62-10-slide-02.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-25/blankdiscussions/renders/quran-62-10-slide-03.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-25/blankdiscussions/renders/quran-62-10-slide-04.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-25/blankdiscussions/renders/quran-62-10-slide-05.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-25/blankdiscussions/renders/quran-62-10-slide-06.png",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-25/blankdiscussions/renders/quran-62-10-slide-07.png"
+    ],
+    "publishedVia": "Composio INSTAGRAM_CREATE_CAROUSEL_CONTAINER + INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH (account BlankDiscussions)"
+  }
 }
