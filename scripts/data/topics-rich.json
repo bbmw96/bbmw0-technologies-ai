@@ -29011,6 +29011,704 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "sunflowers-only-young-ones-follow-the-sun-circadian-2016",
+      "niche": "biology",
+      "verified": true,
+      "sources": [
+        "https://www.ucdavis.edu/news/sunflowers-move-clock: young sunflowers face east at dawn, swing west and turn back at night; they kept swinging for a few days under a fixed indoor light; mature ones settle facing east; east facing flowers drew five times as many pollinators.",
+        "https://ui.adsabs.harvard.edu/abs/2016Sci...353..587A: abstract of the Science paper; young plants track the sun, mature plants stop with heads facing east, linked to more growth and pollinator visits.",
+        "https://nature.berkeley.edu/node/10670: staked plants that could not move had less biomass and leaf area."
+      ],
+      "verifiedNote": "Checked 25 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: that every sunflower variety behaves the same way.",
+      "palette": {
+        "bg": "#141205",
+        "ink": "#FAF6E4",
+        "accent": "#F5C518",
+        "muted": "#8A8058"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Look again",
+          "text": "Grown sunflowers do not follow the sun.",
+          "note": "It is the young ones that do."
+        },
+        {
+          "kind": "statement",
+          "lead": "Daily round",
+          "text": "Young heads swing from east to west.",
+          "note": "Overnight they turn back to face the dawn."
+        },
+        {
+          "kind": "statement",
+          "lead": "Inner clock",
+          "text": "Indoors, under a fixed light, they kept swinging.",
+          "note": "The rhythm carried on for a few days."
+        },
+        {
+          "kind": "statement",
+          "lead": "Growing up",
+          "text": "Mature flowers stop and face east.",
+          "note": "They warm up faster in the morning."
+        },
+        {
+          "kind": "figure",
+          "value": "5",
+          "unit": "times",
+          "context": "as many pollinating insects came to flowers facing east as to west"
+        },
+        {
+          "kind": "kicker",
+          "text": "Bees like a warm breakfast."
+        },
+        {
+          "kind": "sign",
+          "line": "Look which way they face.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "wrinkly-fingers-nervous-system-not-soaking-up-water",
+      "niche": "biology",
+      "verified": true,
+      "sources": [
+        "https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-why-do-we-get-prune-fingers-180956024/: nerve damage stops fingers wrinkling; blood vessels constrict; a 2014 Berlin repeat found wrinkles made no difference.",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3885627/: Haseleu and colleagues 2014; Lewis and Pickering in the 1930s saw no wrinkling with median nerve palsy; 40 people in the dexterity test; no benefit found.",
+        "https://www.ncl.ac.uk/press/articles/archive/2013/01/getagrip-whywegetwrinklyfingersandtoes.html: 2013 study found people 12% faster with wet marbles when wrinkled."
+      ],
+      "verifiedNote": "Checked 25 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: that wrinkles evolved for grip, which is disputed.",
+      "palette": {
+        "bg": "#0B1416",
+        "ink": "#E8F6F8",
+        "accent": "#4FC3D9",
+        "muted": "#66868C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Not soaking",
+          "text": "Wrinkly fingers are not just skin soaking up water.",
+          "note": "Your nervous system makes them."
+        },
+        {
+          "kind": "statement",
+          "lead": "The clue",
+          "text": "Fingers with damaged nerves may not wrinkle at all.",
+          "note": "Doctors noticed this in the 1930s."
+        },
+        {
+          "kind": "statement",
+          "lead": "The mechanism",
+          "text": "Blood vessels under the skin tighten.",
+          "note": "The skin above is pulled into folds."
+        },
+        {
+          "kind": "credit",
+          "year": "2013",
+          "name": "Newcastle University",
+          "role": "found wrinkled fingers moved wet marbles 12 per cent faster"
+        },
+        {
+          "kind": "credit",
+          "year": "2014",
+          "name": "A Berlin team",
+          "role": "repeated the test with 40 people and found no benefit"
+        },
+        {
+          "kind": "kicker",
+          "text": "The cause is clearer than the purpose."
+        },
+        {
+          "kind": "sign",
+          "line": "Check your fingers after the bath.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "wood-wide-web-claims-outran-evidence-karst-2023",
+      "niche": "biology",
+      "verified": true,
+      "sources": [
+        "https://www.ualberta.ca/en/folio/2023/02/do-trees-really-talk-to-each-other-through-underground-fungal-networks.html: Karst, Jones and Hoeksema in Nature Ecology and Evolution; three popular claims not well supported; review of 26 studies; fungal networks do exist.",
+        "https://www.ualberta.ca/en/news/news-releases-and-statements/news-releases/2023/02-february/do-forest-trees-really-talk-through-underground-fungi.html: no peer reviewed field study backs the claim that trees send warnings through the network."
+      ],
+      "verifiedNote": "Checked 25 Dec 2026 through fetch agents, which returned quotes from each page. Other researchers disagree with the authors, so the beats attribute the verdicts to them. Not claimed: that trees never share resources.",
+      "palette": {
+        "bg": "#0C130C",
+        "ink": "#EDF5E8",
+        "accent": "#8FCB6B",
+        "muted": "#6C8264"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The story",
+          "text": "You may have heard that trees talk through fungi.",
+          "note": "Scientists checked how strong the evidence is."
+        },
+        {
+          "kind": "credit",
+          "year": "2023",
+          "name": "Karst, Jones and Hoeksema",
+          "role": "reviewed the claims in Nature Ecology and Evolution"
+        },
+        {
+          "kind": "statement",
+          "lead": "What is real",
+          "text": "Shared fungal networks do exist.",
+          "note": "Fungi on roots are essential to trees."
+        },
+        {
+          "kind": "statement",
+          "lead": "Warnings",
+          "text": "No published field study showed trees sending warnings this way.",
+          "note": "That was the authors' finding."
+        },
+        {
+          "kind": "figure",
+          "value": "26",
+          "unit": "studies",
+          "context": "on seedlings were reviewed, with neutral effects the most common result"
+        },
+        {
+          "kind": "kicker",
+          "text": "A lovely idea still needs evidence."
+        },
+        {
+          "kind": "sign",
+          "line": "Ask what was measured.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "petrichor-word-for-rain-smell-coined-1964-csiro",
+      "niche": "weather",
+      "verified": true,
+      "sources": [
+        "https://www.csiro.au/en/news/All/Articles/2015/March/The-smell-of-rain-how-our-scientists-invented-a-new-word: Bear and Thomas described petrichor in Nature, 7 March 1964; Greek roots; oil released by moisture; 2015 MIT high speed camera work on bubbles and aerosols.",
+        "https://en.wikipedia.org/wiki/Petrichor: paper titled Nature of Argillaceous Odour; soil bacteria produce geosmin.",
+        "https://metoffice.gov.uk/learning/precipitation/rain/petrichor: smell combines plant oils and chemicals from soil bacteria."
+      ],
+      "verifiedNote": "Checked 25 Dec 2026 through fetch agents, which returned quotes from each page. Wikipedia says Thomas coined the word while CSIRO credits both, so both are named. Not claimed: that the MIT work settles how the smell travels.",
+      "palette": {
+        "bg": "#0D1218",
+        "ink": "#EAF1F8",
+        "accent": "#7FB2E5",
+        "muted": "#66788C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Fresh word",
+          "text": "The smell of rain got its name in 1964.",
+          "note": "The word is petrichor."
+        },
+        {
+          "kind": "credit",
+          "year": "1964",
+          "name": "Isabel Bear and Richard Thomas",
+          "role": "of Australia's CSIRO, who described it in the journal Nature"
+        },
+        {
+          "kind": "statement",
+          "lead": "The roots",
+          "text": "Petra means stone in Greek.",
+          "note": "Ichor was the blood of the gods."
+        },
+        {
+          "kind": "statement",
+          "lead": "The smell",
+          "text": "Oils from plants and chemicals from soil bacteria.",
+          "note": "Moisture sets them free."
+        },
+        {
+          "kind": "statement",
+          "lead": "The spray",
+          "text": "Raindrops trap tiny bubbles that burst.",
+          "note": "High speed cameras caught them in 2015."
+        },
+        {
+          "kind": "kicker",
+          "text": "Stone, rain and a little myth."
+        },
+        {
+          "kind": "sign",
+          "line": "Breathe in the next shower.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "heat-lightning-is-just-a-distant-storm",
+      "niche": "weather",
+      "verified": true,
+      "sources": [
+        "https://www.weather.gov/safety/lightning-heat: heat lightning is not a type of lightning; it is light from a distant storm; thunder is heard only about 10 miles from a flash.",
+        "https://weather.gov/fwd/ltgmythvfact: the storm may be moving in your direction.",
+        "https://weather.com/news/news/2023-06-26-heat-lightning-is-it-real: hills, trees and the curve of the Earth can hide the bolt while clouds reflect the light."
+      ],
+      "verifiedNote": "Checked 25 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: a maximum distance at which lightning can be seen.",
+      "palette": {
+        "bg": "#110D1A",
+        "ink": "#F1ECFA",
+        "accent": "#B794F6",
+        "muted": "#776C8C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "No such kind",
+          "text": "Heat lightning is not a special kind of lightning.",
+          "note": "It is a thunderstorm far away."
+        },
+        {
+          "kind": "figure",
+          "value": "10",
+          "unit": "miles",
+          "context": "is about as far as thunder can be heard from a flash"
+        },
+        {
+          "kind": "statement",
+          "lead": "Silent sky",
+          "text": "You see the glow but hear nothing.",
+          "note": "The sound fades before it reaches you."
+        },
+        {
+          "kind": "statement",
+          "lead": "Hidden bolt",
+          "text": "Hills, trees or the curve of the Earth can hide it.",
+          "note": "Clouds still reflect the light."
+        },
+        {
+          "kind": "statement",
+          "lead": "Take care",
+          "text": "That distant storm may be coming your way.",
+          "note": "So says the US weather service."
+        },
+        {
+          "kind": "kicker",
+          "text": "Quiet does not mean harmless."
+        },
+        {
+          "kind": "sign",
+          "line": "Head indoors if it draws near.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "mercury-solar-day-176-longer-than-88-day-year",
+      "niche": "space",
+      "verified": true,
+      "sources": [
+        "https://science.nasa.gov/mercury/facts: rotation 59 Earth days, year 88, one solar day 176; the Sun can appear to rise, set and rise again from some places; days up to 430C and nights down to minus 180C.",
+        "https://spaceplace.nasa.gov/all-about-mercury/en: one sunrise every 176 Earth days; a year is 88 Earth days."
+      ],
+      "verifiedNote": "Checked 25 Dec 2026 through fetch agents, which returned quotes from each page. The longer day is the solar day, sunrise to sunrise; the spin alone takes 59 days. Not claimed: that it is the only body like this.",
+      "palette": {
+        "bg": "#121010",
+        "ink": "#F4EFE8",
+        "accent": "#D9A066",
+        "muted": "#807568"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Odd clock",
+          "text": "On Mercury a day outlasts a year.",
+          "note": "Counted from one sunrise to the next."
+        },
+        {
+          "kind": "figure",
+          "value": "88",
+          "unit": "days",
+          "context": "of Earth time make one Mercury year"
+        },
+        {
+          "kind": "figure",
+          "value": "176",
+          "unit": "days",
+          "context": "of Earth time pass from one Mercury sunrise to the next"
+        },
+        {
+          "kind": "statement",
+          "lead": "The spin",
+          "text": "It turns once every 59 days.",
+          "note": "Its fast orbit stretches out the day."
+        },
+        {
+          "kind": "statement",
+          "lead": "Double dawn",
+          "text": "In places the Sun seems to rise, set and rise again.",
+          "note": "It happens when Mercury is nearest the Sun."
+        },
+        {
+          "kind": "kicker",
+          "text": "Two years for every day."
+        },
+        {
+          "kind": "sign",
+          "line": "Be glad of a short Monday.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "hawaiian-pizza-made-in-canada-panopoulos-1962",
+      "niche": "food",
+      "verified": true,
+      "sources": [
+        "https://thecanadianencyclopedia.ca/en/article/sam-panopolous: born in Greece in 1934, left in 1954, ran the Satellite in Chatham from October 1962, named the pizza after the brand of canned pineapple, did not trademark it.",
+        "https://time.com/4814056/hawaiian-pizza-pineapple-sam-panopoulos-death: tried pineapple on pizza in 1962; named after the pineapple brand."
+      ],
+      "verifiedNote": "Checked 25 Dec 2026 through fetch agents, which returned quotes from each page. His being first is his own claim, so the beat says so. His age at death differs between the two pages and is left out.",
+      "palette": {
+        "bg": "#160F08",
+        "ink": "#FBF2E2",
+        "accent": "#F2B134",
+        "muted": "#8F7A55"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Not Hawaii",
+          "text": "Hawaiian pizza comes from Canada.",
+          "note": "Or so its maker said."
+        },
+        {
+          "kind": "credit",
+          "year": "1954",
+          "name": "Sam Panopoulos",
+          "role": "left Greece for Canada at the age of 20"
+        },
+        {
+          "kind": "credit",
+          "year": "1962",
+          "name": "Chatham, Ontario",
+          "role": "where he says he first tried pineapple on a pizza"
+        },
+        {
+          "kind": "statement",
+          "lead": "The name",
+          "text": "He named it after the tin.",
+          "note": "Hawaiian was the brand of canned pineapple."
+        },
+        {
+          "kind": "statement",
+          "lead": "No claim",
+          "text": "He never registered a trademark or patent.",
+          "note": "The idea was left unprotected."
+        },
+        {
+          "kind": "kicker",
+          "text": "A label became a whole pizza."
+        },
+        {
+          "kind": "sign",
+          "line": "Argue about pineapple kindly.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "german-chocolate-cake-named-after-sam-german-not-germany",
+      "niche": "food",
+      "verified": true,
+      "sources": [
+        "https://www.npr.org/transcripts/11331541: German invented a sweet baking chocolate for Baker's in 1852; a Texas homemaker's recipe in a Dallas newspaper in 1957; sales rose 73 percent in a year; the apostrophe s was lost.",
+        "https://www.snopes.com/fact-check/germanely-chocolate-cake/: Sam German developed the bar in 1852; named after an American called German.",
+        "https://en.wikipedia.org/wiki/German_chocolate_cake: the Dallas Morning News recipe is credited to Lucy Clay; gives 1853 for the chocolate."
+      ],
+      "verifiedNote": "Checked 25 Dec 2026 through fetch agents, which returned quotes from each page. Wikipedia gives 1853 against 1852 elsewhere, and describes German as English American, so no nationality is claimed. A 1956 recipe also exists, so 1957 is not called the first.",
+      "palette": {
+        "bg": "#160C09",
+        "ink": "#F8ECE4",
+        "accent": "#C9784F",
+        "muted": "#8C6A5A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Not German",
+          "text": "German chocolate cake is not from Germany.",
+          "note": "German was a man's surname."
+        },
+        {
+          "kind": "credit",
+          "year": "1852",
+          "name": "Sam German",
+          "role": "developed a sweet baking chocolate for the Baker's company"
+        },
+        {
+          "kind": "credit",
+          "year": "1957",
+          "name": "A Dallas newspaper",
+          "role": "printed the home recipe that made the cake famous"
+        },
+        {
+          "kind": "figure",
+          "value": "73",
+          "unit": "per cent",
+          "context": "is the reported jump in sales of the chocolate within a year"
+        },
+        {
+          "kind": "statement",
+          "lead": "Lost letters",
+          "text": "It was German's chocolate cake.",
+          "note": "The apostrophe and s slipped away."
+        },
+        {
+          "kind": "kicker",
+          "text": "One lost apostrophe moved a cake abroad."
+        },
+        {
+          "kind": "sign",
+          "line": "Give Sam his s back.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "alpha-wolf-idea-captive-packs-mech-family",
+      "niche": "animals",
+      "verified": true,
+      "sources": [
+        "https://wolf.org/wp-content/uploads/2020/06/IW_summer2020_50yrs.pdf: Schenkel 1947 called captive wolves alphas; Mech's 1970 book; Mech says he refuted the label in 1999.",
+        "https://pubs.usgs.gov/publication/1001725: Mech 1999; 13 summers on Ellesmere Island; the typical pack is a family with the parents guiding it.",
+        "https://www.scientificamerican.com/article/is-the-alpha-wolf-idea-a-myth/: most packs are families and fights for supremacy are rare; some large packs may still fit the term."
+      ],
+      "verifiedNote": "Checked 25 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: that dominance never happens. Mech and others allow that some complex packs may have alphas. The print status of the 1970 book differs between pages and is left out.",
+      "palette": {
+        "bg": "#0E1114",
+        "ink": "#EEF2F5",
+        "accent": "#9FB8C8",
+        "muted": "#6E7C86"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Pack myth",
+          "text": "Most wild wolf packs are not ruled by a fighter.",
+          "note": "They are usually families."
+        },
+        {
+          "kind": "credit",
+          "year": "1947",
+          "name": "Rudolf Schenkel",
+          "role": "studied captive wolves and called the leaders alphas"
+        },
+        {
+          "kind": "credit",
+          "year": "1970",
+          "name": "L. David Mech",
+          "role": "used the term in a classic book about wolves"
+        },
+        {
+          "kind": "figure",
+          "value": "13",
+          "unit": "summers",
+          "context": "of watching wild wolves on Ellesmere Island fed into his study"
+        },
+        {
+          "kind": "statement",
+          "lead": "The finding",
+          "text": "The leaders are mostly just the parents.",
+          "note": "Mech published this in 1999."
+        },
+        {
+          "kind": "kicker",
+          "text": "He corrected his own famous word."
+        },
+        {
+          "kind": "sign",
+          "line": "Call them mum and dad.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "retweet-invented-by-users-before-twitter-button-2009",
+      "niche": "app",
+      "verified": true,
+      "sources": [
+        "https://qz.com/135149/the-first-ever-hashtag-reply-and-retweet-as-twitter-users-invented-them: Eric Rice rebroadcast a reply on 17 April 2007, as far as anyone can tell; official button November 2009.",
+        "https://people.mpi-sws.org/~gummadi/papers/kooti-icwsm2012.pdf: Kooti and others; first RT by TDavid on 25 January 2008; earlier via and Retweet forms.",
+        "https://theryanking.com/post/retweet-button/: a Twitter engineer who built the button says users invented the idea."
+      ],
+      "verifiedNote": "Checked 25 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: a single undisputed first retweet; an earlier via form from March 2007 exists in the paper.",
+      "palette": {
+        "bg": "#07141C",
+        "ink": "#E9F6FC",
+        "accent": "#35B6F2",
+        "muted": "#5E7E8E"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Homemade",
+          "text": "Twitter did not invent the retweet.",
+          "note": "Its users did."
+        },
+        {
+          "kind": "statement",
+          "lead": "By hand",
+          "text": "People copied a post and sent it again.",
+          "note": "They added the writer's name."
+        },
+        {
+          "kind": "credit",
+          "year": "2008",
+          "name": "A user called TDavid",
+          "role": "posted the earliest RT found by researchers, on 25 January"
+        },
+        {
+          "kind": "statement",
+          "lead": "Rival forms",
+          "text": "Some wrote via, others wrote Retweet.",
+          "note": "RT was short, and space was tight."
+        },
+        {
+          "kind": "credit",
+          "year": "2009",
+          "name": "Twitter",
+          "role": "added an official retweet button in November"
+        },
+        {
+          "kind": "kicker",
+          "text": "The feature was already there."
+        },
+        {
+          "kind": "sign",
+          "line": "Watch what your users invent.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "progress-bar-study-myers-1985-86-per-cent-preferred",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://www.cs.cmu.edu/~bam/papers/percentdoneCHI85.pdf: Myers, CHI 1985, University of Toronto; 48 subjects, about one fifth novices; 86.1% liked progress indicators; ran on a PERQ workstation.",
+        "https://hcii.cmu.edu/news/nyt-highlights-myers-role-popularizing-progress-bars: Myers was then a graduate student; same 48 students and 86 per cent."
+      ],
+      "verifiedNote": "Checked 25 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: that Myers invented the progress bar, or that bars shorten waits; the paper measured preference, not time.",
+      "palette": {
+        "bg": "#0A100F",
+        "ink": "#E9F7F2",
+        "accent": "#2ED3A2",
+        "muted": "#5F8076"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "That bar",
+          "text": "The loading bar was put to the test in 1985.",
+          "note": "Did people like seeing how far along they were?"
+        },
+        {
+          "kind": "credit",
+          "year": "1985",
+          "name": "Brad Myers",
+          "role": "tested progress indicators at the University of Toronto"
+        },
+        {
+          "kind": "figure",
+          "value": "48",
+          "unit": "people",
+          "context": "took part in the experiment"
+        },
+        {
+          "kind": "figure",
+          "value": "86",
+          "unit": "per cent",
+          "context": "said they liked having the progress indicator"
+        },
+        {
+          "kind": "statement",
+          "lead": "Read it right",
+          "text": "The study measured what people liked.",
+          "note": "It did not show the wait got shorter."
+        },
+        {
+          "kind": "kicker",
+          "text": "Liked is not the same as faster."
+        },
+        {
+          "kind": "sign",
+          "line": "Show people where they are.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "personal-stereo-andreas-pavel-stereobelt-before-walkman",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://www.taipeitimes.com/News/bizfocus/archives/2005/12/18/2003284964: New York Times story; first test February 1972; patent March 1977 in Milan; Walkman 1979; 1986 limited deal; UK case dismissed 1996; settled 2003, sum undisclosed.",
+        "https://tollbit.theregister.com/2004/06/01/walkman_patent_case: 1977 patent, 1979 Walkman, out of court settlement reported.",
+        "https://en.wikipedia.org/wiki/Andreas_Pavel: Stereobelt patent filed in Italy in March 1977, then other countries."
+      ],
+      "verifiedNote": "Checked 25 Dec 2026 through fetch agents, which returned quotes from each page. The settlement sum differs widely between reports and is left out. Not claimed: that Sony copied Pavel; he lost the British case.",
+      "palette": {
+        "bg": "#140D14",
+        "ink": "#F8EEF6",
+        "accent": "#E86FB0",
+        "muted": "#8A6680"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Before Sony",
+          "text": "A man tried out a personal stereo years before the Walkman.",
+          "note": "He called it the Stereobelt."
+        },
+        {
+          "kind": "credit",
+          "year": "1972",
+          "name": "Andreas Pavel",
+          "role": "first tried it out in Switzerland that February"
+        },
+        {
+          "kind": "credit",
+          "year": "1977",
+          "name": "A patent in Milan",
+          "role": "was followed by filings in several other countries"
+        },
+        {
+          "kind": "credit",
+          "year": "1979",
+          "name": "Sony",
+          "role": "began selling the Walkman"
+        },
+        {
+          "kind": "statement",
+          "lead": "The fight",
+          "text": "Pavel lost his British court case in 1996.",
+          "note": "It left him with heavy costs."
+        },
+        {
+          "kind": "credit",
+          "year": "2003",
+          "name": "A private settlement",
+          "role": "ended the dispute, and the sum was not disclosed"
+        },
+        {
+          "kind": "kicker",
+          "text": "Losing in court was not the end."
+        },
+        {
+          "kind": "sign",
+          "line": "Keep your dated notes.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
