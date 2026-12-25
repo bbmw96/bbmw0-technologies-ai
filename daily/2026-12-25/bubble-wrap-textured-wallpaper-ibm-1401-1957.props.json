@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (bubble-wrap-textured-wallpaper-ibm-1401-1957)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0E1013",
+    "ink": "#F0F2F4",
+    "accent": "#5CC8B0",
+    "muted": "#747D86"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Wrong product",
+      "text": "Bubble Wrap was meant to be wallpaper.",
+      "note": "A textured one.",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "credit",
+      "year": "1957",
+      "name": "Fielding and Chavannes",
+      "role": "sealed two shower curtains together and trapped the air",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "statement",
+      "lead": "Second try",
+      "text": "It was offered as greenhouse insulation.",
+      "note": "That did not catch on either.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "credit",
+      "year": "1960",
+      "name": "Sealed Air",
+      "role": "the company founded to make something of it",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "statement",
+      "lead": "Third time",
+      "text": "It found its job protecting an IBM computer in transit.",
+      "note": "The machine was the IBM 1401.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "kicker",
+      "text": "Two misses, then the parcel.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Try one more use.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

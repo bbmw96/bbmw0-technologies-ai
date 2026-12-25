@@ -504,7 +504,10 @@
     "reel:photoshop-display-thesis-barneyscan-licensed-not-bought-1988",
     "reel:knuckle-cracking-unger-one-hand-sixty-years",
     "reel:lemmings-suicide-white-wilderness-staged-1958",
-    "reel:hair-nails-do-not-grow-after-death-skin-retracts"
+    "reel:hair-nails-do-not-grow-after-death-skin-retracts",
+    "reel:mendeleev-dream-63-elements-first-draft-1-march-1869",
+    "reel:bbc-domesday-1986-discs-rescued-not-lost",
+    "reel:bubble-wrap-textured-wallpaper-ibm-1401-1957"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -8792,6 +8795,57 @@
       "youtubeId": "oz0PomXIlro",
       "youtubeUrl": "https://youtu.be/oz0PomXIlro",
       "uploadedAt": "2026-12-24T16:08:10.603Z",
+      "privacy": "public"
+    },
+    {
+      "id": "mendeleev-dream-63-elements-first-draft-1-march-1869",
+      "date": "2026-12-25",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Mendeleev is said to have dreamed the periodic table.",
+      "description": "Mendeleev is said to have dreamed the periodic table. History Today says he told an unnamed friend, then adds that this may not be true.\n\n63 elements: How many were known when he printed his first draft table on 1 March 1869.\n\nWithin two weeks, 200 printed copies were on their way to colleagues. Babaev says 150 were in Russian and 50 in French, sent on 13 March.\n\nGallium (1875): Found by P. E. Lecoq de Boisbaudran. Mendeleev had predicted it as eka-aluminium.\n\nWhen gallium's density was re-measured, Mendeleev's prediction held. Babaev says the properties nearly matched, except the density, until it was measured again.\n\nScandium followed in 1879 and germanium in 1886. Found by L. Nilson and C. Winkler, and matched to his eka-boron and eka-silicium.\n\nThe table did not need a dream. It made predictions that could be tested.\n\nSources:\n- https://www.historytoday.com/archive/months-past/discovery-periodic-table\n- https://www.chem.msu.ru/eng/misc/babaev/papers/139e.pdf\n- https://newscenter.lbl.gov/2019/12/20/twas-the-night-before-the-periodic-table/\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "science",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "zNOeibrtztA",
+      "youtubeUrl": "https://youtu.be/zNOeibrtztA",
+      "uploadedAt": "2026-12-25T16:10:01.659Z",
+      "privacy": "public"
+    },
+    {
+      "id": "bbc-domesday-1986-discs-rescued-not-lost",
+      "date": "2026-12-25",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The warning tale. The 1986 digital Domesday Book was never lost.",
+      "description": "The 1986 digital Domesday Book was never lost. It is often told as a disc nobody could read.\n\nBBC Domesday Project (1986): published on LaserDisc, 900 years after the original\n\nOver a million people helped to build it. Schools across the country surveyed their area.\n\nThe players and computers were becoming rare. Some original machines still worked.\n\nCAMiLEON team (2002): showed it running again on emulation software\n\nThe data survived. The danger was the hardware.\n\nSources:\n- https://en.wikipedia.org/wiki/BBC_Domesday_Project\n- http://www.ariadne.ac.uk/issue/36/tna/\n- https://www.technologyreview.com/2003/12/03/233535/the-myth-of-doomed-data/amp/\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "KYbhbVQmp_s",
+      "youtubeUrl": "https://youtu.be/KYbhbVQmp_s",
+      "uploadedAt": "2026-12-25T16:08:18.410Z",
+      "privacy": "public"
+    },
+    {
+      "id": "bubble-wrap-textured-wallpaper-ibm-1401-1957",
+      "date": "2026-12-25",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Bubble Wrap was meant to be wallpaper.",
+      "description": "Bubble Wrap was meant to be wallpaper. A textured one.\n\nFielding and Chavannes (1957): sealed two shower curtains together and trapped the air\n\nIt was offered as greenhouse insulation. That did not catch on either.\n\nSealed Air (1960): the company founded to make something of it\n\nIt found its job protecting an IBM computer in transit. The machine was the IBM 1401.\n\nTwo misses, then the parcel.\n\nSources:\n- https://www.smithsonianmag.com/innovation/accidental-invention-bubble-wrap-180971325/\n- https://en.wikipedia.org/wiki/Bubble_Wrap_(brand)\n- https://www.mentalfloss.com/history/bubble-wrap-was-originally-supposed-be-wallpaper\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "tech",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "afB5byFL0Zc",
+      "youtubeUrl": "https://youtu.be/afB5byFL0Zc",
+      "uploadedAt": "2026-12-25T16:08:57.241Z",
       "privacy": "public"
     }
   ]

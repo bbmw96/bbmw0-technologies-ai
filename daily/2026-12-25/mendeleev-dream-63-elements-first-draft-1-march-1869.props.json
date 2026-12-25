@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (mendeleev-dream-63-elements-first-draft-1-march-1869)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#10120F",
+    "ink": "#F1EFE3",
+    "accent": "#E0A93B",
+    "muted": "#9A9780"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The legend",
+      "text": "Mendeleev is said to have dreamed the periodic table.",
+      "note": "History Today says he told an unnamed friend, then adds that this may not be true.",
+      "durationInFrames": 184
+    },
+    {
+      "kind": "figure",
+      "value": "63",
+      "unit": "elements",
+      "context": "How many were known when he printed his first draft table on 1 March 1869.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "statement",
+      "lead": "The draft",
+      "text": "Within two weeks, 200 printed copies were on their way to colleagues.",
+      "note": "Babaev says 150 were in Russian and 50 in French, sent on 13 March.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "credit",
+      "year": "1875",
+      "name": "Gallium",
+      "role": "Found by P. E. Lecoq de Boisbaudran. Mendeleev had predicted it as eka-aluminium.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "statement",
+      "lead": "The test",
+      "text": "When gallium's density was re-measured, Mendeleev's prediction held.",
+      "note": "Babaev says the properties nearly matched, except the density, until it was measured again.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "statement",
+      "lead": "Two more",
+      "text": "Scandium followed in 1879 and germanium in 1886.",
+      "note": "Found by L. Nilson and C. Winkler, and matched to his eka-boron and eka-silicium.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "kicker",
+      "text": "The table did not need a dream. It made predictions that could be tested.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "sign",
+      "line": "Check the story behind the story.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

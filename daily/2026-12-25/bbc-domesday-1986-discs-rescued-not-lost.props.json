@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (bbc-domesday-1986-discs-rescued-not-lost)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#120E18",
+    "ink": "#F4F0FA",
+    "accent": "#B48CFF",
+    "muted": "#7C728C"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The warning tale",
+      "text": "The 1986 digital Domesday Book was never lost.",
+      "note": "It is often told as a disc nobody could read.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "credit",
+      "year": "1986",
+      "name": "BBC Domesday Project",
+      "role": "published on LaserDisc, 900 years after the original",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "statement",
+      "lead": "The scale",
+      "text": "Over a million people helped to build it.",
+      "note": "Schools across the country surveyed their area.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "statement",
+      "lead": "The real problem",
+      "text": "The players and computers were becoming rare.",
+      "note": "Some original machines still worked.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "credit",
+      "year": "2002",
+      "name": "CAMiLEON team",
+      "role": "showed it running again on emulation software",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "kicker",
+      "text": "The data survived. The danger was the hardware.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Copy it before you must.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
