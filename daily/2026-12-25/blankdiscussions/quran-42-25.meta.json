@@ -1,0 +1,40 @@
+{
+  "slug": "quran-42-25",
+  "date": "2026-12-25",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "carousel",
+  "caption": "And it is He who accepts repentance from his servants and pardons misdeeds, and He knows what you do.\n\nSurah Ash-Shura (42:25). Swipe through for the Arabic, then English, Mandarin, Korean and Japanese renderings.\n\nSources on the final slide.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance",
+  "tags": [
+    "Quran",
+    "IslamicReminder",
+    "Ayah",
+    "Deen",
+    "IslamicGuidance",
+    "MuslimReminder",
+    "QuranicVerses",
+    "Alhamdulillah"
+  ],
+  "theme": "chaste-111",
+  "slides": [
+    "quran-42-25.slide-01.json",
+    "quran-42-25.slide-02.json",
+    "quran-42-25.slide-03.json",
+    "quran-42-25.slide-04.json",
+    "quran-42-25.slide-05.json",
+    "quran-42-25.slide-06.json",
+    "quran-42-25.slide-07.json"
+  ],
+  "sourcing": {
+    "primary_text": "Qur'an, Surah Ash-Shura (42), Ayah 25",
+    "arabic": "Uthmani script (quran-uthmani), api.alquran.cloud. Two independent live fetches this session (2026-12-25) of GET /v1/ayah/42:25/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese, HTTP 200 each, diffed: byte-identical. Verbatim: \"وَهُوَ ٱلَّذِى يَقْبَلُ ٱلتَّوْبَةَ عَنْ عِبَادِهِۦ وَيَعْفُوا۟ عَنِ ٱلسَّيِّـَٔاتِ وَيَعْلَمُ مَا تَفْعَلُونَ\"",
+    "english": "Saheeh International (en.sahih). Verbatim: \"And it is He who accepts repentance from his servants and pardons misdeeds, and He knows what you do.\"",
+    "chinese": "Ma Jian (zh.jian). Raw: \"他准许他的众仆悔过，他饶恕一切罪恶，他知道你们的行为。\". Used verbatim.",
+    "korean": "ko.korean; source metadata lists translator as 'Unknown', credited on-slide as not specified. Raw: \"하나님은 그분 종들의 회개 함을 받아 주사 죄를 용서하여 주 시며 너희가 행하는 모든 것도 알고 계심이라\". Spacing-only fix: '회개 함을' -> '회개함을'; '주 시며' -> '주시며'. Whitespace-stripped text verified identical to raw. No wording changed.",
+    "japanese": "ja.japanese; source metadata lists translator as 'Unknown', cited as such. Verbatim: \"かれこそは，しもべたちの悔悟を受け入れ，様々な罪を許し，あなたがたの行うことを知っておられる。\"",
+    "verification_note": "All renderings from two live api.alquran.cloud fetches this session, diffed identical; none from memory. Edition metadata re-checked via /v1/edition (en.sahih Saheeh International, zh.jian Ma Jian, ko.korean Unknown, ja.japanese Unknown). Halal compliance check against scripts/data/compliance-policy.json halal wordlists (138 terms): typography only, no imagery, 0 whole-word hits. Dupcheck against local daily/*/blankdiscussions meta files: quran:42:25 NEW. Fixes applied: ko.korean: \"회개 함을\" -> \"회개함을\"; ko.korean: \"주 시며\" -> \"주시며\"."
+  },
+  "renderCommand": "npx remotion still src/compositions/registry.tsx IslamicSlide out/blankdiscussions/2026-12-25/quran-42-25-slide-NN.png --props=daily/2026-12-25/blankdiscussions/quran-42-25.slide-NN.json",
+  "status": "rendered_and_hosted"
+}
