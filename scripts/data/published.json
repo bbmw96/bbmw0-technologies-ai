@@ -507,7 +507,10 @@
     "reel:hair-nails-do-not-grow-after-death-skin-retracts",
     "reel:mendeleev-dream-63-elements-first-draft-1-march-1869",
     "reel:bbc-domesday-1986-discs-rescued-not-lost",
-    "reel:bubble-wrap-textured-wallpaper-ibm-1401-1957"
+    "reel:bubble-wrap-textured-wallpaper-ibm-1401-1957",
+    "reel:moon-far-side-not-dark-luna-3-1959",
+    "reel:heat-lightning-is-just-a-distant-storm",
+    "reel:polar-bear-hair-not-fibre-optic-koon-1998"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -8846,6 +8849,57 @@
       "youtubeId": "afB5byFL0Zc",
       "youtubeUrl": "https://youtu.be/afB5byFL0Zc",
       "uploadedAt": "2026-12-25T16:08:57.241Z",
+      "privacy": "public"
+    },
+    {
+      "id": "moon-far-side-not-dark-luna-3-1959",
+      "date": "2026-12-25",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Not so dark. The Moon has no permanently dark side.",
+      "description": "The Moon has no permanently dark side. It has a far side.\n\nThe far side gets as much sun as ours. It is hidden from us, not from the Sun.\n\nThe Moon is tidally locked to Earth. It keeps the same face turned our way.\n\nLuna 3 (1959): the Soviet spacecraft that took the first images of the far side\n\nUnseen is not the same as unlit.\n\nSources:\n- https://starchild.gsfc.nasa.gov/docs/StarChild/solar_system_level2/dark_side.html\n- https://www.pbs.org/newshour/science/never-see-far-side-moon\n- https://science.nasa.gov/moon/tidal-locking/\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "space",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "cEINmWkfpWE",
+      "youtubeUrl": "https://youtu.be/cEINmWkfpWE",
+      "uploadedAt": "2026-12-25T16:14:13.228Z",
+      "privacy": "public"
+    },
+    {
+      "id": "heat-lightning-is-just-a-distant-storm",
+      "date": "2026-12-25",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "No such kind. Heat lightning is not a special kind of lightning.",
+      "description": "Heat lightning is not a special kind of lightning. It is a thunderstorm far away.\n\n10 miles: is about as far as thunder can be heard from a flash\n\nYou see the glow but hear nothing. The sound fades before it reaches you.\n\nHills, trees or the curve of the Earth can hide it. Clouds still reflect the light.\n\nThat distant storm may be coming your way. So says the US weather service.\n\nQuiet does not mean harmless.\n\nSources:\n- https://www.weather.gov/safety/lightning-heat\n- https://weather.gov/fwd/ltgmythvfact\n- https://weather.com/news/news/2023-06-26-heat-lightning-is-it-real\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "weather",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "dWvE9ZeBoW8",
+      "youtubeUrl": "https://youtu.be/dWvE9ZeBoW8",
+      "uploadedAt": "2026-12-25T16:13:22.448Z",
+      "privacy": "public"
+    },
+    {
+      "id": "polar-bear-hair-not-fibre-optic-koon-1998",
+      "date": "2026-12-25",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "A popular fact. Polar bear hairs are not optical fibres.",
+      "description": "Polar bear hairs are not optical fibres. They do not pipe sunlight down to the skin.\n\nBears looked dark under ultraviolet light. People guessed the hairs carried that light inwards.\n\nDaniel Koon (1998): a physicist who measured how much light gets down a polar bear hair\n\nAlmost no light made the trip. Under 0.001 per cent of red light went one inch.\n\nThe hair protein itself soaks up ultraviolet. That is keratin, the stuff in your nails.\n\nA lovely theory, stopped by one inch of hair.\n\nSources:\n- https://www.gi.alaska.edu/alaska-science-forum/debunking-myth-polar-bear-hair\n- https://bear.org/myth-polar-bears-are-solar/\n- https://opg.optica.org/abstract.cfm?URI=ao-37-15-3198\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "animals",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "zTleJx-kTWo",
+      "youtubeUrl": "https://youtu.be/zTleJx-kTWo",
+      "uploadedAt": "2026-12-25T16:15:22.659Z",
       "privacy": "public"
     }
   ]

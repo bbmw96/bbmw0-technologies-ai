@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (polar-bear-hair-not-fibre-optic-koon-1998)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0B1419",
+    "ink": "#EEF6F9",
+    "accent": "#7FD1E8",
+    "muted": "#6A808A"
+  },
+  "niche": "animals",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "A popular fact",
+      "text": "Polar bear hairs are not optical fibres.",
+      "note": "They do not pipe sunlight down to the skin.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "statement",
+      "lead": "The idea",
+      "text": "Bears looked dark under ultraviolet light.",
+      "note": "People guessed the hairs carried that light inwards.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "credit",
+      "year": "1998",
+      "name": "Daniel Koon",
+      "role": "a physicist who measured how much light gets down a polar bear hair",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "statement",
+      "lead": "The result",
+      "text": "Almost no light made the trip.",
+      "note": "Under 0.001 per cent of red light went one inch.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "statement",
+      "lead": "The real cause",
+      "text": "The hair protein itself soaks up ultraviolet.",
+      "note": "That is keratin, the stuff in your nails.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "kicker",
+      "text": "A lovely theory, stopped by one inch of hair.",
+      "durationInFrames": 76
+    },
+    {
+      "kind": "sign",
+      "line": "Measure before you marvel.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
