@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (wood-wide-web-claims-outran-evidence-karst-2023)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0C130C",
+    "ink": "#EDF5E8",
+    "accent": "#8FCB6B",
+    "muted": "#6C8264"
+  },
+  "niche": "biology",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The story",
+      "text": "You may have heard that trees talk through fungi.",
+      "note": "Scientists checked how strong the evidence is.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "credit",
+      "year": "2023",
+      "name": "Karst, Jones and Hoeksema",
+      "role": "reviewed the claims in Nature Ecology and Evolution",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "statement",
+      "lead": "What is real",
+      "text": "Shared fungal networks do exist.",
+      "note": "Fungi on roots are essential to trees.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "statement",
+      "lead": "Warnings",
+      "text": "No published field study showed trees sending warnings this way.",
+      "note": "That was the authors' finding.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "figure",
+      "value": "26",
+      "unit": "studies",
+      "context": "on seedlings were reviewed, with neutral effects the most common result",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "kicker",
+      "text": "A lovely idea still needs evidence.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Ask what was measured.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

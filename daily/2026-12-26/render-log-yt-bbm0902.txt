@@ -1,0 +1,20 @@
+Rendering 3 Shorts for 2026-12-26 (concurrency=3, GL=default)
+Compliance: 2 cleared, 1 blocked (policy v1.0.0).
+Blocked by compliance: wood-wide-web-claims-outran-evidence-karst-2023
+
+--- mercury-solar-day-176-longer-than-88-day-year ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-26-mercury-solar-day-176-longer-than-88-day-year.mp4
+  uploaded public: https://youtu.be/TBdpOFbH-9Q
+
+--- sunflowers-only-young-ones-follow-the-sun-circadian-2016 ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-26-sunflowers-only-young-ones-follow-the-sun-circadian-2016.mp4
+  uploaded public: https://youtu.be/fVFjOuWKkfM
+
+--- wood-wide-web-claims-outran-evidence-karst-2023 ---
+  composition=Reel audio= privacy=public
+  rendered: out/daily-2026-12-26-wood-wide-web-claims-outran-evidence-karst-2023.mp4
+  BLOCKED BY COMPLIANCE: not uploaded. See daily/2026-12-26/compliance-verdict.json.
+
+=== Done. 3 rendered, 2 uploaded, 0 skipped, 1 blocked by compliance, 0 failed. ===

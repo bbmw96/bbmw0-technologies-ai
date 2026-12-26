@@ -513,7 +513,10 @@
     "reel:polar-bear-hair-not-fibre-optic-koon-1998",
     "reel:pavlov-no-bell-metronome-buzzer-digestion-nobel-1904",
     "reel:open-plan-offices-face-to-face-fell-70-bernstein-turban-2018",
-    "reel:archimedes-eureka-vitruvius-two-centuries-later-galileo-balance-1586"
+    "reel:archimedes-eureka-vitruvius-two-centuries-later-galileo-balance-1586",
+    "reel:sunflowers-only-young-ones-follow-the-sun-circadian-2016",
+    "reel:mercury-solar-day-176-longer-than-88-day-year",
+    "reel:wood-wide-web-claims-outran-evidence-karst-2023"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -8949,6 +8952,53 @@
       "description": "A bath, a shout, a naked run. The king wanted to know if silver was in his gold.\n\nIt comes from the Roman writer Vitruvius. He wrote nearly two centuries later.\n\nArchimedes left no account of it. Not in any of his own writing.\n\nThe water levels would barely differ. One worked example gives 0.41 millimetres.\n\nGalileo Galilei (1586): who doubted it and proposed weighing the metals in water instead\n\nEureka is easier to tell than to measure.\n\nSources:\n- https://math.nyu.edu/Archimedes/Crown/Vitruvius.html\n- https://math.nyu.edu/Archimedes/Crown/CrownIntro.html\n- https://math.nyu.edu/Archimedes/Crown/bilancetta.html\n- https://www.scientificamerican.com/article/fact-or-fiction-archimede\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
       "niche": "science",
       "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube"
+    },
+    {
+      "id": "sunflowers-only-young-ones-follow-the-sun-circadian-2016",
+      "date": "2026-12-26",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Grown sunflowers do not follow the sun.",
+      "description": "Grown sunflowers do not follow the sun. It is the young ones that do.\n\nYoung heads swing from east to west. Overnight they turn back to face the dawn.\n\nIndoors, under a fixed light, they kept swinging. The rhythm carried on for a few days.\n\nMature flowers stop and face east. They warm up faster in the morning.\n\n5 times: as many pollinating insects came to flowers facing east as to west\n\nBees like a warm breakfast.\n\nSources:\n- https://www.ucdavis.edu/news/sunflowers-move-clock\n- https://ui.adsabs.harvard.edu/abs/2016Sci...353..587A\n- https://nature.berkeley.edu/node/10670\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "biology",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "fVFjOuWKkfM",
+      "youtubeUrl": "https://youtu.be/fVFjOuWKkfM",
+      "uploadedAt": "2026-12-26T15:35:37.197Z",
+      "privacy": "public"
+    },
+    {
+      "id": "mercury-solar-day-176-longer-than-88-day-year",
+      "date": "2026-12-26",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "On Mercury a day outlasts a year.",
+      "description": "On Mercury a day outlasts a year. Counted from one sunrise to the next.\n\n88 days: of Earth time make one Mercury year\n\n176 days: of Earth time pass from one Mercury sunrise to the next\n\nIt turns once every 59 days. Its fast orbit stretches out the day.\n\nIn places the Sun seems to rise, set and rise again. It happens when Mercury is nearest the Sun.\n\nTwo years for every day.\n\nSources:\n- https://science.nasa.gov/mercury/facts\n- https://spaceplace.nasa.gov/all-about-mercury/en\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "space",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "TBdpOFbH-9Q",
+      "youtubeUrl": "https://youtu.be/TBdpOFbH-9Q",
+      "uploadedAt": "2026-12-26T15:34:53.389Z",
+      "privacy": "public"
+    },
+    {
+      "id": "wood-wide-web-claims-outran-evidence-karst-2023",
+      "date": "2026-12-26",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "You may have heard that trees talk through fungi.",
+      "description": "You may have heard that trees talk through fungi. Scientists checked how strong the evidence is.\n\nKarst, Jones and Hoeksema (2023): reviewed the claims in Nature Ecology and Evolution\n\nShared fungal networks do exist. Fungi on roots are essential to trees.\n\nNo published field study showed trees sending warnings this way. That was the authors' finding.\n\n26 studies: on seedlings were reviewed, with neutral effects the most common result\n\nA lovely idea still needs evidence.\n\nSources:\n- https://www.ualberta.ca/en/folio/2023/02/do-trees-really-talk-to-each-other-through-underground-fungal-networks.html\n- https://www.ualberta.ca/en/news/news-releases-and-statements/news-releases/2023/02-february/do-forest-trees-really-talk-through-underground-fungi.html\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "biology",
+      "channelId": "yt-bbm0902",
       "special": false,
       "platform": "youtube"
     }

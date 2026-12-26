@@ -5,10 +5,13 @@
   "strictMode": false,
   "allowed": [
     "open-plan-offices-face-to-face-fell-70-bernstein-turban-2018",
-    "pavlov-no-bell-metronome-buzzer-digestion-nobel-1904"
+    "pavlov-no-bell-metronome-buzzer-digestion-nobel-1904",
+    "mercury-solar-day-176-longer-than-88-day-year",
+    "sunflowers-only-young-ones-follow-the-sun-circadian-2016"
   ],
   "blocked": [
-    "archimedes-eureka-vitruvius-two-centuries-later-galileo-balance-1586"
+    "archimedes-eureka-vitruvius-two-centuries-later-galileo-balance-1586",
+    "wood-wide-web-claims-outran-evidence-karst-2023"
   ],
   "results": [
     {
@@ -163,6 +166,153 @@
         "worstTitleAgainst": "lorenz-royal-mcbee-rounded-0-506127-1961",
         "worstDescriptionSimilarity": 0.229,
         "combo": "reel:#0F1511:#D9C75A:#EAF4EC",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "mercury-solar-day-176-longer-than-88-day-year",
+      "channelId": "yt-bbm0902",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "On Mercury a day outlasts a year.",
+      "niche": "space",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.125,
+        "worstTitleAgainst": "tycho-brahe-mercury-ruled-out-exhumed-2010-eleven-days-1601",
+        "worstDescriptionSimilarity": 0.25,
+        "combo": "reel:#121010:#D9A066:#F4EFE8",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "sunflowers-only-young-ones-follow-the-sun-circadian-2016",
+      "channelId": "yt-bbm0902",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "Grown sunflowers do not follow the sun.",
+      "niche": "biology",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.1,
+        "worstTitleAgainst": "seasons-tilt-not-distance-perihelion-january",
+        "worstDescriptionSimilarity": 0.228,
+        "combo": "reel:#141205:#F5C518:#FAF6E4",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "wood-wide-web-claims-outran-evidence-karst-2023",
+      "channelId": "yt-bbm0902",
+      "platform": "youtube",
+      "verdict": "BLOCK",
+      "title": "You may have heard that trees talk through fungi.",
+      "niche": "biology",
+      "blocks": [
+        {
+          "severity": "BLOCK",
+          "rule": "halal.origins_claim",
+          "message": "States a contested origins or deep-time claim as settled fact (matched: \\bevolution(?:ary)?\\b).",
+          "detail": {
+            "pattern": "\\bevolution(?:ary)?\\b"
+          }
+        }
+      ],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "legal.attributed_quote",
+          "message": "Text may attribute a statement to a named person. Verify before publishing.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.14,
+        "worstTitleAgainst": "bats-not-blind-small-sensitive-eyes",
+        "worstDescriptionSimilarity": 0.221,
+        "combo": "reel:#0C130C:#8FCB6B:#EDF5E8",
         "themeGap": null,
         "audioGap": 0
       },

@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (mercury-solar-day-176-longer-than-88-day-year)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#121010",
+    "ink": "#F4EFE8",
+    "accent": "#D9A066",
+    "muted": "#807568"
+  },
+  "niche": "space",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Odd clock",
+      "text": "On Mercury a day outlasts a year.",
+      "note": "Counted from one sunrise to the next.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "figure",
+      "value": "88",
+      "unit": "days",
+      "context": "of Earth time make one Mercury year",
+      "durationInFrames": 76
+    },
+    {
+      "kind": "figure",
+      "value": "176",
+      "unit": "days",
+      "context": "of Earth time pass from one Mercury sunrise to the next",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "statement",
+      "lead": "The spin",
+      "text": "It turns once every 59 days.",
+      "note": "Its fast orbit stretches out the day.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "statement",
+      "lead": "Double dawn",
+      "text": "In places the Sun seems to rise, set and rise again.",
+      "note": "It happens when Mercury is nearest the Sun.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "kicker",
+      "text": "Two years for every day.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Be glad of a short Monday.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
