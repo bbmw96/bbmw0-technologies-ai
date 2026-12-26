@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (open-plan-offices-face-to-face-fell-70-bernstein-turban-2018)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0E1013",
+    "ink": "#F0F2F4",
+    "accent": "#5CC8B0",
+    "muted": "#747D86"
+  },
+  "niche": "productivity",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The pitch",
+      "text": "Take down the walls and people will talk more.",
+      "note": "Two companies tested that in real life.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "credit",
+      "year": "2018",
+      "name": "Ethan Bernstein and Stephen Turban",
+      "role": "Harvard researchers who measured staff before and after the move",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "statement",
+      "lead": "The method",
+      "text": "Staff wore badges that sensed face-to-face contact.",
+      "note": "They noted talking and facing, not what was said.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "figure",
+      "value": "70",
+      "unit": "per cent",
+      "context": "roughly the fall in face-to-face interaction in both studies.",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "statement",
+      "lead": "Where it went",
+      "text": "Electronic messages went up.",
+      "note": "Instant messages rose 67 per cent in the first study, email 22 to 50 per cent in the second.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "statement",
+      "lead": "The limits",
+      "text": "This was two firms, not every office.",
+      "note": "52 people took part in the first study and 100 in the second.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "kicker",
+      "text": "The walls came down and the talk moved to screens.",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "sign",
+      "line": "Measure before you knock through.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

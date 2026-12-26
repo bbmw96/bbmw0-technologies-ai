@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T15:26:15.881Z",
+  "policyVersion": "1.0.0",
+  "strictMode": false,
+  "allowed": [
+    "open-plan-offices-face-to-face-fell-70-bernstein-turban-2018",
+    "pavlov-no-bell-metronome-buzzer-digestion-nobel-1904"
+  ],
+  "blocked": [
+    "archimedes-eureka-vitruvius-two-centuries-later-galileo-balance-1586"
+  ],
+  "results": [
+    {
+      "slug": "archimedes-eureka-vitruvius-two-centuries-later-galileo-balance-1586",
+      "channelId": "yt-bbmw0",
+      "platform": "youtube",
+      "verdict": "BLOCK",
+      "title": "A bath, a shout, a naked run.",
+      "niche": "science",
+      "blocks": [
+        {
+          "severity": "BLOCK",
+          "rule": "safety.hard_banned",
+          "message": "Prohibited term \"naked\" appears in the video text or metadata.",
+          "detail": {
+            "term": "naked"
+          }
+        },
+        {
+          "severity": "BLOCK",
+          "rule": "halal.immodesty",
+          "message": "Prohibited under immodesty: \"naked\".",
+          "detail": {
+            "term": "naked",
+            "category": "immodesty"
+          }
+        }
+      ],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.098,
+        "worstTitleAgainst": "altair-basic-no-altair-to-test-on-allen-1975",
+        "worstDescriptionSimilarity": 0.223,
+        "combo": "reel:#07161A:#38BDD4:#E9F6F8",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "open-plan-offices-face-to-face-fell-70-bernstein-turban-2018",
+      "channelId": "yt-bbmw0",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "Take down the walls and people will talk more.",
+      "niche": "productivity",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "legal.attributed_quote",
+          "message": "Text may attribute a statement to a named person. Verify before publishing.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.2,
+        "worstTitleAgainst": "iyengar-lepper-jam-study-24-vs-6-meta-analysis-zero-2010",
+        "worstDescriptionSimilarity": 0.228,
+        "combo": "reel:#0E1013:#5CC8B0:#F0F2F4",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "pavlov-no-bell-metronome-buzzer-digestion-nobel-1904",
+      "channelId": "yt-bbmw0",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "The popular version. Pavlov rang a bell and his dogs began to drool.",
+      "niche": "science",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "legal.attributed_quote",
+          "message": "Text may attribute a statement to a named person. Verify before publishing.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.273,
+        "worstTitleAgainst": "lorenz-royal-mcbee-rounded-0-506127-1961",
+        "worstDescriptionSimilarity": 0.229,
+        "combo": "reel:#0F1511:#D9C75A:#EAF4EC",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    }
+  ]
+}

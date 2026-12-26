@@ -510,7 +510,10 @@
     "reel:bubble-wrap-textured-wallpaper-ibm-1401-1957",
     "reel:moon-far-side-not-dark-luna-3-1959",
     "reel:heat-lightning-is-just-a-distant-storm",
-    "reel:polar-bear-hair-not-fibre-optic-koon-1998"
+    "reel:polar-bear-hair-not-fibre-optic-koon-1998",
+    "reel:pavlov-no-bell-metronome-buzzer-digestion-nobel-1904",
+    "reel:open-plan-offices-face-to-face-fell-70-bernstein-turban-2018",
+    "reel:archimedes-eureka-vitruvius-two-centuries-later-galileo-balance-1586"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -8901,6 +8904,53 @@
       "youtubeUrl": "https://youtu.be/zTleJx-kTWo",
       "uploadedAt": "2026-12-25T16:15:22.659Z",
       "privacy": "public"
+    },
+    {
+      "id": "pavlov-no-bell-metronome-buzzer-digestion-nobel-1904",
+      "date": "2026-12-26",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The popular version. Pavlov rang a bell and his dogs began to drool.",
+      "description": "Pavlov rang a bell and his dogs began to drool. His biographer Daniel Todes says a bell appeared only in rare, unimportant circumstances.\n\nMetronomes, buzzers and a harmonium. Also an electric shock device, according to Todes. The English bell comes from a mistranslation of the Russian zvonok, which means buzzer.\n\nIvan Pavlov (1904): Won the Nobel Prize for his work on digestion, not psychology. The salivary experiments grew out of that work, from about 1901.\n\nHe wrote conditional, not conditioned. Todes says Pavlov used the term conditional reflex. English later settled on conditioned.\n\nOther researchers did use one. John B. Watson described bell experiments of his own in his 1916 address to the American Psychological Association. A 1925 silent film, Mechanics of the Brain, showed dogs salivating to a bell.\n\nThe famous bell is mostly a later retelling.\n\nSources:\n- https://blog.oup.com/2014/11/ivan-pavlov-surprising-facts/\n- https://hub.jhu.edu/magazine/2014/winter/daniel-todes-biography-of-pavlov/\n- https://www.inkl.com/news/pavlov-s-bell-rhodri-marsden-s-interesting-objects-no-102\n- https://todayifoundout.com/?p=59893\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "science",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "_0pgVKUiTxA",
+      "youtubeUrl": "https://youtu.be/_0pgVKUiTxA",
+      "uploadedAt": "2026-12-26T15:31:25.650Z",
+      "privacy": "public"
+    },
+    {
+      "id": "open-plan-offices-face-to-face-fell-70-bernstein-turban-2018",
+      "date": "2026-12-26",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Take down the walls and people will talk more.",
+      "description": "Take down the walls and people will talk more. Two companies tested that in real life.\n\nEthan Bernstein and Stephen Turban (2018): Harvard researchers who measured staff before and after the move\n\nStaff wore badges that sensed face-to-face contact. They noted talking and facing, not what was said.\n\n70 per cent: roughly the fall in face-to-face interaction in both studies.\n\nElectronic messages went up. Instant messages rose 67 per cent in the first study, email 22 to 50 per cent in the second.\n\nThis was two firms, not every office. 52 people took part in the first study and 100 in the second.\n\nThe walls came down and the talk moved to screens.\n\nSources:\n- https://pmc.ncbi.nlm.nih.gov/articles/PMC6030579\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "productivity",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "3OmRWQbG8YY",
+      "youtubeUrl": "https://youtu.be/3OmRWQbG8YY",
+      "uploadedAt": "2026-12-26T15:29:24.930Z",
+      "privacy": "public"
+    },
+    {
+      "id": "archimedes-eureka-vitruvius-two-centuries-later-galileo-balance-1586",
+      "date": "2026-12-26",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "A bath, a shout, a naked run.",
+      "description": "A bath, a shout, a naked run. The king wanted to know if silver was in his gold.\n\nIt comes from the Roman writer Vitruvius. He wrote nearly two centuries later.\n\nArchimedes left no account of it. Not in any of his own writing.\n\nThe water levels would barely differ. One worked example gives 0.41 millimetres.\n\nGalileo Galilei (1586): who doubted it and proposed weighing the metals in water instead\n\nEureka is easier to tell than to measure.\n\nSources:\n- https://math.nyu.edu/Archimedes/Crown/Vitruvius.html\n- https://math.nyu.edu/Archimedes/Crown/CrownIntro.html\n- https://math.nyu.edu/Archimedes/Crown/bilancetta.html\n- https://www.scientificamerican.com/article/fact-or-fiction-archimede\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "science",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube"
     }
   ]
 }

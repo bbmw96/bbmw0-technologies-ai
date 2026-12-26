@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (pavlov-no-bell-metronome-buzzer-digestion-nobel-1904)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0F1511",
+    "ink": "#EAF4EC",
+    "accent": "#D9C75A",
+    "muted": "#7F9585"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The popular version",
+      "text": "Pavlov rang a bell and his dogs began to drool.",
+      "note": "His biographer Daniel Todes says a bell appeared only in rare, unimportant circumstances.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "statement",
+      "lead": "What he actually used",
+      "text": "Metronomes, buzzers and a harmonium.",
+      "note": "Also an electric shock device, according to Todes. The English bell comes from a mistranslation of the Russian zvonok, which means buzzer.",
+      "durationInFrames": 208
+    },
+    {
+      "kind": "credit",
+      "year": "1904",
+      "name": "Ivan Pavlov",
+      "role": "Won the Nobel Prize for his work on digestion, not psychology. The salivary experiments grew out of that work, from about 1901.",
+      "durationInFrames": 172
+    },
+    {
+      "kind": "statement",
+      "lead": "Even the name shifted",
+      "text": "He wrote conditional, not conditioned.",
+      "note": "Todes says Pavlov used the term conditional reflex. English later settled on conditioned.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "Where the bell came from",
+      "text": "Other researchers did use one.",
+      "note": "John B. Watson described bell experiments of his own in his 1916 address to the American Psychological Association. A 1925 silent film, Mechanics of the Brain, showed dogs salivating to a bell.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "kicker",
+      "text": "The famous bell is mostly a later retelling.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "He won a Nobel for digestion. The bell came afterwards.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 106
+    }
+  ],
+  "cta": "Subscribe for more."
+}
