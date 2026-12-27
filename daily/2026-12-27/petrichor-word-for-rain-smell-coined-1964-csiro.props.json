@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (petrichor-word-for-rain-smell-coined-1964-csiro)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0D1218",
+    "ink": "#EAF1F8",
+    "accent": "#7FB2E5",
+    "muted": "#66788C"
+  },
+  "niche": "weather",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Fresh word",
+      "text": "The smell of rain got its name in 1964.",
+      "note": "The word is petrichor.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "credit",
+      "year": "1964",
+      "name": "Isabel Bear and Richard Thomas",
+      "role": "of Australia's CSIRO, who described it in the journal Nature",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "statement",
+      "lead": "The roots",
+      "text": "Petra means stone in Greek.",
+      "note": "Ichor was the blood of the gods.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "statement",
+      "lead": "The smell",
+      "text": "Oils from plants and chemicals from soil bacteria.",
+      "note": "Moisture sets them free.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "statement",
+      "lead": "The spray",
+      "text": "Raindrops trap tiny bubbles that burst.",
+      "note": "High speed cameras caught them in 2015.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "kicker",
+      "text": "Stone, rain and a little myth.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Breathe in the next shower.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

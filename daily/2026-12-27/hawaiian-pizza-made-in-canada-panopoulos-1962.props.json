@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (hawaiian-pizza-made-in-canada-panopoulos-1962)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#160F08",
+    "ink": "#FBF2E2",
+    "accent": "#F2B134",
+    "muted": "#8F7A55"
+  },
+  "niche": "food",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Not Hawaii",
+      "text": "Hawaiian pizza comes from Canada.",
+      "note": "Or so its maker said.",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "credit",
+      "year": "1954",
+      "name": "Sam Panopoulos",
+      "role": "left Greece for Canada at the age of 20",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "credit",
+      "year": "1962",
+      "name": "Chatham, Ontario",
+      "role": "where he says he first tried pineapple on a pizza",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "statement",
+      "lead": "The name",
+      "text": "He named it after the tin.",
+      "note": "Hawaiian was the brand of canned pineapple.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "statement",
+      "lead": "No claim",
+      "text": "He never registered a trademark or patent.",
+      "note": "The idea was left unprotected.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "kicker",
+      "text": "A label became a whole pizza.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Argue about pineapple kindly.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (spinach-decimal-point-myth-about-a-myth)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0C140C",
+    "ink": "#EEF6EA",
+    "accent": "#7BC65A",
+    "muted": "#687D5F"
+  },
+  "niche": "food",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The clever correction",
+      "text": "No slipped decimal point made spinach famous.",
+      "note": "The debunking was itself wrong.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "statement",
+      "lead": "The story",
+      "text": "A scientist put the point in the wrong place.",
+      "note": "So spinach seemed to hold ten times the iron.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "credit",
+      "year": "1981",
+      "name": "T J Hamblin",
+      "role": "a doctor who told the story in the British Medical Journal, giving no source",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "statement",
+      "lead": "The search",
+      "text": "No record of the error has turned up.",
+      "note": "Mike Sutton went looking and found none.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "statement",
+      "lead": "Spinach itself",
+      "text": "It does contain iron.",
+      "note": "Its oxalic acid makes that iron harder to absorb.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "kicker",
+      "text": "Even the myth buster needs checking.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Ask for the source.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
