@@ -29709,6 +29709,305 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "amazon-s3-outage-2017-one-mistyped-input",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://aws.amazon.com/message/41926/: Amazon summary; 28 February 2017, 9:37 am PST; playbook command with one input entered incorrectly; index and placement subsystems needed a full restart, not done in larger regions for many years; normal by 1:54 pm; status dashboard console depended on S3 until 11:37 am."
+      ],
+      "verifiedNote": "Checked 27 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: the text of the command, that one person was to blame, or any figure for the cost of the outage.",
+      "palette": {
+        "bg": "#0B0E14",
+        "ink": "#EEF1F8",
+        "accent": "#FF9F45",
+        "muted": "#6B7488"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "28 February 2017",
+          "text": "A debugging job on a slow billing system took down much of Amazon S3 in Virginia.",
+          "note": "The team was following an established playbook."
+        },
+        {
+          "kind": "statement",
+          "lead": "The slip",
+          "text": "One input to a command was entered incorrectly.",
+          "note": "Far more servers were removed than intended."
+        },
+        {
+          "kind": "statement",
+          "lead": "The knock-on",
+          "text": "Two key parts of the service then needed a full restart.",
+          "note": "In the larger regions, that had not been done for many years."
+        },
+        {
+          "kind": "statement",
+          "lead": "The awkward part",
+          "text": "For a while, Amazon could not update its status dashboard.",
+          "note": "The tool for updating it depended on S3."
+        },
+        {
+          "kind": "credit",
+          "year": "2017",
+          "name": "Back to normal",
+          "role": "came at 1.54 pm Pacific time, more than four hours later"
+        },
+        {
+          "kind": "kicker",
+          "text": "The warning board relied on the thing that broke."
+        },
+        {
+          "kind": "sign",
+          "line": "Check what your status page depends on.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "battle-of-new-orleans-1815-peace-signed-not-in-force",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://www.senate.gov/about/powers-procedures/treaties/senate-approves-treaty-of-ghent.htm: signed 24 December 1814; battle 8 January 1815; Senate approved unanimously on 16 February; Monroe presented the signed treaty to the British minister on 17 February, officially ending the war.",
+        "https://www.nps.gov/jela/learn/historyculture/the-treaty-of-ghent.htm: fighting was to stop when both governments ratified the treaty."
+      ],
+      "verifiedNote": "Checked 27 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: casualty figures, which the pages read do not give. The park page gives both 15 and 18 February for ratification, so only the Senate page dates are used. Not claimed that the war was over when the battle was fought.",
+      "palette": {
+        "bg": "#130F0A",
+        "ink": "#F7F0E2",
+        "accent": "#D9A441",
+        "muted": "#857458"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The usual story",
+          "text": "The war was already over when the Battle of New Orleans was fought.",
+          "note": "Not quite. Peace was signed, but not yet in force."
+        },
+        {
+          "kind": "credit",
+          "year": "1814",
+          "name": "The Treaty of Ghent",
+          "role": "was signed in Belgium on 24 December"
+        },
+        {
+          "kind": "figure",
+          "value": "15",
+          "unit": "days",
+          "context": "later, Andrew Jackson’s forces beat the British at New Orleans"
+        },
+        {
+          "kind": "statement",
+          "lead": "The small print",
+          "text": "Fighting was to stop once both governments had ratified the treaty.",
+          "note": "A signature alone did not end the war."
+        },
+        {
+          "kind": "credit",
+          "year": "1815",
+          "name": "The US Senate",
+          "role": "approved the treaty unanimously on 16 February"
+        },
+        {
+          "kind": "credit",
+          "year": "1815",
+          "name": "James Monroe",
+          "role": "handed the signed treaty to the British minister on 17 February"
+        },
+        {
+          "kind": "kicker",
+          "text": "Signed is not the same as ended."
+        },
+        {
+          "kind": "sign",
+          "line": "Check when it takes effect.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "opera-faster-than-light-neutrinos-loose-fibre-2011",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/2011_OPERA_faster-than-light_neutrino_anomaly: announced 23 September 2011; about 60 ns early over more than 730 km; team asked for scrutiny; loose fibre link cut the reported flight time by 73 ns; fast clock acted the other way; corrected result 6.5 plus or minus 15 ns, published July 2012.",
+        "https://phys.org/news/2012-02-hitches-emerge-culprit-faster-than-light-particle.pdf: AFP; 732 km from CERN to Gran Sasso; two faults acting in opposite directions.",
+        "https://www.aip.org/inside-science/faster-than-light-neutrino-results-laid-to-rest: team asked physicists to scrutinise; ICARUS consistent with light speed or slower."
+      ],
+      "verifiedNote": "Checked 27 Dec 2026 through fetch agents, which returned quotes from each page. The size of the clock fault is not given by the pages read, so it is left out. Not claimed: that the OPERA team announced a discovery.",
+      "palette": {
+        "bg": "#080B16",
+        "ink": "#E8EDFB",
+        "accent": "#7C9CFF",
+        "muted": "#5C6690"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "September 2011",
+          "text": "Physicists reported neutrinos apparently travelling faster than light.",
+          "note": "They asked others to check it."
+        },
+        {
+          "kind": "figure",
+          "value": "60",
+          "unit": "ns",
+          "context": "billionths of a second too early, over about 730 kilometres"
+        },
+        {
+          "kind": "credit",
+          "year": "2012",
+          "name": "A loose fibre link",
+          "role": "had made the flight time look 73 nanoseconds too short"
+        },
+        {
+          "kind": "statement",
+          "lead": "And another",
+          "text": "A clock that ran fast pushed the error the other way.",
+          "note": "Two faults, pulling in opposite directions."
+        },
+        {
+          "kind": "credit",
+          "year": "2012",
+          "name": "ICARUS",
+          "role": "timed neutrinos from the same beam and saw no breaking of the light limit"
+        },
+        {
+          "kind": "statement",
+          "lead": "Corrected",
+          "text": "The new OPERA result matched the speed of light, within its uncertainty.",
+          "note": "The extraordinary result had gone."
+        },
+        {
+          "kind": "kicker",
+          "text": "A shocking result is a request for checking."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the cables too.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "email-three-times-a-day-kushlev-dunn-stress-2015",
+      "niche": "productivity",
+      "verified": true,
+      "sources": [
+        "https://sciencedaily.com/releases/2014/12/141203142644.htm: UBC release; 124 adults; Computers in Human Behavior 2015, volume 43; Kushlev and Dunn; less stress when checking less often.",
+        "https://www.academia.edu/9182785/Checking_Email_Less_Frequently_Reduces_Stress: paper; 142 enrolled, 124 analysed; limit of three checks a day; two counterbalanced work weeks; limited week averaged 4.70 checks a day; self-reported.",
+        "https://psych.ubc.ca/news/checking-your-email-less-can-help-reduce-stress-new-study-by-phd-candidate-kostadin-kushlev/: the university’s own account of the finding."
+      ],
+      "verifiedNote": "Checked 27 Dec 2026 through fetch agents, which returned quotes from each page. The lower stress was in daily ratings; the weekly recall measure showed no effect. Not claimed: any gain in productivity or sleep, which the study did not show directly.",
+      "palette": {
+        "bg": "#0C1210",
+        "ink": "#EDF6F1",
+        "accent": "#5FD38D",
+        "muted": "#647C6F"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Your inbox",
+          "text": "Checking email less often lowered daily stress in a study.",
+          "note": "The target was three checks a day."
+        },
+        {
+          "kind": "figure",
+          "value": "124",
+          "unit": "adults",
+          "context": "were included in the final results"
+        },
+        {
+          "kind": "credit",
+          "year": "2015",
+          "name": "Kushlev and Dunn",
+          "role": "published the study from the University of British Columbia"
+        },
+        {
+          "kind": "statement",
+          "lead": "The test",
+          "text": "One week they limited their checks. Another week, they checked freely.",
+          "note": "Half did the limit first, half did it second."
+        },
+        {
+          "kind": "statement",
+          "lead": "The catch",
+          "text": "The limited week averaged nearer five checks a day than three.",
+          "note": "Participants counted their own checks."
+        },
+        {
+          "kind": "kicker",
+          "text": "They missed the target and still felt less stressed."
+        },
+        {
+          "kind": "sign",
+          "line": "Try checking in batches.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "excel-shipped-on-mac-1985-before-windows-1987",
+      "niche": "app",
+      "verified": true,
+      "sources": [
+        "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1985: Microsoft timeline; Excel for Macintosh shipped to shops on 30 September 1985; retail Windows shipped on 20 November 1985.",
+        "https://www.theregister.com/2024/10/22/excel_enters_its_40th_year/: Excel 1 was a Mac application; Excel 2 was ported to Windows in 1987.",
+        "https://www.neowin.net/amp/a-quick-look-back-at-the-launch-of-the-first-version-of-microsoft-excel-38-years-ago-today/: Multiplan launched 1982 and did not beat Lotus 1-2-3; no MS-DOS version of Excel."
+      ],
+      "verifiedNote": "Checked 27 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: why the first Windows release was numbered 2.0, which none of the pages explains, or that Excel was built from Multiplan code.",
+      "palette": {
+        "bg": "#0A130E",
+        "ink": "#ECF7EF",
+        "accent": "#3FBF6F",
+        "muted": "#5E7D69"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Not on Windows",
+          "text": "Excel reached the Apple Macintosh before it ever ran on Windows.",
+          "note": "It never had an MS-DOS version."
+        },
+        {
+          "kind": "credit",
+          "year": "1982",
+          "name": "Multiplan",
+          "role": "was Microsoft’s earlier spreadsheet, which failed to beat Lotus 1-2-3"
+        },
+        {
+          "kind": "credit",
+          "year": "1985",
+          "name": "Excel 1.0",
+          "role": "shipped for the Macintosh on 30 September"
+        },
+        {
+          "kind": "statement",
+          "lead": "The timing",
+          "text": "Windows itself had not yet reached the shops.",
+          "note": "Microsoft dates that to 20 November 1985."
+        },
+        {
+          "kind": "credit",
+          "year": "1987",
+          "name": "Excel 2.0",
+          "role": "became the first version to run on Windows"
+        },
+        {
+          "kind": "kicker",
+          "text": "Microsoft’s famous spreadsheet started life on an Apple computer."
+        },
+        {
+          "kind": "sign",
+          "line": "Go where your users are.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
