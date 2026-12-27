@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (newton-shoulders-of-giants-bernard-1159)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#101018",
+    "ink": "#F0F0FA",
+    "accent": "#8FA8FF",
+    "muted": "#72728A"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Not his line",
+      "text": "Newton did not invent \"the shoulders of giants\".",
+      "note": "The image was centuries old.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "credit",
+      "year": "1159",
+      "name": "John of Salisbury",
+      "role": "wrote that Bernard of Chartres compared us to dwarfs on giants",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "statement",
+      "lead": "Passed along",
+      "text": "Robert Burton used a version of it in 1624.",
+      "note": "George Herbert collected it too.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "credit",
+      "year": "1676",
+      "name": "Isaac Newton",
+      "role": "put it in a letter to his rival Robert Hooke",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "statement",
+      "lead": "The gossip",
+      "text": "Some read it as a dig at Hooke's stooped frame.",
+      "note": "That reading is modern and unproven.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "kicker",
+      "text": "Even the line about borrowing was borrowed.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Name your giants.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

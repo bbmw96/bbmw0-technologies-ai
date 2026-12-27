@@ -1,0 +1,75 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (meitner-fission-explained-hahn-alone-nobel-1944)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0E1620",
+    "ink": "#EAF2F8",
+    "accent": "#F5C542",
+    "muted": "#7E94A8"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Fission",
+      "text": "The woman who explained nuclear fission did not share the Nobel Prize for it.",
+      "note": "The 1944 chemistry prize went to Otto Hahn alone.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "credit",
+      "year": "1938",
+      "name": "Lise Meitner",
+      "role": "Physicist who fled Nazi Germany in July 1938 with two small suitcases, then worked out what Hahn's experiment meant.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "The result",
+      "text": "In December 1938, Hahn and Strassmann found what looked like barium.",
+      "note": "Apparent barium isotopes appeared among uranium's decay products, and Hahn wrote to Meitner about it.",
+      "durationInFrames": 190
+    },
+    {
+      "kind": "statement",
+      "lead": "The walk",
+      "text": "Over Christmas, Meitner and her nephew Frisch worked it out in the snow.",
+      "note": "They used a liquid drop model of the nucleus, and calculated at a tree stump, according to APS.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "figure",
+      "value": "200",
+      "unit": "MeV",
+      "context": "The energy they estimated for the splitting, from a mass loss of about one fifth of a proton.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "statement",
+      "lead": "The name",
+      "text": "Frisch called it fission, after the biologists' word for cell division.",
+      "note": "He borrowed the term binary fission, according to APS.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "The prize",
+      "text": "A narrow majority of the Swedish academy gave it to Hahn alone.",
+      "note": "That was in November 1945. Researchers cited the difficulty of judging interdisciplinary work, little theoretical physics expertise and Sweden's wartime isolation.",
+      "durationInFrames": 220
+    },
+    {
+      "kind": "kicker",
+      "text": "Bohr, Planck and Compton nominated her, and the prize never came.",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "sign",
+      "line": "Credit is not always shared.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

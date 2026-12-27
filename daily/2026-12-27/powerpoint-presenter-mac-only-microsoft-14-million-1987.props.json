@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (powerpoint-presenter-mac-only-microsoft-14-million-1987)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#1A0F0A",
+    "ink": "#FBEFE6",
+    "accent": "#E8734A",
+    "muted": "#96796A"
+  },
+  "niche": "app",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Before the name",
+      "text": "PowerPoint was called Presenter.",
+      "note": "The name was rejected for trademark use.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "statement",
+      "lead": "Version 1.0",
+      "text": "It ran only on the Macintosh.",
+      "note": "Released in April 1987.",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "statement",
+      "lead": "No projector link",
+      "text": "It printed black and white pages.",
+      "note": "You photocopied them onto transparencies.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "credit",
+      "year": "1987",
+      "name": "Dennis Austin",
+      "role": "who designed and developed it at the small firm Forethought",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "figure",
+      "value": "14",
+      "unit": "million",
+      "context": "dollars Microsoft paid for it, announced in July 1987.",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "kicker",
+      "text": "Microsoft did not start PowerPoint. It bought it.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "The slides began on paper.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

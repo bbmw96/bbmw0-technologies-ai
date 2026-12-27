@@ -516,7 +516,10 @@
     "reel:archimedes-eureka-vitruvius-two-centuries-later-galileo-balance-1586",
     "reel:sunflowers-only-young-ones-follow-the-sun-circadian-2016",
     "reel:mercury-solar-day-176-longer-than-88-day-year",
-    "reel:wood-wide-web-claims-outran-evidence-karst-2023"
+    "reel:wood-wide-web-claims-outran-evidence-karst-2023",
+    "reel:powerpoint-presenter-mac-only-microsoft-14-million-1987",
+    "reel:meitner-fission-explained-hahn-alone-nobel-1944",
+    "reel:newton-shoulders-of-giants-bernard-1159"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -9001,6 +9004,53 @@
       "channelId": "yt-bbm0902",
       "special": false,
       "platform": "youtube"
+    },
+    {
+      "id": "powerpoint-presenter-mac-only-microsoft-14-million-1987",
+      "date": "2026-12-27",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Before the name. PowerPoint was called Presenter.",
+      "description": "PowerPoint was called Presenter. The name was rejected for trademark use.\n\nIt ran only on the Macintosh. Released in April 1987.\n\nIt printed black and white pages. You photocopied them onto transparencies.\n\nDennis Austin (1987): who designed and developed it at the small firm Forethought\n\n14 million: dollars Microsoft paid for it, announced in July 1987.\n\nMicrosoft did not start PowerPoint. It bought it.\n\nSources:\n- https://en.wikipedia.org/wiki/Microsoft_PowerPoint\n- https://www.computerhistory.org/collections/catalog/102733943/\n- https://boingboing.net/2017/11/01/how-powerpoint-was-created.html\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "app",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "ttZ4Cp9-IMc",
+      "youtubeUrl": "https://youtu.be/ttZ4Cp9-IMc",
+      "uploadedAt": "2026-12-27T16:44:57.775Z",
+      "privacy": "public"
+    },
+    {
+      "id": "meitner-fission-explained-hahn-alone-nobel-1944",
+      "date": "2026-12-27",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The woman who explained nuclear fission did not share the Nobel Prize for it.",
+      "description": "The woman who explained nuclear fission did not share the Nobel Prize for it. The 1944 chemistry prize went to Otto Hahn alone.\n\nLise Meitner (1938): Physicist who fled Nazi Germany in July 1938 with two small suitcases, then worked out what Hahn's experiment meant.\n\nIn December 1938, Hahn and Strassmann found what looked like barium. Apparent barium isotopes appeared among uranium's decay products, and Hahn wrote to Meitner about it.\n\nOver Christmas, Meitner and her nephew Frisch worked it out in the snow. They used a liquid drop model of the nucleus, and calculated at a tree stump, according to APS.\n\n200 MeV: The energy they estimated for the splitting, from a mass loss of about one fifth of a proton.\n\nFrisch called it fission, after the biologists' word for cell division. He borrowed the term binary fission, according to APS.\n\nA narrow majority of the Swedish academy gave it to Hahn alone. That was in November 1945. Researchers cited the difficulty of judging interdisciplinary work, little theoretical physics expertise and Sweden's wartime isolation.\n\nBohr, Planck and Compton nominated her, and the prize never came.\n\nSources:\n- https://www.aps.org/apsnews/2007/12/december-1938-discovery-nuclear-fission\n- https://physicstoday.aip.org/features/a-nobel-tale-of-postwar-injustice\n- https://physicsworld.com/a/why-is-there-no-nobel-physics-prize-for-nuclear-fission/\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "science",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube"
+    },
+    {
+      "id": "newton-shoulders-of-giants-bernard-1159",
+      "date": "2026-12-27",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Not his line. Newton did not invent \"the shoulders of giants\".",
+      "description": "Newton did not invent \"the shoulders of giants\". The image was centuries old.\n\nJohn of Salisbury (1159): wrote that Bernard of Chartres compared us to dwarfs on giants\n\nRobert Burton used a version of it in 1624. George Herbert collected it too.\n\nIsaac Newton (1676): put it in a letter to his rival Robert Hooke\n\nSome read it as a dig at Hooke's stooped frame. That reading is modern and unproven.\n\nEven the line about borrowing was borrowed.\n\nSources:\n- https://en.wikipedia.org/wiki/Standing_on_the_shoulders_of_giants\n- https://www.lindahall.org/about/news/scientist-of-the-day/isaac-newton-3/\n- https://en.wikiquote.org/wiki/Isaac_Newton\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "science",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "ptdynlKHYeE",
+      "youtubeUrl": "https://youtu.be/ptdynlKHYeE",
+      "uploadedAt": "2026-12-27T16:44:17.034Z",
+      "privacy": "public"
     }
   ]
 }
