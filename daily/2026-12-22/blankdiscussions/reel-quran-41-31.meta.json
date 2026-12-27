@@ -69,5 +69,6 @@
     "dupcheck": "node scripts/_bd_dupcheck.mjs on the context range: all new. Latest 100 live Instagram captions also scanned: no match.",
     "reverified": "2026-12-27: all 24 edition texts re-fetched from api.alquran.cloud and compared with verbatim_raw, 0 mismatches."
   },
-  "status": "built_awaiting_owner_approval"
+  "status": "held_source_typo",
+  "hold_reason": "th.thai 41:30 spells \"angels\" with a wrong consonant (99 other verses in the edition use the standard spelling). Awaiting owner decision."
 }

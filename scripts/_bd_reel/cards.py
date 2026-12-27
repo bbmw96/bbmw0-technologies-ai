@@ -14,10 +14,11 @@ LANGS=[ # key, edition, tag, dir, font, main label, credit local, credit en
  ('zh','zh.jian','中文','ltr',"'Noto Sans CJK SC'",'主要经文','译者：马坚','Translation: Ma Jian'),
  ('ko','ko.korean','한국어','ltr',"'Noto Sans CJK KR'",'주요 구절','번역자: 출처에 명시되지 않음','Translation: translator not specified by source'),
  ('ja','ja.japanese','日本語','ltr',"'Noto Sans CJK JP'",'主要な一節','翻訳者：出典に記載なし','Translation: translator not specified by source'),
- ('ms','ms.basmeih','MELAYU','ltr',"'Noto Sans CJK JP','DejaVu Sans'",'Ayat utama','Terjemahan: Abdullah Muhammad Basmeih',''),
+ ('ms','ms.basmeih','MELAYU','ltr',"'Noto Sans CJK JP','DejaVu Sans'",'Ayat utama','Terjemahan: Abdullah Muhammad Basmeih','Translation: Abdullah Muhammad Basmeih'),
  ('th','th.thai','ไทย','ltr',"'Noto Sans Thai'",'โองการหลัก','คำแปล: King Fahad Quran Complex','Translation: King Fahad Quran Complex'),
  ('es','es.cortes','ESPAÑOL','ltr',"'Noto Sans CJK JP','DejaVu Sans'",'Versículo principal','Traducción: Julio Cortés','Translation: Julio Cortés'),
 ]
+TAG_EN={'ar':' · ARABIC','zh':' · CHINESE','ko':' · KOREAN','ja':' · JAPANESE','ms':' · MALAY','th':' · THAI','es':' · SPANISH'}
 CSS=f"""
 {FF}
 *{{box-sizing:border-box;margin:0;padding:0}}
@@ -38,20 +39,20 @@ html,body{{width:1080px;height:1920px;background:transparent;color:#f6f1e4;overf
 """
 def verse_html(l,ref,main):
     t=html.escape(data[ref][l[1]]['text'])
-    lab=f'<span class="ml">{html.escape(l[5])}</span>' if main else ''
+    lab=f'<span class="ml" style="direction:ltr;text-align:{"right" if l[3]=="rtl" else "left"}"><bdi>{html.escape(l[5])}</bdi>{"" if l[0]=="en" else " · MAIN VERSE"}</span>' if main else ''
     return f'<div class="v{" main" if main else ""}"><span class="ref">{ref}</span>{lab}{t}</div>'
 def card(l):
     vs=''.join(verse_html(l,r,r==cfg['main']) for r in cfg['refs'])
     cred=f'<b>{html.escape(l[6])}</b>'+(f'<div>{html.escape(l[7])}</div>' if (l[7] and l[7]!=l[6]) else '')
     if l[0]=='en': cred=f'<b>{html.escape(l[6])}</b>'
     return f"""<html><head><meta charset=utf-8><style>{CSS}</style></head><body class="{'rtl' if l[3]=='rtl' else ''}" style="direction:{l[3]};font-family:{l[4]}">
-<div class="wrap"><div class="tag" style="direction:ltr;text-align:{'right' if l[3]=='rtl' else 'left'}">{html.escape(l[2])}</div><div class="body" id="b" style="--s:46px">{vs}</div></div>
+<div class="wrap"><div class="tag" style="direction:ltr;text-align:{'right' if l[3]=='rtl' else 'left'}"><bdi>{html.escape(l[2])}</bdi>{TAG_EN.get(l[0],'')}</div><div class="body" id="b" style="--s:46px">{vs}</div></div>
 <div class="foot" style="direction:ltr">{cred}<span class="h">@blankdiscussions</span></div></body></html>"""
 def cover():
     return f"""<html><head><meta charset=utf-8><style>{CSS}
 .c{{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:26px;background:rgba(3,5,14,.35)}}
 .k{{color:#d9b45a;letter-spacing:10px;font-size:40px;font-weight:700;font-family:'Noto Sans CJK JP'}}
-.ar{{font-family:AmiriQ,Amiri;font-size:190px;font-weight:400;line-height:1.25;color:#f6f1e4;direction:rtl}}
+.ar{{font-family:'Noto Naskh Arabic','DejaVu Sans';font-size:190px;font-weight:400;line-height:1.25;color:#f6f1e4;direction:rtl}}
 .en{{font-size:84px;font-weight:700;font-family:'Noto Sans CJK JP'}}
 .sub{{font-size:36px;color:#d8d2c2;max-width:860px;line-height:1.5;font-family:'Noto Sans CJK JP'}}
 .l{{margin-top:50px;color:#d9b45a;letter-spacing:8px;font-size:36px;font-weight:700;font-family:'Noto Sans CJK JP';border:2px solid #d9b45a;padding:14px 36px;border-radius:60px}}
