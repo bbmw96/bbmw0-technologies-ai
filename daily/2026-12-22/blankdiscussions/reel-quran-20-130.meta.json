@@ -66,5 +66,15 @@
     "reverified": "2026-12-27: all 24 edition texts re-fetched from api.alquran.cloud and compared with verbatim_raw, 0 mismatches.",
     "audit": "2026-12-27 full text audit before publishing (independent proofreading pass plus visual check). Added Korean spacing-only fixes (20:130, 20:131), bilingual main-verse labels and language headers, English credit line for Malay, ellipsis on the shortened cover quote, clearer Arabic surah title font."
   },
-  "status": "approved_for_publish"
+  "status": "published",
+  "published": {
+    "mediaId": "18121059242119717",
+    "permalink": "https://www.instagram.com/reel/DheGsiaOU1n/",
+    "publishedAt": "2026-12-27T23:27:02Z",
+    "hostingUrls": [
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-22/blankdiscussions/reel-quran-20-130-final.mp4",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-22/blankdiscussions/reel-quran-20-130-final-cover.jpg"
+    ],
+    "publishedVia": "Composio instagram_willed-pried"
+  }
 }
