@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (retweet-invented-by-users-before-twitter-button-2009)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#07141C",
+    "ink": "#E9F6FC",
+    "accent": "#35B6F2",
+    "muted": "#5E7E8E"
+  },
+  "niche": "app",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Homemade",
+      "text": "Twitter did not invent the retweet.",
+      "note": "Its users did.",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "statement",
+      "lead": "By hand",
+      "text": "People copied a post and sent it again.",
+      "note": "They added the writer's name.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "credit",
+      "year": "2008",
+      "name": "A user called TDavid",
+      "role": "posted the earliest RT found by researchers, on 25 January",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "statement",
+      "lead": "Rival forms",
+      "text": "Some wrote via, others wrote Retweet.",
+      "note": "RT was short, and space was tight.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "credit",
+      "year": "2009",
+      "name": "Twitter",
+      "role": "added an official retweet button in November",
+      "durationInFrames": 80
+    },
+    {
+      "kind": "kicker",
+      "text": "The feature was already there.",
+      "durationInFrames": 60
+    },
+    {
+      "kind": "sign",
+      "line": "Watch what your users invent.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (celsius-scale-upside-down-boiling-zero-1742)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0E1418",
+    "ink": "#EEF6FA",
+    "accent": "#6FD0E8",
+    "muted": "#6C8088"
+  },
+  "niche": "science",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Upside down",
+      "text": "On the first Celsius scale, water boiled at 0.",
+      "note": "And it froze at 100.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "credit",
+      "year": "1742",
+      "name": "Anders Celsius",
+      "role": "the Swedish astronomer who put forward the scale",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "statement",
+      "lead": "Careful work",
+      "text": "He measured how boiling point shifts with air pressure.",
+      "note": "The direction of the numbers was the odd part.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "statement",
+      "lead": "After 1744",
+      "text": "Flipped versions appeared after he died.",
+      "note": "No single person can be given the credit.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "credit",
+      "year": "1948",
+      "name": "The name Celsius",
+      "role": "made official, in place of centigrade",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "kicker",
+      "text": "The man on your thermometer had it the other way up.",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "sign",
+      "line": "Check which way is up.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

@@ -508,7 +508,10 @@
     "reel:newton-shoulders-of-giants-bernard-1159",
     "reel:petrichor-word-for-rain-smell-coined-1964-csiro",
     "reel:spinach-decimal-point-myth-about-a-myth",
-    "reel:hawaiian-pizza-made-in-canada-panopoulos-1962"
+    "reel:hawaiian-pizza-made-in-canada-panopoulos-1962",
+    "reel:retweet-invented-by-users-before-twitter-button-2009",
+    "reel:youtube-dating-line-tsunami-idea-2005",
+    "reel:celsius-scale-upside-down-boiling-zero-1742"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -8908,6 +8911,57 @@
       "youtubeId": "XDI8oulsi_g",
       "youtubeUrl": "https://youtu.be/XDI8oulsi_g",
       "uploadedAt": "2026-12-27T16:48:27.597Z",
+      "privacy": "public"
+    },
+    {
+      "id": "retweet-invented-by-users-before-twitter-button-2009",
+      "date": "2026-12-28",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Twitter did not invent the retweet.",
+      "description": "Twitter did not invent the retweet. Its users did.\n\nPeople copied a post and sent it again. They added the writer's name.\n\nA user called TDavid (2008): posted the earliest RT found by researchers, on 25 January\n\nSome wrote via, others wrote Retweet. RT was short, and space was tight.\n\nTwitter (2009): added an official retweet button in November\n\nThe feature was already there.\n\nSources:\n- https://qz.com/135149/the-first-ever-hashtag-reply-and-retweet-as-twitter-users-invented-them\n- https://people.mpi-sws.org/~gummadi/papers/kooti-icwsm2012.pdf\n- https://theryanking.com/post/retweet-button/\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "app",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "y7s4jnBsHs0",
+      "youtubeUrl": "https://youtu.be/y7s4jnBsHs0",
+      "uploadedAt": "2026-12-28T19:39:29.490Z",
+      "privacy": "public"
+    },
+    {
+      "id": "youtube-dating-line-tsunami-idea-2005",
+      "date": "2026-12-28",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The popular version. YouTube started as a dating site.",
+      "description": "YouTube started as a dating site. The source is co-founder Jawed Karim himself, in a 2007 commencement speech at the University of Illinois.\n\nHe said they called it that to generate interest. His words: \"To generate interest we just said it was a new kind of dating site.\" The slogan was \"Tune in, Hook up.\"\n\nThe Indian Ocean tsunami (2004): Karim said there was no good way to find video clips of it online. By February 2005 he and two PayPal colleagues were discussing a video sharing website.\n\n20 dollars: What they offered women for every video uploaded, in Craigslist posts in Los Angeles and Las Vegas.\n\nSo Karim filled it with videos of 747s. By June the site was revamped to be more open and more general.\n\nThe dating line was the pitch. The idea was video.\n\nSources:\n- https://commencement.illinois.edu/wp-content/uploads/2019/10/JawedKarimCommencementAddress.pdf\n- https://vice.com/en/article/10-years-ago-today-youtube-launched-as-a-dating-website\n- https://en.wikipedia.org/wiki/History_of_YouTube\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "app",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "BIJ7dLdlFPg",
+      "youtubeUrl": "https://youtu.be/BIJ7dLdlFPg",
+      "uploadedAt": "2026-12-28T19:40:57.490Z",
+      "privacy": "public"
+    },
+    {
+      "id": "celsius-scale-upside-down-boiling-zero-1742",
+      "date": "2026-12-28",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "On the first Celsius scale, water boiled at 0.",
+      "description": "On the first Celsius scale, water boiled at 0. And it froze at 100.\n\nAnders Celsius (1742): the Swedish astronomer who put forward the scale\n\nHe measured how boiling point shifts with air pressure. The direction of the numbers was the odd part.\n\nFlipped versions appeared after he died. No single person can be given the credit.\n\nThe name Celsius (1948): made official, in place of centigrade\n\nThe man on your thermometer had it the other way up.\n\nSources:\n- https://www.uu.se/en/about-uu/history/celsius\n- https://www.astro.uu.se/history/celsius_scale.html\n- https://www.lindahall.org/about/news/scientist-of-the-day/anders-celsius\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "science",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "JrlalaoirNc",
+      "youtubeUrl": "https://youtu.be/JrlalaoirNc",
+      "uploadedAt": "2026-12-28T19:38:36.564Z",
       "privacy": "public"
     }
   ]
