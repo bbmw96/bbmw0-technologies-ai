@@ -329,6 +329,32 @@
         "views": 20408
       },
       "note": "Versus 2026-12-08 (13 days): yt-bbmw0 views +612 (about 47 a day, up from about 29), yt-bbm0902 +11 with no uploads, subscribers flat at 10 combined. Instagram not read."
+    },
+    {
+      "date": "2026-12-28",
+      "week": "2026-W53",
+      "source": "Composio YOUTUBE_GET_CHANNEL_STATISTICS",
+      "channels": {
+        "yt-bbmw0": {
+          "handle": "@bbmw.0",
+          "channelId": "UCSRkqZ0PckW8ae-cnZcN1hw",
+          "subscribers": 8,
+          "views": 18715,
+          "videoCountIncludingUnlistedAndPrivate": 260
+        },
+        "yt-bbm0902": {
+          "handle": "@bbm0902",
+          "channelId": "UC5O9s1vte7UiLICKP1pHiIQ",
+          "subscribers": 2,
+          "views": 3250,
+          "videoCountIncludingUnlistedAndPrivate": 50
+        }
+      },
+      "totals": {
+        "subscribers": 10,
+        "views": 21965
+      },
+      "note": "Versus 2026-12-21: yt-bbmw0 views +455 (about 65 a day, up from 47), yt-bbm0902 +1102 (about 157 a day) after daily reels resumed, subscribers flat at 10 combined. Instagram not read."
     }
   ]
 }

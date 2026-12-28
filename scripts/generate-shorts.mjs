@@ -30,6 +30,7 @@
 
 import fs from "node:fs";
 import { beatLine, reelTitle, sourceList } from "./reel-metadata.mjs";
+import { prescreen } from "./compliance/prescreen.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import crypto from "node:crypto";
@@ -135,6 +136,9 @@ const channelNiches = new Set(CHANNEL.niches || []);
 // against three live channels. A malformed rich topic, a missing file, a bad
 // generator — any of it — must degrade to the old behaviour and still publish,
 // never abort the run. Hence the try/catch returning an empty list.
+// The whole eligible pool is kept, not just the first COUNT, so that a reel the
+// gate would block can be passed over for the next one.
+const RICH_WANTED = COUNT;
 let richChosen = [];
 try {
   const RICH_FILE = path.join(DATA, "topics-rich.json");
@@ -161,8 +165,7 @@ try {
       .filter((t) => (NICHE ? t.niche === NICHE
                             : (channelNiches.size ? channelNiches.has(t.niche) : true)))
       .sort((a, b) => crypto.createHash("sha256").update(DATE + a.id).digest("hex")
-        .localeCompare(crypto.createHash("sha256").update(DATE + b.id).digest("hex")))
-      .slice(0, COUNT);
+        .localeCompare(crypto.createHash("sha256").update(DATE + b.id).digest("hex")));
   }
 } catch (err) {
   console.log(`::warning::Rich topics unavailable (${err.message}). Falling back to ThemedShort for the whole batch.`);
@@ -454,7 +457,9 @@ for (const topic of chosen) {
 //
 // Each topic is wrapped individually: one bad rich topic loses its own slot
 // and nothing else. The batch still publishes.
+let richMade = 0;
 for (const topic of richChosen) {
+  if (richMade >= RICH_WANTED) break;
   try {
     execFileSync(process.execPath,
       [path.join(__dirname, "generate-reels.mjs"), `--id=${topic.id}`, `--out=daily/${DATE}`],
@@ -521,8 +526,20 @@ for (const topic of richChosen) {
       niche: topic.niche,
       composition: "Reel",
     };
+    const blocks = prescreen({ slug: topic.id, meta, props, outDir: OUTDIR, history: history.videos });
+    if (blocks.length) {
+      // Not recorded as used: it stays in the library until its wording or
+      // palette is changed, and the next candidate takes this slot.
+      console.log(`Passed over ${topic.id}: ${blocks.map((b) => b.rule).join(", ")}`);
+      for (const ext of ["props.json", "meta.json"]) {
+        fs.rmSync(path.join(OUTDIR, `${topic.id}.${ext}`), { force: true });
+      }
+      continue;
+    }
+
     fs.writeFileSync(path.join(OUTDIR, `${topic.id}.meta.json`), JSON.stringify(meta, null, 2));
     generated.push({ themeId: "reel", ...meta });
+    richMade++;
 
     history.topicsUsed.push(`reel:${topic.id}`);
     history.videos.push({
@@ -534,6 +551,13 @@ for (const topic of richChosen) {
   } catch (err) {
     console.log(`::warning::Reel generation failed for ${topic.id} (${err.message}). Skipping this one; the rest of the batch is unaffected.`);
   }
+}
+
+// Every candidate passed over: this is a skip, not a failure. Without this the
+// gate would find an empty day folder and turn the run red.
+if (REELS_ONLY && !generated.length) {
+  console.log(`No publishable reel for ${CHANNEL.id}. Skipping.`);
+  process.exit(78);
 }
 
 fs.writeFileSync(PUBLISHED, JSON.stringify(history, null, 2));
