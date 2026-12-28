@@ -7,7 +7,7 @@
  "mediaFormat": "reel",
  "durationSeconds": 51.7,
  "audio": "Synthesised light rain, the same track as the published 20:130 reel. Mean -30.7 dB, peak -12.9 dB. Not listen-tested.",
- "status": "rendered",
+ "status": "published",
  "caption": "Allah's Messenger (ﷺ) said, \"The strong is not the one who overcomes the people by his strength, but the strong is the one who controls himself while in anger.\"\n\nSahih al-Bukhari 6114, narrated by Abu Huraira (Book 78, Hadith 141). The complete hadith in 8 languages: Arabic and English from hadith-api; Chinese, Korean, Japanese, Malay, Thai and Spanish translated for this post by Claude (AI), not by a scholar.\n\nSources on the final frame.\n\n#Hadith #Bukhari #IslamicReminder #Deen #IslamicGuidance #MuslimReminder",
  "cover": "reel-bukhari-6114-cover.jpg",
  "video": "reel-bukhari-6114.mp4",
@@ -34,5 +34,15 @@
   "compliance_check": "142 halal-policy terms, whole-word hits: []. Scenery only.",
   "dupcheck": "bukhari:6114 new in _bd_dupcheck.mjs; no match in latest 100 live captions.",
   "audit": "Independent back-translation: no meaning, spelling or punctuation errors; Chinese credit line reworded on its advice."
+ },
+ "published": {
+  "mediaId": "18147605383621629",
+  "permalink": "https://www.instagram.com/reel/DhfMmSwlV3H/",
+  "publishedAt": "2026-12-28T09:37:48Z",
+  "hostingUrls": [
+   "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-28/blankdiscussions/reel-bukhari-6114.mp4",
+   "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-28/blankdiscussions/reel-bukhari-6114-cover.jpg"
+  ],
+  "publishedVia": "Composio instagram_willed-pried"
  }
 }

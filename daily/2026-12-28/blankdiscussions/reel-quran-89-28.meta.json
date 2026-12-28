@@ -7,7 +7,7 @@
  "mediaFormat": "reel",
  "durationSeconds": 51.7,
  "audio": "Synthesised light rain, the same track as the published 20:130 reel. Mean -30.7 dB, peak -12.9 dB. Not listen-tested.",
- "status": "rendered",
+ "status": "published",
  "caption": "“Return to your Lord, well-pleased and pleasing [to Him].”\n\nQur'an 89:28 (Surah Al-Fajr), translation: Saheeh International. Shown with the verse before and the verses that follow (89:27-30). The reel carries all 8 languages: Arabic, English, Chinese, Korean, Japanese, Malay, Thai and Spanish.\n\nSources on the final frame.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance #MuslimReminder",
  "cover": "reel-quran-89-28-cover.jpg",
  "video": "reel-quran-89-28.mp4",
@@ -72,5 +72,15 @@
   "compliance_check": "142 halal-policy terms, whole-word hits: []. Scenery only, no people or animals.",
   "dupcheck": "_bd_dupcheck.mjs new; latest 100 live captions no match.",
   "audit": "Independent proofreading pass: no blocking problems. Visual check of all cards."
+ },
+ "published": {
+  "mediaId": "18136501663701256",
+  "permalink": "https://www.instagram.com/reel/DhfJVoYBcRF/",
+  "publishedAt": "2026-12-28T09:09:35Z",
+  "hostingUrls": [
+   "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-28/blankdiscussions/reel-quran-89-28.mp4",
+   "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-28/blankdiscussions/reel-quran-89-28-cover.jpg"
+  ],
+  "publishedVia": "Composio instagram_willed-pried"
  }
 }
