@@ -511,7 +511,10 @@
     "reel:hawaiian-pizza-made-in-canada-panopoulos-1962",
     "reel:retweet-invented-by-users-before-twitter-button-2009",
     "reel:youtube-dating-line-tsunami-idea-2005",
-    "reel:celsius-scale-upside-down-boiling-zero-1742"
+    "reel:celsius-scale-upside-down-boiling-zero-1742",
+    "reel:wrinkly-fingers-nervous-system-not-soaking-up-water",
+    "reel:margulis-endosymbiosis",
+    "reel:astronauts-float-free-fall-90-per-cent-gravity"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -8962,6 +8965,57 @@
       "youtubeId": "JrlalaoirNc",
       "youtubeUrl": "https://youtu.be/JrlalaoirNc",
       "uploadedAt": "2026-12-28T19:38:36.564Z",
+      "privacy": "public"
+    },
+    {
+      "id": "wrinkly-fingers-nervous-system-not-soaking-up-water",
+      "date": "2026-12-28",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Wrinkly fingers are not just skin soaking up water.",
+      "description": "Wrinkly fingers are not just skin soaking up water. Your nervous system makes them.\n\nFingers with damaged nerves may not wrinkle at all. Doctors noticed this in the 1930s.\n\nBlood vessels under the skin tighten. The skin above is pulled into folds.\n\nNewcastle University (2013): found wrinkled fingers moved wet marbles 12 per cent faster\n\nA Berlin team (2014): repeated the test with 40 people and found no benefit\n\nThe cause is clearer than the purpose.\n\nSources:\n- https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-why-do-we-get-prune-fingers-180956024/\n- https://pmc.ncbi.nlm.nih.gov/articles/PMC3885627/\n- https://www.ncl.ac.uk/press/articles/archive/2013/01/getagrip-whywegetwrinklyfingersandtoes.html\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "biology",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "OVg-GqGDVLc",
+      "youtubeUrl": "https://youtu.be/OVg-GqGDVLc",
+      "uploadedAt": "2026-12-28T19:45:59.604Z",
+      "privacy": "public"
+    },
+    {
+      "id": "margulis-endosymbiosis",
+      "date": "2026-12-28",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "There is other DNA inside you. It is not yours.",
+      "description": "It is not yours. Your mitochondria carry their own genome. It reads as bacterial, and it says they descend from a group called the alpha-proteobacteria.\n\nLynn Sagan (1967): She published under her married name, before she was Lynn Margulis. More than a dozen journals turned the paper down before one took it.\n\nTwo of them are textbooks now. Mitochondria were bacteria. So were the chloroplasts in plants. Both were settled by reading the DNA those organelles still carry.\n\nStill has nothing behind it. She said the cell's whip-like tail came from a swallowed bacterium too. No genome has ever been found in it. It is the part nobody quotes.\n\nVindicated is not the same as correct.\n\nSources:\n- https://doi.org/10.1091/mbc.E16-07-0509\n- https://embryo.asu.edu/pages/origin-mitosing-cells-1967-lynn-sagan\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "biology",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "LuYwB_mMIaI",
+      "youtubeUrl": "https://youtu.be/LuYwB_mMIaI",
+      "uploadedAt": "2026-12-28T19:45:16.738Z",
+      "privacy": "public"
+    },
+    {
+      "id": "astronauts-float-free-fall-90-per-cent-gravity",
+      "date": "2026-12-28",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "There is plenty of gravity up there.",
+      "description": "There is plenty of gravity up there. So why does everything float?\n\n90 per cent: of surface gravity still pulls at the height of the International Space Station\n\nThe station is falling all the time. NASA calls it free fall.\n\nIt moves sideways at 17,500 miles an hour. As it falls, the Earth curves away beneath it.\n\nCrew and cabin fall together. So nothing presses against the floor.\n\nThey are not beyond gravity. They are falling with it.\n\nSources:\n- https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "space",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "Io8_IDU1Rs4",
+      "youtubeUrl": "https://youtu.be/Io8_IDU1Rs4",
+      "uploadedAt": "2026-12-28T19:44:19.397Z",
       "privacy": "public"
     }
   ]

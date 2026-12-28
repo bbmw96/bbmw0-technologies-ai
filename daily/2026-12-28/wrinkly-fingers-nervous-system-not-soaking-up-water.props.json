@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (wrinkly-fingers-nervous-system-not-soaking-up-water)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0B1416",
+    "ink": "#E8F6F8",
+    "accent": "#4FC3D9",
+    "muted": "#66868C"
+  },
+  "niche": "biology",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Not soaking",
+      "text": "Wrinkly fingers are not just skin soaking up water.",
+      "note": "Your nervous system makes them.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "statement",
+      "lead": "The clue",
+      "text": "Fingers with damaged nerves may not wrinkle at all.",
+      "note": "Doctors noticed this in the 1930s.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "statement",
+      "lead": "The mechanism",
+      "text": "Blood vessels under the skin tighten.",
+      "note": "The skin above is pulled into folds.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "credit",
+      "year": "2013",
+      "name": "Newcastle University",
+      "role": "found wrinkled fingers moved wet marbles 12 per cent faster",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "credit",
+      "year": "2014",
+      "name": "A Berlin team",
+      "role": "repeated the test with 40 people and found no benefit",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "kicker",
+      "text": "The cause is clearer than the purpose.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Check your fingers after the bath.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

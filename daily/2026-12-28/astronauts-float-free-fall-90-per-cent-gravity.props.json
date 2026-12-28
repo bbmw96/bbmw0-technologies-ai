@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (astronauts-float-free-fall-90-per-cent-gravity)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#080B18",
+    "ink": "#E9EEFA",
+    "accent": "#6EA8FF",
+    "muted": "#66708C"
+  },
+  "niche": "space",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Floating astronauts",
+      "text": "There is plenty of gravity up there.",
+      "note": "So why does everything float?",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "figure",
+      "value": "90",
+      "unit": "per cent",
+      "context": "of surface gravity still pulls at the height of the International Space Station",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "statement",
+      "lead": "The answer",
+      "text": "The station is falling all the time.",
+      "note": "NASA calls it free fall.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "statement",
+      "lead": "Why it never lands",
+      "text": "It moves sideways at 17,500 miles an hour.",
+      "note": "As it falls, the Earth curves away beneath it.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "statement",
+      "lead": "Inside",
+      "text": "Crew and cabin fall together.",
+      "note": "So nothing presses against the floor.",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "kicker",
+      "text": "They are not beyond gravity. They are falling with it.",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "sign",
+      "line": "Look down, then think.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
