@@ -1,0 +1,38 @@
+{
+ "slug": "reel-bukhari-6114",
+ "date": "2026-12-28",
+ "channel": "ig-blankdiscussions",
+ "platform": "instagram",
+ "handle": "@blankdiscussions",
+ "mediaFormat": "reel",
+ "durationSeconds": 51.7,
+ "audio": "Synthesised light rain, the same track as the published 20:130 reel. Mean -30.7 dB, peak -12.9 dB. Not listen-tested.",
+ "status": "rendered",
+ "caption": "Allah's Messenger (ﷺ) said, \"The strong is not the one who overcomes the people by his strength, but the strong is the one who controls himself while in anger.\"\n\nSahih al-Bukhari 6114, narrated by Abu Huraira (Book 78, Hadith 141). The complete hadith in 8 languages: Arabic and English from hadith-api; Chinese, Korean, Japanese, Malay, Thai and Spanish translated for this post by Claude (AI), not by a scholar.\n\nSources on the final frame.\n\n#Hadith #Bukhari #IslamicReminder #Deen #IslamicGuidance #MuslimReminder",
+ "cover": "reel-bukhari-6114-cover.jpg",
+ "video": "reel-bukhari-6114.mp4",
+ "visuals": "Original procedural scene (mountain ridges at dusk, scripts/_bd_reel/scene2.py peaks, seed 77).",
+ "sourcing": {
+  "primary_text": "Sahih al-Bukhari 6114 (Book 78, Hadith 141), complete text",
+  "source": "cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1 ara-bukhari/6114 and eng-bukhari/6114, each fetched twice on 2026-12-28 and identical.",
+  "verbatim_raw": {
+   "ar": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ ‏\"‏‏.‏",
+   "en": "Narrated Abu Huraira:Allah's Messenger (ﷺ) said, \"The strong is not the one who overcomes the people by his strength, but the strong is the one who controls himself while in anger"
+  },
+  "formatting_fixes": [
+   "en: added space after \"Narrated Abu Huraira:\" and the missing closing period and quote mark"
+  ],
+  "translations": {
+   "zh": "艾布·胡莱赖传述：真主的使者（愿主福安之）说：“强者并非以力气胜人的人；强者是在发怒时能控制自己的人。”",
+   "ko": "아부 후라이라가 전하기를, 하나님의 사도(그분께 하나님의 축복과 평안이 있기를)께서 말씀하셨다. “강한 사람이란 힘으로 남을 이기는 사람이 아니라, 화가 났을 때 자신을 다스리는 사람이다.”",
+   "ja": "アブー・フライラの伝えるところによると、アッラーの使徒（彼にアッラーの祝福と平安あれ）は言われた。「強者とは、力で人々を打ち負かす者ではない。強者とは、怒ったときに自分を抑える者である。」",
+   "ms": "Diriwayatkan daripada Abu Hurairah: Rasulullah ﷺ bersabda, “Orang yang kuat bukanlah orang yang menewaskan orang lain dengan kekuatannya, tetapi orang yang kuat ialah orang yang mengawal dirinya ketika marah.”",
+   "th": "รายงานจากอบูฮุร็อยเราะฮฺ: ท่านเราะสูลุลลอฮฺ (ศ็อลลัลลอฮุอะลัยฮิวะสัลลัม) กล่าวว่า “คนที่เข้มแข็งมิใช่ผู้ที่เอาชนะผู้คนด้วยพละกำลัง แต่คนที่เข้มแข็งคือผู้ที่ควบคุมตนเองได้ในยามโกรธ”",
+   "es": "Narró Abu Hurayra: El Mensajero de Alá (la paz y las bendiciones de Alá sean con él) dijo: «No es fuerte quien vence a la gente con su fuerza; fuerte es quien se domina a sí mismo cuando está enfadado»."
+  },
+  "translation_note": "Claude's own translation from the verified Arabic and English; hadith-api has no edition in these languages.",
+  "compliance_check": "142 halal-policy terms, whole-word hits: []. Scenery only.",
+  "dupcheck": "bukhari:6114 new in _bd_dupcheck.mjs; no match in latest 100 live captions.",
+  "audit": "Independent back-translation: no meaning, spelling or punctuation errors; Chinese credit line reworded on its advice."
+ }
+}

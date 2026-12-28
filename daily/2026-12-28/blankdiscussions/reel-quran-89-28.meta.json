@@ -1,0 +1,76 @@
+{
+ "slug": "reel-quran-89-28",
+ "date": "2026-12-28",
+ "channel": "ig-blankdiscussions",
+ "platform": "instagram",
+ "handle": "@blankdiscussions",
+ "mediaFormat": "reel",
+ "durationSeconds": 51.7,
+ "audio": "Synthesised light rain, the same track as the published 20:130 reel. Mean -30.7 dB, peak -12.9 dB. Not listen-tested.",
+ "status": "rendered",
+ "caption": "“Return to your Lord, well-pleased and pleasing [to Him].”\n\nQur'an 89:28 (Surah Al-Fajr), translation: Saheeh International. Shown with the verse before and the verses that follow (89:27-30). The reel carries all 8 languages: Arabic, English, Chinese, Korean, Japanese, Malay, Thai and Spanish.\n\nSources on the final frame.\n\n#Quran #IslamicReminder #Ayah #Deen #IslamicGuidance #MuslimReminder",
+ "cover": "reel-quran-89-28-cover.jpg",
+ "video": "reel-quran-89-28.mp4",
+ "visuals": "Original procedural scene (night sea and moon, scripts/_bd_reel/scene2.py sea, seed 41).",
+ "sourcing": {
+  "primary_text": "Qur'an 89:27-30 (main verse 89:28), Surah Al-Fajr",
+  "editions": "alquran.cloud /v1/ayah/<ref>/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese,ms.basmeih,th.thai,es.cortes. Each verse fetched twice on 2026-12-28 and identical. ko and ja editions name no translator.",
+  "verbatim_raw": {
+   "89:27": {
+    "quran-uthmani": "يَٰٓأَيَّتُهَا ٱلنَّفْسُ ٱلْمُطْمَئِنَّةُ",
+    "en.sahih": "[To the righteous it will be said], \"O reassured soul,",
+    "zh.jian": "安定的灵魂啊！",
+    "ko.korean": "의로운 영혼들에게는 영혼들 아 너희는 완전한 휴식과 기쁨속 에 있으리라 라는 말씀과",
+    "ja.japanese": "（善行を積んだ魂に言われるであろう。）おお，安心，大悟している魂よ，",
+    "ms.basmeih": "(Setelah menerangkan akibat orang-orang yang tidak menghiraukan akhirat, Tuhan menyatakan bahawa orang-orang yang beriman dan beramal soleh akan disambut dengan kata-kata): \"Wahai orang yang mempunyai jiwa yang sentiasa tenang tetap dengan kepercayaan dan bawaan baiknya! -",
+    "th.thai": "โอ้ชีวิตที่สงบแน่นเอ๋ย",
+    "es.cortes": "«¡Alma sosegada!"
+   },
+   "89:28": {
+    "quran-uthmani": "ٱرْجِعِىٓ إِلَىٰ رَبِّكِ رَاضِيَةًۭ مَّرْضِيَّةًۭ",
+    "en.sahih": "Return to your Lord, well-pleased and pleasing [to Him],",
+    "zh.jian": "你应当喜悦地，被喜悦地归於你的主。",
+    "ko.korean": "기뻐하고 즐거워하며 주님께 로 돌아가",
+    "ja.japanese": "あなたの主に返れ，歓喜し御満悦にあずかって。",
+    "ms.basmeih": "\"Kembalilah kepada Tuhanmu dengan keadaan engkau berpuas hati (dengan segala nikmat yang diberikan) lagi diredhai (di sisi Tuhanmu) ! -",
+    "th.thai": "จงกลับมายังพระเจ้าของเจ้าด้วยความยินดีและเป็นที่ปิติเถิด",
+    "es.cortes": "¡Vuelve a tu Señor, satisfecha, acepta!"
+   },
+   "89:29": {
+    "quran-uthmani": "فَٱدْخُلِى فِى عِبَٰدِى",
+    "en.sahih": "And enter among My [righteous] servants",
+    "zh.jian": "你应当入在我的众仆里；",
+    "ko.korean": "나와 함께 하는 자들 가운데들어와",
+    "ja.japanese": "あなたは，わがしもべの中に入れ。",
+    "ms.basmeih": "\"Serta masuklah engkau dalam kumpulan hamba-hambaku yang berbahagia -",
+    "th.thai": "แล้วจงเข้ามาอยู่ในหมู่ปวงบ่าวของข้าเถิด",
+    "es.cortes": "¡Y entra con Mis siervos,"
+   },
+   "89:30": {
+    "quran-uthmani": "وَٱدْخُلِى جَنَّتِى",
+    "en.sahih": "And enter My Paradise.\"",
+    "zh.jian": "你应当入在我的乐园里。",
+    "ko.korean": "나의 천국으로 들라는 말씀 이 있을 것이라",
+    "ja.japanese": "あなたは，わが楽園に入れ。",
+    "ms.basmeih": "\"Dan masuklah ke dalam SyurgaKu! \"",
+    "th.thai": "และจงเข้ามาอยู่ในสวนสวรรค์ของข้าเถิด",
+    "es.cortes": "Entra en Mi Jardín!»"
+   }
+  },
+  "formatting_fixes": [
+   "89:27 ko.korean: '영혼들 아' -> '영혼들아'",
+   "89:27 ko.korean: '기쁨속 에' -> '기쁨속에'",
+   "89:27 ms.basmeih: 'baiknya! -' -> 'baiknya!'",
+   "89:28 ko.korean: '주님께 로' -> '주님께로'",
+   "89:28 ms.basmeih: '(di sisi Tuhanmu) ! -' -> '(di sisi Tuhanmu)!'",
+   "89:29 ko.korean: '가운데들어와' -> '가운데 들어와'",
+   "89:29 ms.basmeih: 'berbahagia -' -> 'berbahagia'",
+   "89:30 ko.korean: '말씀 이' -> '말씀이'",
+   "89:30 ms.basmeih: 'SyurgaKu! \"' -> 'SyurgaKu!\"'"
+  ],
+  "fix_rule": "Spaces and stray dash punctuation only; letters and words unchanged (asserted in code).",
+  "compliance_check": "142 halal-policy terms, whole-word hits: []. Scenery only, no people or animals.",
+  "dupcheck": "_bd_dupcheck.mjs new; latest 100 live captions no match.",
+  "audit": "Independent proofreading pass: no blocking problems. Visual check of all cards."
+ }
+}
