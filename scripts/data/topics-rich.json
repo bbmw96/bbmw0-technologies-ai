@@ -30008,6 +30008,448 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "ef-scale-rates-damage-not-measured-wind-2007",
+      "niche": "weather",
+      "verified": true,
+      "sources": [
+        "https://www.weather.gov/oun/efscale: NWS Norman; EF winds are estimates, not measurements, based on damage; 8 levels of damage to 28 indicators; operational 1 February 2007; EF5 is over 200 mph, three-second gust.",
+        "https://www.weather.gov/grb/efscale: NWS Green Bay; the same indicators, date and ranges."
+      ],
+      "verifiedNote": "Checked 28 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: who developed the original Fujita scale or when, which neither page states, or that wind is never measured in a tornado.",
+      "palette": {
+        "bg": "#0D1117",
+        "ink": "#EEF3FA",
+        "accent": "#7FB4FF",
+        "muted": "#66768C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Tornado ratings",
+          "text": "A tornado’s EF rating comes from damage, not from a measured wind speed.",
+          "note": "The wind figures are estimates."
+        },
+        {
+          "kind": "figure",
+          "value": "28",
+          "unit": "types",
+          "context": "of damage indicator are used by the scale"
+        },
+        {
+          "kind": "statement",
+          "lead": "The judgement",
+          "text": "For each indicator, there are eight levels of damage to choose between."
+        },
+        {
+          "kind": "credit",
+          "year": "2007",
+          "name": "The EF Scale",
+          "role": "became operational on 1 February, revised from the original Fujita Scale"
+        },
+        {
+          "kind": "statement",
+          "lead": "The top rating",
+          "text": "EF5 has no upper limit.",
+          "note": "It means estimated gusts of more than 200 mph."
+        },
+        {
+          "kind": "kicker",
+          "text": "The rating is read from the wreckage."
+        },
+        {
+          "kind": "sign",
+          "line": "Take every tornado warning seriously.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "pluto-no-full-orbit-since-1930-discovery-2178",
+      "niche": "space",
+      "verified": true,
+      "sources": [
+        "https://science.nasa.gov/dwarf-planets/pluto/facts/: NASA; 248-year orbit; discovered in 1930; closer to the Sun than Neptune from 1979 to 1999.",
+        "https://www.livescience.com/33390-pluto-first-complete-orbit.html: Clyde Tombaugh at Lowell Observatory; 248.09 years; first full orbit since discovery on 23 March 2178.",
+        "https://www.iflscience.com/pluto-will-complete-its-first-full-orbit-since-its-discovery-on-monday-march-23-2178-76956: same date and discoverer."
+      ],
+      "verifiedNote": "Checked 28 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: an exact discovery day, because the pages differ (January observations against 18 February).",
+      "palette": {
+        "bg": "#0B0A14",
+        "ink": "#F1EFFA",
+        "accent": "#C9A6FF",
+        "muted": "#6E688A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Not once round",
+          "text": "Pluto has not completed one orbit of the Sun since it was discovered."
+        },
+        {
+          "kind": "figure",
+          "value": "248",
+          "unit": "years",
+          "context": "is how long one trip round the Sun takes Pluto"
+        },
+        {
+          "kind": "credit",
+          "year": "1930",
+          "name": "Clyde Tombaugh",
+          "role": "discovered Pluto at Lowell Observatory in Arizona"
+        },
+        {
+          "kind": "credit",
+          "year": "2178",
+          "name": "The first full lap",
+          "role": "since discovery is due to end on 23 March, by one published calculation"
+        },
+        {
+          "kind": "statement",
+          "lead": "And the order",
+          "text": "From 1979 to 1999, Pluto was closer to the Sun than Neptune was."
+        },
+        {
+          "kind": "kicker",
+          "text": "That first lap ends more than 150 years from now."
+        },
+        {
+          "kind": "sign",
+          "line": "Look up, and be patient.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "veins-look-blue-blood-is-dark-red-kienle-1996",
+      "niche": "biology",
+      "verified": true,
+      "sources": [
+        "https://opg.optica.org/abstract.cfm?URI=ao-35-7-1151: Kienle and others, Applied Optics 35(7), 1996; vessels holding red or dark red blood may look bluish because of skin optics, blood oxygenation, vessel size and depth, and visual perception.",
+        "https://experts.mcmaster.ca/display/publication276400: the same paper and authors.",
+        "https://www.wtamu.edu/’cbaird/sq/2012/12/18/why-are-veins-blue/: Christopher Baird; blood is always red, dark red in veins; veins are mostly colourless."
+      ],
+      "verifiedNote": "Checked 28 Dec 2026 through fetch agents, which returned quotes from each page. Only the abstract of the paper was readable. Not claimed: that one of the four factors dominates.",
+      "palette": {
+        "bg": "#140A0C",
+        "ink": "#FBEDEF",
+        "accent": "#FF6B7A",
+        "muted": "#8A636A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Not blue blood",
+          "text": "The blood in your veins is not blue. It is dark red."
+        },
+        {
+          "kind": "statement",
+          "lead": "The vessel",
+          "text": "The vein itself is not blue either.",
+          "note": "It is mostly colourless."
+        },
+        {
+          "kind": "credit",
+          "year": "1996",
+          "name": "Kienle and colleagues",
+          "role": "studied why veins look blue, in the journal Applied Optics"
+        },
+        {
+          "kind": "statement",
+          "lead": "Under the skin",
+          "text": "The way skin scatters and absorbs light helps to create the bluish look."
+        },
+        {
+          "kind": "statement",
+          "lead": "Also involved",
+          "text": "Oxygen in the blood, the size and depth of the vein, and how we see colour."
+        },
+        {
+          "kind": "kicker",
+          "text": "The blue is in how you see it."
+        },
+        {
+          "kind": "sign",
+          "line": "Check what your eyes tell you.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "caesar-salad-named-for-cardini-tijuana-1924",
+      "niche": "food",
+      "verified": true,
+      "sources": [
+        "https://npr.org/2024/07/03/nx-s1-4993520/caesar-salad-100-years: the popular account; 4 July 1924, Tijuana, holiday crowd, few staples left.",
+        "https://www.nationalgeographic.com/travel/article/story-behind-caesar-salad: Italian immigrant Caesar Cardini; rival credit for his brother Alex and cook Livio Santini.",
+        "https://www.newcastle.edu.au/hippocampus/story/2024/the-100-year-old-mexican-origins-of-the-caesar-salad: says the original had no anchovies or croutons; Alex claimed to be the inventor."
+      ],
+      "verifiedNote": "Checked 28 Dec 2026 through fetch agents, which returned quotes from each page. The pages disagree on anchovies and croutons, so the reel says so. Not claimed: that any one person certainly invented it.",
+      "palette": {
+        "bg": "#10140A",
+        "ink": "#F5F8E9",
+        "accent": "#B7D95B",
+        "muted": "#76805C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Not that Caesar",
+          "text": "Caesar salad is not named after Julius Caesar."
+        },
+        {
+          "kind": "credit",
+          "year": "1924",
+          "name": "Caesar Cardini",
+          "role": "an Italian immigrant whose restaurant in Tijuana, Mexico, is where it began"
+        },
+        {
+          "kind": "statement",
+          "lead": "The story",
+          "text": "On 4 July, with supplies running low, a salad was made from what was left.",
+          "note": "That is the popular account."
+        },
+        {
+          "kind": "statement",
+          "lead": "The dispute",
+          "text": "His brother Alex and a cook, Livio Santini, are linked to rival claims."
+        },
+        {
+          "kind": "statement",
+          "lead": "Anchovies",
+          "text": "Sources disagree on whether the first version had any at all."
+        },
+        {
+          "kind": "kicker",
+          "text": "Named after a restaurant owner. Born in Mexico."
+        },
+        {
+          "kind": "sign",
+          "line": "Use what is in the kitchen.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "porcupine-cannot-shoot-quills-barbs-karp-2012",
+      "niche": "animals",
+      "verified": true,
+      "sources": [
+        "https://www.smithsonianmag.com/blogs/national-zoo-conservation-biology-institute/2026/10/06/11-fascinating-facts-about-north-american-porcupines/: cannot launch, shoot or throw quills; about 30,000 quills.",
+        "https://www.nationalgeographic.com/science/article/why-porcupine-quills-slide-in-with-ease-but-come-out-with-difficulty-2: PNAS 2012, Karp team; barbs halve the force to enter pig skin and raise pull-out force about fourfold; medical uses proposed.",
+        "https://press.jhu.edu/newsroom/wild-thing-how-do-quills-work: Uldis Roze; quills cannot be thrown; surface antibiotics."
+      ],
+      "verifiedNote": "Checked 28 Dec 2026 through fetch agents, which returned quotes from each page. The PNAS paper itself was not opened. The 30,000 figure is left out because Roze says its source cannot be found.",
+      "palette": {
+        "bg": "#14100A",
+        "ink": "#FAF3E6",
+        "accent": "#E8A84C",
+        "muted": "#877457"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "No darts",
+          "text": "A porcupine cannot shoot or throw its quills."
+        },
+        {
+          "kind": "statement",
+          "lead": "The tips",
+          "text": "North American porcupine quills carry hundreds of tiny barbs."
+        },
+        {
+          "kind": "credit",
+          "year": "2012",
+          "name": "Jeffrey Karp’s team",
+          "role": "reported that the barbs help quills go in and make them hard to pull out"
+        },
+        {
+          "kind": "statement",
+          "lead": "Going in",
+          "text": "Barbs halved the force needed to push a quill into pig skin."
+        },
+        {
+          "kind": "statement",
+          "lead": "Coming out",
+          "text": "Pulling a barbed quill out took about four times more force."
+        },
+        {
+          "kind": "statement",
+          "lead": "A bonus",
+          "text": "The quills also carry antibiotics on their surface."
+        },
+        {
+          "kind": "kicker",
+          "text": "Engineers are studying them to design better needles."
+        },
+        {
+          "kind": "sign",
+          "line": "Admire from a distance.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "boiling-frog-goltz-1869-brainless-frog-stayed",
+      "niche": "animals",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boiling_frog: Goltz 1869, intact frog tried to escape at 25 C, frog without brain stayed; Heinzmann 1872 reported very slow heating kept a normal frog in place; Hutchison calls the legend incorrect.",
+        "https://gizmodo.com/frogs-are-not-okay-with-being-slowly-boiled-alive-meta-1493614589: Victor Hutchison, University of Oklahoma; frogs jumped out when the water got too warm."
+      ],
+      "verifiedNote": "Checked 28 Dec 2026 through fetch agents, which returned quotes from each page. Goltz, Heinzmann and Hutchison’s own words were read only as reported by these pages. The nineteenth century results that support the parable are included, not hidden.",
+      "palette": {
+        "bg": "#08130F",
+        "ink": "#E9F8F1",
+        "accent": "#4FD6A0",
+        "muted": "#5B8073"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The parable",
+          "text": "The slowly boiled frog is a poor guide to what real frogs do."
+        },
+        {
+          "kind": "credit",
+          "year": "1869",
+          "name": "Friedrich Goltz",
+          "role": "reported that an intact frog tried to escape water once it reached 25 °C"
+        },
+        {
+          "kind": "statement",
+          "lead": "The twist",
+          "text": "In the same work, the frog that stayed put had had its brain removed."
+        },
+        {
+          "kind": "statement",
+          "lead": "Not so simple",
+          "text": "In 1872, another study reported that very slow heating kept a normal frog still."
+        },
+        {
+          "kind": "statement",
+          "lead": "The modern view",
+          "text": "Zoologist Victor Hutchison found that frogs try to get out as water warms."
+        },
+        {
+          "kind": "kicker",
+          "text": "A healthy frog that can leave, will."
+        },
+        {
+          "kind": "sign",
+          "line": "Test the story before you tell it.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "ping-named-for-sonar-muuss-one-evening-1983",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://ftp.arl.army.mil/~mike/ping.html: Mike Muuss’s own account; December 1983; a thousand-line hack written in an evening; named after the sound of sonar; prompted by a July 1983 remark from David Mills; not an acronym."
+      ],
+      "verifiedNote": "Checked 28 Dec 2026 through fetch agents, which returned quotes from each page. Single primary source by the author. Muuss adds that he heard Mills had offered the Packet InterNet Grouper expansion, so the reel says only what Muuss named it after.",
+      "palette": {
+        "bg": "#06121A",
+        "ink": "#E8F6FC",
+        "accent": "#38C6F4",
+        "muted": "#547A8A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Named by ear",
+          "text": "The network tool ping is named after the sound a sonar makes."
+        },
+        {
+          "kind": "credit",
+          "year": "1983",
+          "name": "Mike Muuss",
+          "role": "wrote it in December to investigate odd behaviour on a network"
+        },
+        {
+          "kind": "statement",
+          "lead": "One evening",
+          "text": "He later called it a little thousand-line hack written in an evening."
+        },
+        {
+          "kind": "statement",
+          "lead": "The spark",
+          "text": "A July remark by David Mills, about timing echo packets, came back to him."
+        },
+        {
+          "kind": "statement",
+          "lead": "Not an acronym",
+          "text": "Muuss said it was not short for Packet InterNet Grouper.",
+          "note": "It is a sonar analogy."
+        },
+        {
+          "kind": "kicker",
+          "text": "Send a signal. Listen for the echo."
+        },
+        {
+          "kind": "sign",
+          "line": "Name tools after what they do.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-began-as-status-app-2009",
+      "niche": "app",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/WhatsApp: incorporated 24 February 2009 by Jan Koum; began as statuses in the contacts list; after Apple push in June 2009 contacts were notified of changes; version 2.0 added messaging in August 2009; about 250,000 active users.",
+        "https://blog.whatsapp.com/whats-app-status: the company says the status idea came months before messaging.",
+        "https://www.cultofmac.com/news/apple-accidentally-helped-create-19-billion-app: quotes Forbes on friends chatting through statuses."
+      ],
+      "verifiedNote": "Checked 28 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: an exact launch day, or the later sale to Facebook, which another topic covers.",
+      "palette": {
+        "bg": "#07130C",
+        "ink": "#EAF9EF",
+        "accent": "#37D46B",
+        "muted": "#57805F"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Not a messenger",
+          "text": "WhatsApp began as a way to show contacts what you were doing."
+        },
+        {
+          "kind": "credit",
+          "year": "2009",
+          "name": "Jan Koum",
+          "role": "incorporated WhatsApp in California on 24 February"
+        },
+        {
+          "kind": "statement",
+          "lead": "The change",
+          "text": "After Apple added push alerts in June, friends were told when a status changed."
+        },
+        {
+          "kind": "statement",
+          "lead": "The surprise",
+          "text": "People started using their statuses to talk to each other."
+        },
+        {
+          "kind": "credit",
+          "year": "2009",
+          "name": "Version 2.0",
+          "role": "added messaging in August, and active users reached about 250,000"
+        },
+        {
+          "kind": "kicker",
+          "text": "The users showed them what the app was for."
+        },
+        {
+          "kind": "sign",
+          "line": "Watch how people really use it.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
