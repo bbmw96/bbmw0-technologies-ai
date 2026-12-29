@@ -1,0 +1,87 @@
+{
+ "slug": "reel-quran-17-80",
+ "date": "2026-12-29",
+ "channel": "ig-blankdiscussions",
+ "platform": "instagram",
+ "handle": "@blankdiscussions",
+ "mediaFormat": "reel",
+ "durationSeconds": 51.7,
+ "audio": "Synthesised light rain, the same track as the published 28 Dec reels. Mean -30.7 dB, peak -12.9 dB. Not listen-tested.",
+ "status": "rendered_and_hosted",
+ "caption": "“My Lord, cause me to enter a sound entrance and to exit a sound exit and grant me from Yourself a supporting authority.”\n\nQur'an 17:80 (Surah Al-Isra), translation: Saheeh International. Shown with the verse before and the verse after (17:79-81). The reel carries all 8 languages: Arabic, English, Chinese, Korean, Japanese, Malay, Thai and Spanish.\n\nSources on the final frame.\n\n#Quran #IslamicReminder #Dua #Deen #IslamicGuidance #MuslimReminder",
+ "cover": "reel-quran-17-80-cover.jpg",
+ "video": "reel-quran-17-80.mp4",
+ "visuals": "Original procedural scene (moonlit pine forest, scripts/_bd_reel/scene3.py forest, seed 71).",
+ "sourcing": {
+  "primary_text": "Qur'an 17:79-81 (main verse 17:80), Surah Al-Isra",
+  "editions": "alquran.cloud /v1/ayah/<ref>/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese,ms.basmeih,th.thai,es.cortes. Each verse fetched twice on 2026-12-29 and identical. ko and ja editions name no translator.",
+  "verbatim_raw": {
+   "17:79": {
+    "quran-uthmani": "وَمِنَ ٱلَّيْلِ فَتَهَجَّدْ بِهِۦ نَافِلَةًۭ لَّكَ عَسَىٰٓ أَن يَبْعَثَكَ رَبُّكَ مَقَامًۭا مَّحْمُودًۭا",
+    "en.sahih": "And from [part of] the night, pray with it as additional [worship] for you; it is expected that your Lord will resurrect you to a praised station.",
+    "zh.jian": "在夜里的一段时间，你应当谨守你所当守的附加的拜功，主或许把你提到一个值得称颂的地位。",
+    "ko.korean": "한밤중에 일어나 예배를 근 행함은 그대를 위한 은혜가 되리 니 하나님께서는 그대로 하여 영 광의 지위에 오르게 하시니라",
+    "ja.japanese": "また夜の或る時間を起きて礼拝を務めれば，あなたのために余分の賜物があろう。主はあなたを，光栄ある地位に就かせて下される。",
+    "ms.basmeih": "Dan bangunlah pada sebahagian dari waktu malam serta kerjakanlah \"sembahyang tahajjud\" padanya, sebagai sembahyang tambahan bagimu; semoga Tuhanmu membangkit dan menempatkanmu pada hari akhirat di tempat yang terpuji.",
+    "th.thai": "และจากบางส่วนของกลางคืนเจ้าจงตื่นขึ้นมาละหมาดในเวลาของมัน เป็นการสมัครใจสำหรับเจ้า หวังว่าพระเจ้าของเจ้าจะทรงให้เจ้าได้รับตำแหน่งที่ถูกสรรเสริญ",
+    "es.cortes": "Parte de la noche, vela: será para ti una obra supererogatoria. Quizá tu Señor te resucite a un estado digno de encomio."
+   },
+   "17:80": {
+    "quran-uthmani": "وَقُل رَّبِّ أَدْخِلْنِى مُدْخَلَ صِدْقٍۢ وَأَخْرِجْنِى مُخْرَجَ صِدْقٍۢ وَٱجْعَل لِّى مِن لَّدُنكَ سُلْطَٰنًۭا نَّصِيرًۭا",
+    "en.sahih": "And say, \"My Lord, cause me to enter a sound entrance and to exit a sound exit and grant me from Yourself a supporting authority.\"",
+    "zh.jian": "你说：我的主啊！求你使我顺利而入，求你使我顺利而出，求你赏赐我从你那里发出的权柄，以作我的辅弼。",
+    "ko.korean": "일러가로되 주여 저로하여금진실의 문으로 들어가게 하여 주 소서 그와 마찬가지로 진실의 출 구로 나오게 하여 주시고 당신 가까이에서 승리의 권한을 부여하여 주소서",
+    "ja.japanese": "（祈って）言え，「主よ，わたしを正しい入り方で入らせ，また正しい出方で出させ，あなたの御許から，助けとなる権威をわたしに授けて下さい。」",
+    "ms.basmeih": "Dan pohonkanlah (wahai Muhammad, dengan berdoa): \"Wahai Tuhanku! Masukkanlah daku ke dalam urusan ugamaku dengan kemasukan yang benar lagi mulia, serta keluarkanlah daku daripadanya dengan cara keluar yang benar lagi mulia; dan berikanlah kepadaku dari sisiMu hujah keterangan serta kekuasaan yang menolongku\",",
+    "th.thai": "และจงกล่าวว่า “ข้าแต่พระเจ้าของข้าพระองค์ ได้ทรงโปรดนำข้าพระองค์เข้าตามทางเข้าที่ชอบธรรม และได้ทรงโปรดนำข้าพระองค์ออกตามทางออกที่ชอบธรรม และทรงโปรดให้ข้าพระองค์มีอำนาจที่เข้มแข็ง ซึ่งได้รับการช่วยเหลือจากพระองค์”",
+    "es.cortes": "Y di: «¡Señor! ¡Hazme entrar bien, hazme salir bien! ¡Concédeme, de Ti, una autoridad que me auxilie!»"
+   },
+   "17:81": {
+    "quran-uthmani": "وَقُلْ جَآءَ ٱلْحَقُّ وَزَهَقَ ٱلْبَٰطِلُ ۚ إِنَّ ٱلْبَٰطِلَ كَانَ زَهُوقًۭا",
+    "en.sahih": "And say, \"Truth has come, and falsehood has departed. Indeed is falsehood, [by nature], ever bound to depart.\"",
+    "zh.jian": "你说：真理已来临了，虚妄已消灭了；虚妄确是易灭的。",
+    "ko.korean": "그리고 일러가로되 진리가 도래하였으니 허위가 멸망하리라 실로 허위는 멸망토록 되어 있노 라",
+    "ja.japanese": "言え，「（今や）真理は下り，虚偽は消え去りました。本当に虚偽は常に消える定めにあります。」",
+    "ms.basmeih": "Dan katakanlah:\" Telah datang kebenaran (Islam), dan hilang lenyaplah perkara yang salah (kufur dan syirik); sesungguhnya yang salah itu sememangnya satu perkara yang tetap lenyap\".",
+    "th.thai": "และจงกล่าวเถิด “เมื่อความจริง” ปรากฏขึ้นและความเท็จย่อมมลายไป แท้จริงความเท็จนั้นย่อมมลายไปเสมอ”",
+    "es.cortes": "Y di: «¡Ha venido la Verdad y se ha disipado lo falso! ¡Lo falso tiene que disiparse!»"
+   }
+  },
+  "displayed": {
+   "17:79": {
+    "quran-uthmani": "وَمِنَ ٱلَّيْلِ فَتَهَجَّدْ بِهِۦ نَافِلَةًۭ لَّكَ عَسَىٰٓ أَن يَبْعَثَكَ رَبُّكَ مَقَامًۭا مَّحْمُودًۭا",
+    "en.sahih": "And from [part of] the night, pray with it as additional [worship] for you; it is expected that your Lord will resurrect you to a praised station.",
+    "zh.jian": "在夜里的一段时间，你应当谨守你所当守的附加的拜功，主或许把你提到一个值得称颂的地位。",
+    "ko.korean": "한밤중에 일어나 예배를 근행함은 그대를 위한 은혜가 되리니 하나님께서는 그대로 하여 영광의 지위에 오르게 하시니라",
+    "ja.japanese": "また夜の或る時間を起きて礼拝を務めれば，あなたのために余分の賜物があろう。主はあなたを，光栄ある地位に就かせて下される。",
+    "ms.basmeih": "Dan bangunlah pada sebahagian dari waktu malam serta kerjakanlah \"sembahyang tahajjud\" padanya, sebagai sembahyang tambahan bagimu; semoga Tuhanmu membangkit dan menempatkanmu pada hari akhirat di tempat yang terpuji.",
+    "th.thai": "และจากบางส่วนของกลางคืนเจ้าจงตื่นขึ้นมาละหมาดในเวลาของมัน เป็นการสมัครใจสำหรับเจ้า หวังว่าพระเจ้าของเจ้าจะทรงให้เจ้าได้รับตำแหน่งที่ถูกสรรเสริญ",
+    "es.cortes": "Parte de la noche, vela: será para ti una obra supererogatoria. Quizá tu Señor te resucite a un estado digno de encomio."
+   },
+   "17:80": {
+    "quran-uthmani": "وَقُل رَّبِّ أَدْخِلْنِى مُدْخَلَ صِدْقٍۢ وَأَخْرِجْنِى مُخْرَجَ صِدْقٍۢ وَٱجْعَل لِّى مِن لَّدُنكَ سُلْطَٰنًۭا نَّصِيرًۭا",
+    "en.sahih": "And say, \"My Lord, cause me to enter a sound entrance and to exit a sound exit and grant me from Yourself a supporting authority.\"",
+    "zh.jian": "你说：我的主啊！求你使我顺利而入，求你使我顺利而出，求你赏赐我从你那里发出的权柄，以作我的辅弼。",
+    "ko.korean": "일러가로되 주여 저로 하여금 진실의 문으로 들어가게 하여 주소서 그와 마찬가지로 진실의 출구로 나오게 하여 주시고 당신 가까이에서 승리의 권한을 부여하여 주소서",
+    "ja.japanese": "（祈って）言え，「主よ，わたしを正しい入り方で入らせ，また正しい出方で出させ，あなたの御許から，助けとなる権威をわたしに授けて下さい。」",
+    "ms.basmeih": "Dan pohonkanlah (wahai Muhammad, dengan berdoa): \"Wahai Tuhanku! Masukkanlah daku ke dalam urusan ugamaku dengan kemasukan yang benar lagi mulia, serta keluarkanlah daku daripadanya dengan cara keluar yang benar lagi mulia; dan berikanlah kepadaku dari sisiMu hujah keterangan serta kekuasaan yang menolongku\"",
+    "th.thai": "และจงกล่าวว่า “ข้าแต่พระเจ้าของข้าพระองค์ ได้ทรงโปรดนำข้าพระองค์เข้าตามทางเข้าที่ชอบธรรม และได้ทรงโปรดนำข้าพระองค์ออกตามทางออกที่ชอบธรรม และทรงโปรดให้ข้าพระองค์มีอำนาจที่เข้มแข็ง ซึ่งได้รับการช่วยเหลือจากพระองค์”",
+    "es.cortes": "Y di: «¡Señor! ¡Hazme entrar bien, hazme salir bien! ¡Concédeme, de Ti, una autoridad que me auxilie!»"
+   },
+   "17:81": {
+    "quran-uthmani": "وَقُلْ جَآءَ ٱلْحَقُّ وَزَهَقَ ٱلْبَٰطِلُ ۚ إِنَّ ٱلْبَٰطِلَ كَانَ زَهُوقًۭا",
+    "en.sahih": "And say, \"Truth has come, and falsehood has departed. Indeed is falsehood, [by nature], ever bound to depart.\"",
+    "zh.jian": "你说：真理已来临了，虚妄已消灭了；虚妄确是易灭的。",
+    "ko.korean": "그리고 일러가로되 진리가 도래하였으니 허위가 멸망하리라 실로 허위는 멸망토록 되어 있노라",
+    "ja.japanese": "言え，「（今や）真理は下り，虚偽は消え去りました。本当に虚偽は常に消える定めにあります。」",
+    "ms.basmeih": "Dan katakanlah: \"Telah datang kebenaran (Islam), dan hilang lenyaplah perkara yang salah (kufur dan syirik); sesungguhnya yang salah itu sememangnya satu perkara yang tetap lenyap\".",
+    "th.thai": "และจงกล่าวเถิด “เมื่อความจริงปรากฏขึ้นและความเท็จย่อมมลายไป แท้จริงความเท็จนั้นย่อมมลายไปเสมอ”",
+    "es.cortes": "Y di: «¡Ha venido la Verdad y se ha disipado lo falso! ¡Lo falso tiene que disiparse!»"
+   }
+  },
+  "fix_rule": "Spaces, quotation marks and one trailing comma only; letters and words unchanged (asserted in code).",
+  "compliance_check": "123 halal-policy terms, whole-word hits: []. Scenery only, no people or animals.",
+  "dupcheck": "_bd_dupcheck.mjs new; latest 100 live captions no match.",
+  "audit": "Independent proofreading pass: nothing blocking. Visual check of cards and frames."
+ }
+}

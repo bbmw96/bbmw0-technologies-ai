@@ -52,7 +52,7 @@ def cover():
     return f"""<html><head><meta charset=utf-8><style>{CSS}
 .c{{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:26px;background:rgba(3,5,14,.35)}}
 .k{{color:#d9b45a;letter-spacing:10px;font-size:40px;font-weight:700;font-family:'Noto Sans CJK JP'}}
-.ar{{font-family:'Amiri';font-size:190px;font-weight:700;line-height:1.25;color:#f6f1e4;direction:rtl}}
+.ar{{margin-top:{36 if cfg.get('kicker') else 0}px;font-family:'Amiri';font-size:{130 if cfg.get('kicker') else 190}px;font-weight:700;line-height:1.25;color:#f6f1e4;direction:rtl}}
 .en{{font-size:84px;font-weight:700;font-family:'Noto Sans CJK JP'}}
 .sub{{font-size:36px;color:#d8d2c2;max-width:860px;line-height:1.5;font-family:'Noto Sans CJK JP'}}
 .l{{margin-top:50px;color:#d9b45a;letter-spacing:8px;font-size:36px;font-weight:700;font-family:'Noto Sans CJK JP';border:2px solid #d9b45a;padding:14px 36px;border-radius:60px}}
@@ -95,13 +95,13 @@ def hcard(l):
     c=OWN[k];cred=f'<b>{html.escape(c[0])}</b>'+(f'<div>{c[1]}</div>' if c[1] else '')
     r='rtl' if l[3]=='rtl' else 'ltr';al='right' if r=='rtl' else 'left'
     return f"""<html><head><meta charset=utf-8><style>{CSS}</style></head><body class="{'rtl' if r=='rtl' else ''}" style="direction:{r};font-family:{l[4]}">
-<div class="wrap"><div class="tag" style="direction:ltr;text-align:{al}"><bdi>{l[2]}</bdi>{TAG_EN.get(k,'')}<div style="font-size:28px;letter-spacing:2px;margin-top:8px;color:#d8d2c2"><bdi>{HEAD[k]}</bdi>{'' if k=='en' else ' · HADITH'} · <bdi>Sahih al-Bukhari 6114</bdi></div></div><div class="body" id="b" style="--s:46px">{body}</div></div>
+<div class="wrap"><div class="tag" style="direction:ltr;text-align:{al}"><bdi>{l[2]}</bdi>{TAG_EN.get(k,'')}<div style="font-size:28px;letter-spacing:2px;margin-top:8px;color:#d8d2c2"><bdi>{HEAD[k]}</bdi>{'' if k=='en' else ' · HADITH'} · <bdi>Sahih al-Bukhari 6406</bdi></div></div><div class="body" id="b" style="--s:46px">{body}</div></div>
 <div class="foot" style="direction:ltr">{cred}<span class="h" style="top:auto;bottom:-44px">@blankdiscussions</span></div></body></html>"""
 def hsources():
     rows=''.join(f"<div style='margin:14px 0'><b style='color:#d9b45a;font-size:26px;letter-spacing:3px;display:block'>{l[2]}</b>{t}</div>" for l,t in [
-     (LANGS[0],'Arabic (full text with chain of narrators): hadith-api, ara-bukhari 6114'),(LANGS[1],'English: hadith-api, eng-bukhari 6114')])
+     (LANGS[0],'Arabic (full text with chain of narrators): hadith-api, ara-bukhari 6406'),(LANGS[1],'English: hadith-api, eng-bukhari 6406')])
     return f"""<html><head><meta charset=utf-8><style>{CSS}</style></head><body style="font-family:'Noto Sans CJK JP','Noto Sans Thai'"><div class="wrap"><div class="tag">SOURCES</div>
-<div style="font-size:40px;font-weight:700;margin-bottom:10px">Sahih al-Bukhari 6114</div><div style="font-size:28px;color:#d8d2c2;margin-bottom:30px">Book 78, Hadith 141 · Narrated by Abu Huraira</div><div style="font-size:30px;line-height:1.4">{rows}
+<div style="font-size:40px;font-weight:700;margin-bottom:10px">Sahih al-Bukhari 6406</div><div style="font-size:28px;color:#d8d2c2;margin-bottom:30px">Book 80, Hadith 101 · Narrated by Abu Huraira</div><div style="font-size:30px;line-height:1.4">{rows}
 <div style='margin:30px 0'><b style='color:#d9b45a;font-size:26px;letter-spacing:3px;display:block'>中文 · 한국어 · 日本語 · MELAYU · ไทย · ESPAÑOL</b>Translated for this post by Claude (AI) from the verified Arabic and English. Not a scholar's translation.</div></div>
 <div style="font-size:26px;color:#aaa493">cdn.jsdelivr.net/gh/fawazahmed0/hadith-api</div></div><div class="foot" style="text-align:center;border:0"><span class="h" style="position:static">@blankdiscussions</span></div></body></html>"""
 card=hcard;sources=hsources
