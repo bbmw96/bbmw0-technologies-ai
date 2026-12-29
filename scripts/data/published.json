@@ -517,7 +517,10 @@
     "reel:astronauts-float-free-fall-90-per-cent-gravity",
     "reel:email-three-times-a-day-kushlev-dunn-stress-2015",
     "reel:edison-several-thousand-things-battery-not-bulb-1910",
-    "reel:phineas-gage-tamping-iron-chile-coach-1848"
+    "reel:phineas-gage-tamping-iron-chile-coach-1848",
+    "reel:five-second-rule-rutgers-2016-watermelon",
+    "reel:ef-scale-rates-damage-not-measured-wind-2007",
+    "reel:german-chocolate-cake-named-after-sam-german-not-germany"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -9070,6 +9073,57 @@
       "youtubeId": "y7zBnWlImrM",
       "youtubeUrl": "https://youtu.be/y7zBnWlImrM",
       "uploadedAt": "2026-12-29T16:57:57.101Z",
+      "privacy": "public"
+    },
+    {
+      "id": "five-second-rule-rutgers-2016-watermelon",
+      "date": "2026-12-29",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Bacteria can reach dropped food in under a second.",
+      "description": "Bacteria can reach dropped food in under a second. The five second rule does not hold.\n\nDonald Schaffner (2016): tested dropped food at Rutgers with Robyn Miranda\n\nFour foods met four surfaces for up to five minutes. They took 2,560 measurements.\n\nWatermelon picked up the most bacteria. Gummy sweets picked up the least.\n\nCarpet passed on far fewer than tile or steel. Less is still not none.\n\nTime matters, but the clock starts at once.\n\nSources:\n- https://www.rutgers.edu/news/rutgers-researchers-debunk-five-second-rule-eating-food-floor-isnt-safe\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "food",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "GBJZACdDfGs",
+      "youtubeUrl": "https://youtu.be/GBJZACdDfGs",
+      "uploadedAt": "2026-12-29T17:03:10.595Z",
+      "privacy": "public"
+    },
+    {
+      "id": "ef-scale-rates-damage-not-measured-wind-2007",
+      "date": "2026-12-29",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "A tornado’s EF rating comes from damage, not from a measured wind speed.",
+      "description": "A tornado’s EF rating comes from damage, not from a measured wind speed. The wind figures are estimates.\n\n28 types: of damage indicator are used by the scale\n\nFor each indicator, there are eight levels of damage to choose between.\n\nThe EF Scale (2007): became operational on 1 February, revised from the original Fujita Scale\n\nEF5 has no upper limit. It means estimated gusts of more than 200 mph.\n\nThe rating is read from the wreckage.\n\nSources:\n- https://www.weather.gov/oun/efscale\n- https://www.weather.gov/grb/efscale\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "weather",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "c4plZZUdYaE",
+      "youtubeUrl": "https://youtu.be/c4plZZUdYaE",
+      "uploadedAt": "2026-12-29T17:01:51.995Z",
+      "privacy": "public"
+    },
+    {
+      "id": "german-chocolate-cake-named-after-sam-german-not-germany",
+      "date": "2026-12-29",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "German chocolate cake is not from Germany.",
+      "description": "German chocolate cake is not from Germany. German was a man's surname.\n\nSam German (1852): developed a sweet baking chocolate for the Baker's company\n\nA Dallas newspaper (1957): printed the home recipe that made the cake famous\n\n73 per cent: is the reported jump in sales of the chocolate within a year\n\nIt was German's chocolate cake. The apostrophe and s slipped away.\n\nOne lost apostrophe moved a cake abroad.\n\nSources:\n- https://www.npr.org/transcripts/11331541\n- https://www.snopes.com/fact-check/germanely-chocolate-cake/\n- https://en.wikipedia.org/wiki/German_chocolate_cake\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "food",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "OtPzmkfvutM",
+      "youtubeUrl": "https://youtu.be/OtPzmkfvutM",
+      "uploadedAt": "2026-12-29T17:04:24.431Z",
       "privacy": "public"
     }
   ]

@@ -1,0 +1,60 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (ef-scale-rates-damage-not-measured-wind-2007)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0D1117",
+    "ink": "#EEF3FA",
+    "accent": "#7FB4FF",
+    "muted": "#66768C"
+  },
+  "niche": "weather",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Tornado ratings",
+      "text": "A tornado’s EF rating comes from damage, not from a measured wind speed.",
+      "note": "The wind figures are estimates.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "figure",
+      "value": "28",
+      "unit": "types",
+      "context": "of damage indicator are used by the scale",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "statement",
+      "lead": "The judgement",
+      "text": "For each indicator, there are eight levels of damage to choose between.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "credit",
+      "year": "2007",
+      "name": "The EF Scale",
+      "role": "became operational on 1 February, revised from the original Fujita Scale",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "statement",
+      "lead": "The top rating",
+      "text": "EF5 has no upper limit.",
+      "note": "It means estimated gusts of more than 200 mph.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "kicker",
+      "text": "The rating is read from the wreckage.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Take every tornado warning seriously.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

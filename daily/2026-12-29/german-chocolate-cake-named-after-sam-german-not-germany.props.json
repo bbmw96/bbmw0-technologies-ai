@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (german-chocolate-cake-named-after-sam-german-not-germany)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#160C09",
+    "ink": "#F8ECE4",
+    "accent": "#C9784F",
+    "muted": "#8C6A5A"
+  },
+  "niche": "food",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Not German",
+      "text": "German chocolate cake is not from Germany.",
+      "note": "German was a man's surname.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "credit",
+      "year": "1852",
+      "name": "Sam German",
+      "role": "developed a sweet baking chocolate for the Baker's company",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "credit",
+      "year": "1957",
+      "name": "A Dallas newspaper",
+      "role": "printed the home recipe that made the cake famous",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "figure",
+      "value": "73",
+      "unit": "per cent",
+      "context": "is the reported jump in sales of the chocolate within a year",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "statement",
+      "lead": "Lost letters",
+      "text": "It was German's chocolate cake.",
+      "note": "The apostrophe and s slipped away.",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "kicker",
+      "text": "One lost apostrophe moved a cake abroad.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Give Sam his s back.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
