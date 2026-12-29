@@ -30450,6 +30450,530 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "camel-hump-is-fat-not-water-sdz",
+      "niche": "animals",
+      "verified": true,
+      "sources": [
+        "https://ielc.libguides.com/sdzg/factsheets/extantcamels/characteristics: San Diego Zoo Wildlife Alliance Library; hump is fibrous tissue and fat, not water storage; sweating only at 41 to 42 °C; oval red blood cells; nasal passages trap moisture; tolerates water loss of over 30 per cent of body weight, most mammals die at 15.",
+        "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html: humps are fat, not water; thick urine and very dry droppings; water is reabsorbed in the nose."
+      ],
+      "verifiedNote": "Checked 29 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: a drinking speed or volume, which was only reported second hand.",
+      "palette": {
+        "bg": "#1A1208",
+        "ink": "#FFF4DF",
+        "accent": "#F2A93B",
+        "muted": "#8C7656"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The hump",
+          "text": "A camel stores fat in its hump, not water.",
+          "note": "The water saving happens elsewhere."
+        },
+        {
+          "kind": "statement",
+          "lead": "The nose",
+          "text": "Its nasal passages trap moisture on the way out.",
+          "note": "Some of each breath is taken back."
+        },
+        {
+          "kind": "statement",
+          "lead": "The heat",
+          "text": "It holds off sweating until its body reaches about 41 °C.",
+          "note": "Letting the temperature climb saves water."
+        },
+        {
+          "kind": "statement",
+          "lead": "The blood",
+          "text": "Its red blood cells are oval, not round.",
+          "note": "Other mammals have round ones."
+        },
+        {
+          "kind": "figure",
+          "value": "30",
+          "unit": "per cent",
+          "context": "of body weight: a camel can lose more than this in water. Most mammals die at 15."
+        },
+        {
+          "kind": "kicker",
+          "text": "The hump is a larder, not a tank."
+        },
+        {
+          "kind": "sign",
+          "line": "Look past the obvious answer.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "daddy-longlegs-venom-legend-three-animals",
+      "niche": "animals",
+      "verified": true,
+      "sources": [
+        "https://spiders.ucr.edu/daddy-long-legs: UC Riverside; harvestmen have no venom glands or fangs; no toxicological study has tested cellar spider venom on any mammal; no reference to a cellar spider bite harming a person.",
+        "https://www.burkemuseum.org/blog/myth-daddy-longlegs-would-be-deadly: three unrelated groups share the name (harvestmen, cellar spiders, crane flies); the deadly venom story has no basis in fact."
+      ],
+      "verifiedNote": "Checked 29 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: any MythBusters result, or that cellar spiders cannot bite.",
+      "palette": {
+        "bg": "#0F0C16",
+        "ink": "#F4EFFF",
+        "accent": "#B48CFF",
+        "muted": "#746A8A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The legend",
+          "text": "Daddy longlegs are not secretly the most venomous spiders.",
+          "note": "The story has no basis in fact."
+        },
+        {
+          "kind": "statement",
+          "lead": "One name",
+          "text": "Three unrelated animals are called daddy longlegs.",
+          "note": "Harvestmen, cellar spiders and crane flies."
+        },
+        {
+          "kind": "statement",
+          "lead": "Harvestmen",
+          "text": "Harvestmen are not spiders and have no venom at all.",
+          "note": "They have no venom glands and no fangs."
+        },
+        {
+          "kind": "statement",
+          "lead": "Cellar spiders",
+          "text": "Cellar spiders do have venom and short fangs.",
+          "note": "No record shows a bite from one harming a person."
+        },
+        {
+          "kind": "statement",
+          "lead": "Never tested",
+          "text": "No study has tested their venom on any mammal.",
+          "note": "So nobody could have ranked it the strongest."
+        },
+        {
+          "kind": "kicker",
+          "text": "A ranking with no measurement behind it."
+        },
+        {
+          "kind": "sign",
+          "line": "Ask who did the measuring.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "crows-remember-masked-faces-seattle-2006",
+      "niche": "animals",
+      "verified": true,
+      "sources": [
+        "https://nwf.org/Magazines/National-Wildlife/2013/DecJan/Animals/Crows-Recognizing-Faces: in 2006 researchers netted and banded crows while wearing a mask; other masks were ignored; most crows that joined in had never been banded; the response had lasted close to seven years.",
+        "https://theconversation.com/never-cross-a-crow-it-will-remember-your-face-2121: University of Washington, Seattle; caveman mask; crows that only watched, and young birds, also scolded it.",
+        "https://washington.edu/news/2010/10/21/etc-campus-news-notes-131: John Marzluff’s team wore caveman masks to catch and band crows."
+      ],
+      "verifiedNote": "Checked 29 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: the number of crows trapped, or that the memory lasts for life.",
+      "palette": {
+        "bg": "#0B0E12",
+        "ink": "#EDF3FA",
+        "accent": "#6FC3FF",
+        "muted": "#68798C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "In Seattle",
+          "text": "Crows remembered the face of a mask that had trapped them.",
+          "note": "Researchers wore it while banding wild birds."
+        },
+        {
+          "kind": "credit",
+          "year": "2006",
+          "name": "John Marzluff",
+          "role": "whose University of Washington team netted crows while masked"
+        },
+        {
+          "kind": "statement",
+          "lead": "The control",
+          "text": "Walking about in other masks drew no such anger.",
+          "note": "Only the trapping face set the birds off."
+        },
+        {
+          "kind": "statement",
+          "lead": "It spread",
+          "text": "Crows that had never been caught joined in the scolding.",
+          "note": "Some had hatched after the trapping."
+        },
+        {
+          "kind": "statement",
+          "lead": "It lasted",
+          "text": "The response was still going close to seven years later.",
+          "note": "More birds were taking part by then."
+        },
+        {
+          "kind": "kicker",
+          "text": "One bad afternoon, and the neighbourhood knows."
+        },
+        {
+          "kind": "sign",
+          "line": "Be polite to crows.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "asteroid-belt-mostly-empty-space",
+      "niche": "space",
+      "verified": true,
+      "sources": [
+        "https://lucy.swri.edu/MainBeltDensity.html: total belt mass is 3 to 4 per cent of the Moon’s; large asteroids are typically hundreds of thousands of kilometres apart; about 15 missions have flown into or past the belt.",
+        "https://science.nasa.gov/solar-system/asteroids/facts/: all asteroids combined have less mass than the Moon; 1.1 to 1.9 million larger than 1 km.",
+        "https://www.astronomy.com/science/how-do-spacecraft-avoid-collisions-in-the-asteroid-belt/: about 3 per cent of the Moon’s mass; spacecraft have crossed unharmed."
+      ],
+      "verifiedNote": "Checked 29 Dec 2026 through fetch agents, which returned quotes from each page. The two sources give different average spacings, so only hundreds of thousands of kilometres is stated.",
+      "palette": {
+        "bg": "#06070D",
+        "ink": "#EEF0FF",
+        "accent": "#E8C468",
+        "muted": "#5F6480"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Not a maze",
+          "text": "The asteroid belt is mostly empty space.",
+          "note": "Film chases through it are invention."
+        },
+        {
+          "kind": "statement",
+          "lead": "The crowd",
+          "text": "It holds over a million asteroids wider than 1 km.",
+          "note": "They are spread through an enormous ring."
+        },
+        {
+          "kind": "statement",
+          "lead": "The gaps",
+          "text": "Neighbours are typically hundreds of thousands of kilometres apart.",
+          "note": "You would rarely see one up close."
+        },
+        {
+          "kind": "statement",
+          "lead": "The weight",
+          "text": "All of it together is a few per cent of the Moon’s mass.",
+          "note": "There is not much rock out there."
+        },
+        {
+          "kind": "statement",
+          "lead": "The traffic",
+          "text": "About fifteen missions have flown into or past it.",
+          "note": "Flying through is routine."
+        },
+        {
+          "kind": "kicker",
+          "text": "The hard part is finding an asteroid to visit."
+        },
+        {
+          "kind": "sign",
+          "line": "Space is mostly space.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "black-hole-sun-swap-orbit-unchanged",
+      "niche": "space",
+      "verified": true,
+      "sources": [
+        "https://science.nasa.gov/universe/black-holes/: black holes are not cosmic vacuum cleaners; from far away they act like other objects of the same mass; with a black hole of equal mass in the Sun’s place the planets would stay in their orbits and it would get much colder.",
+        "https://chandra.si.edu/graphics/resources/illustrations/shareables/astrofacts12A.pdf: Earth would keep orbiting without being pulled in; the Sun will not turn into one like this.",
+        "https://imagine.gsfc.nasa.gov/educators/blackholes/imagine/page26.html: the gravity felt at Earth would not change, only the temperature."
+      ],
+      "verifiedNote": "Checked 29 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: the size of a Sun mass black hole or the Sun’s later life, which these pages did not cover.",
+      "palette": {
+        "bg": "#050308",
+        "ink": "#F6EEFF",
+        "accent": "#FF8A4C",
+        "muted": "#6B5A78"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Swap the Sun",
+          "text": "Replace the Sun with a black hole of equal mass and Earth keeps orbiting.",
+          "note": "It would not be pulled in."
+        },
+        {
+          "kind": "statement",
+          "lead": "Same pull",
+          "text": "At our distance the gravity would not change.",
+          "note": "Mass and distance set the pull."
+        },
+        {
+          "kind": "statement",
+          "lead": "The real problem",
+          "text": "The solar system would get dark and very cold.",
+          "note": "We would lose the light, not the orbit."
+        },
+        {
+          "kind": "statement",
+          "lead": "No hoover",
+          "text": "Black holes are not cosmic vacuum cleaners.",
+          "note": "Far away they behave like any other mass."
+        },
+        {
+          "kind": "statement",
+          "lead": "Relax",
+          "text": "The Sun is not about to do this.",
+          "note": "It is a thought experiment."
+        },
+        {
+          "kind": "kicker",
+          "text": "The danger is getting close, not being nearby."
+        },
+        {
+          "kind": "sign",
+          "line": "Check what gravity really does.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "liver-grows-back-size-not-shape",
+      "niche": "biology",
+      "verified": true,
+      "sources": [
+        "https://www.mayoclinic.org/tests-procedures/living-donor-transplant/multimedia/img-20203816: a living donor’s liver starts to grow back within the first week; standard volume returns within about two months.",
+        "https://en.wikipedia.org/wiki/Liver_regeneration: the remaining tissue becomes larger (compensatory hyperplasia); in mammals the liver does not regain its original shape; underlying disease can stop regrowth early.",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5700459: Preziosi and Monga, 2017; Higgins and Anderson described the response in rats in 1931 after removing two thirds; cirrhosis can leave a poor regenerative capacity."
+      ],
+      "verifiedNote": "Checked 29 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: the smallest remnant that can regrow, or the share of volume a donor regains.",
+      "palette": {
+        "bg": "#140B12",
+        "ink": "#FFF1F8",
+        "accent": "#7EE0C0",
+        "muted": "#85677A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Half a lesson",
+          "text": "Your liver can regain its size, but not its old shape.",
+          "note": "The missing piece does not sprout back."
+        },
+        {
+          "kind": "statement",
+          "lead": "How it works",
+          "text": "The part left behind gets bigger.",
+          "note": "Its cells multiply until there is enough liver."
+        },
+        {
+          "kind": "statement",
+          "lead": "Living donors",
+          "text": "A donor’s liver starts growing again within a week.",
+          "note": "Surgeons can take part of one for another person."
+        },
+        {
+          "kind": "statement",
+          "lead": "The pace",
+          "text": "Standard volume returns in about two months.",
+          "note": "That figure is from the Mayo Clinic."
+        },
+        {
+          "kind": "credit",
+          "year": "1931",
+          "name": "Higgins and Anderson",
+          "role": "described the regrowth in rats with two thirds removed"
+        },
+        {
+          "kind": "statement",
+          "lead": "The limit",
+          "text": "A diseased liver may not manage it.",
+          "note": "Cirrhosis can stop the recovery short."
+        },
+        {
+          "kind": "kicker",
+          "text": "It rebuilds the size, not the blueprint."
+        },
+        {
+          "kind": "sign",
+          "line": "Look after the one you have.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "marco-polo-did-not-bring-pasta-genoa-1279",
+      "niche": "food",
+      "verified": true,
+      "sources": [
+        "https://www.nationalgeographic.com/history/history-magazine/article/daily-life-pasta-italy-neapolitan-diet: in the 1270s a soldier in Genoa owned a basket of macaroni while Polo was still away; al-Idrisi had described pasta made in Sicily a century before.",
+        "https://culinarylore.com/food-history:marco-polo-and-chinese-pasta/: Polo returned in 1295; the Genoese inventory is dated 1279; al-Idrisi’s book of 1154 describes itriyya made at Trabia and exported; the October 1929 Macaroni Journal printed a sailor story.",
+        "https://app.ckbk.com/reference/food77337c03s001e523e002/marco-polos-supposed-introduction-of-pasta-from-china-to-the-western-world: Oxford Companion to Food; the myth needs pasta to be unknown before 1295; the 1929 item was an advertisement."
+      ],
+      "verifiedNote": "Checked 29 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: who invented pasta, or the sailor’s name, on which sources differ. The 1279 and 1154 records were read only as reported by these pages.",
+      "palette": {
+        "bg": "#14100A",
+        "ink": "#FFF8E6",
+        "accent": "#FFCB47",
+        "muted": "#857657"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Old story",
+          "text": "Marco Polo did not bring pasta to Italy.",
+          "note": "It was there before he got home."
+        },
+        {
+          "kind": "credit",
+          "year": "1154",
+          "name": "al-Idrisi",
+          "role": "described pasta made in Sicily and shipped elsewhere"
+        },
+        {
+          "kind": "statement",
+          "lead": "The receipt",
+          "text": "A soldier in Genoa left macaroni among his goods in 1279.",
+          "note": "It was written into an inventory."
+        },
+        {
+          "kind": "statement",
+          "lead": "The timing",
+          "text": "Polo did not return to Venice until 1295.",
+          "note": "That is 16 years after the inventory."
+        },
+        {
+          "kind": "statement",
+          "lead": "The advert",
+          "text": "A 1929 pasta trade journal printed a tale of a sailor finding noodles in China.",
+          "note": "It was publicity, not history."
+        },
+        {
+          "kind": "kicker",
+          "text": "The dates were never on his side."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the dates on food legends.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "five-second-rule-rutgers-2016-watermelon",
+      "niche": "food",
+      "verified": true,
+      "sources": [
+        "https://www.rutgers.edu/news/rutgers-researchers-debunk-five-second-rule-eating-food-floor-isnt-safe: Donald Schaffner and Robyn Miranda, 2016; 4 foods, 4 surfaces, 4 contact times, 2,560 measurements; some transfer in under one second; watermelon took up most, gummy sweets least; carpet transferred far less than tile or steel."
+      ],
+      "verifiedNote": "Checked 29 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: a transfer percentage, or that any dropped food is safe. One study using one harmless bacterium.",
+      "palette": {
+        "bg": "#08140A",
+        "ink": "#EFFFF0",
+        "accent": "#FF5F6D",
+        "muted": "#5F8264"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Dropped food",
+          "text": "Bacteria can reach dropped food in under a second.",
+          "note": "The five second rule does not hold."
+        },
+        {
+          "kind": "credit",
+          "year": "2016",
+          "name": "Donald Schaffner",
+          "role": "tested dropped food at Rutgers with Robyn Miranda"
+        },
+        {
+          "kind": "statement",
+          "lead": "The test",
+          "text": "Four foods met four surfaces for up to five minutes.",
+          "note": "They took 2,560 measurements."
+        },
+        {
+          "kind": "statement",
+          "lead": "The sponge",
+          "text": "Watermelon picked up the most bacteria.",
+          "note": "Gummy sweets picked up the least."
+        },
+        {
+          "kind": "statement",
+          "lead": "The surprise",
+          "text": "Carpet passed on far fewer than tile or steel.",
+          "note": "Less is still not none."
+        },
+        {
+          "kind": "kicker",
+          "text": "Time matters, but the clock starts at once."
+        },
+        {
+          "kind": "sign",
+          "line": "When in doubt, bin it.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "tornado-overpass-is-not-shelter-1999",
+      "niche": "weather",
+      "verified": true,
+      "sources": [
+        "https://www.weather.gov/oun/safety-overpass: NWS Norman slides, 1999; overpasses expose people to stronger wind and debris; three people died near or under overpasses on 3 May 1999; the 1991 Kansas video involved a relatively weak tornado, people on its fringe and an unusual bridge; survivors at home used underground shelter or an interior room on the lowest floor.",
+        "https://spc.noaa.gov/faq/tornado/i44brdg.htm: one person was killed under the Interstate 44 overpass at Newcastle.",
+        "https://en.wikipedia.org/wiki/Overpass_myth: the belief gained attention from the 1991 film of a news crew who survived."
+      ],
+      "verifiedNote": "Checked 29 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: the rating of the 1991 tornado, on which sources differ.",
+      "palette": {
+        "bg": "#0C1216",
+        "ink": "#E8F6FA",
+        "accent": "#9BE15D",
+        "muted": "#5C7480"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Tornado advice",
+          "text": "A motorway bridge is not a tornado shelter.",
+          "note": "It can leave you more exposed."
+        },
+        {
+          "kind": "statement",
+          "lead": "The film",
+          "text": "A 1991 video showed a news crew surviving under one in Kansas.",
+          "note": "Many viewers took it as advice."
+        },
+        {
+          "kind": "statement",
+          "lead": "The catch",
+          "text": "That tornado was fairly weak and only brushed them.",
+          "note": "The bridge also had ledges to cling to."
+        },
+        {
+          "kind": "statement",
+          "lead": "The cost",
+          "text": "On 3 May 1999, three people died near or under overpasses in Oklahoma.",
+          "note": "Wind and flying debris reached them."
+        },
+        {
+          "kind": "statement",
+          "lead": "Do this",
+          "text": "Go underground, or to an inner room on the lowest floor.",
+          "note": "Then cover up."
+        },
+        {
+          "kind": "kicker",
+          "text": "One lucky escape is not a safety plan."
+        },
+        {
+          "kind": "sign",
+          "line": "Know your shelter before the warning.",
+          "handle": "@bbm0902"
+        }
+      ]
     }
   ]
 }
