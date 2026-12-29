@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (email-three-times-a-day-kushlev-dunn-stress-2015)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0C1210",
+    "ink": "#EDF6F1",
+    "accent": "#5FD38D",
+    "muted": "#647C6F"
+  },
+  "niche": "productivity",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Your inbox",
+      "text": "Checking email less often lowered daily stress in a study.",
+      "note": "The target was three checks a day.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "figure",
+      "value": "124",
+      "unit": "adults",
+      "context": "were included in the final results",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "credit",
+      "year": "2015",
+      "name": "Kushlev and Dunn",
+      "role": "published the study from the University of British Columbia",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "statement",
+      "lead": "The test",
+      "text": "One week they limited their checks. Another week, they checked freely.",
+      "note": "Half did the limit first, half did it second.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "statement",
+      "lead": "The catch",
+      "text": "The limited week averaged nearer five checks a day than three.",
+      "note": "Participants counted their own checks.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "kicker",
+      "text": "They missed the target and still felt less stressed.",
+      "durationInFrames": 76
+    },
+    {
+      "kind": "sign",
+      "line": "Try checking in batches.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
