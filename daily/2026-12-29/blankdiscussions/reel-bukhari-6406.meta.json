@@ -7,7 +7,7 @@
  "mediaFormat": "reel",
  "durationSeconds": 51.7,
  "audio": "Synthesised light rain, the same track as the published 28 Dec reels. Mean -30.7 dB, peak -12.9 dB. Not listen-tested.",
- "status": "rendered_and_hosted",
+ "status": "published",
  "caption": "The Prophet (ﷺ) said, “There are two expressions which are very easy for the tongue to say, but they are very heavy in the balance and are very dear to The Beneficent (Allah), and they are, ‘Subhan Allah Al-'Azim’ and ‘Subhan Allah wa bihamdihi.’”\n\nSahih al-Bukhari 6406, narrated by Abu Huraira. The complete hadith, with its chain in Arabic, in 8 languages. Chinese, Korean, Japanese, Malay, Thai and Spanish are translated for this post from the verified Arabic and English.\n\nSources on the final frame.\n\n#Quran #IslamicReminder #Hadith #Deen #IslamicGuidance #MuslimReminder",
  "cover": "reel-bukhari-6406-cover.jpg",
  "video": "reel-bukhari-6406.mp4",
@@ -34,5 +34,15 @@
   "compliance_check": "123 halal-policy terms, whole-word hits: []. Scenery only, no people or animals.",
   "dupcheck": "_bd_dupcheck.mjs new (also 6682, 7563 and parallels); latest 100 live captions no match.",
   "audit": "Independent proofreading pass: nothing blocking; its Korean, Malay, Spanish and punctuation suggestions applied. Visual check of cards and frames."
+ },
+ "published": {
+  "mediaId": "18330160954303560",
+  "permalink": "https://www.instagram.com/reel/Dhh34yQhyzg/",
+  "publishedAt": "2026-12-29T10:34:47Z",
+  "hostingUrls": [
+   "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-29/blankdiscussions/reel-bukhari-6406.mp4",
+   "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-29/blankdiscussions/reel-bukhari-6406-cover.jpg"
+  ],
+  "publishedVia": "Composio instagram_willed-pried"
  }
 }

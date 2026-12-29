@@ -7,7 +7,7 @@
  "mediaFormat": "reel",
  "durationSeconds": 51.7,
  "audio": "Synthesised light rain, the same track as the published 28 Dec reels. Mean -30.7 dB, peak -12.9 dB. Not listen-tested.",
- "status": "rendered_and_hosted",
+ "status": "published",
  "caption": "“My Lord, cause me to enter a sound entrance and to exit a sound exit and grant me from Yourself a supporting authority.”\n\nQur'an 17:80 (Surah Al-Isra), translation: Saheeh International. Shown with the verse before and the verse after (17:79-81). The reel carries all 8 languages: Arabic, English, Chinese, Korean, Japanese, Malay, Thai and Spanish.\n\nSources on the final frame.\n\n#Quran #IslamicReminder #Dua #Deen #IslamicGuidance #MuslimReminder",
  "cover": "reel-quran-17-80-cover.jpg",
  "video": "reel-quran-17-80.mp4",
@@ -83,5 +83,15 @@
   "compliance_check": "123 halal-policy terms, whole-word hits: []. Scenery only, no people or animals.",
   "dupcheck": "_bd_dupcheck.mjs new; latest 100 live captions no match.",
   "audit": "Independent proofreading pass: nothing blocking. Visual check of cards and frames."
+ },
+ "published": {
+  "mediaId": "18097647197212576",
+  "permalink": "https://www.instagram.com/reel/Dhh0vjlhZa5/",
+  "publishedAt": "2026-12-29T10:07:23Z",
+  "hostingUrls": [
+   "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-29/blankdiscussions/reel-quran-17-80.mp4",
+   "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-29/blankdiscussions/reel-quran-17-80-cover.jpg"
+  ],
+  "publishedVia": "Composio instagram_willed-pried"
  }
 }
