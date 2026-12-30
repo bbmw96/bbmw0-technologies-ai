@@ -7,7 +7,7 @@
  "mediaFormat": "reel",
  "durationSeconds": 51.7,
  "audio": "Synthesised light rain, the same track as the published 20:130 reel. Mean -30.7 dB, peak -12.9 dB. Not listen-tested.",
- "status": "rendered",
+ "status": "published",
  "caption": "“Excellent is the reward of the [righteous] workers.”\n\nQur'an 29:58 (Surah Al-Ankabut), translation: Saheeh International. Shown with the verse before and the verse after (29:57-59). The reel carries all 8 languages: Arabic, English, Chinese, Korean, Japanese, Malay, Thai and Spanish.\n\nSources on the final frame.\n\n#Quran #IslamicReminder #Jannah #Deen #IslamicGuidance #MuslimReminder",
  "cover": "reel-quran-29-58-cover.jpg",
  "video": "reel-quran-29-58.mp4",
@@ -109,5 +109,15 @@
   "compliance_check": "83 prohibited halal-policy terms, whole-word hits: []. Scenery only, no people or animals.",
   "dupcheck": "_bd_dupcheck.mjs new; latest 200 live captions no match.",
   "audit": "Independent proofreading pass: nothing blocking. Visual check of all cards. Skipped: 59:21-23 (zh.jian 59:22 omits 'and the witnessed'), 10:56-58 and 63:9-11 (ja garbled characters), 14:39-41 (zh typo)."
+ },
+ "published": {
+  "mediaId": "18002604354048655",
+  "permalink": "https://www.instagram.com/reel/DhkuO3MBoZY/",
+  "publishedAt": "2026-12-30T13:08:28Z",
+  "hostingUrls": [
+   "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-30/blankdiscussions/reel-quran-29-58.mp4",
+   "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-30/blankdiscussions/reel-quran-29-58-cover.jpg"
+  ],
+  "publishedVia": "Composio instagram_willed-pried"
  }
 }

@@ -7,7 +7,7 @@
  "mediaFormat": "reel",
  "durationSeconds": 51.7,
  "audio": "Synthesised light rain, the same track as the published 20:130 reel. Mean -30.7 dB, peak -12.9 dB. Not listen-tested.",
- "status": "rendered",
+ "status": "published",
  "caption": "The Prophet (ﷺ) said: “There are two blessings that many people are deceived into losing: health and free time.”\n\nSahih al-Bukhari 6412, narrated by Ibn 'Abbas. The complete hadith, with its chain in Arabic, in 8 languages. Chinese, Korean, Japanese, Malay, Thai and Spanish are translated for this post from the verified Arabic and English.\n\nSources on the final frame.\n\n#Quran #IslamicReminder #Hadith #Deen #IslamicGuidance #MuslimReminder",
  "cover": "reel-bukhari-6412-cover.jpg",
  "video": "reel-bukhari-6412.mp4",
@@ -34,5 +34,15 @@
   "compliance_check": "83 prohibited halal-policy terms, whole-word hits: []. Scenery only, no people or animals.",
   "dupcheck": "_bd_dupcheck.mjs new; latest 200 live captions no match.",
   "audit": "Independent proofreading pass: nothing blocking. Visual check of all cards."
+ },
+ "published": {
+  "mediaId": "17927298708541226",
+  "permalink": "https://www.instagram.com/reel/DhkyNiMJhjm/",
+  "publishedAt": "2026-12-30T13:43:14Z",
+  "hostingUrls": [
+   "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-30/blankdiscussions/reel-bukhari-6412.mp4",
+   "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2026-12-30/blankdiscussions/reel-bukhari-6412-cover.jpg"
+  ],
+  "publishedVia": "Composio instagram_willed-pried"
  }
 }
