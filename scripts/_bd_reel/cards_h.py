@@ -89,19 +89,20 @@ HEAD={'ar':'حديث','en':'HADITH','zh':'圣训','ko':'하디스','ja':'ハデ�
 def hcard(l):
     k=l[0];t=had[k]
     if k=='ar':
-        i=t.index('قَالَ \u200f')
-        body=f'<div class="v" style="opacity:.8;font-size:calc(var(--s)*.82)">{html.escape(t[:i])}</div><div class="v main" style="font-size:calc(var(--s)*1.3)">{html.escape(t[i:])}</div>'
+        i=t.index('قَالَ قَالَ');j=t.index('قَالَ عَبَّاسٌ')
+        small=lambda x:f'<div class="v" style="opacity:.8;font-size:calc(var(--s)*.82)">{html.escape(x)}</div>'
+        body=small(t[:i])+f'<div class="v main" style="font-size:calc(var(--s)*1.3)">{html.escape(t[i:j])}</div>'+small(t[j:])
     else: body=f'<div class="v main">{html.escape(t)}</div>'
     c=OWN[k];cred=f'<b>{html.escape(c[0])}</b>'+(f'<div>{c[1]}</div>' if c[1] else '')
     r='rtl' if l[3]=='rtl' else 'ltr';al='right' if r=='rtl' else 'left'
     return f"""<html><head><meta charset=utf-8><style>{CSS}</style></head><body class="{'rtl' if r=='rtl' else ''}" style="direction:{r};font-family:{l[4]}">
-<div class="wrap"><div class="tag" style="direction:ltr;text-align:{al}"><bdi>{l[2]}</bdi>{TAG_EN.get(k,'')}<div style="font-size:28px;letter-spacing:2px;margin-top:8px;color:#d8d2c2"><bdi>{HEAD[k]}</bdi>{'' if k=='en' else ' · HADITH'} · <bdi>Sahih al-Bukhari 6406</bdi></div></div><div class="body" id="b" style="--s:46px">{body}</div></div>
+<div class="wrap"><div class="tag" style="direction:ltr;text-align:{al}"><bdi>{l[2]}</bdi>{TAG_EN.get(k,'')}<div style="font-size:28px;letter-spacing:2px;margin-top:8px;color:#d8d2c2"><bdi>{HEAD[k]}</bdi>{'' if k=='en' else ' · HADITH'} · <bdi>Sahih al-Bukhari 6412</bdi></div></div><div class="body" id="b" style="--s:46px">{body}</div></div>
 <div class="foot" style="direction:ltr">{cred}<span class="h" style="top:auto;bottom:-44px">@blankdiscussions</span></div></body></html>"""
 def hsources():
     rows=''.join(f"<div style='margin:14px 0'><b style='color:#d9b45a;font-size:26px;letter-spacing:3px;display:block'>{l[2]}</b>{t}</div>" for l,t in [
-     (LANGS[0],'Arabic (full text with chain of narrators): hadith-api, ara-bukhari 6406'),(LANGS[1],'English: hadith-api, eng-bukhari 6406')])
+     (LANGS[0],'Arabic (full text with chain of narrators): hadith-api, ara-bukhari 6412'),(LANGS[1],'English: hadith-api, eng-bukhari 6412')])
     return f"""<html><head><meta charset=utf-8><style>{CSS}</style></head><body style="font-family:'Noto Sans CJK JP','Noto Sans Thai'"><div class="wrap"><div class="tag">SOURCES</div>
-<div style="font-size:40px;font-weight:700;margin-bottom:10px">Sahih al-Bukhari 6406</div><div style="font-size:28px;color:#d8d2c2;margin-bottom:30px">Book 80, Hadith 101 · Narrated by Abu Huraira</div><div style="font-size:30px;line-height:1.4">{rows}
+<div style="font-size:40px;font-weight:700;margin-bottom:10px">Sahih al-Bukhari 6412</div><div style="font-size:28px;color:#d8d2c2;margin-bottom:30px">Book 81, Hadith 1 · Narrated by Ibn 'Abbas</div><div style="font-size:30px;line-height:1.4">{rows}
 <div style='margin:30px 0'><b style='color:#d9b45a;font-size:26px;letter-spacing:3px;display:block'>中文 · 한국어 · 日本語 · MELAYU · ไทย · ESPAÑOL</b>Translated for this post by Claude (AI) from the verified Arabic and English. Not a scholar's translation.</div></div>
 <div style="font-size:26px;color:#aaa493">cdn.jsdelivr.net/gh/fawazahmed0/hadith-api</div></div><div class="foot" style="text-align:center;border:0"><span class="h" style="position:static">@blankdiscussions</span></div></body></html>"""
 card=hcard;sources=hsources

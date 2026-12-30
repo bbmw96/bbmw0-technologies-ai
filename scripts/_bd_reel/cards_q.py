@@ -52,7 +52,7 @@ def cover():
     return f"""<html><head><meta charset=utf-8><style>{CSS}
 .c{{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:26px;background:rgba(3,5,14,.35)}}
 .k{{color:#d9b45a;letter-spacing:10px;font-size:40px;font-weight:700;font-family:'Noto Sans CJK JP'}}
-.ar{{font-family:'Amiri';font-size:190px;font-weight:700;line-height:1.25;color:#f6f1e4;direction:rtl}}
+.ar{{font-family:'Amiri';margin-top:44px;font-size:150px;font-weight:700;line-height:1.35;color:#f6f1e4;direction:rtl}}
 .en{{font-size:84px;font-weight:700;font-family:'Noto Sans CJK JP'}}
 .sub{{font-size:36px;color:#d8d2c2;max-width:860px;line-height:1.5;font-family:'Noto Sans CJK JP'}}
 .l{{margin-top:50px;color:#d9b45a;letter-spacing:8px;font-size:36px;font-weight:700;font-family:'Noto Sans CJK JP';border:2px solid #d9b45a;padding:14px 36px;border-radius:60px}}

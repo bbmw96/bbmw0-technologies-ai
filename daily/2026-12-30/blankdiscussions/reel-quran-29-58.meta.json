@@ -1,0 +1,113 @@
+{
+ "slug": "reel-quran-29-58",
+ "date": "2026-12-30",
+ "channel": "ig-blankdiscussions",
+ "platform": "instagram",
+ "handle": "@blankdiscussions",
+ "mediaFormat": "reel",
+ "durationSeconds": 51.7,
+ "audio": "Synthesised light rain, the same track as the published 20:130 reel. Mean -30.7 dB, peak -12.9 dB. Not listen-tested.",
+ "status": "rendered",
+ "caption": "“Excellent is the reward of the [righteous] workers.”\n\nQur'an 29:58 (Surah Al-Ankabut), translation: Saheeh International. Shown with the verse before and the verse after (29:57-59). The reel carries all 8 languages: Arabic, English, Chinese, Korean, Japanese, Malay, Thai and Spanish.\n\nSources on the final frame.\n\n#Quran #IslamicReminder #Jannah #Deen #IslamicGuidance #MuslimReminder",
+ "cover": "reel-quran-29-58-cover.jpg",
+ "video": "reel-quran-29-58.mp4",
+ "visuals": "Original procedural scene (palm oasis at dusk, scripts/_bd_reel/scene4.py oasis, seed 97).",
+ "sourcing": {
+  "primary_text": "Qur'an 29:57-59 (main verse 29:58), Surah Al-Ankabut",
+  "editions": "alquran.cloud /v1/ayah/<ref>/editions/quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese,ms.basmeih,th.thai,es.cortes. Each verse fetched twice on 2026-12-30 and identical. ko and ja editions name no translator.",
+  "verbatim_raw": {
+   "29:57": {
+    "quran-uthmani": "كُلُّ نَفْسٍۢ ذَآئِقَةُ ٱلْمَوْتِ ۖ ثُمَّ إِلَيْنَا تُرْجَعُونَ",
+    "en.sahih": "Every soul will taste death. Then to Us will you be returned.",
+    "zh.jian": "每一个有息气的，都要尝死的滋味，然后，你们将被召归于我。",
+    "ko.korean": "모든 인간은 죽음을 맛보고 하나님께로 돌아오리라",
+    "ja.japanese": "各人は死を味わわなければならない。それからあなたがたはわれの許に帰されるのである。",
+    "ms.basmeih": "Tiap-tiap diri (sudah tetap) akan merasai mati, kemudian kamu akan dikembalikan kepada Kami (untuk menerima balasan).",
+    "th.thai": "ทุก ๆ ชีวิตเป็นผู้ลิ้มรสความตาย แล้วพวกเจ้าจะถูกนำกลับยังเรา",
+    "es.cortes": "Cada uno gustará la muerte. Luego, seréis devueltos a Nosotros."
+   },
+   "29:58": {
+    "quran-uthmani": "وَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ لَنُبَوِّئَنَّهُم مِّنَ ٱلْجَنَّةِ غُرَفًۭا تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ خَٰلِدِينَ فِيهَا ۚ نِعْمَ أَجْرُ ٱلْعَٰمِلِينَ",
+    "en.sahih": "And those who have believed and done righteous deeds - We will surely assign to them of Paradise [elevated] chambers beneath which rivers flow, wherein they abide eternally. Excellent is the reward of the [righteous] workers",
+    "zh.jian": "信道而且行善者，我必使他们在乐园中得居在下临诸河的楼上，他们将永居其中。工作者的报酬真好！",
+    "ko.korean": "믿음을 갖고 선을 행하는 이들에게 우리는 밑으로 강이 흐르 는 천국의 높은 저택을 주리라 그들은 그곳에서 영생하니 이는 선 을 행하는 이들을 위한 보상이라",
+    "ja.japanese": "だが信仰して，正しい行いに勤しむ者は，われは必ず下に川が流れている楽園の高殿に，落ち着かせよう。（永遠に）そこに住まわせる。（善）行を行う者への報奨は，何と有り難いことよ。",
+    "ms.basmeih": "Dan orang-orang yang beriman serta beramal soleh, Kami akan tempatkan mereka dalam mahligai-mahligai di Syurga yang mengalir di bawahnya beberapa sungai, mereka kekal di dalamnya. Demikianlah balasan yang sebaik-baiknya bagi orang-orang yang beramal soleh -",
+    "th.thai": "และบรรดาผู้ศรัทธาและกระทำความดีทั้งหลาย แน่นอนเราจะให้พวกเขาพำนักอยู่ในห้องพิเศษแห่งสวนสวรรค์ ณ เบื้องล่างมันมีลำน้ำหลายสายไหลผ่าน พวกเขาเป็นผู้พำนักอยู่ในนั้นตลอดกาล รางวัลของผู้กระทำความดีช่างประเสริฐแท้ ๆ",
+    "es.cortes": "A quienes hayan creído y hecho el bien hemos de alojarles en el Jardín, eternamente, en cámaras altas, a cuyos pies fluyen arroyos. ¡Qué grata es la recompensa de los que obran bien,"
+   },
+   "29:59": {
+    "quran-uthmani": "ٱلَّذِينَ صَبَرُوا۟ وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ",
+    "en.sahih": "Who have been patient and upon their Lord rely.",
+    "zh.jian": "他们是坚忍的，他们只信托他们的主。",
+    "ko.korean": "이들은 믿음에 인내하고 그 들의 주님께 의지하는 자들이라",
+    "ja.japanese": "これはよく耐え忍び，自分の主を信頼している者（への報奨である）。",
+    "ms.basmeih": "(Iaitu) mereka yang sabar, dan mereka pula berserah diri bulat-bulat kepada Tuhannya.",
+    "th.thai": "บรรดาผู้อดทนขันติ และพวกเขามอบหมายไว้วางใจแด่พระเจ้าของพวกเขา",
+    "es.cortes": "que tienen paciencia y confían en su Señor!"
+   }
+  },
+  "displayed": {
+   "29:57": {
+    "quran-uthmani": "كُلُّ نَفْسٍۢ ذَآئِقَةُ ٱلْمَوْتِ ۖ ثُمَّ إِلَيْنَا تُرْجَعُونَ",
+    "en.sahih": "Every soul will taste death. Then to Us will you be returned.",
+    "zh.jian": "每一个有息气的，都要尝死的滋味，然后，你们将被召归于我。",
+    "ko.korean": "모든 인간은 죽음을 맛보고 하나님께로 돌아오리라",
+    "ja.japanese": "各人は死を味わわなければならない。それからあなたがたはわれの許に帰されるのである。",
+    "ms.basmeih": "Tiap-tiap diri (sudah tetap) akan merasai mati, kemudian kamu akan dikembalikan kepada Kami (untuk menerima balasan).",
+    "th.thai": "ทุก ๆ ชีวิตเป็นผู้ลิ้มรสความตาย แล้วพวกเจ้าจะถูกนำกลับยังเรา",
+    "es.cortes": "Cada uno gustará la muerte. Luego, seréis devueltos a Nosotros."
+   },
+   "29:58": {
+    "quran-uthmani": "وَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ لَنُبَوِّئَنَّهُم مِّنَ ٱلْجَنَّةِ غُرَفًۭا تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ خَٰلِدِينَ فِيهَا ۚ نِعْمَ أَجْرُ ٱلْعَٰمِلِينَ",
+    "en.sahih": "And those who have believed and done righteous deeds - We will surely assign to them of Paradise [elevated] chambers beneath which rivers flow, wherein they abide eternally. Excellent is the reward of the [righteous] workers.",
+    "zh.jian": "信道而且行善者，我必使他们在乐园中得居在下临诸河的楼上，他们将永居其中。工作者的报酬真好！",
+    "ko.korean": "믿음을 갖고 선을 행하는 이들에게 우리는 밑으로 강이 흐르는 천국의 높은 저택을 주리라 그들은 그곳에서 영생하니 이는 선을 행하는 이들을 위한 보상이라",
+    "ja.japanese": "だが信仰して，正しい行いに勤しむ者は，われは必ず下に川が流れている楽園の高殿に，落ち着かせよう。（永遠に）そこに住まわせる。（善）行を行う者への報奨は，何と有り難いことよ。",
+    "ms.basmeih": "Dan orang-orang yang beriman serta beramal soleh, Kami akan tempatkan mereka dalam mahligai-mahligai di Syurga yang mengalir di bawahnya beberapa sungai, mereka kekal di dalamnya. Demikianlah balasan yang sebaik-baiknya bagi orang-orang yang beramal soleh -",
+    "th.thai": "และบรรดาผู้ศรัทธาและกระทำความดีทั้งหลาย แน่นอนเราจะให้พวกเขาพำนักอยู่ในห้องพิเศษแห่งสวนสวรรค์ ณ เบื้องล่างมันมีลำน้ำหลายสายไหลผ่าน พวกเขาเป็นผู้พำนักอยู่ในนั้นตลอดกาล รางวัลของผู้กระทำความดีช่างประเสริฐแท้ ๆ",
+    "es.cortes": "A quienes hayan creído y hecho el bien hemos de alojarles en el Jardín, eternamente, en cámaras altas, a cuyos pies fluyen arroyos. ¡Qué grata es la recompensa de los que obran bien,"
+   },
+   "29:59": {
+    "quran-uthmani": "ٱلَّذِينَ صَبَرُوا۟ وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ",
+    "en.sahih": "Who have been patient and upon their Lord rely.",
+    "zh.jian": "他们是坚忍的，他们只信托他们的主。",
+    "ko.korean": "이들은 믿음에 인내하고 그들의 주님께 의지하는 자들이라",
+    "ja.japanese": "これはよく耐え忍び，自分の主を信頼している者（への報奨である）。",
+    "ms.basmeih": "(Iaitu) mereka yang sabar, dan mereka pula berserah diri bulat-bulat kepada Tuhannya.",
+    "th.thai": "บรรดาผู้อดทนขันติ และพวกเขามอบหมายไว้วางใจแด่พระเจ้าของพวกเขา",
+    "es.cortes": "que tienen paciencia y confían en su Señor!"
+   }
+  },
+  "fixes": [
+   [
+    "29:58",
+    "en.sahih",
+    "",
+    "."
+   ],
+   [
+    "29:58",
+    "ko.korean",
+    "흐르 는",
+    "흐르는"
+   ],
+   [
+    "29:58",
+    "ko.korean",
+    "선 을",
+    "선을"
+   ],
+   [
+    "29:59",
+    "ko.korean",
+    "그 들의",
+    "그들의"
+   ]
+  ],
+  "fix_rule": "Korean spacing and one English full stop only; non-space characters otherwise unchanged (asserted in code).",
+  "compliance_check": "83 prohibited halal-policy terms, whole-word hits: []. Scenery only, no people or animals.",
+  "dupcheck": "_bd_dupcheck.mjs new; latest 200 live captions no match.",
+  "audit": "Independent proofreading pass: nothing blocking. Visual check of all cards. Skipped: 59:21-23 (zh.jian 59:22 omits 'and the witnessed'), 10:56-58 and 63:9-11 (ja garbled characters), 14:39-41 (zh typo)."
+ }
+}
