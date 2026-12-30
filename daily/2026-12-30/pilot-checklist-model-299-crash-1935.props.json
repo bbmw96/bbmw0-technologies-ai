@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (pilot-checklist-model-299-crash-1935)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#11150D",
+    "ink": "#F3F8E8",
+    "accent": "#B6E35B",
+    "muted": "#69735A"
+  },
+  "niche": "productivity",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The checklist",
+      "text": "A famous crash did not invent the checklist.",
+      "note": "It made pilots take it seriously.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "credit",
+      "year": "1935",
+      "name": "Boeing Model 299",
+      "role": "crashed at Wright Field, Ohio, on 30 October",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "statement",
+      "lead": "The cause",
+      "text": "It took off with its elevator controls still locked.",
+      "note": "Two experienced test pilots died.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "statement",
+      "lead": "The fix",
+      "text": "Air Corps staff wrote checklists for the crew.",
+      "note": "Simple checks, done in order, every time.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "statement",
+      "lead": "Older than that",
+      "text": "Some flyers had used written checks years earlier.",
+      "note": "The crash made the habit official.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "figure",
+      "value": "12,730",
+      "unit": "B-17s",
+      "context": "followed that prototype design",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "kicker",
+      "text": "Skill is not the same as remembering.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Write the step down.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

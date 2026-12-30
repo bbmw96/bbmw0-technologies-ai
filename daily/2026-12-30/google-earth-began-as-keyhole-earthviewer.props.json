@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (google-earth-began-as-keyhole-earthviewer)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#07141A",
+    "ink": "#E8FAFF",
+    "accent": "#34D399",
+    "muted": "#537480"
+  },
+  "niche": "app",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Before Google",
+      "text": "Google Earth started life under another name.",
+      "note": "Keyhole EarthViewer.",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "statement",
+      "lead": "The product",
+      "text": "It was sold on CDs to business and government users.",
+      "note": "Property and planning were among the uses.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "credit",
+      "year": "2003",
+      "name": "In-Q-Tel",
+      "role": "a venture funded by the CIA, invested in Keyhole",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "statement",
+      "lead": "On the news",
+      "text": "TV networks used it to fly over Iraqi cities.",
+      "note": "Many viewers had never seen anything like it.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "statement",
+      "lead": "The sale",
+      "text": "Google bought Keyhole in October 2004.",
+      "note": "Google Earth arrived in June 2005.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "kicker",
+      "text": "Your map tool has a spy agency chapter.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Follow for app origin stories.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

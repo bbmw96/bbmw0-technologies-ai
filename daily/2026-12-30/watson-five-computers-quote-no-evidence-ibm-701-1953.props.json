@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (watson-five-computers-quote-no-evidence-ibm-701-1953)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0A0D12",
+    "ink": "#E9EEF5",
+    "accent": "#4D8DF0",
+    "muted": "#69758A"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The quote",
+      "text": "\"I think there is a world market for about five computers.\"",
+      "note": "It is usually pinned on IBM's Thomas Watson, in 1943.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "statement",
+      "lead": "The problem",
+      "text": "There is no solid evidence he ever said it.",
+      "note": "IBM searched its own documents and found nothing, says Quote Investigator.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "credit",
+      "year": "1953",
+      "name": "Thomas J. Watson Jr.",
+      "role": "told IBM stockholders about sales of the new IBM 701",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "statement",
+      "lead": "What he did say",
+      "text": "\"We expected to get orders for five machines.\"",
+      "note": "The sentence went on: \"we came home with orders for 18.\"",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "figure",
+      "value": "18",
+      "unit": "orders",
+      "context": "for the IBM 701, after a sales trip that expected five.",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "statement",
+      "lead": "In print",
+      "text": "The earliest version found dates from 1981.",
+      "note": "It appeared in Facts and Fallacies, with no precise citation.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "kicker",
+      "text": "A sales success may have been garbled into a bad forecast.",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "sign",
+      "line": "Ask for the source.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
