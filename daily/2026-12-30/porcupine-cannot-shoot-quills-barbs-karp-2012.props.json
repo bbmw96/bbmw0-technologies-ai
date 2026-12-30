@@ -1,0 +1,63 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (porcupine-cannot-shoot-quills-barbs-karp-2012)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#14100A",
+    "ink": "#FAF3E6",
+    "accent": "#E8A84C",
+    "muted": "#877457"
+  },
+  "niche": "animals",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "No darts",
+      "text": "A porcupine cannot shoot or throw its quills.",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "statement",
+      "lead": "The tips",
+      "text": "North American porcupine quills carry hundreds of tiny barbs.",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "credit",
+      "year": "2012",
+      "name": "Jeffrey Karp’s team",
+      "role": "reported that the barbs help quills go in and make them hard to pull out",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "statement",
+      "lead": "Going in",
+      "text": "Barbs halved the force needed to push a quill into pig skin.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "statement",
+      "lead": "Coming out",
+      "text": "Pulling a barbed quill out took about four times more force.",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "statement",
+      "lead": "A bonus",
+      "text": "The quills also carry antibiotics on their surface.",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "kicker",
+      "text": "Engineers are studying them to design better needles.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Admire from a distance.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

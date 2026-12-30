@@ -6,7 +6,10 @@
   "allowed": [
     "google-earth-began-as-keyhole-earthviewer",
     "pilot-checklist-model-299-crash-1935",
-    "watson-five-computers-quote-no-evidence-ibm-701-1953"
+    "watson-five-computers-quote-no-evidence-ibm-701-1953",
+    "awake-brain-surgery-brain-has-no-pain",
+    "do-not-wash-raw-chicken-campylobacter-fsa",
+    "porcupine-cannot-shoot-quills-barbs-karp-2012"
   ],
   "blocked": [],
   "results": [
@@ -148,6 +151,138 @@
         "worstTitleAgainst": "astronauts-float-free-fall-90-per-cent-gravity",
         "worstDescriptionSimilarity": 0.233,
         "combo": "reel:#0A0D12:#4D8DF0:#E9EEF5",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "awake-brain-surgery-brain-has-no-pain",
+      "channelId": "yt-bbm0902",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "Some people chat while surgeons work on their brain.",
+      "niche": "biology",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.098,
+        "worstTitleAgainst": "iyengar-lepper-jam-study-24-vs-6-meta-analysis-zero-2010",
+        "worstDescriptionSimilarity": 0.227,
+        "combo": "reel:#0E1020:#A78BFA:#EEF0FF",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "do-not-wash-raw-chicken-campylobacter-fsa",
+      "channelId": "yt-bbm0902",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "In the kitchen. Rinsing raw chicken does not make it safer.",
+      "niche": "food",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.191,
+        "worstTitleAgainst": "bulls-red-cape-colour-blind-movement",
+        "worstDescriptionSimilarity": 0.23,
+        "combo": "reel:#1A120B:#FF9F5A:#FFF4E6",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "porcupine-cannot-shoot-quills-barbs-karp-2012",
+      "channelId": "yt-bbm0902",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "A porcupine cannot shoot or throw its quills.",
+      "niche": "animals",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.1,
+        "worstTitleAgainst": "bumblebees-cannot-fly-myth-magnan-1934",
+        "worstDescriptionSimilarity": 0.226,
+        "combo": "reel:#14100A:#E8A84C:#FAF3E6",
         "themeGap": null,
         "audioGap": 0
       },

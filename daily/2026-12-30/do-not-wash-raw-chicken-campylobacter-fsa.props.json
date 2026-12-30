@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (do-not-wash-raw-chicken-campylobacter-fsa)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#1A120B",
+    "ink": "#FFF4E6",
+    "accent": "#FF9F5A",
+    "muted": "#85705C"
+  },
+  "niche": "food",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "In the kitchen",
+      "text": "Rinsing raw chicken does not make it safer.",
+      "note": "UK food safety advice is never to wash it.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "statement",
+      "lead": "Where it goes",
+      "text": "Water splashes germs onto your hands, worktop and clothes.",
+      "note": "And onto nearby kitchen kit.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "statement",
+      "lead": "The germ",
+      "text": "Campylobacter is the main cause of bacterial food poisoning in the UK.",
+      "note": "Food Standards Agency guidance.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "statement",
+      "lead": "The source",
+      "text": "In 2014 the agency linked about four in five cases to poultry.",
+      "note": "The birds can carry it before they reach your kitchen.",
+      "durationInFrames": 166
+    },
+    {
+      "kind": "statement",
+      "lead": "What works",
+      "text": "Cooking it thoroughly kills the bacteria.",
+      "note": "Steaming hot, no pink, juices clear.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "kicker",
+      "text": "The tap spreads it. The oven ends it.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Skip the rinse.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

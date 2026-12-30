@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (awake-brain-surgery-brain-has-no-pain)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0E1020",
+    "ink": "#EEF0FF",
+    "accent": "#A78BFA",
+    "muted": "#636786"
+  },
+  "niche": "biology",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "In theatre",
+      "text": "Some people chat while surgeons work on their brain.",
+      "note": "It is done on purpose.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "statement",
+      "lead": "No pain there",
+      "text": "The brain itself has no pain receptors.",
+      "note": "The scalp does, so it is numbed.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "statement",
+      "lead": "Not all of it",
+      "text": "The patient is often asleep for the opening stage.",
+      "note": "They are woken for the delicate part.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "statement",
+      "lead": "The test",
+      "text": "They may name pictures, count or move an arm.",
+      "note": "The team watches for any change.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "statement",
+      "lead": "The point",
+      "text": "It helps protect speech and movement.",
+      "note": "The team maps those areas as they go.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "kicker",
+      "text": "Your brain feels for you, but not for itself.",
+      "durationInFrames": 76
+    },
+    {
+      "kind": "sign",
+      "line": "Follow for facts that sound made up.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

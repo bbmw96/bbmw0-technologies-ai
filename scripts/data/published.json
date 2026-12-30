@@ -523,7 +523,10 @@
     "reel:german-chocolate-cake-named-after-sam-german-not-germany",
     "reel:google-earth-began-as-keyhole-earthviewer",
     "reel:watson-five-computers-quote-no-evidence-ibm-701-1953",
-    "reel:pilot-checklist-model-299-crash-1935"
+    "reel:pilot-checklist-model-299-crash-1935",
+    "reel:porcupine-cannot-shoot-quills-barbs-karp-2012",
+    "reel:do-not-wash-raw-chicken-campylobacter-fsa",
+    "reel:awake-brain-surgery-brain-has-no-pain"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -9178,6 +9181,57 @@
       "youtubeId": "PbwRzCP3SVE",
       "youtubeUrl": "https://youtu.be/PbwRzCP3SVE",
       "uploadedAt": "2026-12-30T16:44:38.308Z",
+      "privacy": "public"
+    },
+    {
+      "id": "porcupine-cannot-shoot-quills-barbs-karp-2012",
+      "date": "2026-12-30",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "A porcupine cannot shoot or throw its quills.",
+      "description": "A porcupine cannot shoot or throw its quills.\n\nNorth American porcupine quills carry hundreds of tiny barbs.\n\nJeffrey Karp’s team (2012): reported that the barbs help quills go in and make them hard to pull out\n\nBarbs halved the force needed to push a quill into pig skin.\n\nPulling a barbed quill out took about four times more force.\n\nThe quills also carry antibiotics on their surface.\n\nEngineers are studying them to design better needles.\n\nSources:\n- https://www.smithsonianmag.com/blogs/national-zoo-conservation-biology-institute/2026/10/06/11-fascinating-facts-about-north-american-porcupines/\n- https://www.nationalgeographic.com/science/article/why-porcupine-quills-slide-in-with-ease-but-come-out-with-difficulty-2\n- https://press.jhu.edu/newsroom/wild-thing-how-do-quills-work\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "animals",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "BZJMyIOvlCc",
+      "youtubeUrl": "https://youtu.be/BZJMyIOvlCc",
+      "uploadedAt": "2026-12-30T16:50:26.571Z",
+      "privacy": "public"
+    },
+    {
+      "id": "do-not-wash-raw-chicken-campylobacter-fsa",
+      "date": "2026-12-30",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "In the kitchen. Rinsing raw chicken does not make it safer.",
+      "description": "Rinsing raw chicken does not make it safer. UK food safety advice is never to wash it.\n\nWater splashes germs onto your hands, worktop and clothes. And onto nearby kitchen kit.\n\nCampylobacter is the main cause of bacterial food poisoning in the UK. Food Standards Agency guidance.\n\nIn 2014 the agency linked about four in five cases to poultry. The birds can carry it before they reach your kitchen.\n\nCooking it thoroughly kills the bacteria. Steaming hot, no pink, juices clear.\n\nThe tap spreads it. The oven ends it.\n\nSources:\n- https://www.gov.uk/government/publications/campylobacter/campylobacter\n- https://acss.food.gov.uk/sites/default/files/multimedia/pdfs/letters/broadcasters-letter.pdf\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "food",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "4l2txK9BlCA",
+      "youtubeUrl": "https://youtu.be/4l2txK9BlCA",
+      "uploadedAt": "2026-12-30T16:49:38.914Z",
+      "privacy": "public"
+    },
+    {
+      "id": "awake-brain-surgery-brain-has-no-pain",
+      "date": "2026-12-30",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Some people chat while surgeons work on their brain.",
+      "description": "Some people chat while surgeons work on their brain. It is done on purpose.\n\nThe brain itself has no pain receptors. The scalp does, so it is numbed.\n\nThe patient is often asleep for the opening stage. They are woken for the delicate part.\n\nThey may name pictures, count or move an arm. The team watches for any change.\n\nIt helps protect speech and movement. The team maps those areas as they go.\n\nYour brain feels for you, but not for itself.\n\nSources:\n- https://www.mayoclinic.org/tests-procedures/awake-brain-surgery/about/pac-20384913\n- https://cuh.nhs.uk/patient-information/living-with-a-brain-tumour-undergoing-an-awake-craniotomy\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "biology",
+      "channelId": "yt-bbm0902",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "1OE7t53sdds",
+      "youtubeUrl": "https://youtu.be/1OE7t53sdds",
+      "uploadedAt": "2026-12-30T16:48:48.377Z",
       "privacy": "public"
     }
   ]
