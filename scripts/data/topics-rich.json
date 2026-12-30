@@ -30974,6 +30974,707 @@
           "handle": "@bbm0902"
         }
       ]
+    },
+    {
+      "id": "cumulus-cloud-weighs-about-500-tonnes-usgs",
+      "niche": "weather",
+      "verified": true,
+      "sources": [
+        "https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh: a 1 cubic kilometre cumulus cloud at about 0.5 grams of water per cubic metre holds about 500,000 kg; it floats because the cloud is less dense than the same volume of dry air.",
+        "https://www.loc.gov/everyday-mysteries/meteorology-climatology/item/how-much-does-a-cloud-weigh/: same volume, density and 500,000 kg result."
+      ],
+      "verifiedNote": "Checked 30 Dec 2026 through fetch agents, which returned quotes from each page. The 500 tonnes is an estimate for an assumed cube of 1 km per side, not a measurement. No elephant comparison is made.",
+      "palette": {
+        "bg": "#0B1624",
+        "ink": "#EAF4FF",
+        "accent": "#7FD1FF",
+        "muted": "#5B7088"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Look up",
+          "text": "That small white cloud is carrying serious weight.",
+          "note": "It is water droplets and ice, not steam."
+        },
+        {
+          "kind": "statement",
+          "lead": "The sum",
+          "text": "Take a cumulus cloud one kilometre wide, long and tall.",
+          "note": "About half a gram of water in each cubic metre."
+        },
+        {
+          "kind": "figure",
+          "value": "500",
+          "unit": "tonnes",
+          "context": "of water in one cloud of that size, by US Geological Survey estimate"
+        },
+        {
+          "kind": "statement",
+          "lead": "So why stay up?",
+          "text": "The droplets are tiny and spread very thinly.",
+          "note": "The cloudy air is lighter than the same volume of dry air."
+        },
+        {
+          "kind": "statement",
+          "lead": "When it changes",
+          "text": "Let the droplets clump together and they fall.",
+          "note": "You know that part as rain."
+        },
+        {
+          "kind": "kicker",
+          "text": "Half a million kilograms, floating overhead."
+        },
+        {
+          "kind": "sign",
+          "line": "Weigh the sky.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "rainbow-is-a-full-circle-ground-hides-it",
+      "niche": "weather",
+      "verified": true,
+      "sources": [
+        "https://cloudatlas.wmo.int/en/primary-rainbow.html: from an aircraft a large part of a circle or a complete ring may be seen; red radius 42 degrees, violet 40; centred opposite the Sun; above 42 degrees solar elevation the primary bow is below the horizon.",
+        "https://www.weather.gov/fgz/Rainbow: no full circle from the ground because the Earth gets in the way; the Sun must be lower than 42 degrees; red on the outside.",
+        "https://scijinks.gov/rainbow: a full rainbow is a complete circle; visible from an aeroplane in the right conditions.",
+        "https://www.metoffice.gov.uk/learning/rainbows/full-circle-rainbow: a full circle needs droplets below your horizon; at sunrise or sunset you see the greatest share, half."
+      ],
+      "verifiedNote": "Checked 30 Dec 2026 through fetch agents, which returned quotes from each page. Not claimed: that each person sees their own rainbow, which no page stated outright.",
+      "palette": {
+        "bg": "#130F22",
+        "ink": "#F4F0FF",
+        "accent": "#FFB347",
+        "muted": "#6E6486"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Rainbows",
+          "text": "A rainbow is not really an arch.",
+          "note": "It can be a complete circle."
+        },
+        {
+          "kind": "statement",
+          "lead": "What hides it",
+          "text": "From the ground, the Earth gets in the way.",
+          "note": "No drops below you, no lower half."
+        },
+        {
+          "kind": "statement",
+          "lead": "Where it sits",
+          "text": "Its centre is always directly opposite the Sun.",
+          "note": "So the Sun has to be behind you."
+        },
+        {
+          "kind": "figure",
+          "value": "42",
+          "unit": "degrees",
+          "context": "from that centre to the red outer edge of the main bow"
+        },
+        {
+          "kind": "statement",
+          "lead": "Midday",
+          "text": "If the Sun is higher than that, level ground shows no bow.",
+          "note": "Late afternoon gives a much taller one."
+        },
+        {
+          "kind": "statement",
+          "lead": "Get higher",
+          "text": "From an aircraft, you may see the whole ring.",
+          "note": "Conditions have to be right."
+        },
+        {
+          "kind": "kicker",
+          "text": "The missing half was below your feet."
+        },
+        {
+          "kind": "sign",
+          "line": "Stand with the Sun behind you.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "moon-drifting-away-apollo-mirrors-laser",
+      "niche": "space",
+      "verified": true,
+      "sources": [
+        "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/: Moon recedes 3.8 cm a year; reflectors from Apollo 11, 14, 15 and Lunokhod 1 and 2; round trip about 2.5 seconds; distance to within a few millimetres.",
+        "https://www.jpl.nasa.gov/news/the-apollo-experiment-that-keeps-on-giving/: Apollo 11, 14 and 15 arrays still return data and need no power.",
+        "https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html: 3.8 cm a year; the Apollo 11 array has 100 corner cubes."
+      ],
+      "verifiedNote": "Checked 30 Dec 2026 through fetch agents, which returned quotes from each page. No extrapolation into deep time. The photon return counts were left out.",
+      "palette": {
+        "bg": "#07070D",
+        "ink": "#F2F2F7",
+        "accent": "#C9D1FF",
+        "muted": "#5C5E75"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Right now",
+          "text": "The Moon is slowly moving away from us.",
+          "note": "About 3.8 centimetres every year."
+        },
+        {
+          "kind": "credit",
+          "year": "1969",
+          "name": "Apollo 11",
+          "role": "left a panel of 100 small reflectors on the surface"
+        },
+        {
+          "kind": "statement",
+          "lead": "The method",
+          "text": "Fire a laser at it from Earth and time the echo.",
+          "note": "The round trip takes about two and a half seconds."
+        },
+        {
+          "kind": "statement",
+          "lead": "The accuracy",
+          "text": "Scientists can measure the distance to within a few millimetres.",
+          "note": "Apollo 14 and 15 added more reflectors."
+        },
+        {
+          "kind": "statement",
+          "lead": "No batteries",
+          "text": "The reflectors need no power at all.",
+          "note": "They are still being used."
+        },
+        {
+          "kind": "kicker",
+          "text": "Astronauts left a ruler that still works."
+        },
+        {
+          "kind": "sign",
+          "line": "Follow for the space facts you can check.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "uranus-tilted-98-degrees-21-year-winter",
+      "niche": "space",
+      "verified": true,
+      "sources": [
+        "https://science.nasa.gov/uranus/facts/: tilt 97.77 degrees; 84 year orbit; 17 hour day; about a quarter of each orbit with the Sun over one pole while the other has a 21 year dark winter; discovered 1781 by William Herschel."
+      ],
+      "verifiedNote": "Checked 30 Dec 2026 through fetch agents, which returned quotes from each page. The figure is 97.77 degrees rounded to 98. The cause of the tilt is left out.",
+      "palette": {
+        "bg": "#04181C",
+        "ink": "#E6FBFD",
+        "accent": "#6FE3E1",
+        "muted": "#4F7479"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Sideways",
+          "text": "One planet goes round the Sun tipped on its side.",
+          "note": "Meet Uranus."
+        },
+        {
+          "kind": "figure",
+          "value": "98",
+          "unit": "degrees",
+          "context": "of axial tilt. It spins almost on its side."
+        },
+        {
+          "kind": "statement",
+          "lead": "The year",
+          "text": "One lap of the Sun takes about 84 Earth years.",
+          "note": "Yet its day is only about 17 hours."
+        },
+        {
+          "kind": "statement",
+          "lead": "The poles",
+          "text": "Each pole takes a turn facing close to the Sun.",
+          "note": "Meanwhile the other has a 21 year dark winter."
+        },
+        {
+          "kind": "credit",
+          "year": "1781",
+          "name": "William Herschel",
+          "role": "discovered it"
+        },
+        {
+          "kind": "kicker",
+          "text": "A winter that can last from birth to adulthood."
+        },
+        {
+          "kind": "sign",
+          "line": "Follow for stranger planets.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "do-not-wash-raw-chicken-campylobacter-fsa",
+      "niche": "food",
+      "verified": true,
+      "sources": [
+        "https://www.gov.uk/government/publications/campylobacter/campylobacter: FSA guidance; never wash poultry, washing splashes campylobacter onto hands, surfaces, clothing and equipment; thorough cooking kills it; main cause of bacterial food poisoning in the UK.",
+        "https://acss.food.gov.uk/sites/default/files/multimedia/pdfs/letters/broadcasters-letter.pdf: 2014 FSA letter; about four in five UK campylobacter cases come from contaminated poultry."
+      ],
+      "verifiedNote": "Checked 30 Dec 2026 through fetch agents, which returned quotes from each page. No splash distance or annual case total, as none of the pages gave one. The four in five figure is dated to 2014 on screen.",
+      "palette": {
+        "bg": "#1A120B",
+        "ink": "#FFF4E6",
+        "accent": "#FF9F5A",
+        "muted": "#85705C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "In the kitchen",
+          "text": "Rinsing raw chicken does not make it safer.",
+          "note": "UK food safety advice is never to wash it."
+        },
+        {
+          "kind": "statement",
+          "lead": "Where it goes",
+          "text": "Water splashes germs onto your hands, worktop and clothes.",
+          "note": "And onto nearby kitchen kit."
+        },
+        {
+          "kind": "statement",
+          "lead": "The germ",
+          "text": "Campylobacter is the main cause of bacterial food poisoning in the UK.",
+          "note": "Food Standards Agency guidance."
+        },
+        {
+          "kind": "statement",
+          "lead": "The source",
+          "text": "In 2014 the agency linked about four in five cases to poultry.",
+          "note": "The birds can carry it before they reach your kitchen."
+        },
+        {
+          "kind": "statement",
+          "lead": "What works",
+          "text": "Cooking it thoroughly kills the bacteria.",
+          "note": "Steaming hot, no pink, juices clear."
+        },
+        {
+          "kind": "kicker",
+          "text": "The tap spreads it. The oven ends it."
+        },
+        {
+          "kind": "sign",
+          "line": "Skip the rinse.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "raw-cashews-heated-shell-anacardic-acid",
+      "niche": "food",
+      "verified": true,
+      "sources": [
+        "https://www.alice.cnptia.embrapa.br/bitstream/doc/1089545/1/ART18001.pdf: 2018 Food Chemistry study of processing; nuts cooked in shell liquid at nearly 200 C to weaken the shell; heating cut anacardic acid by 75 per cent; some remains.",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5615785: cashew nuts contain anacardic acid and other irritants that must be removed before eating; the nut develops with a cashew apple.",
+        "https://healthline.com/nutrition/are-cashews-poisonous: cashew is in the Anacardiaceae family with poison ivy, mango and pistachio; nuts grow in shells on the ends of the fruit; raw cashews on sale have been heated."
+      ],
+      "verifiedNote": "Checked 30 Dec 2026 through fetch agents, which returned quotes from each page. Urushiol is not named: only the Healthline page names it, while the research papers name anacardic acid.",
+      "palette": {
+        "bg": "#17130A",
+        "ink": "#FBF6E4",
+        "accent": "#E9C46A",
+        "muted": "#7C7256"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Snack shelf",
+          "text": "Shop cashews sold as raw have usually been heated.",
+          "note": "Straight from the shell they can irritate badly."
+        },
+        {
+          "kind": "statement",
+          "lead": "The family",
+          "text": "Cashews are relatives of poison ivy.",
+          "note": "Also of mangoes and pistachios."
+        },
+        {
+          "kind": "statement",
+          "lead": "The plant",
+          "text": "The nut grows in a shell on the end of a cashew apple.",
+          "note": "That shell carries irritants."
+        },
+        {
+          "kind": "statement",
+          "lead": "The factory",
+          "text": "One study followed nuts cooked at nearly 200 degrees Celsius.",
+          "note": "Hot shell liquid weakens the shell."
+        },
+        {
+          "kind": "statement",
+          "lead": "The chemistry",
+          "text": "That step also cut anacardic acid by about three quarters.",
+          "note": "It is one of the irritants."
+        },
+        {
+          "kind": "kicker",
+          "text": "Raw is a label, not a promise of no heat."
+        },
+        {
+          "kind": "sign",
+          "line": "Read the story behind the snack.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "babies-have-more-bones-than-adults",
+      "niche": "biology",
+      "verified": true,
+      "sources": [
+        "https://health.clevelandclinic.org/how-many-bones-does-a-baby-have: a newborn has 275 to 300 bones, most adults 206; many start as cartilage; fusion continues until puberty or shortly after; five major skull bones; soft spot closes within the first year or two.",
+        "https://www.ucdavis.edu/research/labs-to-lives/blog/childrens-community-health/bone-basics: about 300 at birth, 206 in adults; fontanelles allow brain growth and flexibility during birth."
+      ],
+      "verifiedNote": "Checked 30 Dec 2026 through fetch agents, which returned quotes from each page. Kneecaps are left out because neither page mentioned them.",
+      "palette": {
+        "bg": "#1B0F14",
+        "ink": "#FFF0F3",
+        "accent": "#FF8FA3",
+        "muted": "#85606A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Your skeleton",
+          "text": "You had more bones as a baby than you do now.",
+          "note": "Nobody took any out."
+        },
+        {
+          "kind": "figure",
+          "value": "206",
+          "unit": "bones",
+          "context": "in most adults. A newborn has about 275 to 300."
+        },
+        {
+          "kind": "statement",
+          "lead": "What happened",
+          "text": "Many of them joined together as you grew.",
+          "note": "Fusion carries on to puberty or shortly after."
+        },
+        {
+          "kind": "statement",
+          "lead": "Soft start",
+          "text": "Many baby bones begin as cartilage.",
+          "note": "Tough, but rubbery."
+        },
+        {
+          "kind": "statement",
+          "lead": "The soft spot",
+          "text": "Gaps in a baby skull let it flex during birth.",
+          "note": "They also leave room for the brain to grow."
+        },
+        {
+          "kind": "kicker",
+          "text": "You did not lose bones. You merged them."
+        },
+        {
+          "kind": "sign",
+          "line": "Follow for facts about the body you live in.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "awake-brain-surgery-brain-has-no-pain",
+      "niche": "biology",
+      "verified": true,
+      "sources": [
+        "https://www.mayoclinic.org/tests-procedures/awake-brain-surgery/about/pac-20384913: the brain itself does not feel pain; the scalp is numbed; patients may speak, count, look at pictures or move during mapping.",
+        "https://cuh.nhs.uk/patient-information/living-with-a-brain-tumour-undergoing-an-awake-craniotomy: no pain receptors in the brain; local anaesthetic to the scalp; usually asleep under general anaesthetic for the first part and woken once the bone is removed; naming objects, counting to 20, moving an arm or leg."
+      ],
+      "verifiedNote": "Checked 30 Dec 2026 through fetch agents, which returned quotes from each page. Not every patient has the same plan, so the timing is worded with \"often\".",
+      "palette": {
+        "bg": "#0E1020",
+        "ink": "#EEF0FF",
+        "accent": "#A78BFA",
+        "muted": "#636786"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "In theatre",
+          "text": "Some people chat while surgeons work on their brain.",
+          "note": "It is done on purpose."
+        },
+        {
+          "kind": "statement",
+          "lead": "No pain there",
+          "text": "The brain itself has no pain receptors.",
+          "note": "The scalp does, so it is numbed."
+        },
+        {
+          "kind": "statement",
+          "lead": "Not all of it",
+          "text": "The patient is often asleep for the opening stage.",
+          "note": "They are woken for the delicate part."
+        },
+        {
+          "kind": "statement",
+          "lead": "The test",
+          "text": "They may name pictures, count or move an arm.",
+          "note": "The team watches for any change."
+        },
+        {
+          "kind": "statement",
+          "lead": "The point",
+          "text": "It helps protect speech and movement.",
+          "note": "The team maps those areas as they go."
+        },
+        {
+          "kind": "kicker",
+          "text": "Your brain feels for you, but not for itself."
+        },
+        {
+          "kind": "sign",
+          "line": "Follow for facts that sound made up.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "google-earth-began-as-keyhole-earthviewer",
+      "niche": "app",
+      "verified": true,
+      "sources": [
+        "https://www.iqt.org/library/in-q-tel-announces-strategic-investment-in-keyhole: investment made February 2003 by In-Q-Tel, a venture funded by the CIA, on behalf of the National Imagery and Mapping Agency; TV networks used EarthViewer to fly over Iraqi cities.",
+        "https://en.wikipedia.org/wiki/Google_Earth: Keyhole EarthViewer sold on CDs; Google acquired Keyhole in October 2004; released as Google Earth on 28 June 2005."
+      ],
+      "verifiedNote": "Checked 30 Dec 2026 through fetch agents, which returned quotes from each page. The origin of the name Keyhole is left out, as neither page explained it.",
+      "palette": {
+        "bg": "#07141A",
+        "ink": "#E8FAFF",
+        "accent": "#34D399",
+        "muted": "#537480"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Before Google",
+          "text": "Google Earth started life under another name.",
+          "note": "Keyhole EarthViewer."
+        },
+        {
+          "kind": "statement",
+          "lead": "The product",
+          "text": "It was sold on CDs to business and government users.",
+          "note": "Property and planning were among the uses."
+        },
+        {
+          "kind": "credit",
+          "year": "2003",
+          "name": "In-Q-Tel",
+          "role": "a venture funded by the CIA, invested in Keyhole"
+        },
+        {
+          "kind": "statement",
+          "lead": "On the news",
+          "text": "TV networks used it to fly over Iraqi cities.",
+          "note": "Many viewers had never seen anything like it."
+        },
+        {
+          "kind": "statement",
+          "lead": "The sale",
+          "text": "Google bought Keyhole in October 2004.",
+          "note": "Google Earth arrived in June 2005."
+        },
+        {
+          "kind": "kicker",
+          "text": "Your map tool has a spy agency chapter."
+        },
+        {
+          "kind": "sign",
+          "line": "Follow for app origin stories.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "tuvalu-tv-domain-un-membership-2000",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://csmonitor.com/2000/0905/p7s2.html: Tuvalu became the 189th United Nations member in September 2000; November 1999 contract with dotTV worth more than 50 million US dollars over a decade.",
+        "https://theworld.org/stories/2022/01/24/tuvalu-cashes-coveted-internet-domain-twitch-tv: leasing began in 1998; with its first 1 million US dollars Tuvalu paid to join the United Nations; about 12,000 residents.",
+        "https://en.wikipedia.org/wiki/.tv: Verisign took over in 2001; .tv royalties were 8.4 per cent of government revenue by 2019; GoDaddy contract signed December 2021."
+      ],
+      "verifiedNote": "Checked 30 Dec 2026 through fetch agents, which returned quotes from each page. Annual sums after 2001 are left out because the sources differ or call them estimates.",
+      "palette": {
+        "bg": "#06161F",
+        "ink": "#EFFBFF",
+        "accent": "#FFD166",
+        "muted": "#54717F"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Web addresses",
+          "text": "The .tv ending was never made for television.",
+          "note": "It belongs to Tuvalu, a small Pacific nation."
+        },
+        {
+          "kind": "statement",
+          "lead": "Lucky letters",
+          "text": "Tuvalu began leasing out its two letters in 1998.",
+          "note": "Broadcasters and streamers wanted them."
+        },
+        {
+          "kind": "statement",
+          "lead": "The big deal",
+          "text": "A 1999 contract was worth over 50 million US dollars.",
+          "note": "Spread over ten years."
+        },
+        {
+          "kind": "statement",
+          "lead": "A seat",
+          "text": "Early money helped pay for joining the United Nations.",
+          "note": "Tuvalu became a member in September 2000."
+        },
+        {
+          "kind": "statement",
+          "lead": "Still paying",
+          "text": "In 2019 it was about 8 per cent of government revenue.",
+          "note": "From two letters."
+        },
+        {
+          "kind": "kicker",
+          "text": "A country code became a source of income."
+        },
+        {
+          "kind": "sign",
+          "line": "Follow for the stories behind the web.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "pilot-checklist-model-299-crash-1935",
+      "niche": "productivity",
+      "verified": true,
+      "sources": [
+        "https://www.airandspaceforces.com/article/0813checklist/: 30 October 1935 crash at Wright Field; elevator controls locked; Hill and Tower died of injuries; checklists developed afterwards, although checklist practices existed from 1911, 1915 and 1918; Boeing still received 13 Y1B-17s; 12,730 B-17s followed.",
+        "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/610002/model-299-crash/: the board found the cause was the locked rudder and elevator controls.",
+        "https://airandspace.si.edu/air-and-space-quarterly/winter-2023/set-checked: the procedure was soon implemented for all Army Air Corps aeroplanes."
+      ],
+      "verifiedNote": "Checked 30 Dec 2026 through fetch agents, which returned quotes from each page. The \"too much aeroplane for one man\" line is left out: none of these pages carried it. Who failed to release the lock is not stated, as the board listed several possibilities.",
+      "palette": {
+        "bg": "#11150D",
+        "ink": "#F3F8E8",
+        "accent": "#B6E35B",
+        "muted": "#69735A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The checklist",
+          "text": "A famous crash did not invent the checklist.",
+          "note": "It made pilots take it seriously."
+        },
+        {
+          "kind": "credit",
+          "year": "1935",
+          "name": "Boeing Model 299",
+          "role": "crashed at Wright Field, Ohio, on 30 October"
+        },
+        {
+          "kind": "statement",
+          "lead": "The cause",
+          "text": "It took off with its elevator controls still locked.",
+          "note": "Two experienced test pilots died."
+        },
+        {
+          "kind": "statement",
+          "lead": "The fix",
+          "text": "Air Corps staff wrote checklists for the crew.",
+          "note": "Simple checks, done in order, every time."
+        },
+        {
+          "kind": "statement",
+          "lead": "Older than that",
+          "text": "Some flyers had used written checks years earlier.",
+          "note": "The crash made the habit official."
+        },
+        {
+          "kind": "figure",
+          "value": "12,730",
+          "unit": "B-17s",
+          "context": "followed that prototype design"
+        },
+        {
+          "kind": "kicker",
+          "text": "Skill is not the same as remembering."
+        },
+        {
+          "kind": "sign",
+          "line": "Write the step down.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "mona-lisa-theft-1911-empty-wall",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://www.npr.org/2011/07/30/138800110/the-theft-that-made-the-mona-lisa-a-masterpiece: taken 21 August 1911; unnoticed for 28 hours; a still-life artist noticed; not widely known outside the art world before; crowds at the reopened Louvre.",
+        "https://www.history.com/articles/the-heist-that-made-the-mona-lisa-famous: Vincenzo Peruggia had worked at the Louvre as a handyman; hid it for two years; thousands came to see the empty wall; arrested in Florence on 11 December 1913 after writing to dealer Alfredo Geri."
+      ],
+      "verifiedNote": "Checked 30 Dec 2026 through fetch agents, which returned quotes from each page. The number of thieves and the length of sentence are left out because the two pages disagree.",
+      "palette": {
+        "bg": "#160F0A",
+        "ink": "#FAF0E1",
+        "accent": "#D9A066",
+        "muted": "#7A6652"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The Louvre",
+          "text": "The Mona Lisa vanished and nobody noticed for over a day.",
+          "note": "August 1911."
+        },
+        {
+          "kind": "statement",
+          "lead": "Who spotted it",
+          "text": "A visiting painter asked where it had gone.",
+          "note": "Guards first had to go looking."
+        },
+        {
+          "kind": "statement",
+          "lead": "Then the queues",
+          "text": "Thousands came to stare at the empty space.",
+          "note": "The story was everywhere."
+        },
+        {
+          "kind": "credit",
+          "year": "1911",
+          "name": "Vincenzo Peruggia",
+          "role": "a former Louvre handyman, took it and hid it for two years"
+        },
+        {
+          "kind": "statement",
+          "lead": "The slip",
+          "text": "In 1913 he tried to pass it to a Florence art dealer.",
+          "note": "Police arrested him at his hotel."
+        },
+        {
+          "kind": "kicker",
+          "text": "Going missing made it a household name."
+        },
+        {
+          "kind": "sign",
+          "line": "Follow for history with the myths removed.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
