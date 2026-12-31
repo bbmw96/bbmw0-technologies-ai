@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (camel-hump-is-fat-not-water-sdz)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#1A1208",
+    "ink": "#FFF4DF",
+    "accent": "#F2A93B",
+    "muted": "#8C7656"
+  },
+  "niche": "animals",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The hump",
+      "text": "A camel stores fat in its hump, not water.",
+      "note": "The water saving happens elsewhere.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "statement",
+      "lead": "The nose",
+      "text": "Its nasal passages trap moisture on the way out.",
+      "note": "Some of each breath is taken back.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "statement",
+      "lead": "The heat",
+      "text": "It holds off sweating until its body reaches about 41 °C.",
+      "note": "Letting the temperature climb saves water.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "statement",
+      "lead": "The blood",
+      "text": "Its red blood cells are oval, not round.",
+      "note": "Other mammals have round ones.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "figure",
+      "value": "30",
+      "unit": "per cent",
+      "context": "of body weight: a camel can lose more than this in water. Most mammals die at 15.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "kicker",
+      "text": "The hump is a larder, not a tank.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Look past the obvious answer.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

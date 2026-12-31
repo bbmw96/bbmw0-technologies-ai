@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (crows-remember-masked-faces-seattle-2006)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#0B0E12",
+    "ink": "#EDF3FA",
+    "accent": "#6FC3FF",
+    "muted": "#68798C"
+  },
+  "niche": "animals",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "In Seattle",
+      "text": "Crows remembered the face of a mask that had trapped them.",
+      "note": "Researchers wore it while banding wild birds.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "credit",
+      "year": "2006",
+      "name": "John Marzluff",
+      "role": "whose University of Washington team netted crows while masked",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "statement",
+      "lead": "The control",
+      "text": "Walking about in other masks drew no such anger.",
+      "note": "Only the trapping face set the birds off.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "statement",
+      "lead": "It spread",
+      "text": "Crows that had never been caught joined in the scolding.",
+      "note": "Some had hatched after the trapping.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "statement",
+      "lead": "It lasted",
+      "text": "The response was still going close to seven years later.",
+      "note": "More birds were taking part by then.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "kicker",
+      "text": "One bad afternoon, and the neighbourhood knows.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Be polite to crows.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

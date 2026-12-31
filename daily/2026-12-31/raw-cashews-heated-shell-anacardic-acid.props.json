@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (raw-cashews-heated-shell-anacardic-acid)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#17130A",
+    "ink": "#FBF6E4",
+    "accent": "#E9C46A",
+    "muted": "#7C7256"
+  },
+  "niche": "food",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Snack shelf",
+      "text": "Shop cashews sold as raw have usually been heated.",
+      "note": "Straight from the shell they can irritate badly.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "statement",
+      "lead": "The family",
+      "text": "Cashews are relatives of poison ivy.",
+      "note": "Also of mangoes and pistachios.",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "statement",
+      "lead": "The plant",
+      "text": "The nut grows in a shell on the end of a cashew apple.",
+      "note": "That shell carries irritants.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "statement",
+      "lead": "The factory",
+      "text": "One study followed nuts cooked at nearly 200 degrees Celsius.",
+      "note": "Hot shell liquid weakens the shell.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "statement",
+      "lead": "The chemistry",
+      "text": "That step also cut anacardic acid by about three quarters.",
+      "note": "It is one of the irritants.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "kicker",
+      "text": "Raw is a label, not a promise of no heat.",
+      "durationInFrames": 82
+    },
+    {
+      "kind": "sign",
+      "line": "Read the story behind the snack.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
