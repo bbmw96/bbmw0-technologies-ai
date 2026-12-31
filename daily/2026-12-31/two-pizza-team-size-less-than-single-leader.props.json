@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (two-pizza-team-size-less-than-single-leader)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#160E0A",
+    "ink": "#FBF1EA",
+    "accent": "#F28C45",
+    "muted": "#937564"
+  },
+  "niche": "productivity",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The famous rule",
+      "text": "Amazon says a team should be small enough to feed with two pizzas.",
+      "note": "Ideally fewer than ten people.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "statement",
+      "lead": "The catch",
+      "text": "Small size was not the biggest predictor of success.",
+      "note": "So say two former Amazon leaders in Working Backwards.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "statement",
+      "lead": "What mattered more",
+      "text": "A leader whose only job was that one goal.",
+      "note": "With the skills and authority to deliver it.",
+      "durationInFrames": 142
+    },
+    {
+      "kind": "statement",
+      "lead": "The new name",
+      "text": "The idea grew into the single-threaded leader.",
+      "note": "One person, one thing.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "statement",
+      "lead": "The part-time trap",
+      "text": "Make invention a side job and it tends to fail.",
+      "note": "That warning came from Amazon executive Dave Limp.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "kicker",
+      "text": "Count the priorities, not just the pizzas.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Give one person one job.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

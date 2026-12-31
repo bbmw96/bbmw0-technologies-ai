@@ -526,7 +526,10 @@
     "reel:pilot-checklist-model-299-crash-1935",
     "reel:porcupine-cannot-shoot-quills-barbs-karp-2012",
     "reel:do-not-wash-raw-chicken-campylobacter-fsa",
-    "reel:awake-brain-surgery-brain-has-no-pain"
+    "reel:awake-brain-surgery-brain-has-no-pain",
+    "reel:nightingale-rose-diagram-guerry-1829-coxcomb",
+    "reel:two-pizza-team-size-less-than-single-leader",
+    "reel:columbus-round-earth-size-dispute-not-shape-1492"
   ],
   "combosUsed": [
     "sunset|mono|sounds/Drums.mp3",
@@ -9232,6 +9235,57 @@
       "youtubeId": "1OE7t53sdds",
       "youtubeUrl": "https://youtu.be/1OE7t53sdds",
       "uploadedAt": "2026-12-30T16:48:48.377Z",
+      "privacy": "public"
+    },
+    {
+      "id": "nightingale-rose-diagram-guerry-1829-coxcomb",
+      "date": "2026-12-31",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Not the first. Florence Nightingale did not invent the circular chart.",
+      "description": "Florence Nightingale did not invent the circular chart. She made it famous.\n\nAndré-Michel Guerry (1829): had already drawn wedges around a circle in France\n\nFlorence Nightingale (1858): used wedges to show how soldiers died in the Crimean War\n\nShe let the area of each wedge carry the number. Stretching the radius misleads the eye.\n\nHer word \"coxcomb\" meant a booklet, not the chart. Historian Hugh Small traced it.\n\nThe design was borrowed. The argument was hers.\n\nSources:\n- https://www.york.ac.uk/depts/maths/histstat/small.htm\n- https://datavis.ca/papers/Nightingale-radiant.pdf\n- https://www.historyofinformation.com/detail.php?entryid=3815\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "history",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "1cdrvUg2X8U",
+      "youtubeUrl": "https://youtu.be/1cdrvUg2X8U",
+      "uploadedAt": "2026-12-31T16:56:38.714Z",
+      "privacy": "public"
+    },
+    {
+      "id": "two-pizza-team-size-less-than-single-leader",
+      "date": "2026-12-31",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "The famous rule. Amazon says a team should be small enough to feed with two pizzas.",
+      "description": "Amazon says a team should be small enough to feed with two pizzas. Ideally fewer than ten people.\n\nSmall size was not the biggest predictor of success. So say two former Amazon leaders in Working Backwards.\n\nA leader whose only job was that one goal. With the skills and authority to deliver it.\n\nThe idea grew into the single-threaded leader. One person, one thing.\n\nMake invention a side job and it tends to fail. That warning came from Amazon executive Dave Limp.\n\nCount the priorities, not just the pizzas.\n\nSources:\n- https://aws.amazon.com/executive-insights/content/amazon-two-pizza-team/\n- https://www.inc.com/jeff-haden/when-jeff-bezoss-two-pizza-teams-fell-short-he-turned-to-brilliant-model-amazon-uses-today.html\n- https://www.ybrikman.com/blog/2023/03/15/working-backwards/\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "productivity",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "AFej6sOXv8I",
+      "youtubeUrl": "https://youtu.be/AFej6sOXv8I",
+      "uploadedAt": "2026-12-31T16:57:30.825Z",
+      "privacy": "public"
+    },
+    {
+      "id": "columbus-round-earth-size-dispute-not-shape-1492",
+      "date": "2026-12-31",
+      "themeId": "reel",
+      "fontFamilyId": "reel",
+      "audioUrl": "",
+      "title": "Columbus did not prove the Earth was round.",
+      "description": "Columbus did not prove the Earth was round. Educated Europeans already knew it was a sphere. Stephen Jay Gould wrote that there never was a period of flat Earth darkness among scholars.\n\nThe dispute was about size. The issue in the 1490s was not the shape of the Earth but its size, and where the east coast of Asia lay.\n\nColumbus shrank the world. He read a figure in Arabic miles as the shorter Italian mile, making his estimate about 25 percent too small.\n\n5000 km: Columbus's estimate of the distance west to Japan, about 5,000 km. The real distance is roughly four times that.\n\nSpain's advisers said he was wrong. The learned men replied that Columbus had grossly underestimated the distance to Asia.\n\nWashington Irving wrote the scene. His romanticised 1828 biography invented a commission whose ignorant members raised scriptural objections. No first hand record of such objections exists.\n\nThe scholars were right about the sums.\n\nSources:\n- https://en.wikipedia.org/wiki/Myth_of_the_flat_Earth\n- https://en.wikipedia.org/wiki/Christopher_Columbus\n- https://www.todayifoundout.com/?p=21173\n- https://www.historytoday.com/print/pdf/node/48228/debug\n\nMade with BBMW0 Technologies AI. Open-source, mobile-first video editor.\nhttps://bbmw0-technologies-ai.vercel.app",
+      "niche": "history",
+      "channelId": "yt-bbmw0",
+      "special": false,
+      "platform": "youtube",
+      "youtubeId": "ovnK-roLTm4",
+      "youtubeUrl": "https://youtu.be/ovnK-roLTm4",
+      "uploadedAt": "2026-12-31T16:55:53.625Z",
       "privacy": "public"
     }
   ]

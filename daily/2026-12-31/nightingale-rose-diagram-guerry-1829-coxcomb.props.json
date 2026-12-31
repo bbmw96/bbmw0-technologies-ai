@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (nightingale-rose-diagram-guerry-1829-coxcomb)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#180C10",
+    "ink": "#FAEEF2",
+    "accent": "#F08098",
+    "muted": "#8C6C74"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Not the first",
+      "text": "Florence Nightingale did not invent the circular chart.",
+      "note": "She made it famous.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "credit",
+      "year": "1829",
+      "name": "André-Michel Guerry",
+      "role": "had already drawn wedges around a circle in France",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "credit",
+      "year": "1858",
+      "name": "Florence Nightingale",
+      "role": "used wedges to show how soldiers died in the Crimean War",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "statement",
+      "lead": "Her fix",
+      "text": "She let the area of each wedge carry the number.",
+      "note": "Stretching the radius misleads the eye.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "statement",
+      "lead": "The nickname",
+      "text": "Her word \"coxcomb\" meant a booklet, not the chart.",
+      "note": "Historian Hugh Small traced it.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "kicker",
+      "text": "The design was borrowed. The argument was hers.",
+      "durationInFrames": 70
+    },
+    {
+      "kind": "sign",
+      "line": "Make the numbers seen.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
