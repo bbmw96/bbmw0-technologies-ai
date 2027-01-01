@@ -1,107 +1,117 @@
 {
- "slug": "reel-quran-23-118",
- "date": "2027-01-01",
- "channel": "ig-blankdiscussions",
- "platform": "instagram",
- "handle": "@blankdiscussions",
- "mediaFormat": "reel",
- "durationSeconds": 51.7,
- "audio": "Synthesised light rain, the same track as the published 29:58 reel. Not listen-tested.",
- "status": "rendered",
- "caption": "“My Lord, forgive and have mercy, and You are the best of the merciful.”\n\nQur'an 23:118 (Surah Al-Mu’minun), translation: Saheeh International. Shown with the two verses before it (23:116-118). The reel carries all 8 languages: Arabic, English, Chinese, Korean, Japanese, Malay, Thai and Spanish.\n\nSources on the final frame.\n\n#Quran #IslamicReminder #Dua #Deen #IslamicGuidance #MuslimReminder",
- "cover": "reel-quran-23-118-cover.jpg",
- "video": "reel-quran-23-118.mp4",
- "visuals": "Original procedural scene (desert canyon at sunrise, scripts/_bd_reel/scene5.py canyon, seed 113).",
- "sourcing": {
-  "primary_text": "Qur'an 23:116-118 (main verse 23:118), Surah Al-Mu'minun",
-  "editions": "alquran.cloud quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese,ms.basmeih,th.thai,es.cortes. Each verse fetched twice on 2027-01-01, identical. ko and ja editions name no translator.",
-  "verbatim_raw": {
-   "23:116": {
-    "quran-uthmani": "فَتَعَٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۖ لَآ إِلَٰهَ إِلَّا هُوَ رَبُّ ٱلْعَرْشِ ٱلْكَرِيمِ",
-    "en.sahih": "So exalted is Allah, the Sovereign, the Truth; there is no deity except Him, Lord of the Noble Throne.",
-    "zh.jian": "尊哉真主--真实的君主。除他之外，绝无应受崇拜的。他是高贵的宝座之主。",
-    "ko.korean": "진리의 왕이신 하나님을 찬양하라 그분 외에는 신이 없으며 그분은 옥좌의 주인이시라",
-    "ja.japanese": "アッラーは，尊くて気高い，真実の王者である。高潔な玉座の主を置いて外には神はない。",
-    "ms.basmeih": "Maka (dengan yang demikian) Maha Tinggilah Allah Yang Menguasai seluruh alam, lagi Yang Tetap Benar; tiada Tuhan melainkan Dia, Tuhan yang mempunyai Arasy yang mulia.",
-    "th.thai": "อัลลอฮ์ผู้ทรงสูงส่ง ผู้ทรงอำนาจ ผู้ทรงสัจจะ ไม่มีพระเจ้าอื่นใดนอกจากพระองค์ พระเจ้าแห่งบัลลังก์อันทรงเกียรติ",
-    "es.cortes": "¡Exaltado sea Alá, el Rey verdadero! No hay más dios que Él, el Señor del Trono noble."
-   },
-   "23:117": {
-    "quran-uthmani": "وَمَن يَدْعُ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ لَا بُرْهَٰنَ لَهُۥ بِهِۦ فَإِنَّمَا حِسَابُهُۥ عِندَ رَبِّهِۦٓ ۚ إِنَّهُۥ لَا يُفْلِحُ ٱلْكَٰفِرُونَ",
-    "en.sahih": "And whoever invokes besides Allah another deity for which he has no proof - then his account is only with his Lord. Indeed, the disbelievers will not succeed.",
-    "zh.jian": "凡在祈祷真主的同时祈祷别的无稽的神灵者，他将在主那里受到清算，不信道者必不能成功。",
-    "ko.korean": "하나님과 더불어 아무런 권한도 없는 다른 신을 숭배하는자 주님께서 그를 계산하시니 실로 불신자들은 번성치 못하리라",
-    "ja.japanese": "アッラーと一緒に，何の証拠もない外の神に祈る者の計算は主の御許にあるだけである。本当に不信者たちは，勝ち抜くことは出来ないであろう。",
-    "ms.basmeih": "Dan sesiapa yang menyembah tuhan yang lain bersama-sama Allah, dengan tidak berdasarkan sebarang keterangan mengenainya, maka sesungguhnya hitungannya (dan balasan amalnya yang jahat itu) disediakan di sisi Tuhannya. Sesungguhnya orang-orang yang kafir tidak akan berjaya.",
-    "th.thai": "และผู้ใดวิงวอนขอพระเจ้าอื่นคู่เคียงกับอัลลอฮ์ โดยไม่มีหลักฐานพิสูจน์แก่เขาในการนี้ แท้จริงการคิดบัญชีของเขาอยู่ที่พระเจ้าของเขา แท้จริงบรรดาผู้ปฏิเสธศรัทธาจะไม่ประสบความสำเร็จ",
-    "es.cortes": "Quien invoque a otro dios junto con Alá, sin tener prueba de ello, tendrá que dar cuenta sólo a su Señor. Los infieles no prosperarán"
-   },
-   "23:118": {
-    "quran-uthmani": "وَقُل رَّبِّ ٱغْفِرْ وَٱرْحَمْ وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ",
-    "en.sahih": "And, [O Muhammad], say, \"My Lord, forgive and have mercy, and You are the best of the merciful.\"",
-    "zh.jian": "你说：我的主啊！求你饶恕，求你怜悯，你是最怜悯的。",
-    "ko.korean": "일러가로되 주여 용서하여 주시고 자비를 베풀어 주소서 당 신이야말로 은혜를 베푸는 가장 훌륭한 분이시옵니다",
-    "ja.japanese": "（祈って）言うがいい。「主よ，御赦しを与え，慈悲を与えて下さい。あなたは最も優れた慈悲を与える方であられます。」",
-    "ms.basmeih": "Dan berdoalah (wahai Muhammad dengan berkata): \"Wahai Tuhanku, berikanlah ampun dan kurniakan rahmat, dan sememangnya Engkaulah sahaja sebaik-baik Pemberi rahmat!\"",
-    "th.thai": "และจงกล่าวเถิดมุฮัมมัดว่า “ข้าแต่พระเจ้าของข้าพระองค์ ขอพระองค์ทรงโปรดอภัยและทรงเมตตา และพระองค์ท่านเท่านั้นทรงเป็นผู้เมตตาที่ดียิ่ง”",
-    "es.cortes": "Y di: «¡Señor! ¡Perdona y ten misericordia! ¡Tú eres el Mejor de quienes tienen misericordia!»"
-   }
+  "slug": "reel-quran-23-118",
+  "date": "2027-01-01",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "reel",
+  "durationSeconds": 51.7,
+  "audio": "Synthesised light rain, the same track as the published 29:58 reel. Not listen-tested.",
+  "status": "published",
+  "caption": "“My Lord, forgive and have mercy, and You are the best of the merciful.”\n\nQur'an 23:118 (Surah Al-Mu’minun), translation: Saheeh International. Shown with the two verses before it (23:116-118). The reel carries all 8 languages: Arabic, English, Chinese, Korean, Japanese, Malay, Thai and Spanish.\n\nSources on the final frame.\n\n#Quran #IslamicReminder #Dua #Deen #IslamicGuidance #MuslimReminder",
+  "cover": "reel-quran-23-118-cover.jpg",
+  "video": "reel-quran-23-118.mp4",
+  "visuals": "Original procedural scene (desert canyon at sunrise, scripts/_bd_reel/scene5.py canyon, seed 113).",
+  "sourcing": {
+    "primary_text": "Qur'an 23:116-118 (main verse 23:118), Surah Al-Mu'minun",
+    "editions": "alquran.cloud quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese,ms.basmeih,th.thai,es.cortes. Each verse fetched twice on 2027-01-01, identical. ko and ja editions name no translator.",
+    "verbatim_raw": {
+      "23:116": {
+        "quran-uthmani": "فَتَعَٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۖ لَآ إِلَٰهَ إِلَّا هُوَ رَبُّ ٱلْعَرْشِ ٱلْكَرِيمِ",
+        "en.sahih": "So exalted is Allah, the Sovereign, the Truth; there is no deity except Him, Lord of the Noble Throne.",
+        "zh.jian": "尊哉真主--真实的君主。除他之外，绝无应受崇拜的。他是高贵的宝座之主。",
+        "ko.korean": "진리의 왕이신 하나님을 찬양하라 그분 외에는 신이 없으며 그분은 옥좌의 주인이시라",
+        "ja.japanese": "アッラーは，尊くて気高い，真実の王者である。高潔な玉座の主を置いて外には神はない。",
+        "ms.basmeih": "Maka (dengan yang demikian) Maha Tinggilah Allah Yang Menguasai seluruh alam, lagi Yang Tetap Benar; tiada Tuhan melainkan Dia, Tuhan yang mempunyai Arasy yang mulia.",
+        "th.thai": "อัลลอฮ์ผู้ทรงสูงส่ง ผู้ทรงอำนาจ ผู้ทรงสัจจะ ไม่มีพระเจ้าอื่นใดนอกจากพระองค์ พระเจ้าแห่งบัลลังก์อันทรงเกียรติ",
+        "es.cortes": "¡Exaltado sea Alá, el Rey verdadero! No hay más dios que Él, el Señor del Trono noble."
+      },
+      "23:117": {
+        "quran-uthmani": "وَمَن يَدْعُ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ لَا بُرْهَٰنَ لَهُۥ بِهِۦ فَإِنَّمَا حِسَابُهُۥ عِندَ رَبِّهِۦٓ ۚ إِنَّهُۥ لَا يُفْلِحُ ٱلْكَٰفِرُونَ",
+        "en.sahih": "And whoever invokes besides Allah another deity for which he has no proof - then his account is only with his Lord. Indeed, the disbelievers will not succeed.",
+        "zh.jian": "凡在祈祷真主的同时祈祷别的无稽的神灵者，他将在主那里受到清算，不信道者必不能成功。",
+        "ko.korean": "하나님과 더불어 아무런 권한도 없는 다른 신을 숭배하는자 주님께서 그를 계산하시니 실로 불신자들은 번성치 못하리라",
+        "ja.japanese": "アッラーと一緒に，何の証拠もない外の神に祈る者の計算は主の御許にあるだけである。本当に不信者たちは，勝ち抜くことは出来ないであろう。",
+        "ms.basmeih": "Dan sesiapa yang menyembah tuhan yang lain bersama-sama Allah, dengan tidak berdasarkan sebarang keterangan mengenainya, maka sesungguhnya hitungannya (dan balasan amalnya yang jahat itu) disediakan di sisi Tuhannya. Sesungguhnya orang-orang yang kafir tidak akan berjaya.",
+        "th.thai": "และผู้ใดวิงวอนขอพระเจ้าอื่นคู่เคียงกับอัลลอฮ์ โดยไม่มีหลักฐานพิสูจน์แก่เขาในการนี้ แท้จริงการคิดบัญชีของเขาอยู่ที่พระเจ้าของเขา แท้จริงบรรดาผู้ปฏิเสธศรัทธาจะไม่ประสบความสำเร็จ",
+        "es.cortes": "Quien invoque a otro dios junto con Alá, sin tener prueba de ello, tendrá que dar cuenta sólo a su Señor. Los infieles no prosperarán"
+      },
+      "23:118": {
+        "quran-uthmani": "وَقُل رَّبِّ ٱغْفِرْ وَٱرْحَمْ وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ",
+        "en.sahih": "And, [O Muhammad], say, \"My Lord, forgive and have mercy, and You are the best of the merciful.\"",
+        "zh.jian": "你说：我的主啊！求你饶恕，求你怜悯，你是最怜悯的。",
+        "ko.korean": "일러가로되 주여 용서하여 주시고 자비를 베풀어 주소서 당 신이야말로 은혜를 베푸는 가장 훌륭한 분이시옵니다",
+        "ja.japanese": "（祈って）言うがいい。「主よ，御赦しを与え，慈悲を与えて下さい。あなたは最も優れた慈悲を与える方であられます。」",
+        "ms.basmeih": "Dan berdoalah (wahai Muhammad dengan berkata): \"Wahai Tuhanku, berikanlah ampun dan kurniakan rahmat, dan sememangnya Engkaulah sahaja sebaik-baik Pemberi rahmat!\"",
+        "th.thai": "และจงกล่าวเถิดมุฮัมมัดว่า “ข้าแต่พระเจ้าของข้าพระองค์ ขอพระองค์ทรงโปรดอภัยและทรงเมตตา และพระองค์ท่านเท่านั้นทรงเป็นผู้เมตตาที่ดียิ่ง”",
+        "es.cortes": "Y di: «¡Señor! ¡Perdona y ten misericordia! ¡Tú eres el Mejor de quienes tienen misericordia!»"
+      }
+    },
+    "displayed": {
+      "23:116": {
+        "quran-uthmani": "فَتَعَٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۖ لَآ إِلَٰهَ إِلَّا هُوَ رَبُّ ٱلْعَرْشِ ٱلْكَرِيمِ",
+        "en.sahih": "So exalted is Allah, the Sovereign, the Truth; there is no deity except Him, Lord of the Noble Throne.",
+        "zh.jian": "尊哉真主--真实的君主。除他之外，绝无应受崇拜的。他是高贵的宝座之主。",
+        "ko.korean": "진리의 왕이신 하나님을 찬양하라 그분 외에는 신이 없으며 그분은 옥좌의 주인이시라",
+        "ja.japanese": "アッラーは，尊くて気高い，真実の王者である。高潔な玉座の主を置いて外には神はない。",
+        "ms.basmeih": "Maka (dengan yang demikian) Maha Tinggilah Allah Yang Menguasai seluruh alam, lagi Yang Tetap Benar; tiada Tuhan melainkan Dia, Tuhan yang mempunyai Arasy yang mulia.",
+        "th.thai": "อัลลอฮ์ผู้ทรงสูงส่ง ผู้ทรงอำนาจ ผู้ทรงสัจจะ ไม่มีพระเจ้าอื่นใดนอกจากพระองค์ พระเจ้าแห่งบัลลังก์อันทรงเกียรติ",
+        "es.cortes": "¡Exaltado sea Alá, el Rey verdadero! No hay más dios que Él, el Señor del Trono noble."
+      },
+      "23:117": {
+        "quran-uthmani": "وَمَن يَدْعُ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ لَا بُرْهَٰنَ لَهُۥ بِهِۦ فَإِنَّمَا حِسَابُهُۥ عِندَ رَبِّهِۦٓ ۚ إِنَّهُۥ لَا يُفْلِحُ ٱلْكَٰفِرُونَ",
+        "en.sahih": "And whoever invokes besides Allah another deity for which he has no proof - then his account is only with his Lord. Indeed, the disbelievers will not succeed.",
+        "zh.jian": "凡在祈祷真主的同时祈祷别的无稽的神灵者，他将在主那里受到清算，不信道者必不能成功。",
+        "ko.korean": "하나님과 더불어 아무런 권한도 없는 다른 신을 숭배하는 자 주님께서 그를 계산하시니 실로 불신자들은 번성치 못하리라",
+        "ja.japanese": "アッラーと一緒に，何の証拠もない外の神に祈る者の計算は主の御許にあるだけである。本当に不信者たちは，勝ち抜くことは出来ないであろう。",
+        "ms.basmeih": "Dan sesiapa yang menyembah tuhan yang lain bersama-sama Allah, dengan tidak berdasarkan sebarang keterangan mengenainya, maka sesungguhnya hitungannya (dan balasan amalnya yang jahat itu) disediakan di sisi Tuhannya. Sesungguhnya orang-orang yang kafir tidak akan berjaya.",
+        "th.thai": "และผู้ใดวิงวอนขอพระเจ้าอื่นคู่เคียงกับอัลลอฮ์ โดยไม่มีหลักฐานพิสูจน์แก่เขาในการนี้ แท้จริงการคิดบัญชีของเขาอยู่ที่พระเจ้าของเขา แท้จริงบรรดาผู้ปฏิเสธศรัทธาจะไม่ประสบความสำเร็จ",
+        "es.cortes": "Quien invoque a otro dios junto con Alá, sin tener prueba de ello, tendrá que dar cuenta sólo a su Señor. Los infieles no prosperarán."
+      },
+      "23:118": {
+        "quran-uthmani": "وَقُل رَّبِّ ٱغْفِرْ وَٱرْحَمْ وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ",
+        "en.sahih": "And, [O Muhammad], say, \"My Lord, forgive and have mercy, and You are the best of the merciful.\"",
+        "zh.jian": "你说：我的主啊！求你饶恕，求你怜悯，你是最怜悯的。",
+        "ko.korean": "일러가로되 주여 용서하여 주시고 자비를 베풀어 주소서 당신이야말로 은혜를 베푸는 가장 훌륭한 분이시옵니다",
+        "ja.japanese": "（祈って）言うがいい。「主よ，御赦しを与え，慈悲を与えて下さい。あなたは最も優れた慈悲を与える方であられます。」",
+        "ms.basmeih": "Dan berdoalah (wahai Muhammad dengan berkata): \"Wahai Tuhanku, berikanlah ampun dan kurniakan rahmat, dan sememangnya Engkaulah sahaja sebaik-baik Pemberi rahmat!\"",
+        "th.thai": "และจงกล่าวเถิดมุฮัมมัดว่า “ข้าแต่พระเจ้าของข้าพระองค์ ขอพระองค์ทรงโปรดอภัยและทรงเมตตา และพระองค์ท่านเท่านั้นทรงเป็นผู้เมตตาที่ดียิ่ง”",
+        "es.cortes": "Y di: «¡Señor! ¡Perdona y ten misericordia! ¡Tú eres el Mejor de quienes tienen misericordia!»"
+      }
+    },
+    "fixes": [
+      [
+        "23:117",
+        "ko.korean",
+        "숭배하는자",
+        "숭배하는 자"
+      ],
+      [
+        "23:118",
+        "ko.korean",
+        "당 신이야말로",
+        "당신이야말로"
+      ],
+      [
+        "23:117",
+        "es.cortes",
+        "",
+        "."
+      ]
+    ],
+    "fix_rule": "Korean spacing and one Spanish full stop only.",
+    "compliance_check": "111 prohibited halal-policy and superstition terms plus origins patterns, whole-word hits: []. Scenery only, no people or animals.",
+    "dupcheck": "scripts/_bd_dupcheck.mjs new.",
+    "audit": "Independent proofreading pass: nothing blocking. Visual check of all cards."
   },
-  "displayed": {
-   "23:116": {
-    "quran-uthmani": "فَتَعَٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۖ لَآ إِلَٰهَ إِلَّا هُوَ رَبُّ ٱلْعَرْشِ ٱلْكَرِيمِ",
-    "en.sahih": "So exalted is Allah, the Sovereign, the Truth; there is no deity except Him, Lord of the Noble Throne.",
-    "zh.jian": "尊哉真主--真实的君主。除他之外，绝无应受崇拜的。他是高贵的宝座之主。",
-    "ko.korean": "진리의 왕이신 하나님을 찬양하라 그분 외에는 신이 없으며 그분은 옥좌의 주인이시라",
-    "ja.japanese": "アッラーは，尊くて気高い，真実の王者である。高潔な玉座の主を置いて外には神はない。",
-    "ms.basmeih": "Maka (dengan yang demikian) Maha Tinggilah Allah Yang Menguasai seluruh alam, lagi Yang Tetap Benar; tiada Tuhan melainkan Dia, Tuhan yang mempunyai Arasy yang mulia.",
-    "th.thai": "อัลลอฮ์ผู้ทรงสูงส่ง ผู้ทรงอำนาจ ผู้ทรงสัจจะ ไม่มีพระเจ้าอื่นใดนอกจากพระองค์ พระเจ้าแห่งบัลลังก์อันทรงเกียรติ",
-    "es.cortes": "¡Exaltado sea Alá, el Rey verdadero! No hay más dios que Él, el Señor del Trono noble."
-   },
-   "23:117": {
-    "quran-uthmani": "وَمَن يَدْعُ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ لَا بُرْهَٰنَ لَهُۥ بِهِۦ فَإِنَّمَا حِسَابُهُۥ عِندَ رَبِّهِۦٓ ۚ إِنَّهُۥ لَا يُفْلِحُ ٱلْكَٰفِرُونَ",
-    "en.sahih": "And whoever invokes besides Allah another deity for which he has no proof - then his account is only with his Lord. Indeed, the disbelievers will not succeed.",
-    "zh.jian": "凡在祈祷真主的同时祈祷别的无稽的神灵者，他将在主那里受到清算，不信道者必不能成功。",
-    "ko.korean": "하나님과 더불어 아무런 권한도 없는 다른 신을 숭배하는 자 주님께서 그를 계산하시니 실로 불신자들은 번성치 못하리라",
-    "ja.japanese": "アッラーと一緒に，何の証拠もない外の神に祈る者の計算は主の御許にあるだけである。本当に不信者たちは，勝ち抜くことは出来ないであろう。",
-    "ms.basmeih": "Dan sesiapa yang menyembah tuhan yang lain bersama-sama Allah, dengan tidak berdasarkan sebarang keterangan mengenainya, maka sesungguhnya hitungannya (dan balasan amalnya yang jahat itu) disediakan di sisi Tuhannya. Sesungguhnya orang-orang yang kafir tidak akan berjaya.",
-    "th.thai": "และผู้ใดวิงวอนขอพระเจ้าอื่นคู่เคียงกับอัลลอฮ์ โดยไม่มีหลักฐานพิสูจน์แก่เขาในการนี้ แท้จริงการคิดบัญชีของเขาอยู่ที่พระเจ้าของเขา แท้จริงบรรดาผู้ปฏิเสธศรัทธาจะไม่ประสบความสำเร็จ",
-    "es.cortes": "Quien invoque a otro dios junto con Alá, sin tener prueba de ello, tendrá que dar cuenta sólo a su Señor. Los infieles no prosperarán."
-   },
-   "23:118": {
-    "quran-uthmani": "وَقُل رَّبِّ ٱغْفِرْ وَٱرْحَمْ وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ",
-    "en.sahih": "And, [O Muhammad], say, \"My Lord, forgive and have mercy, and You are the best of the merciful.\"",
-    "zh.jian": "你说：我的主啊！求你饶恕，求你怜悯，你是最怜悯的。",
-    "ko.korean": "일러가로되 주여 용서하여 주시고 자비를 베풀어 주소서 당신이야말로 은혜를 베푸는 가장 훌륭한 분이시옵니다",
-    "ja.japanese": "（祈って）言うがいい。「主よ，御赦しを与え，慈悲を与えて下さい。あなたは最も優れた慈悲を与える方であられます。」",
-    "ms.basmeih": "Dan berdoalah (wahai Muhammad dengan berkata): \"Wahai Tuhanku, berikanlah ampun dan kurniakan rahmat, dan sememangnya Engkaulah sahaja sebaik-baik Pemberi rahmat!\"",
-    "th.thai": "และจงกล่าวเถิดมุฮัมมัดว่า “ข้าแต่พระเจ้าของข้าพระองค์ ขอพระองค์ทรงโปรดอภัยและทรงเมตตา และพระองค์ท่านเท่านั้นทรงเป็นผู้เมตตาที่ดียิ่ง”",
-    "es.cortes": "Y di: «¡Señor! ¡Perdona y ten misericordia! ¡Tú eres el Mejor de quienes tienen misericordia!»"
-   }
-  },
-  "fixes": [
-   [
-    "23:117",
-    "ko.korean",
-    "숭배하는자",
-    "숭배하는 자"
-   ],
-   [
-    "23:118",
-    "ko.korean",
-    "당 신이야말로",
-    "당신이야말로"
-   ],
-   [
-    "23:117",
-    "es.cortes",
-    "",
-    "."
-   ]
-  ],
-  "fix_rule": "Korean spacing and one Spanish full stop only.",
-  "compliance_check": "111 prohibited halal-policy and superstition terms plus origins patterns, whole-word hits: []. Scenery only, no people or animals.",
-  "dupcheck": "scripts/_bd_dupcheck.mjs new.",
-  "audit": "Independent proofreading pass: nothing blocking. Visual check of all cards."
- }
+  "published": {
+    "mediaId": "18146023255654452",
+    "permalink": "https://www.instagram.com/reel/DhpYLPryZRB/",
+    "publishedAt": "2027-01-01T08:31:25Z",
+    "hostingUrls": [
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2027-01-01/blankdiscussions/reel-quran-23-118.mp4",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2027-01-01/blankdiscussions/reel-quran-23-118-cover.jpg"
+    ],
+    "publishedVia": "Composio instagram_willed-pried"
+  }
 }

@@ -1,38 +1,48 @@
 {
- "slug": "reel-bukhari-6018",
- "date": "2027-01-01",
- "channel": "ig-blankdiscussions",
- "platform": "instagram",
- "handle": "@blankdiscussions",
- "mediaFormat": "reel",
- "durationSeconds": 51.7,
- "audio": "Synthesised light rain, the same track as the published 29:58 reel. Not listen-tested.",
- "status": "rendered",
- "caption": "The Prophet (ﷺ) said that whoever believes in Allah and the Last Day should “talk what is good or keep quiet.”\n\nSahih al-Bukhari 6018, narrated by Abu Huraira. The complete hadith, with its chain in Arabic, in 8 languages. Chinese, Korean, Japanese, Malay, Thai and Spanish are translated for this post by Claude (AI) from the verified Arabic and English, not by a scholar.\n\nSources on the final frame.\n\n#Hadith #Bukhari #IslamicReminder #Deen #IslamicGuidance #MuslimReminder",
- "cover": "reel-bukhari-6018-cover.jpg",
- "video": "reel-bukhari-6018.mp4",
- "visuals": "Original procedural scene (snowfield at night, scripts/_bd_reel/scene5.py snow, seed 127).",
- "sourcing": {
-  "primary_text": "Sahih al-Bukhari 6018 (Book 78, Hadith 49)",
-  "editions": "cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1 ara-bukhari and eng-bukhari, each fetched twice on 2027-01-01, identical.",
-  "verbatim_raw": {
-   "ar": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ أَبِي حَصِينٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلاَ يُؤْذِ جَارَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ ‏\"‏‏.‏",
-   "en": "Narrated Abu Huraira:Allah's Messenger (ﷺ) said, \"Anybody who believes in Allah and the Last Day should not harm his neighbor, and anybody who believes in Allah and the Last Day should entertain his guest generously and anybody who believes in Allah and the Last Day should talk what is good or keep quiet. (i.e. abstain from all kinds of evil and dirty talk)"
+  "slug": "reel-bukhari-6018",
+  "date": "2027-01-01",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "reel",
+  "durationSeconds": 51.7,
+  "audio": "Synthesised light rain, the same track as the published 29:58 reel. Not listen-tested.",
+  "status": "published",
+  "caption": "The Prophet (ﷺ) said that whoever believes in Allah and the Last Day should “talk what is good or keep quiet.”\n\nSahih al-Bukhari 6018, narrated by Abu Huraira. The complete hadith, with its chain in Arabic, in 8 languages. Chinese, Korean, Japanese, Malay, Thai and Spanish are translated for this post by Claude (AI) from the verified Arabic and English, not by a scholar.\n\nSources on the final frame.\n\n#Hadith #Bukhari #IslamicReminder #Deen #IslamicGuidance #MuslimReminder",
+  "cover": "reel-bukhari-6018-cover.jpg",
+  "video": "reel-bukhari-6018.mp4",
+  "visuals": "Original procedural scene (snowfield at night, scripts/_bd_reel/scene5.py snow, seed 127).",
+  "sourcing": {
+    "primary_text": "Sahih al-Bukhari 6018 (Book 78, Hadith 49)",
+    "editions": "cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1 ara-bukhari and eng-bukhari, each fetched twice on 2027-01-01, identical.",
+    "verbatim_raw": {
+      "ar": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ أَبِي حَصِينٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلاَ يُؤْذِ جَارَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ ‏\"‏‏.‏",
+      "en": "Narrated Abu Huraira:Allah's Messenger (ﷺ) said, \"Anybody who believes in Allah and the Last Day should not harm his neighbor, and anybody who believes in Allah and the Last Day should entertain his guest generously and anybody who believes in Allah and the Last Day should talk what is good or keep quiet. (i.e. abstain from all kinds of evil and dirty talk)"
+    },
+    "displayed": {
+      "ar": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ أَبِي حَصِينٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلاَ يُؤْذِ جَارَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ ‏\"‏‏.‏",
+      "en": "Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"Anybody who believes in Allah and the Last Day should not harm his neighbor, and anybody who believes in Allah and the Last Day should entertain his guest generously and anybody who believes in Allah and the Last Day should talk what is good or keep quiet.\" (i.e. abstain from all kinds of evil and dirty talk)",
+      "zh": "艾布·胡赖勒传述：安拉的使者（愿主福安之）说：“谁信安拉和末日，就不要伤害他的邻居；谁信安拉和末日，就应当款待他的客人；谁信安拉和末日，就应当说好话，或者保持沉默。”",
+      "ko": "아부 후라이라가 전하기를, 하나님의 사도(그분께 하나님의 축복과 평안이 있기를)께서 말씀하셨다. “하나님과 최후의 날을 믿는 사람은 이웃을 해치지 말라. 하나님과 최후의 날을 믿는 사람은 손님을 후하게 대접하라. 하나님과 최후의 날을 믿는 사람은 좋은 말을 하거나 침묵하라.”",
+      "ja": "アブー・フライラの伝えるところによると、アッラーの使徒（アッラーの祝福と平安あれ）は言った。「アッラーと最後の日を信じる者は、隣人に危害を加えてはならない。アッラーと最後の日を信じる者は、客を手厚くもてなしなさい。アッラーと最後の日を信じる者は、良いことを話すか、さもなければ黙っていなさい。」",
+      "ms": "Abu Hurairah meriwayatkan bahawa Rasulullah (selawat dan salam ke atasnya) bersabda: \"Sesiapa yang beriman kepada Allah dan Hari Akhirat, janganlah dia menyakiti jirannya; sesiapa yang beriman kepada Allah dan Hari Akhirat, hendaklah dia memuliakan tetamunya; dan sesiapa yang beriman kepada Allah dan Hari Akhirat, hendaklah dia berkata yang baik atau diam.\"",
+      "th": "อบูฮุร็อยเราะฮฺรายงานว่า ท่านรอซูลของอัลลอฮฺ (ขออัลลอฮฺทรงประทานพรและความสันติแด่ท่าน) กล่าวว่า “ผู้ใดศรัทธาต่ออัลลอฮฺและวันสุดท้าย ก็จงอย่าทำร้ายเพื่อนบ้านของเขา ผู้ใดศรัทธาต่ออัลลอฮฺและวันสุดท้าย ก็จงให้เกียรติแขกของเขา และผู้ใดศรัทธาต่ออัลลอฮฺและวันสุดท้าย ก็จงพูดแต่สิ่งที่ดีหรือนิ่งเงียบ”",
+      "es": "Abu Huraira narró que el Mensajero de Dios (que Dios le bendiga y le dé paz) dijo: «Quien crea en Dios y en el Último Día, que no haga daño a su vecino; quien crea en Dios y en el Último Día, que honre a su huésped; y quien crea en Dios y en el Último Día, que hable bien o que calle»."
+    },
+    "own_translations": "zh, ko, ja, ms, th, es translated by Claude (AI) from the verified Arabic and English; labelled on-card.",
+    "fix_rule": "English only: space after the colon, missing closing quote mark.",
+    "compliance_check": "111 prohibited halal-policy and superstition terms plus origins patterns, whole-word hits: []. Scenery only, no people or animals.",
+    "dupcheck": "scripts/_bd_dupcheck.mjs new.",
+    "audit": "Independent proofreading pass: nothing blocking. Visual check of all cards."
   },
-  "displayed": {
-   "ar": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ أَبِي حَصِينٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلاَ يُؤْذِ جَارَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ ‏\"‏‏.‏",
-   "en": "Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"Anybody who believes in Allah and the Last Day should not harm his neighbor, and anybody who believes in Allah and the Last Day should entertain his guest generously and anybody who believes in Allah and the Last Day should talk what is good or keep quiet.\" (i.e. abstain from all kinds of evil and dirty talk)",
-   "zh": "艾布·胡赖勒传述：安拉的使者（愿主福安之）说：“谁信安拉和末日，就不要伤害他的邻居；谁信安拉和末日，就应当款待他的客人；谁信安拉和末日，就应当说好话，或者保持沉默。”",
-   "ko": "아부 후라이라가 전하기를, 하나님의 사도(그분께 하나님의 축복과 평안이 있기를)께서 말씀하셨다. “하나님과 최후의 날을 믿는 사람은 이웃을 해치지 말라. 하나님과 최후의 날을 믿는 사람은 손님을 후하게 대접하라. 하나님과 최후의 날을 믿는 사람은 좋은 말을 하거나 침묵하라.”",
-   "ja": "アブー・フライラの伝えるところによると、アッラーの使徒（アッラーの祝福と平安あれ）は言った。「アッラーと最後の日を信じる者は、隣人に危害を加えてはならない。アッラーと最後の日を信じる者は、客を手厚くもてなしなさい。アッラーと最後の日を信じる者は、良いことを話すか、さもなければ黙っていなさい。」",
-   "ms": "Abu Hurairah meriwayatkan bahawa Rasulullah (selawat dan salam ke atasnya) bersabda: \"Sesiapa yang beriman kepada Allah dan Hari Akhirat, janganlah dia menyakiti jirannya; sesiapa yang beriman kepada Allah dan Hari Akhirat, hendaklah dia memuliakan tetamunya; dan sesiapa yang beriman kepada Allah dan Hari Akhirat, hendaklah dia berkata yang baik atau diam.\"",
-   "th": "อบูฮุร็อยเราะฮฺรายงานว่า ท่านรอซูลของอัลลอฮฺ (ขออัลลอฮฺทรงประทานพรและความสันติแด่ท่าน) กล่าวว่า “ผู้ใดศรัทธาต่ออัลลอฮฺและวันสุดท้าย ก็จงอย่าทำร้ายเพื่อนบ้านของเขา ผู้ใดศรัทธาต่ออัลลอฮฺและวันสุดท้าย ก็จงให้เกียรติแขกของเขา และผู้ใดศรัทธาต่ออัลลอฮฺและวันสุดท้าย ก็จงพูดแต่สิ่งที่ดีหรือนิ่งเงียบ”",
-   "es": "Abu Huraira narró que el Mensajero de Dios (que Dios le bendiga y le dé paz) dijo: «Quien crea en Dios y en el Último Día, que no haga daño a su vecino; quien crea en Dios y en el Último Día, que honre a su huésped; y quien crea en Dios y en el Último Día, que hable bien o que calle»."
-  },
-  "own_translations": "zh, ko, ja, ms, th, es translated by Claude (AI) from the verified Arabic and English; labelled on-card.",
-  "fix_rule": "English only: space after the colon, missing closing quote mark.",
-  "compliance_check": "111 prohibited halal-policy and superstition terms plus origins patterns, whole-word hits: []. Scenery only, no people or animals.",
-  "dupcheck": "scripts/_bd_dupcheck.mjs new.",
-  "audit": "Independent proofreading pass: nothing blocking. Visual check of all cards."
- }
+  "published": {
+    "mediaId": "18125766107597580",
+    "permalink": "https://www.instagram.com/reel/DhpbPNzBXj_/",
+    "publishedAt": "2027-01-01T08:58:05Z",
+    "hostingUrls": [
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2027-01-01/blankdiscussions/reel-bukhari-6018.mp4",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2027-01-01/blankdiscussions/reel-bukhari-6018-cover.jpg"
+    ],
+    "publishedVia": "Composio instagram_willed-pried"
+  }
 }
