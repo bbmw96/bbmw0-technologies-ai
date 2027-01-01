@@ -6,7 +6,10 @@
   "allowed": [
     "battle-of-new-orleans-1815-peace-signed-not-in-force",
     "microwave-oven-first-radarange-750-pounds-1947",
-    "personal-stereo-andreas-pavel-stereobelt-before-walkman"
+    "personal-stereo-andreas-pavel-stereobelt-before-walkman",
+    "chilli-heat-birds-do-not-feel-capsaicin",
+    "flamingo-pink-from-diet-chicks-hatch-grey",
+    "giraffe-seven-neck-bones-sloth-manatee-exceptions"
   ],
   "blocked": [],
   "results": [
@@ -143,6 +146,148 @@
         "worstTitleAgainst": "rejewski-poland-broke-enigma-1932-pyry-july-1939",
         "worstDescriptionSimilarity": 0.235,
         "combo": "reel:#140D14:#E86FB0:#F8EEF6",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "chilli-heat-birds-do-not-feel-capsaicin",
+      "channelId": "yt-bbm0902",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "Birds eat hot chillies and do not feel the burn.",
+      "niche": "food",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.097,
+        "worstTitleAgainst": "hair-nails-do-not-grow-after-death-skin-retracts",
+        "worstDescriptionSimilarity": 0.227,
+        "combo": "reel:#1C0705:#FF5A36:#FFF1E6",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "flamingo-pink-from-diet-chicks-hatch-grey",
+      "channelId": "yt-bbm0902",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "Flamingos do not hatch pink.",
+      "niche": "animals",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.089,
+        "worstTitleAgainst": "sunflowers-only-young-ones-follow-the-sun-circadian-2016",
+        "worstDescriptionSimilarity": 0.221,
+        "combo": "reel:#210B16:#FF7FA8:#FFEFF4",
+        "themeGap": null,
+        "audioGap": 0
+      },
+      "aiPanel": {
+        "available": false,
+        "passRatio": null,
+        "skipped": "AI_ENDPOINT not set",
+        "reviews": []
+      }
+    },
+    {
+      "slug": "giraffe-seven-neck-bones-sloth-manatee-exceptions",
+      "channelId": "yt-bbm0902",
+      "platform": "youtube",
+      "verdict": "PASS_WITH_WARNINGS",
+      "title": "A giraffe has the same number of neck bones as you.",
+      "niche": "biology",
+      "blocks": [],
+      "warnings": [
+        {
+          "severity": "WARN",
+          "rule": "safety.context_review",
+          "message": "Context-sensitive term(s) present: cancer. Legitimate in educational science and history, referred to the AI safety reviewer.",
+          "detail": {
+            "terms": [
+              "cancer"
+            ]
+          }
+        },
+        {
+          "severity": "WARN",
+          "rule": "coppa.undeclared",
+          "message": "No madeForKids field on the video. Falling back to the channel default of false.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "repetition.audio_spacing",
+          "message": "Audio \"\" reused after only 0 video(s). Minimum gap is 2.",
+          "detail": null
+        },
+        {
+          "severity": "WARN",
+          "rule": "ai_panel.unavailable",
+          "message": "AI review panel did not run: AI_ENDPOINT is not configured. Only deterministic rules were applied.",
+          "detail": null
+        }
+      ],
+      "info": [],
+      "similarity": {
+        "worstTitleSimilarity": 0.1,
+        "worstTitleAgainst": "lightning-same-place-twice-empire-state-23-to-25-times-a-year-nws",
+        "worstDescriptionSimilarity": 0.216,
+        "combo": "reel:#17140A:#E8C547:#FFF9E5",
         "themeGap": null,
         "audioGap": 0
       },

@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (chilli-heat-birds-do-not-feel-capsaicin)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#1C0705",
+    "ink": "#FFF1E6",
+    "accent": "#FF5A36",
+    "muted": "#9C6A5C"
+  },
+  "niche": "food",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The heat",
+      "text": "Birds eat hot chillies and do not feel the burn.",
+      "note": "Their pain receptor barely responds to capsaicin.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "statement",
+      "lead": "The field test",
+      "text": "In Arizona, pack rats and cactus mice left wild chillies alone.",
+      "note": "Curve-billed thrashers ate them.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "statement",
+      "lead": "The control",
+      "text": "Offered a pepper with no heat, rodents and birds all ate it.",
+      "note": "So the heat was what put the rodents off.",
+      "durationInFrames": 160
+    },
+    {
+      "kind": "statement",
+      "lead": "The seeds",
+      "text": "Seeds passed by birds could still sprout.",
+      "note": "Rodents chewed up or damaged theirs.",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "credit",
+      "year": "2002",
+      "name": "Jordt and Julius",
+      "role": "showed which part of the rat receptor makes it feel capsaicin",
+      "durationInFrames": 112
+    },
+    {
+      "kind": "kicker",
+      "text": "The burn picks who carries the seeds.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Look past the obvious answer.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

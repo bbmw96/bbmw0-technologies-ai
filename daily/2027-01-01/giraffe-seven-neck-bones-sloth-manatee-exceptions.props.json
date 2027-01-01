@@ -1,0 +1,61 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (giraffe-seven-neck-bones-sloth-manatee-exceptions)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#17140A",
+    "ink": "#FFF9E5",
+    "accent": "#E8C547",
+    "muted": "#867B55"
+  },
+  "niche": "biology",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The neck",
+      "text": "A giraffe has the same number of neck bones as you.",
+      "note": "Its bones are just far longer.",
+      "durationInFrames": 136
+    },
+    {
+      "kind": "figure",
+      "value": "7",
+      "unit": "bones",
+      "context": "in the neck of a giraffe, a human, a mouse and nearly every other mammal.",
+      "durationInFrames": 124
+    },
+    {
+      "kind": "statement",
+      "lead": "The rebels",
+      "text": "Sloths and manatees break the rule.",
+      "note": "Some sloths have up to ten.",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "statement",
+      "lead": "The cost",
+      "text": "In other mammals, changing the number tends to come with harm.",
+      "note": "Extra neck ribs are linked to childhood cancer.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "statement",
+      "lead": "One idea",
+      "text": "Sloths and manatees may get away with it by living slowly.",
+      "note": "Low activity and metabolism could soften the cost.",
+      "durationInFrames": 148
+    },
+    {
+      "kind": "kicker",
+      "text": "A longer neck, not more of it.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Look past the obvious answer.",
+      "handle": "@bbm0902",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
