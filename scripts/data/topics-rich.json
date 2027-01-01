@@ -32141,6 +32141,487 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "woodpecker-skull-not-shock-absorber-2022",
+      "niche": "animals",
+      "verified": true,
+      "sources": [
+        "https://www.eurekalert.org/news-releases/957444: Cell Press release, July 2022, Current Biology; Van Wassenbergh and colleagues; over 100 pecks analysed; smaller brains withstand the deceleration; brain loading lower than in concussed humans.",
+        "https://www.audubon.org/magazine/new-study-shakes-long-held-belief-woodpecker-hammering: three species filmed at up to 4,000 frames per second; beak and head stopped at the same rate; a modelled spring reduced how hard the bird could peck.",
+        "https://sciencedaily.com/releases/2022/07/220714145037.htm: full citation; deceleration exceeds the concussion threshold for monkeys and humans but brain loading stays lower."
+      ],
+      "verifiedNote": "Checked 1 Jan 2027 through fetch agents. Not claimed: any exact g force, that neck muscles or the tongue bone play no part, or that helmet designs were based on woodpeckers.",
+      "palette": {
+        "bg": "#14100A",
+        "ink": "#FBF6EA",
+        "accent": "#E8A13A",
+        "muted": "#8A7650"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The story",
+          "text": "Woodpeckers are said to have shock absorbers in their heads.",
+          "note": "Something soft that cushions every blow."
+        },
+        {
+          "kind": "statement",
+          "lead": "The test",
+          "text": "In 2022 researchers filmed three species pecking.",
+          "note": "Up to 4,000 frames a second."
+        },
+        {
+          "kind": "statement",
+          "lead": "The result",
+          "text": "The beak and the head stopped at the same rate.",
+          "note": "Nothing in between was soaking up the blow."
+        },
+        {
+          "kind": "statement",
+          "lead": "The logic",
+          "text": "A spring in the skull would weaken every peck.",
+          "note": "Computer models showed exactly that."
+        },
+        {
+          "kind": "statement",
+          "lead": "No headache?",
+          "text": "Their small brains can take the sudden stop.",
+          "note": "The load stays below what concusses a human."
+        },
+        {
+          "kind": "kicker",
+          "text": "The head is not a helmet. It is a hammer."
+        },
+        {
+          "kind": "sign",
+          "line": "Test the story everyone repeats.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "owl-neck-270-blood-vessels-2013",
+      "niche": "animals",
+      "verified": true,
+      "sources": [
+        "https://www.sciencedaily.com/releases/2013/01/130131144102.htm: Johns Hopkins, January 2013; 270 degrees either way; a dozen snowy, barred and great horned owls that died naturally, studied with dye, angiography and CT; bony holes about 10 times the artery width with air pockets; artery enters at the 12th vertebra, not the 14th; links between arteries; reservoirs under the jaw.",
+        "https://hub.jhu.edu/2013/01/31/owls-rotate-heads-without-injury: four biological adaptations; Fabian de Kok-Mercado and Philippe Gailloud."
+      ],
+      "verifiedNote": "Checked 1 Jan 2027 through fetch agents. The work was recognised in Science as a prize-winning visualisation, so it is not described as a research paper in Science. Not claimed: that every owl species has each feature.",
+      "palette": {
+        "bg": "#0C1220",
+        "ink": "#EEF3FF",
+        "accent": "#F2C94C",
+        "muted": "#5F6E92"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The myth",
+          "text": "An owl cannot spin its head in a full circle.",
+          "note": "It does get remarkably close."
+        },
+        {
+          "kind": "figure",
+          "value": "270",
+          "unit": "degrees",
+          "context": "each way, without cutting off the blood supply to the brain."
+        },
+        {
+          "kind": "statement",
+          "lead": "Room to move",
+          "text": "Holes in the neck bones are far wider than the artery inside.",
+          "note": "About ten times, with air pockets as cushioning."
+        },
+        {
+          "kind": "statement",
+          "lead": "Slack",
+          "text": "The artery joins the neck bones higher than in other birds.",
+          "note": "At the twelfth vertebra, not the fourteenth."
+        },
+        {
+          "kind": "statement",
+          "lead": "Backup",
+          "text": "Vessels under the jaw swell and hold a pool of blood.",
+          "note": "Links between arteries offer a second route."
+        },
+        {
+          "kind": "credit",
+          "year": "2013",
+          "name": "Fabian de Kok-Mercado",
+          "role": "led a Johns Hopkins team that studied twelve owls that died naturally"
+        },
+        {
+          "kind": "kicker",
+          "text": "The trick is not the twist. It is the plumbing."
+        },
+        {
+          "kind": "sign",
+          "line": "Ask how it does not break.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "vivian-hailstone-8-inches-2010",
+      "niche": "weather",
+      "verified": true,
+      "sources": [
+        "https://www.weather.gov/abr/vivianhailstone: 23 July 2010, Vivian, South Dakota; 8.0 inches across, 18.625 inches round, 1.9375 lb; stone shrank before measurement partly through a power cut; broke the US diameter and weight records.",
+        "https://www.ncdc.noaa.gov/monitoring-content/extremes/ncec/reports/vivian-hailstone-final.pdf: found by Les Scott and kept in his freezer; 0.879 kg; Aurora, Nebraska (2003) keeps the circumference record at 18.75 inches."
+      ],
+      "verifiedNote": "Checked 1 Jan 2027 through fetch agents. Not claimed: a world record, the size the finder reported before measurement, or anything about plans for the stone.",
+      "palette": {
+        "bg": "#081820",
+        "ink": "#EAF9FF",
+        "accent": "#6FD3F5",
+        "muted": "#527C8C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The day",
+          "text": "On 23 July 2010 a storm hit Vivian, South Dakota.",
+          "note": "A resident, Les Scott, picked up what fell."
+        },
+        {
+          "kind": "figure",
+          "value": "8",
+          "unit": "inches",
+          "context": "across: the widest hailstone on record in the United States."
+        },
+        {
+          "kind": "statement",
+          "lead": "The weight",
+          "text": "It weighed just under two pounds.",
+          "note": "About 0.88 kilograms."
+        },
+        {
+          "kind": "statement",
+          "lead": "The catch",
+          "text": "It had already shrunk before anyone official measured it.",
+          "note": "A power cut hit the freezer holding it."
+        },
+        {
+          "kind": "statement",
+          "lead": "Not a sweep",
+          "text": "It did not take the record for the distance around.",
+          "note": "A 2003 stone from Aurora, Nebraska kept that."
+        },
+        {
+          "kind": "kicker",
+          "text": "The record is only what was left."
+        },
+        {
+          "kind": "sign",
+          "line": "Take shelter before you look up.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "sun-is-white-atmosphere-tints-it",
+      "niche": "space",
+      "verified": true,
+      "sources": [
+        "https://solar-center.stanford.edu/activities/SunColor/SunDetermine.html: all colours mixed, seen as white; air scatters short wavelengths at sunrise and sunset; images are often given other colours; children in the USA draw it yellow and in Japan red.",
+        "https://solar-center.stanford.edu/SID/activities/GreenSun: visible output peaks in the green.",
+        "https://www.skyatnightmagazine.com/space-science/what-colour-sun: from space the answer is white; peak near 500 nm; ultraviolet views use selected colours."
+      ],
+      "verifiedNote": "Checked 1 Jan 2027 through fetch agents. Not claimed: that the Sun is green, or why it is classed as a yellow dwarf.",
+      "palette": {
+        "bg": "#05060A",
+        "ink": "#FFFFFF",
+        "accent": "#FFD66B",
+        "muted": "#6B6E7A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The crayon",
+          "text": "Children in America usually draw the Sun yellow.",
+          "note": "In Japan, they usually draw it red."
+        },
+        {
+          "kind": "statement",
+          "lead": "From space",
+          "text": "Seen without any air in the way, it is white.",
+          "note": "All the colours mixed together."
+        },
+        {
+          "kind": "statement",
+          "lead": "The culprit",
+          "text": "Our air scatters the shorter wavelengths aside.",
+          "note": "At sunset, mostly the reds get through."
+        },
+        {
+          "kind": "statement",
+          "lead": "The twist",
+          "text": "Its visible light peaks nearer green than yellow.",
+          "note": "The other colours are there too, so you see white."
+        },
+        {
+          "kind": "statement",
+          "lead": "The pictures",
+          "text": "Many images of the Sun are coloured on purpose.",
+          "note": "Ultraviolet views need a colour to be seen at all."
+        },
+        {
+          "kind": "kicker",
+          "text": "Much of the yellow is made down here."
+        },
+        {
+          "kind": "sign",
+          "line": "Never stare at it to check.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "baby-carrots-cut-from-rejects-yurosek",
+      "niche": "food",
+      "verified": true,
+      "sources": [
+        "https://www.cbsnews.com/news/the-secret-behind-baby-carrots: Mike Yurosek and son Dave; 35 to 45 per cent of carrots rejected as bent or broken; a bean-cutting machine repurposed for two-inch pieces; customers wanted them as snacks; 70 per cent of carrots bought are the baby kind (2022).",
+        "https://www.mentalfloss.com/article/646457/where-do-baby-carrots-come: Yurosek used a bean cutter for carrots too misshapen to sell.",
+        "https://en.wikipedia.org/wiki/Mike_Yurosek: California farmer, Bunny Luv company, Bakersfield."
+      ],
+      "verifiedNote": "Checked 1 Jan 2027 through fetch agents. No single year is given because sources differ (early 1980s, 1985, 1986). Not claimed: the first shop to stock them, or the doubling of carrot eating, which is given without a source.",
+      "palette": {
+        "bg": "#1A0E06",
+        "ink": "#FFF3E8",
+        "accent": "#FF8A3D",
+        "muted": "#96694A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Not babies",
+          "text": "The bagged baby carrot is usually a big carrot cut down.",
+          "note": "Then peeled into a neat shape."
+        },
+        {
+          "kind": "statement",
+          "lead": "The waste",
+          "text": "A California grower was rejecting a huge share of his crop.",
+          "note": "Up to 45 per cent, his son recalled: bent or broken."
+        },
+        {
+          "kind": "credit",
+          "year": "1980s",
+          "name": "Mike Yurosek",
+          "role": "the farmer who, with his son Dave, turned rejects into snacks"
+        },
+        {
+          "kind": "statement",
+          "lead": "The tool",
+          "text": "They borrowed a machine built for cutting beans.",
+          "note": "Out came two-inch pieces."
+        },
+        {
+          "kind": "statement",
+          "lead": "The surprise",
+          "text": "Shoppers wanted them for snacking, not cooking.",
+          "note": "So they went in bags, ready to eat."
+        },
+        {
+          "kind": "statement",
+          "lead": "By 2022",
+          "text": "CBS put them at 70 per cent of carrots bought.",
+          "note": "A figure for the American market."
+        },
+        {
+          "kind": "kicker",
+          "text": "The snack started life as a reject."
+        },
+        {
+          "kind": "sign",
+          "line": "Look again at what gets thrown away.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "ebay-pez-story-invented-for-press",
+      "niche": "app",
+      "verified": true,
+      "sources": [
+        "https://www.semissourian.com/business/story-of-ebays-early-days-a-myth-78101: Associated Press, 2002, reporting Adam Cohen, The Perfect Store; Pez story fabricated in 1997 to interest reporters; Mary Lou Song, first PR manager.",
+        "https://time.com/4018841/first-item-sold-listed-ebay/: AuctionWeb written over Labor Day weekend 1995; broken laser pointer, listing admitted it did not work, started at 1 dollar, sold for 14.83 dollars.",
+        "https://www.ebayinc.com/stories/news/meet-the-buyer-of-the-broken-laser-pointer/: eBay confirms the pointer, the price and the buyer, Mark Fraser.",
+        "https://time.com/4013672/ebay-founded-story/: the Pez story still repeated as fact in 2015."
+      ],
+      "verifiedNote": "Checked 1 Jan 2027 through fetch agents. The Pez complaint itself was real: the invented part is that it inspired the site. Not claimed: why the buyer wanted the pointer.",
+      "palette": {
+        "bg": "#101014",
+        "ink": "#F7F7FA",
+        "accent": "#F25F7A",
+        "muted": "#6E6E80"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The legend",
+          "text": "eBay was supposedly built to help trade Pez dispensers.",
+          "note": "It is still repeated as fact."
+        },
+        {
+          "kind": "statement",
+          "lead": "The truth",
+          "text": "That origin story was made up to interest reporters.",
+          "note": "A book on the company revealed it in 2002."
+        },
+        {
+          "kind": "credit",
+          "year": "1997",
+          "name": "Mary Lou Song",
+          "role": "eBay's first PR manager, who told the Pez story to the press"
+        },
+        {
+          "kind": "statement",
+          "lead": "The real start",
+          "text": "Pierre Omidyar wrote AuctionWeb over a weekend in 1995.",
+          "note": "The name eBay came later."
+        },
+        {
+          "kind": "statement",
+          "lead": "First sale",
+          "text": "A broken laser pointer sold for $14.83.",
+          "note": "The listing said it did not work."
+        },
+        {
+          "kind": "kicker",
+          "text": "The cute story was the marketing."
+        },
+        {
+          "kind": "sign",
+          "line": "Ask who first told the story.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "escape-key-bemer-code-switching-1960",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://history.computer.org/pioneers/bemer.html: IEEE Computer Society; Bemer at IBM; escape sequences let a system leave one alphabet and enter another; 7 bits allow 128 characters; IBM still favoured EBCDIC; Bemer was not the inventor of ASCII.",
+        "https://en.wikipedia.org/wiki/Bob_Bemer: escape character contributed around 1960.",
+        "https://gizmodo.com/the-man-who-invented-the-escape-key-5949595: quotes the New York Times: computers from different makers used different codes."
+      ],
+      "verifiedNote": "Checked 1 Jan 2027 through fetch agents. The physical key is not dated or credited to Bemer because sources conflict. The claim is about the escape character and sequence.",
+      "palette": {
+        "bg": "#07130F",
+        "ink": "#E9FFF6",
+        "accent": "#3DDC97",
+        "muted": "#4E7D6A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The name",
+          "text": "Escape first meant leaving one set of characters for another.",
+          "note": "Not quitting a program."
+        },
+        {
+          "kind": "statement",
+          "lead": "The mess",
+          "text": "Different makers of computers used different codes.",
+          "note": "Seven bits only had room for 128 characters."
+        },
+        {
+          "kind": "credit",
+          "year": "1960",
+          "name": "Bob Bemer",
+          "role": "an IBM programmer who proposed the escape sequence"
+        },
+        {
+          "kind": "statement",
+          "lead": "Awkward",
+          "text": "IBM itself still favoured a rival code.",
+          "note": "Bemer worked on the shared standard anyway."
+        },
+        {
+          "kind": "statement",
+          "lead": "A correction",
+          "text": "He is often called the father of ASCII.",
+          "note": "His IEEE biography says he did not invent it."
+        },
+        {
+          "kind": "kicker",
+          "text": "You press it to get out. So did the computer."
+        },
+        {
+          "kind": "sign",
+          "line": "Old names keep old jobs.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "lind-scurvy-trial-1747-navy-48-years",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC539665: HMS Salisbury, 1747; 12 men, six treatments; citrus pair almost recovered; Royal Navy citrus rations not until 1795.",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6399651: one citrus patient back to duty; Lind stopped short of calling citrus a cure; order for lemon juice in 1795; Gilbert Blane.",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1276007: trial began 20 May 1747; Lind recommended a boiled-down rob, and heat destroys much of the vitamin C; Blane persuaded the Admiralty in 1795."
+      ],
+      "verifiedNote": "Checked 1 Jan 2027 through fetch agents. One author doubts how many men were still ill by the ship log. Not claimed: that Lind alone caused the 1795 change or that he did nothing to recommend fruit.",
+      "palette": {
+        "bg": "#12101C",
+        "ink": "#F5F1FF",
+        "accent": "#B7E36B",
+        "muted": "#6C6488"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The legend",
+          "text": "One trial is said to have ended scurvy at sea.",
+          "note": "The Navy did not move so fast."
+        },
+        {
+          "kind": "statement",
+          "lead": "The trial",
+          "text": "In 1747 James Lind tested six remedies on twelve sick sailors.",
+          "note": "Two of them were given oranges and lemons."
+        },
+        {
+          "kind": "statement",
+          "lead": "It worked",
+          "text": "The two on fruit were almost recovered.",
+          "note": "One went back to duty."
+        },
+        {
+          "kind": "statement",
+          "lead": "The muddle",
+          "text": "Lind never clearly championed lemon juice.",
+          "note": "His boiled syrup lost much of the vitamin C."
+        },
+        {
+          "kind": "figure",
+          "value": "48",
+          "unit": "years",
+          "context": "from the trial until the Royal Navy ordered lemon juice."
+        },
+        {
+          "kind": "credit",
+          "year": "1795",
+          "name": "Gilbert Blane",
+          "role": "persuaded the Admiralty to issue lemon juice"
+        },
+        {
+          "kind": "kicker",
+          "text": "Finding an answer is not the same as using it."
+        },
+        {
+          "kind": "sign",
+          "line": "A result has to travel.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
