@@ -31675,6 +31675,472 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "chilli-heat-birds-do-not-feel-capsaicin",
+      "niche": "food",
+      "verified": true,
+      "sources": [
+        "https://archive.news.ufl.edu/articles/2001/07/for-peppers-hot-quite-literally-the-spice-of-life-uf-research-shows.html: Tewksbury and Nabhan field study south of Tucson; curve-billed thrashers ate the peppers, pack rats and cactus mice avoided them; seeds passed by birds could germinate, seeds eaten by rodents were chewed up or too damaged; all three ate a pepper without the heat.",
+        "https://scholars.duke.edu/publication/1003152: abstract of Jordt and Julius, Cell 2002; birds are indifferent to the pain of capsaicin; chicken receptor is normally insensitive and a domain of the rat receptor confers sensitivity.",
+        "https://www.nature.com/articles/35086653: abstract only; capsaicin discourages vertebrate seed predators without deterring more effective seed dispersers.",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7229161: Chu, Cohen and Chuang 2020; avian TRPV1 is relatively insensitive to capsaicin."
+      ],
+      "verifiedNote": "Checked 1 Jan 2027 through fetch agents, which returned quotes from each page. The Nature paper was read at abstract level only. Not claimed: germination percentages, or that no mammal will eat chillies.",
+      "palette": {
+        "bg": "#1C0705",
+        "ink": "#FFF1E6",
+        "accent": "#FF5A36",
+        "muted": "#9C6A5C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The heat",
+          "text": "Birds eat hot chillies and do not feel the burn.",
+          "note": "Their pain receptor barely responds to capsaicin."
+        },
+        {
+          "kind": "statement",
+          "lead": "The field test",
+          "text": "In Arizona, pack rats and cactus mice left wild chillies alone.",
+          "note": "Curve-billed thrashers ate them."
+        },
+        {
+          "kind": "statement",
+          "lead": "The control",
+          "text": "Offered a pepper with no heat, rodents and birds all ate it.",
+          "note": "So the heat was what put the rodents off."
+        },
+        {
+          "kind": "statement",
+          "lead": "The seeds",
+          "text": "Seeds passed by birds could still sprout.",
+          "note": "Rodents chewed up or damaged theirs."
+        },
+        {
+          "kind": "credit",
+          "year": "2002",
+          "name": "Jordt and Julius",
+          "role": "showed which part of the rat receptor makes it feel capsaicin"
+        },
+        {
+          "kind": "kicker",
+          "text": "The burn picks who carries the seeds."
+        },
+        {
+          "kind": "sign",
+          "line": "Look past the obvious answer.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "arctic-tern-70900-km-geolocators-2010",
+      "niche": "animals",
+      "verified": true,
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/: Egevang and colleagues, PNAS 2010; 11 birds from Greenland and Iceland, average 70,900 km a year, some over 80,000; earlier figure usually quoted was 40,000 km; 1.4 g geolocators; North Atlantic stopover of about 25 days; S shaped return; lifetime distance may exceed 2.4 million km."
+      ],
+      "verifiedNote": "Checked 1 Jan 2027 through a fetch agent. The authors call the distances minimum estimates. Not claimed: that every Arctic tern flies this far; only 11 birds were analysed.",
+      "palette": {
+        "bg": "#061522",
+        "ink": "#EEF7FF",
+        "accent": "#6FD3FF",
+        "muted": "#5E7F96"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "text": "The Arctic tern's yearly trip was usually put at 40,000 km.",
+          "note": "Tracking found it was far longer."
+        },
+        {
+          "kind": "statement",
+          "lead": "The tracker",
+          "text": "Each logger weighed just 1.4 grams.",
+          "note": "Birds from Greenland and Iceland carried them."
+        },
+        {
+          "kind": "figure",
+          "value": "70,900",
+          "unit": "km",
+          "context": "average yearly journey of the tracked terns, Greenland and Iceland to Antarctic waters and back."
+        },
+        {
+          "kind": "statement",
+          "lead": "The pause",
+          "text": "Heading south, they stopped in the North Atlantic for about 25 days.",
+          "note": "Then carried on towards Antarctica."
+        },
+        {
+          "kind": "statement",
+          "lead": "The way home",
+          "text": "They flew back north in a giant S shape.",
+          "note": "The route loops round both Atlantic ocean gyres."
+        },
+        {
+          "kind": "statement",
+          "lead": "A lifetime",
+          "text": "Over 30 years or more, that can pass 2.4 million km.",
+          "note": "About three return trips to the Moon."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the famous number.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "giraffe-seven-neck-bones-sloth-manatee-exceptions",
+      "niche": "biology",
+      "verified": true,
+      "sources": [
+        "https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck: all but a handful of about 5,000 mammal species have exactly seven neck vertebrae, including giraffe, human and mouse; sloths have up to 10.",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3120709: Varela-Lasheras and colleagues, EvoDevo 2011; sloths and manatees are the exceptions; cervical ribs are associated with much higher childhood cancer rates and with major congenital abnormalities."
+      ],
+      "verifiedNote": "Checked 1 Jan 2027 through a fetch agent; the EvoDevo paper was read in part. Not claimed: exact manatee or two-toed sloth counts, or that the reason for the limit of seven is settled.",
+      "palette": {
+        "bg": "#17140A",
+        "ink": "#FFF9E5",
+        "accent": "#E8C547",
+        "muted": "#867B55"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The neck",
+          "text": "A giraffe has the same number of neck bones as you.",
+          "note": "Its bones are just far longer."
+        },
+        {
+          "kind": "figure",
+          "value": "7",
+          "unit": "bones",
+          "context": "in the neck of a giraffe, a human, a mouse and nearly every other mammal."
+        },
+        {
+          "kind": "statement",
+          "lead": "The rebels",
+          "text": "Sloths and manatees break the rule.",
+          "note": "Some sloths have up to ten."
+        },
+        {
+          "kind": "statement",
+          "lead": "The cost",
+          "text": "In other mammals, changing the number tends to come with harm.",
+          "note": "Extra neck ribs are linked to childhood cancer."
+        },
+        {
+          "kind": "statement",
+          "lead": "One idea",
+          "text": "Sloths and manatees may get away with it by living slowly.",
+          "note": "Low activity and metabolism could soften the cost."
+        },
+        {
+          "kind": "kicker",
+          "text": "A longer neck, not more of it."
+        },
+        {
+          "kind": "sign",
+          "line": "Look past the obvious answer.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "flamingo-pink-from-diet-chicks-hatch-grey",
+      "niche": "animals",
+      "verified": true,
+      "sources": [
+        "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts: pink comes from carotenoids in food; chicks hatch with white to grey down and straight bills; colour takes several years; both parents can produce crop milk; head upside down filter feeding.",
+        "https://nationalzoo.si.edu/news/flamingo-hatches-smithsonians-national-zoo: hand reared chick in 2012 fed a formula mimicking crop milk; some pink feathers around six months, darker pink at two to three years."
+      ],
+      "verifiedNote": "Checked 1 Jan 2027 through a fetch agent. Not claimed: that crop milk is red, or that parents fade while feeding chicks; neither zoo page says so.",
+      "palette": {
+        "bg": "#210B16",
+        "ink": "#FFEFF4",
+        "accent": "#FF7FA8",
+        "muted": "#99606F"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The chick",
+          "text": "Flamingos do not hatch pink.",
+          "note": "Their down is white to grey."
+        },
+        {
+          "kind": "statement",
+          "lead": "The colour",
+          "text": "The pink comes from pigments in their food.",
+          "note": "Carotenoids in algae and brine shrimp."
+        },
+        {
+          "kind": "statement",
+          "lead": "The wait",
+          "text": "It takes a few years to turn fully pink.",
+          "note": "Their bills start out straight, not hooked."
+        },
+        {
+          "kind": "statement",
+          "lead": "The milk",
+          "text": "Parents feed chicks a milk made in the throat.",
+          "note": "Both mother and father can produce it."
+        },
+        {
+          "kind": "statement",
+          "lead": "The meal",
+          "text": "A flamingo feeds with its head upside down.",
+          "note": "It pumps water through comb-like plates."
+        },
+        {
+          "kind": "kicker",
+          "text": "The pink is earned one meal at a time."
+        },
+        {
+          "kind": "sign",
+          "line": "Look past the obvious answer.",
+          "handle": "@bbm0902"
+        }
+      ]
+    },
+    {
+      "id": "pepys-buried-parmesan-great-fire-1666",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://www.gutenberg.org/ebooks/4167.txt.utf-8: Pepys diary, 4 September 1666; Sir W. Batten dug a pit in the garden, Pepys laid his office papers in it; that evening Pen and Pepys dug another, and Pepys put his Parmazan cheese in it.",
+        "https://www.rmg.co.uk/stories/royal-history/curatorial/londons-burning-samuel-pepys-great-fire-london: fire broke out early on Sunday 2 September 1666 in the house of the King's baker, Thomas Farynor; four fifths of the city, over 13,200 houses and 87 parish churches destroyed."
+      ],
+      "verifiedNote": "Checked 1 Jan 2027 through a fetch agent. The other contents of the pits are left out of the beats because of the content gate. The diary was read to about 20 September 1666 and does not mention the cheese again in that span. Not claimed: that the cheese was never recovered, or what it was worth.",
+      "palette": {
+        "bg": "#160C06",
+        "ink": "#FBF0DC",
+        "accent": "#E08A2E",
+        "muted": "#87674A"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "London, 1666",
+          "text": "As the Great Fire spread, Samuel Pepys buried his cheese.",
+          "note": "Parmesan, in a pit in the garden."
+        },
+        {
+          "kind": "credit",
+          "year": "1666",
+          "name": "Thomas Farynor",
+          "role": "the King's baker, in whose house the fire broke out on 2 September"
+        },
+        {
+          "kind": "statement",
+          "lead": "The papers",
+          "text": "He put office papers in a neighbour's pit.",
+          "note": "He could not move them any other way."
+        },
+        {
+          "kind": "statement",
+          "lead": "The cheese",
+          "text": "That evening he dug another pit and put his Parmesan in it.",
+          "note": "Sir William Pen dug with him."
+        },
+        {
+          "kind": "figure",
+          "value": "13,200",
+          "unit": "houses",
+          "context": "and more were destroyed by the fire, along with 87 parish churches."
+        },
+        {
+          "kind": "statement",
+          "lead": "The record",
+          "text": "We know because he wrote it in his diary.",
+          "note": "The entry is dated 4 September."
+        },
+        {
+          "kind": "kicker",
+          "text": "In a crisis, people save what they love."
+        },
+        {
+          "kind": "sign",
+          "line": "Read the original entry.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "statue-of-liberty-started-brown-patina",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://www.nps.gov/stli/faqs.htm: skin is copper 3/32 inch thick, about two US pennies together; originally a brown like a penny; took about thirty years to form its patina.",
+        "https://www.acs.org/content/dam/acsorg/pressroom/reactions/infographics/statue-of-liberty-became-green.pdf: started bright as a new penny; patina fully formed by 1906 and continues to protect the copper underneath.",
+        "https://www.nps.gov/stli/learn/historyculture/liberty-island-a-chronology.htm: dedication on 28 October 1886."
+      ],
+      "verifiedNote": "Checked 1 Jan 2027 through a fetch agent. The two sources differ on how long the patina took, thirty years against twenty, so the beats say decades. Not claimed: the 1906 plan to repaint, which none of the pages read mentions.",
+      "palette": {
+        "bg": "#07201C",
+        "ink": "#EDFBF6",
+        "accent": "#5FCBB0",
+        "muted": "#547F74"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The colour",
+          "text": "The Statue of Liberty did not start out green.",
+          "note": "She was the brown of a copper coin."
+        },
+        {
+          "kind": "credit",
+          "year": "1886",
+          "name": "Statue of Liberty",
+          "role": "dedicated in New York Harbour on 28 October"
+        },
+        {
+          "kind": "statement",
+          "lead": "The skin",
+          "text": "Her copper is about as thick as two US pennies.",
+          "note": "That is under 3 millimetres."
+        },
+        {
+          "kind": "statement",
+          "lead": "The change",
+          "text": "Over decades, the air turned the copper green.",
+          "note": "The coating is called a patina."
+        },
+        {
+          "kind": "statement",
+          "lead": "The surprise",
+          "text": "The green layer protects the metal underneath.",
+          "note": "It slows further reactions."
+        },
+        {
+          "kind": "kicker",
+          "text": "The green is a shield, not a fault."
+        },
+        {
+          "kind": "sign",
+          "line": "Look past the obvious answer.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "cupertino-effect-spellchecker-cooperation",
+      "niche": "app",
+      "verified": true,
+      "sources": [
+        "https://blog.oup.com/2007/11/spellchecker/: Ben Zimmer; some older spellcheckers listed co-operation but not cooperation and offered Cupertino first; real examples in documents from international bodies; EU translators named the problem.",
+        "https://www.worldwidewords.org/qa-cup1.html: Michael Quinion; Word 97 set to British English changed cooperation to Cupertino; examples from an EU paper of 2003 and a UN report of 2005.",
+        "https://languagelog.ldc.upenn.edu/nll/?p=4575: earliest known written use is Elizabeth Muller, Cupertino and After, Language Matters, September 2000."
+      ],
+      "verifiedNote": "Checked 1 Jan 2027 through a fetch agent. Not claimed: which software the authors of the official documents used, or that current spellcheckers still do this.",
+      "palette": {
+        "bg": "#0E0B22",
+        "ink": "#F2EFFF",
+        "accent": "#9C8CFF",
+        "muted": "#6A6196"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The typo",
+          "text": "Spellcheckers once turned cooperation into Cupertino.",
+          "note": "A place name nobody meant to type."
+        },
+        {
+          "kind": "statement",
+          "lead": "The cause",
+          "text": "Some word lists only knew co-operation, with a hyphen.",
+          "note": "So the unhyphenated word was flagged."
+        },
+        {
+          "kind": "statement",
+          "lead": "It got through",
+          "text": "A 2005 UN report praised international Cupertino.",
+          "note": "An EU paper from 2003 did much the same."
+        },
+        {
+          "kind": "credit",
+          "year": "2000",
+          "name": "Elizabeth Muller",
+          "role": "wrote Cupertino and After, the earliest known use of the term"
+        },
+        {
+          "kind": "statement",
+          "lead": "The name",
+          "text": "It is now called the Cupertino effect.",
+          "note": "European Union translators noticed it."
+        },
+        {
+          "kind": "kicker",
+          "text": "Spelled correctly. Completely wrong."
+        },
+        {
+          "kind": "sign",
+          "line": "Read it before you send it.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "surgical-checklist-ontario-101-hospitals-2014",
+      "niche": "productivity",
+      "verified": true,
+      "sources": [
+        "https://www.who.int/news-room/questions-and-answers/item/safe-surgery-saves-lives-frequently-asked-questions: 2007 to 2008 study in eight hospitals in eight cities; inpatient death rate fell from 1.5% to 0.8%.",
+        "https://core.ac.uk/download/357609565.pdf: Urbach and colleagues, NEJM 2014; 101 Ontario hospitals, 109,341 procedures before and 106,370 after; adjusted mortality 0.71% to 0.65%, not significant; self-reported compliance at least 98% after June 2010; authors suggest inadequate adherence and note unstandardised implementation and short follow up."
+      ],
+      "verifiedNote": "Checked 1 Jan 2027 through fetch agents. The 2009 NEJM paper itself was not read; its figures come from the WHO page and the introduction of the Ontario paper. Not claimed: that checklists do not work.",
+      "palette": {
+        "bg": "#0B1A10",
+        "ink": "#F0FBF2",
+        "accent": "#7BE08A",
+        "muted": "#5C8566"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The headline",
+          "text": "In eight hospitals, surgical deaths fell after a checklist arrived.",
+          "note": "From 1.5 per cent to 0.8, reported in 2009."
+        },
+        {
+          "kind": "statement",
+          "lead": "The test",
+          "text": "Ontario then studied its own rollout.",
+          "note": "More than 200,000 operations."
+        },
+        {
+          "kind": "figure",
+          "value": "101",
+          "unit": "hospitals",
+          "context": "in Ontario showed no significant fall in deaths or complications after the checklist."
+        },
+        {
+          "kind": "statement",
+          "lead": "On paper",
+          "text": "Reported use of the checklist was very high.",
+          "note": "The hospitals reported it themselves."
+        },
+        {
+          "kind": "statement",
+          "lead": "A likely gap",
+          "text": "The authors suggest it may not have been properly followed.",
+          "note": "No formal team training was required first."
+        },
+        {
+          "kind": "kicker",
+          "text": "A ticked box is not a changed habit."
+        },
+        {
+          "kind": "sign",
+          "line": "Check how it was really used.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
