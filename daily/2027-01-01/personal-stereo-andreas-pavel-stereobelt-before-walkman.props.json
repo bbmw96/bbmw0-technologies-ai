@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (personal-stereo-andreas-pavel-stereobelt-before-walkman)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#140D14",
+    "ink": "#F8EEF6",
+    "accent": "#E86FB0",
+    "muted": "#8A6680"
+  },
+  "niche": "tech",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "Before Sony",
+      "text": "A man tried out a personal stereo years before the Walkman.",
+      "note": "He called it the Stereobelt.",
+      "durationInFrames": 130
+    },
+    {
+      "kind": "credit",
+      "year": "1972",
+      "name": "Andreas Pavel",
+      "role": "first tried it out in Switzerland that February",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "credit",
+      "year": "1977",
+      "name": "A patent in Milan",
+      "role": "was followed by filings in several other countries",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "credit",
+      "year": "1979",
+      "name": "Sony",
+      "role": "began selling the Walkman",
+      "durationInFrames": 74
+    },
+    {
+      "kind": "statement",
+      "lead": "The fight",
+      "text": "Pavel lost his British court case in 1996.",
+      "note": "It left him with heavy costs.",
+      "durationInFrames": 118
+    },
+    {
+      "kind": "credit",
+      "year": "2003",
+      "name": "A private settlement",
+      "role": "ended the dispute, and the sum was not disclosed",
+      "durationInFrames": 100
+    },
+    {
+      "kind": "kicker",
+      "text": "Losing in court was not the end.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Keep your dated notes.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}

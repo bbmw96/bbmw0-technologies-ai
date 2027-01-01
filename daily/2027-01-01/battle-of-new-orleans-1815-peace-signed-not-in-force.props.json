@@ -1,0 +1,68 @@
+{
+  "_composition": "Reel",
+  "_generatedBy": "scripts/generate-reels.mjs from topics-rich.json (battle-of-new-orleans-1815-peace-signed-not-in-force)",
+  "_timing": "No narration yet. Each beat is the larger of the time it needs to finish animating and the time it takes to read, plus a 22-frame hold. This is a floor, not considered pacing — measure a real read and switch this topic to voiceCuts.",
+  "palette": {
+    "bg": "#130F0A",
+    "ink": "#F7F0E2",
+    "accent": "#D9A441",
+    "muted": "#857458"
+  },
+  "niche": "history",
+  "beats": [
+    {
+      "kind": "statement",
+      "lead": "The usual story",
+      "text": "The war was already over when the Battle of New Orleans was fought.",
+      "note": "Not quite. Peace was signed, but not yet in force.",
+      "durationInFrames": 178
+    },
+    {
+      "kind": "credit",
+      "year": "1814",
+      "name": "The Treaty of Ghent",
+      "role": "was signed in Belgium on 24 December",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "figure",
+      "value": "15",
+      "unit": "days",
+      "context": "later, Andrew Jackson’s forces beat the British at New Orleans",
+      "durationInFrames": 94
+    },
+    {
+      "kind": "statement",
+      "lead": "The small print",
+      "text": "Fighting was to stop once both governments had ratified the treaty.",
+      "note": "A signature alone did not end the war.",
+      "durationInFrames": 154
+    },
+    {
+      "kind": "credit",
+      "year": "1815",
+      "name": "The US Senate",
+      "role": "approved the treaty unanimously on 16 February",
+      "durationInFrames": 88
+    },
+    {
+      "kind": "credit",
+      "year": "1815",
+      "name": "James Monroe",
+      "role": "handed the signed treaty to the British minister on 17 February",
+      "durationInFrames": 106
+    },
+    {
+      "kind": "kicker",
+      "text": "Signed is not the same as ended.",
+      "durationInFrames": 64
+    },
+    {
+      "kind": "sign",
+      "line": "Check when it takes effect.",
+      "handle": "@bbmw.0",
+      "durationInFrames": 96
+    }
+  ],
+  "cta": "Subscribe for more."
+}
