@@ -7,7 +7,7 @@
   "mediaFormat": "reel",
   "durationSeconds": 51.7,
   "audio": "Synthesised light rain, the same track as the published reels. Not listen-tested.",
-  "status": "rendered_and_hosted",
+  "status": "published",
   "caption": "The Prophet (ﷺ) took hold of Ibn 'Umar's shoulder and said, “Be in this world as if you were a stranger or a traveller.”\n\nSahih al-Bukhari 6416. The complete hadith in 8 languages, with its full chain of narration in Arabic. The Chinese, Korean, Japanese, Malay, Thai and Spanish versions were translated for this post by Claude (AI) from the verified Arabic and English, not by a scholar.\n\nSources on the final frame.\n\n#Hadith #Bukhari #IslamicReminder #Deen #IslamicGuidance #MuslimReminder",
   "cover": "reel-bukhari-6416-cover.jpg",
   "video": "reel-bukhari-6416.mp4",
@@ -34,5 +34,15 @@
     "compliance_check": "111 prohibited halal-policy and superstition terms plus origins patterns, 0 hits. Scenery only, no people or animals.",
     "dupcheck": "scripts/_bd_dupcheck.mjs new; live inventory of 204 posts checked.",
     "audit": "Independent proofreading pass: nothing blocking. Visual check of all cards."
+  },
+  "published": {
+    "mediaId": "17889285876526540",
+    "permalink": "https://www.instagram.com/reel/Dhr_H1kSHGF/",
+    "publishedAt": "2027-01-02T08:50:23Z",
+    "hostingUrls": [
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2027-01-02/blankdiscussions/reel-bukhari-6416.mp4",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2027-01-02/blankdiscussions/reel-bukhari-6416-cover.jpg"
+    ],
+    "publishedVia": "Composio instagram_willed-pried"
   }
 }

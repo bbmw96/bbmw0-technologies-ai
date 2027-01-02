@@ -7,7 +7,7 @@
   "mediaFormat": "reel",
   "durationSeconds": 51.7,
   "audio": "Synthesised light rain, the same track as the published reels. Not listen-tested.",
-  "status": "rendered_and_hosted",
+  "status": "published",
   "caption": "“Does He who created not know, while He is the Subtle, the Acquainted?”\n\nQur'an 67:14 (Surah Al-Mulk), translation: Saheeh International. Shown with the verse before and the verse after it (67:13-15). The reel carries all 8 languages: Arabic, English, Chinese, Korean, Japanese, Malay, Thai and Spanish.\n\nSources on the final frame.\n\n#Quran #IslamicReminder #Tadabbur #Deen #IslamicGuidance #MuslimReminder",
   "cover": "reel-quran-67-14-cover.jpg",
   "video": "reel-quran-67-14.mp4",
@@ -83,5 +83,15 @@
     "compliance_check": "111 prohibited halal-policy and superstition terms plus origins patterns, 0 hits. Scenery only, no people or animals.",
     "dupcheck": "scripts/_bd_dupcheck.mjs new; live inventory of 204 posts checked.",
     "audit": "Independent proofreading pass: nothing blocking. Visual check of all cards."
+  },
+  "published": {
+    "mediaId": "17988569130129832",
+    "permalink": "https://www.instagram.com/reel/Dhr7nosFEp-/",
+    "publishedAt": "2027-01-02T08:19:26Z",
+    "hostingUrls": [
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2027-01-02/blankdiscussions/reel-quran-67-14.mp4",
+      "https://raw.githubusercontent.com/bbmw96/bbmw0-technologies-ai/main/daily/2027-01-02/blankdiscussions/reel-quran-67-14-cover.jpg"
+    ],
+    "publishedVia": "Composio instagram_willed-pried"
   }
 }
