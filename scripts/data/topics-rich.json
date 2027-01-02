@@ -32622,6 +32622,416 @@
           "handle": "@bbmw.0"
         }
       ]
+    },
+    {
+      "id": "washington-false-teeth-never-wood-one-real-tooth-1789",
+      "niche": "history",
+      "verified": true,
+      "sources": [
+        "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/false-teeth/inn - none of the false teeth were wood; one real tooth left in 1789; John Greenwood carved dentures from hippopotamus ivory with human teeth; ivory stained easily; surviving set uses animal and human teeth, lead and ivory.",
+        "https://www.mountvernon.org/george-washington/facts/a-history-of-washingtons-dental-troubles/ - first tooth pulled April 1756; May 1784 record of payment to enslaved people for 9 teeth; dentist Le Mayeur.",
+        "https://www.livescience.com/61919-george-washington-teeth-not-wood.html - ivory, metal alloys and human teeth, not wood."
+      ],
+      "verifiedNote": "Checked 2 Jan 2027 through fetch agents. Not claimed: how the wood story started (no page read explains it), that the nine teeth went into Washington's mouth, or the number of denture sets (Mount Vernon gives both four and five).",
+      "palette": {
+        "bg": "#17110F",
+        "ink": "#FBF4EA",
+        "accent": "#E0A458",
+        "muted": "#8A7A6C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The story",
+          "text": "George Washington is said to have had wooden teeth.",
+          "note": "None of his false teeth were made of wood."
+        },
+        {
+          "kind": "figure",
+          "value": "1",
+          "unit": "tooth",
+          "context": "The number of his own teeth he had left when he took office in 1789."
+        },
+        {
+          "kind": "credit",
+          "year": "1789",
+          "name": "John Greenwood",
+          "role": "the New York dentist who made him dentures from hippopotamus ivory"
+        },
+        {
+          "kind": "statement",
+          "lead": "The materials",
+          "text": "His surviving full set holds animal and human teeth, lead and ivory.",
+          "note": "The ivory stained easily."
+        },
+        {
+          "kind": "statement",
+          "lead": "The harder part",
+          "text": "His records show payment to enslaved people for nine teeth in 1784.",
+          "note": "Whether any were used for him is not established."
+        },
+        {
+          "kind": "kicker",
+          "text": "The real story is stranger than wood."
+        },
+        {
+          "kind": "sign",
+          "line": "Check the famous detail.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "first-smiley-fahlman-1982-lost-recovered-backup-tape-2002",
+      "niche": "tech",
+      "verified": true,
+      "sources": [
+        "https://www.cs.cmu.edu/~sef/Orig-Smiley.htm - post headed 19-Sep-82 11:44 by Scott E Fahlman proposing :-) for jokes and :-( for the rest; thread began with a falling lift puzzle and a mercury warning joke; retrieved from an October 1982 backup tape by Jeff Baird on 10 September 2002.",
+        "https://www.cs.cmu.edu/~sef/sefSmiley.htm - Fahlman kept no copy; the message was lost for many years; a humorous remark had been taken as a serious safety warning; Mike Jones sponsored the 2001 to 2002 search."
+      ],
+      "verifiedNote": "Checked 2 Jan 2027 through fetch agents. Not claimed: that this was the first emoticon of any kind anywhere. The 20 year figure is 1982 to 2002 arithmetic.",
+      "palette": {
+        "bg": "#0B1416",
+        "ink": "#E9FBFF",
+        "accent": "#FFD447",
+        "muted": "#5F8088"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The smiley",
+          "text": "The sideways smile has a timestamp.",
+          "note": "19 September 1982, at 11:44."
+        },
+        {
+          "kind": "statement",
+          "lead": "The problem",
+          "text": "A joke on a university message board was taken as a real safety warning.",
+          "note": "It was about mercury spilt in a lift."
+        },
+        {
+          "kind": "credit",
+          "year": "1982",
+          "name": "Scott Fahlman",
+          "role": "proposed :-) for jokes on a Carnegie Mellon message board"
+        },
+        {
+          "kind": "statement",
+          "lead": "The twist",
+          "text": "He suggested marking the things that were not jokes instead.",
+          "note": "That was what :-( was for."
+        },
+        {
+          "kind": "figure",
+          "value": "20",
+          "unit": "years",
+          "context": "roughly how long the original post was lost, until staff found it on an old backup tape."
+        },
+        {
+          "kind": "kicker",
+          "text": "A famous smiley nearly vanished for good."
+        },
+        {
+          "kind": "sign",
+          "line": "Save the small things.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "stand-up-meetings-34-per-cent-shorter-bluedorn-1999",
+      "niche": "productivity",
+      "verified": true,
+      "sources": [
+        "https://neverworkintheory.org/2012/01/05/the-effects-of-stand-up-and-sit-down-meeting-formats-on-meeting-outcomes.html - abstract of Bluedorn, Turban and Love (1999): 56 five member groups stood and 55 sat; sit-down meetings 34 per cent longer with no better decisions; standers less satisfied; longer meetings need more research.",
+        "https://newswise.com/articles/take-a-stand-on-meetings - University of Missouri release: meetings lasted about 10 to 20 minutes with one decision; satisfaction higher when seated; Bluedorn not ready to recommend hour long stand-ups.",
+        "https://business.missouri.edu/departments-faculty/research-directory/effects-stand-and-sit-down-meeting-formats-meeting-outcomes - citation: Journal of Applied Psychology 84, 277 to 285."
+      ],
+      "verifiedNote": "Checked 2 Jan 2027 through fetch agents. The journal paper itself was not read; the figures come from its abstract as quoted and the university release. Not claimed: who the participants were or any effect on longer meetings.",
+      "palette": {
+        "bg": "#101A12",
+        "ink": "#F2FBF1",
+        "accent": "#8BE38B",
+        "muted": "#6E866E"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Stand up",
+          "text": "Teams that met standing finished sooner.",
+          "note": "Their decisions were just as good."
+        },
+        {
+          "kind": "credit",
+          "year": "1999",
+          "name": "Bluedorn, Turban and Love",
+          "role": "tested five person groups, some standing and some seated"
+        },
+        {
+          "kind": "figure",
+          "value": "34",
+          "unit": "per cent",
+          "context": "how much longer the sit-down meetings ran, with no better decisions."
+        },
+        {
+          "kind": "statement",
+          "lead": "The catch",
+          "text": "People who stood were less satisfied with the meeting.",
+          "note": "Comfort counts for something."
+        },
+        {
+          "kind": "statement",
+          "lead": "The limit",
+          "text": "These meetings lasted about 10 to 20 minutes, with one decision.",
+          "note": "Nobody showed this works for an hour."
+        },
+        {
+          "kind": "kicker",
+          "text": "Shorter is not the same as happier."
+        },
+        {
+          "kind": "sign",
+          "line": "Try it on the short ones.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "taylor-pig-iron-schmidt-story-wrege-perroni-1974",
+      "niche": "productivity",
+      "verified": true,
+      "sources": [
+        "https://www.americanheritage.com/vell-den-i-vas-high-priced-man - Spencer Klaw, 1979: Taylor said a handler should load 47 tons a day, not 12 and a half, with a pay rise; Wrege and Perroni established the story is mainly fiction.",
+        "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/4474754/420106_p199.pdf - Harada (1977) summary of Wrege and Perroni, Academy of Management Journal 17, 'Taylor's pig-tale' (1974): Schmidt was Henry Noll; the June 1899 company report by Gillespie and Wolle does not contain the scientific selection account; gang size and stockpile figures conflict."
+      ],
+      "verifiedNote": "Checked 2 Jan 2027 through fetch agents. The 1974 paper was not read directly; its findings come from Klaw and Harada. Not claimed: that nothing in Taylor's account happened, or that Noll never loaded large amounts.",
+      "palette": {
+        "bg": "#15121A",
+        "ink": "#F6F1FA",
+        "accent": "#FF8F5C",
+        "muted": "#7C7288"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Management lore",
+          "text": "A famous story says science made one labourer nearly four times as productive.",
+          "note": "Historians went back to the records."
+        },
+        {
+          "kind": "figure",
+          "value": "47",
+          "unit": "tons",
+          "context": "a day, the load Taylor said one man could carry, up from twelve and a half."
+        },
+        {
+          "kind": "statement",
+          "lead": "The man",
+          "text": "Taylor called him Schmidt.",
+          "note": "Records point to a worker named Henry Noll."
+        },
+        {
+          "kind": "credit",
+          "year": "1974",
+          "name": "Charles Wrege and Amedeo Perroni",
+          "role": "checked the account and called it a pig tale"
+        },
+        {
+          "kind": "statement",
+          "lead": "What they found",
+          "text": "A company report from 1899 did not contain the story of scientific selection.",
+          "note": "Other figures did not match either."
+        },
+        {
+          "kind": "kicker",
+          "text": "A tidy case study can be too tidy."
+        },
+        {
+          "kind": "sign",
+          "line": "Ask who kept the records.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "writely-august-2005-became-google-docs",
+      "niche": "app",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Google_Docs - Writely by Upstartle launched August 2005, an experiment by Sam Schillace, Steve Newman and Claudia Carpenter; Google announced the acquisition 9 March 2006; Google documents released 10 October 2006; renamed Google Docs October 2012.",
+        "https://www.infoworld.com/article/2189168/google-acquires-online-word-processing-app-provider-2.html - small start-up Upstartle; new registrations shut after the acquisition; terms not disclosed.",
+        "https://www.eweek.com/pc-hardware/google-buys-a-web-writer/ - Google said on 9 March 2006 it had bought the maker of Writely."
+      ],
+      "verifiedNote": "Checked 2 Jan 2027 through fetch agents. Not claimed: team size, price, or that Google built nothing of its own. Seven months is August 2005 to March 2006.",
+      "palette": {
+        "bg": "#0E1424",
+        "ink": "#EEF2FF",
+        "accent": "#7AA2FF",
+        "muted": "#6B7596"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "Before Docs",
+          "text": "Google Docs started life under another name, at another company.",
+          "note": "It was called Writely."
+        },
+        {
+          "kind": "credit",
+          "year": "2005",
+          "name": "Sam Schillace, Steve Newman and Claudia Carpenter",
+          "role": "made an experiment: a word processor in the browser"
+        },
+        {
+          "kind": "figure",
+          "value": "7",
+          "unit": "months",
+          "context": "or so from the launch of Writely to Google announcing it had bought the company."
+        },
+        {
+          "kind": "statement",
+          "lead": "The switch",
+          "text": "New sign ups closed while Google took it over.",
+          "note": "Existing users could carry on."
+        },
+        {
+          "kind": "statement",
+          "lead": "The names",
+          "text": "It became Google documents in October 2006.",
+          "note": "The name Google Docs arrived in 2012."
+        },
+        {
+          "kind": "kicker",
+          "text": "Some big products arrive by the side door."
+        },
+        {
+          "kind": "sign",
+          "line": "Watch the small experiments.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "gif-1987-256-colours-delays-came-1989",
+      "niche": "app",
+      "verified": true,
+      "sources": [
+        "https://en.wikipedia.org/wiki/GIF - CompuServe released GIF on 15 June 1987 for colour images in download areas; up to 256 colours per image; 87a already held multiple images; animation delays came with 89a in 1989; looping with Netscape 2.0 in 1995.",
+        "https://www.fastcompany.com/90734869/history-of-gif-steve-wilhite - CompuServe wanted one graphics format that downloaded quickly; Wilhite a CompuServe engineer.",
+        "https://www.pbs.org/newshour/arts/stephen-wilhite-inventor-of-the-gif-format-has-died - Wilhite insisted on a soft g, like Jif; Webby lifetime achievement award 2013."
+      ],
+      "verifiedNote": "Checked 2 Jan 2027 through fetch agents. Not claimed: that nobody animated an 87a file, or that Wilhite worked alone.",
+      "palette": {
+        "bg": "#1A0F1C",
+        "ink": "#FFF0FB",
+        "accent": "#5CE1E6",
+        "muted": "#8A6A8C"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The GIF",
+          "text": "It was made to share still pictures quickly over slow phone lines.",
+          "note": "Looping clips came later."
+        },
+        {
+          "kind": "credit",
+          "year": "1987",
+          "name": "Steve Wilhite",
+          "role": "led the CompuServe team that created the format"
+        },
+        {
+          "kind": "figure",
+          "value": "256",
+          "unit": "colours",
+          "context": "the most a single GIF image can pick for its palette."
+        },
+        {
+          "kind": "statement",
+          "lead": "Animation",
+          "text": "The first version could hold several pictures in one file.",
+          "note": "Timed delays were added in 1989."
+        },
+        {
+          "kind": "statement",
+          "lead": "Looping",
+          "text": "Netscape added looping in 1995.",
+          "note": "That helped make the GIF we know."
+        },
+        {
+          "kind": "statement",
+          "lead": "The argument",
+          "text": "Wilhite said it is pronounced with a soft g.",
+          "note": "Many people still disagree."
+        },
+        {
+          "kind": "kicker",
+          "text": "Its famous trick was not the original job."
+        },
+        {
+          "kind": "sign",
+          "line": "Tools outgrow their brief.",
+          "handle": "@bbmw.0"
+        }
+      ]
+    },
+    {
+      "id": "kilogram-metal-cylinder-retired-planck-constant-2019",
+      "niche": "science",
+      "verified": true,
+      "sources": [
+        "https://www.nist.gov/si-redefinition/kilogram-present - prototype of 90 per cent platinum and 10 per cent iridium; copies drifted by about 50 micrograms on average against it over 100 years; the prototype may itself have lost mass; artefact definition ended 20 May 2019.",
+        "https://news.mit.edu/2019/kilo-standard-change-0516 - cylinder stored in Saint-Cloud near Paris, official definition for 130 years; change on 20 May 2019.",
+        "https://www.nist.gov/si-redefinition/kilogram-mass-and-plancks-constant - the kilogram is now fixed by an exact value of the Planck constant, 6.62607015e-34."
+      ],
+      "verifiedNote": "Checked 2 Jan 2027 through fetch agents. MIT says the prototype lost about 50 micrograms; NIST says the copies gained relative to it and either reading is possible, so the reel says they drifted apart.",
+      "palette": {
+        "bg": "#0D1117",
+        "ink": "#F0F6FC",
+        "accent": "#C297FF",
+        "muted": "#6E7681"
+      },
+      "beats": [
+        {
+          "kind": "statement",
+          "lead": "The kilogram",
+          "text": "For about 130 years, one lump of metal defined the kilogram.",
+          "note": "It was kept just outside Paris."
+        },
+        {
+          "kind": "statement",
+          "lead": "The paradox",
+          "text": "By definition, that cylinder could never be wrong.",
+          "note": "It was a kilogram even if it changed."
+        },
+        {
+          "kind": "figure",
+          "value": "50",
+          "unit": "µg",
+          "context": "about how far its copies drifted from it, on average, over a century."
+        },
+        {
+          "kind": "statement",
+          "lead": "Which moved",
+          "text": "The copies may have gained mass, or the original may have lost it.",
+          "note": "Comparing them could not settle it."
+        },
+        {
+          "kind": "credit",
+          "year": "2019",
+          "name": "The Planck constant",
+          "role": "took over on 20 May as the basis of the kilogram"
+        },
+        {
+          "kind": "kicker",
+          "text": "The kilogram is no longer an object."
+        },
+        {
+          "kind": "sign",
+          "line": "Measure against something that cannot wear.",
+          "handle": "@bbmw.0"
+        }
+      ]
     }
   ]
 }
