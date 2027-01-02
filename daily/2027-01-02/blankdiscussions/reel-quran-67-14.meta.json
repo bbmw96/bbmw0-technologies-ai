@@ -1,0 +1,87 @@
+{
+  "slug": "reel-quran-67-14",
+  "date": "2027-01-02",
+  "channel": "ig-blankdiscussions",
+  "platform": "instagram",
+  "handle": "@blankdiscussions",
+  "mediaFormat": "reel",
+  "durationSeconds": 51.7,
+  "audio": "Synthesised light rain, the same track as the published reels. Not listen-tested.",
+  "status": "rendered_and_hosted",
+  "caption": "“Does He who created not know, while He is the Subtle, the Acquainted?”\n\nQur'an 67:14 (Surah Al-Mulk), translation: Saheeh International. Shown with the verse before and the verse after it (67:13-15). The reel carries all 8 languages: Arabic, English, Chinese, Korean, Japanese, Malay, Thai and Spanish.\n\nSources on the final frame.\n\n#Quran #IslamicReminder #Tadabbur #Deen #IslamicGuidance #MuslimReminder",
+  "cover": "reel-quran-67-14-cover.jpg",
+  "video": "reel-quran-67-14.mp4",
+  "visuals": "Original procedural scene (scripts/_bd_reel/scene6.py hills, seed 131).",
+  "sourcing": {
+    "primary_text": "Qur'an 67:13-15 (main verse 67:14), Surah Al-Mulk",
+    "editions": "alquran.cloud quran-uthmani,en.sahih,zh.jian,ko.korean,ja.japanese,ms.basmeih,th.thai,es.cortes. Each verse fetched twice on 2027-01-02, identical. ko and ja editions name no translator.",
+    "verbatim_raw": {
+      "67:13": {
+        "quran-uthmani": "وَأَسِرُّوا۟ قَوْلَكُمْ أَوِ ٱجْهَرُوا۟ بِهِۦٓ ۖ إِنَّهُۥ عَلِيمٌۢ بِذَاتِ ٱلصُّدُورِ",
+        "en.sahih": "And conceal your speech or publicize it; indeed, He is Knowing of that within the breasts.",
+        "zh.jian": "你们可以隐匿你们的言语；也可以把它说出来。他确是全 知心事的。",
+        "ko.korean": "너희가 숨기어 말하는 것과 드러내어 말하는 것도 하나님은 마음속의 모든 것을 아심으로 충 만하시니라",
+        "ja.japanese": "あなたがたが言葉を隠していても，またそれを表わしても，かれは本当に胸の中のものを知っておられる。",
+        "ms.basmeih": "Dan tuturkanlah perkataan kamu dengan perlahan atau dengan nyaring, (sama sahaja keadaannya kepada Allah), kerana sesungguhnya Allah Maha Mengetahui akan segala (isi hati) yang terkandung di dalam dada.",
+        "th.thai": "และพวกเจ้าจงปิดบังคำพูดของพวกเจ้าหรือเปิดเผยมันก็ตาม แท้จริงพระองค์ทรงรอบรู้สิ่งที่อยู่ในทรวงอก",
+        "es.cortes": "Da lo mismo que mantengáis ocultas vuestras palabras o que las divulguéis. Él conoce bien lo que encierran los pechos."
+      },
+      "67:14": {
+        "quran-uthmani": "أَلَا يَعْلَمُ مَنْ خَلَقَ وَهُوَ ٱللَّطِيفُ ٱلْخَبِيرُ",
+        "en.sahih": "Does He who created not know, while He is the Subtle, the Acquainted?",
+        "zh.jian": "创造者既是玄妙而且彻知的，难道他不知道你们所隐匿的言语吗？",
+        "ko.korean": "그분이 창조한 것을 그분이 모를리 있느뇨 실로 그분은 신비 한 모든 것을 이해하시고 아시는 분이시라",
+        "ja.japanese": "かれが創造されたものを，知らないであろうか。かれは，深奥を理解し通暁なされる。",
+        "ms.basmeih": "Tidakkah Allah yang menciptakan sekalian makhluk itu mengetahui (segala-galanya)? Sedang Ia Maha Halus urusan PentadbiranNya, lagi Maha Mendalam PengetahuanNya!",
+        "th.thai": "พระผู้ทรงสร้างจะมิทรงรอบรู้ดอกหรือ ? พระองค์คือผู้ทรงรอบรู้อย่างถี่ถ้วนผู้ทรงตระหนักยิ่ง",
+        "es.cortes": "¿No va a saber Quien ha creado, Él, Que es el Sutil, el Bien Informado?"
+      },
+      "67:15": {
+        "quran-uthmani": "هُوَ ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ ذَلُولًۭا فَٱمْشُوا۟ فِى مَنَاكِبِهَا وَكُلُوا۟ مِن رِّزْقِهِۦ ۖ وَإِلَيْهِ ٱلنُّشُورُ",
+        "en.sahih": "It is He who made the earth tame for you - so walk among its slopes and eat of His provision - and to Him is the resurrection.",
+        "zh.jian": "他为你们而使大地平稳，你们应当在大地的各方行走，应当吃他的给养，你们复活后，只归於他。",
+        "ko.korean": "하나님은 너희를 위해 대지 를 유연하게 하셨나니 곳곳을 다 녀 보라 그리고 그분이 베푼 양식 을 섭취하라 죽은 후에는 그분께 로 귀의하노라",
+        "ja.japanese": "かれこそは，大地をあなたがたに使い易くなされた方である。それでその諸地域を往来し，かれの糧を食べるがよい。そして復活の時にはかれに召されていく身である。",
+        "ms.basmeih": "Dia lah yang menjadikan bumi bagi kamu: mudah digunakan, maka berjalanlah di merata-rata ceruk rantaunya, serta makanlah dari rezeki yang dikurniakan Allah; dan (ingatlah), kepada Allah jualah (tempat kembali kamu sesudah) dibangkitkan hidup semula; (maka hargailah nikmatNya dan takutilah kemurkaanNya).",
+        "th.thai": "พระองค์คือผู้ทรงทำแผ่นดินนี้ให้ราบเรียบสำหรับพวกเจ้า ดังนั้นจงสัญจรไปตามขอบเขตของมันและจงบริโภคจากปัจจัยยังชีพของพระองค์ และยังพระองค์เท่านั้นการฟื้นคืนชีพ",
+        "es.cortes": "Él es Quien os ha hecho dócil la tierra. Recorredla, pues, de acá para allá y comed de Su sustento. La Resurrección se hará hacia Él."
+      }
+    },
+    "displayed": {
+      "67:13": {
+        "quran-uthmani": "وَأَسِرُّوا۟ قَوْلَكُمْ أَوِ ٱجْهَرُوا۟ بِهِۦٓ ۖ إِنَّهُۥ عَلِيمٌۢ بِذَاتِ ٱلصُّدُورِ",
+        "en.sahih": "And conceal your speech or publicize it; indeed, He is Knowing of that within the breasts.",
+        "zh.jian": "你们可以隐匿你们的言语；也可以把它说出来。他确是全知心事的。",
+        "ko.korean": "너희가 숨기어 말하는 것과 드러내어 말하는 것도 하나님은 마음속의 모든 것을 아심으로 충만하시니라",
+        "ja.japanese": "あなたがたが言葉を隠していても，またそれを表わしても，かれは本当に胸の中のものを知っておられる。",
+        "ms.basmeih": "Dan tuturkanlah perkataan kamu dengan perlahan atau dengan nyaring, (sama sahaja keadaannya kepada Allah), kerana sesungguhnya Allah Maha Mengetahui akan segala (isi hati) yang terkandung di dalam dada.",
+        "th.thai": "และพวกเจ้าจงปิดบังคำพูดของพวกเจ้าหรือเปิดเผยมันก็ตาม แท้จริงพระองค์ทรงรอบรู้สิ่งที่อยู่ในทรวงอก",
+        "es.cortes": "Da lo mismo que mantengáis ocultas vuestras palabras o que las divulguéis. Él conoce bien lo que encierran los pechos."
+      },
+      "67:14": {
+        "quran-uthmani": "أَلَا يَعْلَمُ مَنْ خَلَقَ وَهُوَ ٱللَّطِيفُ ٱلْخَبِيرُ",
+        "en.sahih": "Does He who created not know, while He is the Subtle, the Acquainted?",
+        "zh.jian": "创造者既是玄妙而且彻知的，难道他不知道你们所隐匿的言语吗？",
+        "ko.korean": "그분이 창조한 것을 그분이 모를 리 있느뇨 실로 그분은 신비한 모든 것을 이해하시고 아시는 분이시라",
+        "ja.japanese": "かれが創造されたものを，知らないであろうか。かれは，深奥を理解し通暁なされる。",
+        "ms.basmeih": "Tidakkah Allah yang menciptakan sekalian makhluk itu mengetahui (segala-galanya)? Sedang Ia Maha Halus urusan PentadbiranNya, lagi Maha Mendalam PengetahuanNya!",
+        "th.thai": "พระผู้ทรงสร้างจะมิทรงรอบรู้ดอกหรือ ? พระองค์คือผู้ทรงรอบรู้อย่างถี่ถ้วนผู้ทรงตระหนักยิ่ง",
+        "es.cortes": "¿No va a saber Quien ha creado, Él, Que es el Sutil, el Bien Informado?"
+      },
+      "67:15": {
+        "quran-uthmani": "هُوَ ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ ذَلُولًۭا فَٱمْشُوا۟ فِى مَنَاكِبِهَا وَكُلُوا۟ مِن رِّزْقِهِۦ ۖ وَإِلَيْهِ ٱلنُّشُورُ",
+        "en.sahih": "It is He who made the earth tame for you - so walk among its slopes and eat of His provision - and to Him is the resurrection.",
+        "zh.jian": "他为你们而使大地平稳，你们应当在大地的各方行走，应当吃他的给养，你们复活后，只归於他。",
+        "ko.korean": "하나님은 너희를 위해 대지를 유연하게 하셨나니 곳곳을 다녀 보라 그리고 그분이 베푼 양식을 섭취하라 죽은 후에는 그분께로 귀의하노라",
+        "ja.japanese": "かれこそは，大地をあなたがたに使い易くなされた方である。それでその諸地域を往来し，かれの糧を食べるがよい。そして復活の時にはかれに召されていく身である。",
+        "ms.basmeih": "Dia lah yang menjadikan bumi bagi kamu: mudah digunakan, maka berjalanlah di merata-rata ceruk rantaunya, serta makanlah dari rezeki yang dikurniakan Allah; dan (ingatlah), kepada Allah jualah (tempat kembali kamu sesudah) dibangkitkan hidup semula; (maka hargailah nikmatNya dan takutilah kemurkaanNya).",
+        "th.thai": "พระองค์คือผู้ทรงทำแผ่นดินนี้ให้ราบเรียบสำหรับพวกเจ้า ดังนั้นจงสัญจรไปตามขอบเขตของมันและจงบริโภคจากปัจจัยยังชีพของพระองค์ และยังพระองค์เท่านั้นการฟื้นคืนชีพ",
+        "es.cortes": "Él es Quien os ha hecho dócil la tierra. Recorredla, pues, de acá para allá y comed de Su sustento. La Resurrección se hará hacia Él."
+      }
+    },
+    "fix_rule": "Korean and Chinese spacing only.",
+    "compliance_check": "111 prohibited halal-policy and superstition terms plus origins patterns, 0 hits. Scenery only, no people or animals.",
+    "dupcheck": "scripts/_bd_dupcheck.mjs new; live inventory of 204 posts checked.",
+    "audit": "Independent proofreading pass: nothing blocking. Visual check of all cards."
+  }
+}
